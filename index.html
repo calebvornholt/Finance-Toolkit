@@ -269,7 +269,7 @@ svg text{fill:var(--mut);font-size:12px}
 <h3>Analyst price targets</h3>
 <div class="kpis" id="p-k"></div>
 <div class="tbar" id="p-bar"></div>
-<div id="p-scen-w" hidden><h3>Bear, base and bull price</h3><div class="kpis" id="p-scen"></div><p class="small mut" id="p-scen-n" style="max-width:80ch"></p></div>
+<div id="p-scen-w" hidden><h3>Bear case, price target and bull case</h3><div class="kpis" id="p-scen"></div><p class="small mut" id="p-scen-n" style="max-width:80ch"></p></div>
 <div class="grid2">
 <div><h3>Why the view is <span id="p-why-l"></span></h3><div id="p-why"></div></div>
 <div><h3>Analyst ratings</h3><div id="p-rd"></div><p class="small mut" id="p-rn"></p></div>
@@ -731,13 +731,13 @@ function ptShow(D){
  $('p-why-l').textContent=s.toLowerCase();
  $('p-why').innerHTML=arr(D.why).map(p=>`<p>${esc(p)}</p>`).join('');
  const T=D.targets||{};const lo=N(T.low),hi=N(T.high),mn=N(T.mean);
- $('p-k').innerHTML=[[usd(mn),T.research?'Research target (base case)':'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—',T.research?'Bear to bull range':'Lowest to highest target'],[isFinite(N(T.count))&&N(T.count)>0?N(T.count):(()=>{const r=D.ratings||{};const n=['strongBuy','buy','hold','sell','strongSell'].reduce((a,k)=>a+(N(r[k])||0),0);return n||'—'})(),'Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+ $('p-k').innerHTML=[[usd(mn),T.research?'Price target (research estimate)':'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—',T.research?'Bear to bull range':'Lowest to highest target'],[isFinite(N(T.count))&&N(T.count)>0?N(T.count):(()=>{const r=D.ratings||{};const n=['strongBuy','buy','hold','sell','strongSell'].reduce((a,k)=>a+(N(r[k])||0),0);return n||'—'})(),'Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
  if(!(isFinite(lo)&&isFinite(hi))&&isFinite(mn)&&px){const a=Math.min(mn,px)*0.9,b=Math.max(mn,px)*1.1,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(Math.min(px,mn))}%;width:${Math.abs(X(mn)-X(px))}%"></div><div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div><div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average target ${usd(mn)}</div>`}
  else if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(lo)}%;width:${X(hi)-X(lo)}%"></div>
   <div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div>
-  ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">${T.research?'Base case':'Average'} ${usd(mn)}</div>`:''}
+  ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">${T.research?'Price target':'Average'} ${usd(mn)}</div>`:''}
   <div class="lb mut" style="left:${X(lo)}%;top:46px;transform:none">${T.research?'Bear':'Low'} ${usd(lo)}</div><div class="lb mut" style="left:${X(hi)}%;top:46px;transform:translateX(-100%)">${T.research?'Bull':'High'} ${usd(hi)}</div>`}else $('p-bar').innerHTML='';
  const r=D.ratings||{};const L=[['Strong buy','strongBuy','var(--grn)'],['Buy','buy','var(--grn)'],['Hold','hold','var(--mut)'],['Sell','sell','var(--red)'],['Strong sell','strongSell','var(--red)']];const tot=L.reduce((x,l)=>x+(N(r[l[1]])||0),0);
  ptScenShow(D);
@@ -785,15 +785,15 @@ async function ptScen(t,D){
  ptShow(D)}
 function ptScenShow(D){const w=$('p-scen-w'),sc=D.scen;if(!sc||D===PDEMO){w.hidden=true;return}w.hidden=false;const px=N(D.price);
  const fmt=v=>isFinite(v)?usd(v):'—';
- $('p-scen').innerHTML=[['bear','Bear case','dn'],['base','Base case',''],['bull','Bull case','up']].map(([k,l,c])=>`<div class="kpi"><span>${l}</span><b class="${c}">${fmt(sc[k].price)}</b><span class="${sc[k].price>px?'up':'dn'}">${pct((sc[k].price/px-1)*100)} from today</span><span class="small" style="display:block;margin-top:4px">DCF ${fmt(sc[k].dcf)} · Peer multiples ${fmt(sc[k].comps)}</span></div>`).join('');
- $('p-scen-n').textContent=`Each case averages a discounted cash flow value and a peer-multiple value from the Equity research tab. Bear: growth ${Math.max(-5,sc.g1-5).toFixed(1)}%, 10.5% discount rate, lowest peer multiple. Base: growth ${sc.g1.toFixed(1)}%, 9% discount rate, median peer multiple. Bull: growth ${(sc.g1+5).toFixed(1)}%, 8% discount rate, highest peer multiple. These are model estimates, not analyst targets.`}
+ $('p-scen').innerHTML=[['bear','Bear case','dn'],['base','Price target',''],['bull','Bull case','up']].map(([k,l,c])=>`<div class="kpi"><span>${l}</span><b class="${c}">${fmt(sc[k].price)}</b><span class="${sc[k].price>px?'up':'dn'}">${pct((sc[k].price/px-1)*100)} from today</span><span class="small" style="display:block;margin-top:4px">DCF ${fmt(sc[k].dcf)} · Peer multiples ${fmt(sc[k].comps)}</span></div>`).join('');
+ $('p-scen-n').textContent=`Each case averages a discounted cash flow value and a peer-multiple value from the Equity research tab. Bear: growth ${Math.max(-5,sc.g1-5).toFixed(1)}%, 10.5% discount rate, lowest peer multiple. Price target: growth ${sc.g1.toFixed(1)}%, 9% discount rate, median peer multiple. Bull: growth ${(sc.g1+5).toFixed(1)}%, 8% discount rate, highest peer multiple. These are model estimates, not analyst targets.`}
 async function ptOpen(t){
  $('p-status').textContent='Loading '+t+'…';
  let D=null;
  try{D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase();if(!D.exchange){try{const r=await GET('data/research/'+encodeURIComponent(t)+'.json');D.exchange=r.exchange||''}catch(e){}}if(!D.exchange&&fhKey()){try{const p=await FH('stock/profile2',{symbol:t});D.exchange=p.exchange||''}catch(e){}}}catch(x){D=null}
  if(!D){try{D=await fhTargets(t)}catch(x){$('p-status').textContent=CFG.tickers.includes(t)&&x?.code==='nokey'?`${t}'s price targets will appear after the next 8 a.m. update.`:fhErr(x,t);return}}
  ptShow(D);ptScen(t,D);
- $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage did not return a price target (it said: '+avMsg+'), so the target shown is the equity research base case':'; Alpha Vantage had no price target for this stock, so the target shown is the equity research base case'):'; the target shown is the equity research base case (add a free Alpha Vantage key above for analyst targets)'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
+ $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage did not return a price target (it said: '+avMsg+'), so the price target shown is the equity research estimate':'; Alpha Vantage had no price target for this stock, so the price target shown is the equity research estimate'):'; the price target shown is the equity research estimate (add a free Alpha Vantage key above for analyst targets)'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
 $('p-form').addEventListener('submit',e=>{e.preventDefault();const t=$('p-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)ptOpen(t)});
 function ptLoad(){fhPanel('p-key');ptRecent();if(S.pt&&S.pt!=='ACME')ptOpen(S.pt);else{$('p-body').hidden=true;$('p-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
 
