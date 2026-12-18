@@ -116,6 +116,7 @@ svg text{fill:var(--mut);font-size:12px}
 <div id="q-s-chart"><h3>Price chart</h3>
 <div class="row" style="justify-content:space-between"><div class="rng" id="q-rng"></div>
 <label class="small" style="display:flex;gap:8px;align-items:center;color:var(--ink)"><span>Load daily prices (Yahoo Finance CSV)</span><input type="file" id="q-csv" accept=".csv,text/csv" style="width:auto;min-height:auto;border:0;padding:0"></label></div>
+<div id="q-tv" style="height:460px;margin-top:8px" hidden></div>
 <svg id="q-chart" role="img" aria-label="Price chart"></svg>
 <p class="small mut" id="q-chnote"></p></div>
 
@@ -629,6 +630,24 @@ async function fhTargets(t){
   bull:{thesis:'',points:[]},bear:{thesis:'',points:[]},moves:[],catalysts:E.length?E.map(e=>`${e.period}: EPS ${num(e.actual).toFixed(2)} vs. estimate ${num(e.estimate).toFixed(2)} (${num(e.surprisePercent)>0?'beat':'miss'} by ${Math.abs(num(e.surprisePercent)).toFixed(1)}%)`):[],
   sources:[{title:'Finnhub analyst data',url:'https://finnhub.io/'},{title:'Yahoo Finance analysis: '+t,url:YF+'quote/'+encodeURIComponent(t)+'/analysis/'},{title:'WSJ research ratings: '+t,url:'https://www.wsj.com/market-data/quotes/'+encodeURIComponent(t)+'/research-ratings'}]};
 }
+/* ---------- TradingView chart (free embed, any stock) ---------- */
+let tvSym='';
+function tvChart(D){
+ const box=$('q-tv'),svg=$('q-chart'),rng=$('q-rng');
+ const own=D===DEMO||arr(D.daily).length>0;
+ if(own){box.hidden=true;box.innerHTML='';tvSym='';svg.style.display='';rng.style.display='';return}
+ const ex=String(D.exchange||'').toUpperCase();const pre=/NASDAQ/.test(ex)?'NASDAQ:':/NYSE ARCA|ARCA/.test(ex)?'AMEX:':/NYSE/.test(ex)?'NYSE:':/AMEX|AMERICAN/.test(ex)?'AMEX:':'';
+ const sym=pre+String(D.ticker||'').toUpperCase();
+ svg.style.display='none';rng.style.display='none';box.hidden=false;
+ $('q-chnote').textContent='Interactive chart from TradingView. Use the buttons along the bottom to change the time range, and the indicator menu to add moving averages. To chart your own Yahoo Finance CSV instead, load it with the button above.';
+ if(sym===tvSym&&box.innerHTML)return;tvSym=sym;
+ const dark=document.documentElement.dataset.theme==='dark'||(document.documentElement.dataset.theme!=='light'&&matchMedia('(prefers-color-scheme: dark)').matches);
+ box.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:calc(100% - 32px);width:100%"></div></div>';
+ const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';sc.async=true;
+ sc.textContent=JSON.stringify({autosize:true,symbol:sym,interval:'D',range:'12M',timezone:'America/New_York',theme:dark?'dark':'light',style:'1',locale:'en',allow_symbol_change:false,hide_side_toolbar:true,save_image:false,calendar:false,support_host:'https://www.tradingview.com'});
+ box.firstChild.appendChild(sc);
+}
+{const _eqShow=eqShow;eqShow=function(D,k){_eqShow(D,k);try{tvChart(D)}catch(e){}}}
 function eqRecent(){$('q-recent').innerHTML=CFG.tickers.map(t=>`<span class="chip"><button type="button" data-qo="${esc(t)}" style="font-weight:600;padding:2px 10px">${esc(t)}</button></span>`).join('')}
 $('q-recent').addEventListener('click',e=>{const o=e.target.dataset.qo;if(o)eqOpen(o)});
 $('q-demo').onclick=()=>{eqShow(DEMO);$('q-status').textContent='Showing the fictional demo company.'};
@@ -641,7 +660,7 @@ async function eqOpen(t){
  if(!D){try{D=await fhResearch(t)}catch(x){$('q-status').textContent=CFG.tickers.includes(t)&&x?.code==='nokey'?`${t}'s research will appear after the next 8 a.m. update.`:fhErr(x,t);return}}
  const c=eqCacheGet();const old=c[D.ticker]&&c[D.ticker].data&&c[D.ticker].data.daily;if(old)D.daily=old;c[D.ticker]={day:D.date||today(),t:Date.now(),data:D};eqCacheSet(c);
  eqShow(D,S.eq&&S.eq.dcfFor===D.ticker);
- $('q-status').textContent=D.src==='finnhub'?`${D.ticker}: live data from Finnhub. Figures derived from per-share ratios are approximate; the price chart needs a Yahoo Finance CSV on the free plan. Add ${D.ticker} to your daily list for a full WSJ and Yahoo Finance write-up.`:`${D.ticker} research from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
+ $('q-status').textContent=D.src==='finnhub'?`${D.ticker}: live data from Finnhub. Figures derived from per-share ratios are approximate. Add ${D.ticker} to your daily list for a full WSJ and Yahoo Finance write-up.`:`${D.ticker} research from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
 $('q-form').addEventListener('submit',e=>{e.preventDefault();const t=$('q-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)eqOpen(t)});
 function eqLoad(){fhPanel('q-key');eqRecent();const cur=S.eq&&S.eq.cur;if(cur&&cur!=='ACME')eqOpen(cur);else{$('q-body').hidden=true;$('q-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
 
