@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-18",
+ "ticker": "META",
+ "name": "Meta Platforms, Inc.",
+ "asOf": "Price: Dec 16, 2026 close (Yahoo Finance). Mean target: Yahoo Finance (24/7 Wall St.), Dec 17, 2026. High target, analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
+ "price": 677.91,
+ "sentiment": "Bullish",
+ "oneLine": "Almost all analysts rate Meta a Buy with an average target about 24% above the price, and the stock rallied in December after JPMorgan named it a top 2027 pick, though negative free cash flow is the key worry.",
+ "targets": {
+  "low": null,
+  "mean": 841.31,
+  "median": null,
+  "high": 1000.0,
+  "count": 63
+ },
+ "ratings": {
+  "strongBuy": 10,
+  "buy": 46,
+  "hold": 6,
+  "sell": 1,
+  "strongSell": 0
+ },
+ "consensus": "Strong Buy",
+ "why": [
+  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and the average 12-month price target of $841.31 is about 24% above the Dec 16 close of $677.91.",
+  "Recent news has helped. JPMorgan named Meta a top internet pick for 2027 and kept its $775 target, Stifel restarted coverage at Buy with a $765 target, and the stock rose about 10% in the week to Dec 11 while the S&P 500 fell. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
+  "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months."
+ ],
+ "bull": {
+  "thesis": "Meta's ad business keeps growing fast and its AI products could add new revenue once spending peaks.",
+  "points": [
+   "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
+   "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
+   "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
+   "Forward P/E of about 19 (Yahoo) is below the 5-year average of about 21 cited by Yahoo Finance.",
+   "The Muse AI agent passed 10 million signups, and JPMorgan expects it to start generating revenue around the second half of 2027."
+  ]
+ },
+ "bear": {
+  "thesis": "Meta's huge AI spending has turned free cash flow negative and could stay a drag through 2027.",
+  "points": [
+   "2026 capex guidance is $135-145 billion, nearly double 2025's $72.2 billion.",
+   "Q3 free cash flow was negative $2.12 billion versus positive $10.63 billion a year earlier, and Meta did no buybacks in the quarter.",
+   "Total debt including leases rose to $114.84 billion from $51.06 billion a year earlier.",
+   "A $9.89 billion legal charge tied to a settlement with 52 state attorneys general cut Q3 operating margin to 20%, and payments could total up to about $18.59 billion.",
+   "Reality Labs is still expected to lose $18-19 billion in 2026."
+  ]
+ },
+ "moves": [
+  {
+   "date": "2026-12-11",
+   "firm": "JPMorgan",
+   "action": "Reiterated; named a top 2027 internet pick",
+   "rating": "Overweight",
+   "target": "$775 (unchanged)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
+  },
+  {
+   "date": "2026-12-07",
+   "firm": "Stifel",
+   "action": "Resumed coverage",
+   "rating": "Buy",
+   "target": "$765 (from $780 in May)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
+  },
+  {
+   "date": "2026-12-01",
+   "firm": "Scotiabank",
+   "action": "Upgraded",
+   "rating": null,
+   "target": "$750",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
+  },
+  {
+   "date": "2026-11-24",
+   "firm": "JPMorgan",
+   "action": "Lowered target",
+   "rating": "Overweight",
+   "target": "$775 (from $940)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
+  }
+ ],
+ "catalysts": [
+  "Meta's Q4 2026 earnings, estimated by Yahoo Finance for Jan 27, 2027, including results against the $73-76 billion revenue guidance.",
+  "Meta's 2027 spending budget (capex and expenses), expected with Q4 results, which will show how long free cash flow stays negative.",
+  "Early revenue from the Muse AI agent and cheaper AI models such as Muse Ember 1.1.",
+  "Payments and any further developments from the state attorneys general settlement and other legal cases.",
+  "Analyst estimate changes as firms update 2027 forecasts after the January report."
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: META key statistics (Dec 16, 2026 close)",
+   "url": "https://sg.finance.yahoo.com/quote/META/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: META quote (1y target estimate, earnings date)",
+   "url": "https://finance.yahoo.com/quote/META/"
+  },
+  {
+   "title": "Yahoo Finance: META analyst insights",
+   "url": "https://nz.finance.yahoo.com/quote/META/analyst-insights/"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
+  },
+  {
+   "title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-employees-monthly-ai-token-183235260.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won't Settle Meta's Spending Debate on Its Own.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-launched-muse-ember-1-222449169.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
+  },
+  {
+   "title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
+  },
+  {
+   "title": "Yahoo Finance: Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
+  }
+ ]
+}

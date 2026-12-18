@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-18",
+ "ticker": "AAPL",
+ "name": "Apple Inc.",
+ "asOf": "Dec 16, 2026 close, Yahoo Finance; analyst counts as reported Dec 17, 2026",
+ "price": 326.57,
+ "sentiment": "Mixed",
+ "oneLine": "Most analysts still rate Apple a Buy and the average target sits about 7% above the price, but Apple has more Sell ratings than other big tech names and the stock just hit its lowest close since September on worries about its high valuation and rising memory costs.",
+ "targets": {
+  "low": 250,
+  "mean": 350.33,
+  "median": null,
+  "high": 425,
+  "count": 44
+ },
+ "ratings": {
+  "strongBuy": 20,
+  "buy": 6,
+  "hold": 12,
+  "sell": 3,
+  "strongSell": 3
+ },
+ "consensus": "Buy",
+ "why": [
+  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the average 12-month price target of $350.33 is about 7% above the Dec 16 close of $326.57. Citi raised its target to $400 on Dec 14, arguing Apple can keep gaining iPhone share even if the overall smartphone market shrinks.",
+  "On the negative side, Apple has 6 Sell or Strong Sell ratings, more than any other big tech stock on 24/7 Wall St.'s list, and the targets are spread widely, from $250 to $425. Over a recent 30-day period analysts cut their fiscal 2027 earnings-per-share (EPS) estimates 23 times and raised them only 8 times, mostly because memory chips are getting more expensive.",
+  "The stock itself reflects that tension: it fell six sessions in a row to its lowest close since early September while most tech stocks rose. The core debate is valuation. At about 36 times trailing earnings (the price-to-earnings, or P/E, ratio), versus a 13-year median near 28, investors are paying a premium that only holds up if earnings growth stays strong."
+ ],
+ "bull": {
+  "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
+  "points": [
+   "Fiscal Q4 (September quarter) revenue rose 11.7% to $114.48 billion and EPS of $2.10 beat the $1.98 estimate.",
+   "Services, Apple's high-margin business, hit a record $31.57 billion in the quarter with about a 76% gross margin.",
+   "Citi forecasts iPhone shipments rising from about 242 million in 2026 to 257 million in 2027 and 276 million in 2028, and raised its target to $400.",
+   "Greater China sales grew 21% in the September quarter.",
+   "Apple produced about $136 billion of free cash flow (cash from operations minus capital spending) in fiscal 2026 and bought back $24 billion of stock in the September quarter."
+  ]
+ },
+ "bear": {
+  "thesis": "Apple's high valuation leaves little room for error while memory costs squeeze margins and AI features lag rivals.",
+  "points": [
+   "The stock trades at about 37 times forward earnings, versus roughly 24 times for Microsoft and 18 times for Alphabet.",
+   "Apple guided December-quarter gross margin to 45%-46%, down from about 48%, because of what management called unprecedented memory pricing.",
+   "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch.",
+   "Citi expects worldwide smartphone sales to fall about 9% next year as rising memory prices hit makers and buyers.",
+   "Operating expenses rose 21%, and critics say Apple is behind rivals in AI; one Bloomberg reporter called it a year or more behind on AI agents."
+  ]
+ },
+ "moves": [
+  {
+   "date": "2026-12-14",
+   "firm": "Citi",
+   "action": "Raised target",
+   "rating": "Buy",
+   "target": "$400 (from $365)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"
+  }
+ ],
+ "catalysts": [
+  "Fiscal Q1 2027 (December-quarter) earnings, expected around Jan 28, 2027",
+  "Whether the December-quarter gross margin lands within the 45%-46% guidance as memory costs rise",
+  "Holiday-quarter iPhone demand and the 7%-10% revenue growth guidance",
+  "Progress on Siri upgrades and premium AI features that could spur device upgrades"
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Sinks to Its Lowest Since September",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-sinks-lowest-since-142217564.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Bank of America Is Doubling Down on Apple While Tech Sells Off",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-doubling-down-apple-140332802.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) quote (Dec 16 snapshot)",
+   "url": "https://finance-nimbus-production.finance.yahoo.com/quote/AAPL/"
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-18",
+ "ticker": "MSFT",
+ "name": "Microsoft Corporation",
+ "exchange": "NasdaqGS",
+ "sector": "Technology",
+ "industry": "Software - Infrastructure",
+ "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
+ "asOf": "Dec 17, 2026 close, Yahoo Finance",
+ "price": 439.2,
+ "change": 4.0,
+ "marketCap": 3263.3,
+ "sharesOut": 7.43,
+ "beta": 1.04,
+ "dividendYield": 0.89,
+ "week52High": 559.15,
+ "week52Low": 349.2,
+ "pe": 22.92,
+ "forwardPe": null,
+ "eps": 19.16,
+ "financials": {
+  "period": "FY2026 (fiscal year ended Jun 2026)",
+  "revenue": 331.839,
+  "revenuePrior": 281.724,
+  "grossProfit": 225.465,
+  "operatingIncome": 155.237,
+  "netIncome": 133.749,
+  "ebitda": 207.519,
+  "fcf": 66.99,
+  "cash": null,
+  "debt": 56.826,
+  "equity": 442.387,
+  "currentAssets": null,
+  "currentLiabilities": null
+ },
+ "analyst": {
+  "targetMean": 636.55,
+  "rating": "Buy (no Sell ratings among about 58 analysts)"
+ },
+ "history": {
+  "monthly": [
+   {
+    "m": "2025-12",
+    "close": 483.62
+   },
+   {
+    "m": "2026-01",
+    "close": 430.29
+   },
+   {
+    "m": "2026-02",
+    "close": 392.74
+   },
+   {
+    "m": "2026-03",
+    "close": 370.17
+   },
+   {
+    "m": "2026-04",
+    "close": 407.78
+   },
+   {
+    "m": "2026-05",
+    "close": 450.24
+   },
+   {
+    "m": "2026-06",
+    "close": 373.02
+   },
+   {
+    "m": "2026-07",
+    "close": 464.72
+   },
+   {
+    "m": "2026-08",
+    "close": 507.29
+   },
+   {
+    "m": "2026-09",
+    "close": 512.9
+   },
+   {
+    "m": "2026-10",
+    "close": 521.91
+   },
+   {
+    "m": "2026-11",
+    "close": 487.2
+   },
+   {
+    "m": "2026-12",
+    "close": 439.2
+   }
+  ],
+  "yearly": [
+   {
+    "y": 2021,
+    "close": null
+   },
+   {
+    "y": 2022,
+    "close": null
+   },
+   {
+    "y": 2023,
+    "close": null
+   },
+   {
+    "y": 2024,
+    "close": null
+   },
+   {
+    "y": 2025,
+    "close": 483.62
+   },
+   {
+    "y": 2026,
+    "close": 439.2
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html",
+   "summary": "Citi kept its Buy rating but cut its target to $650 from $680 after trimming its Microsoft 365 cloud growth estimate to about 17.4%, partly because of a November Outlook outage."
+  },
+  {
+   "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html",
+   "summary": "Morgan Stanley rates Microsoft Overweight with a $650 target and named it its top large-cap software pick for 2027, citing demand for Azure, Copilot and security products."
+  },
+  {
+   "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-55-buy-ratings-no-131737756.html",
+   "summary": "JPMorgan reiterated its Overweight rating and added Microsoft to its Analyst Focus List after the stock fell about 17% in a month on worries about AI spending."
+  },
+  {
+   "title": "Tigress Financial Raises Its Microsoft Target to $710. Is It Still Too Low?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tigress-financial-raises-microsoft-target-143659481.html",
+   "summary": "Tigress Financial raised its target to $710 from $690, pointing to 48% Azure growth and a $677 billion backlog of contracted future revenue."
+  },
+  {
+   "title": "Dear Microsoft Stock Fans, Mark Your Calendars for December 8",
+   "source": "Yahoo Finance",
+   "date": "2026-12-08",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-microsoft-stock-fans-mark-150530682.html",
+   "summary": "Microsoft held its annual shareholder meeting with AI strategy in focus, and declared a $0.98 quarterly dividend payable March 11, 2027."
+  }
+ ],
+ "peers": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "marketCap": 4750,
+   "pe": 36.37,
+   "evEbitda": 29.8,
+   "ps": 10.84,
+   "grossMargin": 48.79,
+   "netMargin": 27.6
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "marketCap": 4230,
+   "pe": 17.62,
+   "evEbitda": 12.74,
+   "ps": 9.64,
+   "grossMargin": 60.9,
+   "netMargin": 54.77
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "marketCap": 2750,
+   "pe": 19.76,
+   "evEbitda": 11.47,
+   "ps": 3.34,
+   "grossMargin": 51.37,
+   "netMargin": 16.9
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "marketCap": 1680,
+   "pe": 22.49,
+   "evEbitda": 16.61,
+   "ps": 7.0,
+   "grossMargin": 81.03,
+   "netMargin": 31.15
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) quote",
+   "url": "https://finance.yahoo.com/quote/MSFT/"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) historical prices",
+   "url": "https://finance.yahoo.com/quote/MSFT/history/"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) key statistics",
+   "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/?_guc_consent_skip=1633948480"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) income statement",
+   "url": "https://finance.yahoo.com/quote/MSFT/financials/?p="
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) balance sheet",
+   "url": "https://finance.yahoo.com/quote/MSFT/balance-sheet/?p=MSFT"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) cash flow",
+   "url": "https://finance.yahoo.com/quote/MSFT/cash-flow/?_guc_consent_skip=1636059545"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) company profile",
+   "url": "https://finance.yahoo.com/quote/MSFT/profile/?_guc_consent_skip=1593012216"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) key statistics",
+   "url": "https://ca.finance.yahoo.com/quote/AAPL/key-statistics/?_guc_consent_skip=1600989136"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Sinks to Its Lowest Since September",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-sinks-lowest-since-142217564.html"
+  },
+  {
+   "title": "Yahoo Finance: Alphabet (GOOGL) key statistics",
+   "url": "https://finance.yahoo.com/quote/GOOGL/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Amazon (AMZN) key statistics",
+   "url": "https://finance.yahoo.com/quote/AMZN/key-statistics/?_guc_consent_skip=1633971917"
+  },
+  {
+   "title": "Yahoo Finance: Meta Platforms (META) key statistics",
+   "url": "https://finance.yahoo.com/quote/META/key-statistics/?p=META%2F"
+  }
+ ]
+}

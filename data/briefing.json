@@ -1,5 +1,5 @@
 {
- "asOf": "Fri, Dec 18, 2026 · about 1:45 p.m. ET · built-in snapshot",
+ "asOf": "Fri, Dec 18, 2026 · market data about 1–2:45 p.m. ET (markets open); watchlist moves dated individually",
  "headline": "Every S&P 500 sector is up as stocks head for their best three-day run since April 2025",
  "overview": [
   "Stocks are building on Thursday's big rally. On Thursday the S&P 500 jumped 3.2%, its second-biggest one-day gain of the year, and the Nasdaq jumped 4.1%. The spark was Nvidia, which rose almost 12% after Commerce Secretary Lutnick's Senate testimony eased fears of tighter limits on chip exports. Today the S&P 500 is up about another 1.3–1.5%, the Dow is up more than 600 points, and about 9 in 10 S&P 500 stocks are higher. That is a broad rally, not just a few big tech names.",
@@ -96,6 +96,11 @@
     "title": "The stock market just staged a monster rally. Don't believe the hype.",
     "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
     "summary": "A skeptical take: Thursday's jump was led by beaten-down names like Nvidia, and the writer argues one big day doesn't confirm a new uptrend."
+   },
+   {
+    "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html",
+    "summary": "Reuters on Yahoo Finance: futures paused before the open as Micron warned of export-control and China headwinds and Nike missed revenue estimates; Microsoft and Apple edged up premarket while Alphabet and Nvidia slipped."
    }
   ],
   "movers": [
@@ -350,6 +355,55 @@
    "line": "Attacks on oil tankers in the Middle East have pushed oil to about $89 a barrel. That can show up in gas prices and inflation, and it is one reason the Fed may raise rates in January. It is also a reminder of why a diversified portfolio holds more than one kind of investment."
   }
  ],
- "watchlist": [],
+ "watchlist": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": "+0.3% premarket Fri (Reuters); -0.34% Wed close at $326.57",
+   "news": "Apple was up about 0.3% before Friday's open after sinking to its lowest level since September earlier in the week. Analysts are more divided on Apple than on other big tech names, with six Sell ratings. Investors are also weighing an $8.5 billion memory-chip deal with Micron, whose cautious outlook hit chip stocks today."
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": "+0.8% premarket Fri (Reuters); +4.0% Thu close at $439.20",
+   "news": "Microsoft jumped 4% on Thursday in the tech-led rally and was up about 0.8% before Friday's open. Citi trimmed its price target to $650 from $680 because of near-term headwinds but still called the shares attractive for 2027, and Morgan Stanley named it a top pick. Microsoft also said it is speeding up work to protect its systems from AI-assisted hacking."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": "-0.3% premarket Fri (Reuters); +11.75% Thu close at $137.77",
+   "news": "Nvidia soared almost 12% on Thursday after Commerce Secretary Lutnick's testimony eased fears of tighter chip-export limits, after hitting a 52-week low on Wednesday. It slipped about 0.3% before Friday's open as Micron's cautious forecast cooled chip stocks. The company still faces scrutiny over alleged chip sales to China, and reports say it is giving big customers longer to pay."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": "+3.7% Thu close at $259.43",
+   "news": "Amazon rose 3.7% on Thursday with the broad rally. It warned that about 5,000 delivery jobs are at risk after New York approved a delivery-worker protection law, which it opposes. Analysts remain largely positive, with Wells Fargo recently raising its target to $360."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": "-0.7% premarket Fri (Reuters); +1.31% Wed close at $266.00",
+   "news": "Alphabet dipped about 0.7% before Friday's open. Bank of America said Gemini, Google's AI assistant, could become a shopping engine, and the New York Times expanded its AI content-licensing deal with Google. JPMorgan earlier named Alphabet a top internet pick for 2027."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": "+3.07% Wed close at $677.91",
+   "news": "Meta said it will give employees monthly budgets for AI 'tokens' (units of AI computing use) starting in January. The stock rose about 10% in a week when the overall market fell, earlier in December. The main debate remains how much Meta is spending on AI and when it will pay off."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": "+3.35% at $388.62 (2:35 p.m. ET Fri)",
+   "news": "Tesla is up about 3% today, helping lead consumer discretionary, the best sector, after rising 4% on Thursday. The stock is still down about 18% for 2026. Stifel recently cut its target to $426 from $491, and Baird downgraded it to Neutral."
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": "+1.29% at $304.78 (2:34 p.m. ET Fri)",
+   "news": "JPMorgan is up about 1.3% today as bank stocks recover. Earlier this week, bank stocks ended a record 12-day losing streak, but JPMorgan is still about 19% below its August high, close to bear-market territory (a 20% drop). A steeper yield curve can help banks' lending profits."
+  }
+ ],
  "date": "2026-12-18"
 }

@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-18",
+ "ticker": "AMZN",
+ "name": "Amazon.com, Inc.",
+ "asOf": "Dec 17, 2026 close, as reported by Yahoo Finance",
+ "price": 259.43,
+ "sentiment": "Bullish",
+ "oneLine": "Nearly all analysts rate Amazon a Buy and several raised targets in December on faster AWS cloud growth, though heavy AI spending has pushed free cash flow negative.",
+ "targets": {"low": 230.0, "mean": 326.65, "median": null, "high": 405.0, "count": null},
+ "ratings": {"strongBuy": 16, "buy": 43, "hold": 2, "sell": 0, "strongSell": 0},
+ "consensus": "Buy",
+ "why": [
+  "Analyst support is close to unanimous. A late-November count published on Yahoo Finance showed 59 of 61 analysts rating Amazon a Buy or Strong Buy and none rating it a Sell. Yahoo Finance's average price target was $326.65 in mid-December, about 26% above the $259.43 close on Dec 17.",
+  "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick.",
+  "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative. New delivery rules in New York City are a smaller, local risk. Overall the view is bullish, with spending discipline as the key question."
+ ],
+ "bull": {
+  "thesis": "AWS growth is speeding up and should lift Amazon's overall profits as AI demand grows.",
+  "points": [
+   "AWS revenue grew 39.3% to $46.0 billion in the third quarter, and AWS produced about 63% of Amazon's operating income while making up under a quarter of sales.",
+   "UBS cited a $578 billion AWS backlog (signed contracts not yet billed) and management's outlook for AWS growth above 40% in 2027 and 2028.",
+   "North America operating income rose to $8.7 billion from $4.8 billion, helped by advertising, which Wells Fargo expects to keep supporting retail margins.",
+   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and the stock trades at about 21 times trailing earnings, versus a 5-year average forward P/E of about 47x cited by TIKR.",
+   "December target increases: Wells Fargo to $360 from $326, TD Cowen to $360 from $340, and Rosenblatt reiterated $360."
+  ]
+ },
+ "bear": {
+  "thesis": "Huge AI spending is eating up cash, and returns are not yet proven.",
+  "points": [
+   "Capital expenditure of about $215.2 billion over the 12 months to Sep 30, 2026 exceeded operating cash flow of $168.3 billion, leaving free cash flow of about -$46.9 billion.",
+   "Total debt (including leases) was $304.8 billion versus $114.2 billion of cash, according to Yahoo Finance key statistics.",
+   "Stifel noted the risk that AI demand cools after the current spending wave ends.",
+   "AWS growth of 39% was below the 'as high as 42%' some investors hoped for, and several firms trimmed targets after the October earnings (Citizens to $275 from $315, Baird to $300 from $310).",
+   "New York City's Delivery Protection Act could add up to $5 per order in the city and put 5,000 jobs at risk, by Amazon's estimate."
+  ]
+ },
+ "moves": [
+  {"date": "2026-12-14", "firm": "Wells Fargo", "action": "Raised target", "rating": "Overweight", "target": "$360 (from $326)", "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-raises-amazon-target-135150448.html"},
+  {"date": "2026-12-07", "firm": "Stifel", "action": "Initiated", "rating": "Buy", "target": "$325", "url": "https://finance.yahoo.com/markets/stocks/articles/why-1-wall-street-analyst-145502246.html"},
+  {"date": "Reported Dec 7, 2026", "firm": "TD Cowen", "action": "Raised target", "rating": "Buy", "target": "$360 (from $340)", "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-amzn-stock-114357756.html"},
+  {"date": "Reported Dec 7, 2026", "firm": "Rosenblatt", "action": "Reiterated", "rating": "Buy", "target": "$360", "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-amzn-stock-114357756.html"},
+  {"date": "2026-11-03", "firm": "Freedom Broker", "action": "Raised target", "rating": "Buy", "target": "$330 (from $255)", "url": "https://finance.yahoo.com/quote/AMZN/analyst-insights/"},
+  {"date": "Reported Oct 30, 2026", "firm": "UBS", "action": "Raised target", "rating": "Buy", "target": "$352 (from $348)", "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-analysts-split-earnings-td-123055691.html"},
+  {"date": "Reported Oct 30, 2026", "firm": "Mizuho", "action": "Raised target", "rating": "Outperform", "target": "$335 (from $330)", "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-analysts-split-earnings-td-123055691.html"},
+  {"date": "Reported Oct 30, 2026", "firm": "Baird", "action": "Lowered target", "rating": "Outperform", "target": "$300 (from $310)", "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-analysts-split-earnings-td-123055691.html"},
+  {"date": "Reported Oct 30, 2026", "firm": "BofA", "action": "Lowered target", "rating": "Buy", "target": "$317 (from $320)", "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-analysts-split-earnings-td-123055691.html"}
+ ],
+ "catalysts": [
+  "Fourth-quarter 2026 earnings (date not yet confirmed on Yahoo Finance), including holiday-season retail results and AWS growth.",
+  "Amazon's 2027 capital spending plans and whether free cash flow turns positive.",
+  "Evidence that AWS growth accelerates into the low-40% range in 2027, as TD Cowen and Stifel expect.",
+  "New York City's Delivery Protection Act: the mayor's signature and any legal challenge by Amazon."
+ ],
+ "sources": [
+  {"title": "Yahoo Finance: AMZN analyst insights (price targets)", "url": "https://finance.yahoo.com/quote/AMZN/analyst-insights/"},
+  {"title": "Yahoo Finance (24/7 Wall St.): 59 Analysts Rate Amazon a Buy (rating counts)", "url": "https://finance.yahoo.com/markets/stocks/articles/59-analysts-rate-amazon-buy-160346072.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Amazon Stock: What Wall Street's Latest Forecasts Say", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-wall-street-latest-170310540.html"},
+  {"title": "Yahoo Finance: Wells Fargo Raises Its Amazon Target to $360", "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-raises-amazon-target-135150448.html"},
+  {"title": "Yahoo Finance (StockTwits): TD Cowen Names AMZN Stock Its Top 2027 Mega-Cap Internet Pick", "url": "https://finance.yahoo.com/markets/stocks/articles/td-cowen-names-amzn-stock-114357756.html"},
+  {"title": "Yahoo Finance (Motley Fool): Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027", "url": "https://finance.yahoo.com/markets/stocks/articles/why-1-wall-street-analyst-145502246.html"},
+  {"title": "Yahoo Finance (StockTwits): AMZN Analysts Split After Earnings", "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-analysts-split-earnings-td-123055691.html"},
+  {"title": "Yahoo Finance: Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html"},
+  {"title": "Yahoo Finance: AMZN key statistics", "url": "https://finance.yahoo.com/quote/AMZN/key-statistics/?fr=sycsrp_catchall"},
+  {"title": "Yahoo Finance: AMZN cash flow", "url": "https://finance.yahoo.com/quote/AMZN/cash-flow/?fr=sycsrp_catchall"}
+ ]
+}

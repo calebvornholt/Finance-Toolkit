@@ -1,0 +1,85 @@
+{
+ "date": "2026-12-18",
+ "ticker": "JPM",
+ "name": "JPMorgan Chase & Co.",
+ "exchange": "NYSE",
+ "sector": "Financial Services",
+ "industry": "Banks - Diversified",
+ "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
+ "asOf": "Dec 18, 2026, 2:34 PM ET (intraday, market open; delayed quote), Yahoo Finance. Previous close about $300.90 on Dec 17, 2026.",
+ "price": 304.78,
+ "change": 1.29,
+ "marketCap": 810.7,
+ "sharesOut": 2.66,
+ "beta": 1.02,
+ "dividendYield": 2.17,
+ "week52High": 366.50,
+ "week52Low": 279.10,
+ "pe": 12.78,
+ "forwardPe": 11.87,
+ "eps": 23.84,
+ "financials": {
+  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics; operating income derived from the 42.58% operating margin, equity derived from book value per share $132.30 x 2.66B shares; gross profit, EBITDA, FCF and current assets/liabilities do not apply to a bank)",
+  "revenue": 190.73,
+  "revenuePrior": null,
+  "grossProfit": null,
+  "operatingIncome": 81.21,
+  "netIncome": 64.53,
+  "ebitda": null,
+  "fcf": null,
+  "cash": 1880,
+  "debt": 1330,
+  "equity": 351.9,
+  "currentAssets": null,
+  "currentLiabilities": null
+ },
+ "analyst": {"targetMean": 371.83, "rating": "Moderate Buy"},
+ "history": {
+  "monthly": [
+   {"m": "2025-12", "close": 322.22},
+   {"m": "2026-01", "close": 305.89},
+   {"m": "2026-02", "close": 300.30},
+   {"m": "2026-03", "close": 294.16},
+   {"m": "2026-04", "close": 313.23},
+   {"m": "2026-05", "close": 299.31},
+   {"m": "2026-06", "close": 327.33},
+   {"m": "2026-07", "close": 351.79},
+   {"m": "2026-08", "close": 356.02},
+   {"m": "2026-09", "close": 330.83},
+   {"m": "2026-10", "close": 337.04},
+   {"m": "2026-11", "close": 322.31},
+   {"m": "2026-12", "close": 304.78}
+  ],
+  "yearly": [
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 322.22},
+   {"y": 2026, "close": 304.78}
+  ]
+ },
+ "news": [
+  {"title": "Bank Stocks End Record 12-Day Slide, but the Bear Market Remains", "source": "Yahoo Finance", "date": "2026-12-16", "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html", "summary": "Bank stocks snapped a record 12-day losing streak, but a flat yield curve (only 0.20 percentage points between 2-year and 10-year Treasury yields) and cyber incidents keep pressure on lenders."},
+  {"title": "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High", "source": "Yahoo Finance", "date": "2026-12-14", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html", "summary": "JPM fell 2.9% to about $294 on Dec 14 after the Fed's Dec 9 rate hike, analyst estimate cuts and cyberattack worries."},
+  {"title": "JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market: What Investors Need to Know", "source": "Yahoo Finance", "date": "2026-12-10", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html", "summary": "JPM closed at $303.18, down 3.04%, with Q4 earnings due Jan 14, 2027 and consensus full-year 2026 EPS of $24.91."},
+  {"title": "JPMorgan Stock Has Stalled While the Bank Keeps Winning. Buy, Sell or Hold?", "source": "Yahoo Finance", "date": "2026-12-08", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-stalled-while-bank-153421919.html", "summary": "JPMorgan still earns about a 20% return on tangible equity, but costs are rising faster than revenue and buybacks have slowed sharply."},
+  {"title": "Dimon Says JPMorgan Can Deploy Capital at \"Very Attractive Returns.\" Buybacks Just Fell to $664 Million", "source": "Yahoo Finance", "date": "2026-12-04", "url": "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html", "summary": "Q3 net buybacks fell to $664 million and the CET1 capital ratio to 13.9%, while 2026 expense guidance rose to about $108.6 billion."}
+ ],
+ "peers": [
+  {"ticker": "BAC", "name": "Bank of America", "marketCap": 391.59, "pe": 12.93, "evEbitda": null, "ps": 3.52, "grossMargin": null, "netMargin": 28.06},
+  {"ticker": "WFC", "name": "Wells Fargo", "marketCap": 247.67, "pe": 11.90, "evEbitda": null, "ps": 2.96, "grossMargin": null, "netMargin": 27.64},
+  {"ticker": "C", "name": "Citigroup", "marketCap": 202.33, "pe": 11.73, "evEbitda": null, "ps": 2.28, "grossMargin": null, "netMargin": 23.21}
+ ],
+ "sources": [
+  {"title": "Yahoo Finance: JPM research reports (live intraday quote Dec 18, 2026; analyst price targets)", "url": "https://uk.finance.yahoo.com/quote/JPM/research-reports/"},
+  {"title": "Yahoo Finance: JPM quote summary (beta, dividend, Dec 1, 2026 close and Nov 30 previous close)", "url": "https://nz.finance.yahoo.com/quote/JPM/"},
+  {"title": "Yahoo Finance: JPM key statistics (TTM to Sep 30, 2026)", "url": "https://finance.yahoo.com/quote/JPM/key-statistics/"},
+  {"title": "Yahoo Finance: JPM historical prices (month-end closes Dec 2025 - Oct 2026)", "url": "https://uk.finance.yahoo.com/quote/JPM/history/"},
+  {"title": "Yahoo Finance: JPM analysis (EPS estimates)", "url": "https://finance.yahoo.com/quote/JPM/analysis/"},
+  {"title": "Yahoo Finance: JPM company profile", "url": "https://finance.yahoo.com/quote/JPM/profile/"},
+  {"title": "Yahoo Finance: BAC key statistics (as of Oct 2026)", "url": "https://finance.yahoo.com/quote/BAC/key-statistics/"},
+  {"title": "Yahoo Finance: WFC key statistics (as of Oct 19, 2026 close)", "url": "https://finance.yahoo.com/quote/WFC/key-statistics/"},
+  {"title": "Yahoo Finance: Citigroup key statistics (as of Oct 23, 2026 close)", "url": "https://finance.yahoo.com/quote/C/key-statistics/"}
+ ]
+}

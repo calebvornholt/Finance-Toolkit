@@ -1,0 +1,57 @@
+{
+ "date": "2026-12-18",
+ "ticker": "JPM",
+ "name": "JPMorgan Chase & Co.",
+ "asOf": "Dec 18, 2026, 2:34 PM ET (intraday, market open; delayed quote), Yahoo Finance research reports page.",
+ "price": 304.78,
+ "sentiment": "Mixed",
+ "oneLine": "Analysts still lean positive, with an average target of $371.83 (about 22% above the price), but the news flow has been negative as bank stocks slid into a bear market on rate hikes, rising costs and slower buybacks.",
+ "targets": {"low": 312.00, "mean": 371.83, "median": null, "high": 425.00, "count": null},
+ "ratings": {"strongBuy": null, "buy": null, "hold": null, "sell": null, "strongSell": null},
+ "consensus": "Moderate Buy",
+ "why": [
+  "Analysts remain broadly positive. Yahoo Finance shows an average price target of $371.83, with a range from $312 to $425, so even the lowest target is above today's price of about $305. A Barchart survey published on Yahoo Finance on Nov 3, 2026 counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts and no Sells, for a 'Moderate Buy' consensus. Yahoo's analysis page did not show current rating counts, so those fields are left blank here.",
+  "The stock itself has been weak. JPM fell about 19% from its August high to about $294 on Dec 14, close to a bear market (a 20% drop). Bank stocks fell for a record 12 straight days, hurt by the Fed's Dec 9 rate hike to 4.00%-4.25%, a very flat yield curve that squeezes lending margins, and cyberattack worries. Jefferies cut earnings forecasts for big banks and Wells Fargo trimmed its JPM price target.",
+  "Company-specific concerns add to the caution: expenses grew 12% in Q3 while revenue grew 8%, net share buybacks fell to $664 million, and the CET1 capital ratio (a key measure of a bank's loss-absorbing cushion) dropped to 13.9%. On the other hand, JPMorgan still earns about a 20% return on tangible equity and trades near 12 times forward earnings, which is why many analysts see the selloff as overdone. The result is a mixed picture rather than a clear bullish or bearish one."
+ ],
+ "bull": {
+  "thesis": "A best-in-class bank with high returns is trading at a below-average valuation after a sector-wide selloff.",
+  "points": [
+   "Q3 2026 return on tangible common equity was about 20%, above management's 17% target.",
+   "The stock trades near 12 times forward earnings, and 2027 consensus EPS of about $25.67 is roughly 7% above 2026.",
+   "Management raised 2026 net interest income guidance to about $106.2 billion and gave a preliminary 2027 central case of about $107 billion excluding Markets.",
+   "Jamie Dimon estimates excess capital of 'probably $30 billion or something' that can be returned or invested.",
+   "Equities trading revenue rose 49% in Q3 and wealth clients added $51 billion of long-term net inflows; the dividend is $1.65 a quarter (about 2.2% yield)."
+  ]
+ },
+ "bear": {
+  "thesis": "Record profits may be peaking as costs, credit risk and a flat yield curve squeeze future earnings.",
+  "points": [
+   "Q3 2026 noninterest expense rose 12% to $27.3 billion while managed revenue rose 8%, and 2026 expense guidance rose to about $108.6 billion.",
+   "Net buybacks fell to $664 million in Q3 from a typical pace near $7 billion, and the CET1 ratio fell to 13.9% from about 15.7%.",
+   "Q3 EPS of $5.75 (adjusted) missed the $5.94 estimate.",
+   "The 2-year/10-year Treasury spread is only about 0.20 percentage points, and the Fed projects two more rate hikes in 2027, which could raise funding costs and credit losses.",
+   "Card charge-offs could exceed the bank's roughly 3.2% guidance, and cyber incidents at other banks have hit sentiment across the sector."
+  ]
+ },
+ "moves": [
+  {"date": "reported 2026-12-14", "firm": "Wells Fargo", "action": "Lowered target", "rating": "not stated in source", "target": "not stated in source", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html"},
+  {"date": "2026-11-02", "firm": "UBS", "action": "Raised target", "rating": "Buy (maintained)", "target": "$400 (from $395)", "url": "https://uk.finance.yahoo.com/quote/JPM/research-reports/"}
+ ],
+ "catalysts": [
+  "Q4 2026 earnings on Jan 14, 2027 (consensus EPS about $5.91 on revenue of about $50.9 billion).",
+  "Updated 2027 guidance for net interest income, expenses and buybacks.",
+  "The CFO handover from Jeremy Barnum to Bregje de Best after Q1 2027 reporting.",
+  "The Fed's rate path, after the Dec 9 hike and projections for two more hikes in 2027.",
+  "Credit quality trends, especially card charge-offs, and any cybersecurity incidents in the banking sector."
+ ],
+ "sources": [
+  {"title": "Yahoo Finance: JPM research reports (price targets, live quote)", "url": "https://uk.finance.yahoo.com/quote/JPM/research-reports/"},
+  {"title": "Yahoo Finance (Barchart): Is Wall Street Bullish or Bearish on JPMorgan Chase Stock?", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-bearish-jpmorgan-190359593.html"},
+  {"title": "Yahoo Finance: JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html"},
+  {"title": "Yahoo Finance: Bank Stocks End Record 12-Day Slide, but the Bear Market Remains", "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html"},
+  {"title": "Yahoo Finance: JPMorgan Stock Has Stalled While the Bank Keeps Winning", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-stalled-while-bank-153421919.html"},
+  {"title": "Yahoo Finance: Dimon Says JPMorgan Can Deploy Capital at Very Attractive Returns", "url": "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html"}
+ ]
+}

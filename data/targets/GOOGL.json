@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-18",
+ "ticker": "GOOGL",
+ "name": "Alphabet Inc. (Class A)",
+ "asOf": "Price: Dec 16, 2026 close (Yahoo Finance). Price targets: Yahoo Finance analyst insights, Nov 3, 2026. Rating counts: Yahoo Finance (24/7 Wall St.), Dec 15, 2026.",
+ "price": 266.0,
+ "sentiment": "Mixed",
+ "oneLine": "Wall Street analysts remain overwhelmingly positive, but recent news has focused on negative free cash flow from AI spending and worries about Google Search, and the stock is down about 15% this year.",
+ "targets": {
+  "low": 300.0,
+  "mean": 400.37,
+  "median": null,
+  "high": 500.0,
+  "count": null
+ },
+ "ratings": {
+  "strongBuy": 11,
+  "buy": 43,
+  "hold": 7,
+  "sell": 0,
+  "strongSell": null
+ },
+ "consensus": "Strong Buy",
+ "why": [
+  "Analysts are clearly on the bullish side: a Dec 15 Yahoo Finance article counted 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells, and Yahoo's average 12-month price target of about $400 is roughly 50% above the Dec 16 close of $266. A price target is simply an analyst's estimate of where the stock could trade in a year.",
+  "The news flow is less upbeat. In the third quarter Alphabet spent $51.4 billion on capital expenditures (capex, money spent on data centers and chips), which pushed free cash flow (cash left after running the business and investing) to about negative $9.1 billion. Search revenue of $63.4 billion missed estimates, Piper Sandler warned of 'structural disruption risk' to Search from AI, and Yahoo Finance reported rising credit default swap spreads, a market measure of perceived credit risk.",
+  "Supporters point to fast growth elsewhere: Google Cloud revenue roughly doubled to $30.7 billion in Q3, total revenue grew 25%, and JPMorgan named Alphabet a top internet pick for 2027. With strong ratings but weak share-price momentum and cash-flow concerns, the overall picture is mixed rather than clearly bullish."
+ ],
+ "bull": {
+  "thesis": "Alphabet's AI investments are already paying off in Google Cloud and could re-accelerate earnings once spending peaks.",
+  "points": [
+   "Q3 2026 revenue rose 25% to $127.6 billion, and Google Cloud revenue jumped to $30.7 billion from $15.2 billion a year earlier.",
+   "JPMorgan named Alphabet a top 2027 internet pick and forecasts 31% revenue growth in 2027.",
+   "The stock trades at about 14 times trailing earnings and 17 times forward earnings (Yahoo), cheap versus Microsoft at roughly 28 times.",
+   "Yahoo's average analyst target of $400.37 sits about 50% above the Dec 16 close, with no Sell ratings in the Dec 15 count.",
+   "Bank of America (Buy) sees Gemini becoming a shopping engine that could earn fees on purchases, a new way to make money from AI."
+  ]
+ },
+ "bear": {
+  "thesis": "Huge AI spending is eating Alphabet's cash flow while its core Search business faces new competition from AI.",
+  "points": [
+   "Q3 capex was $51.4 billion, leaving free cash flow at about negative $9.1 billion versus positive $24.6 billion a year earlier.",
+   "Q3 Search revenue of $63.4 billion missed the $64.9 billion estimate, and Piper Sandler expects Search to grow only about 1% in 2027.",
+   "Q3 diluted EPS fell to $2.12 from $2.87, and a Barclays-tracked 2027 EPS estimate has been cut to $14.84.",
+   "Alphabet's five-year credit default swap spread rose to about 95 basis points, the highest in the period Barclays measured.",
+   "The stock is about 35% below its 52-week high of $408.61 and down roughly 15% year to date."
+  ]
+ },
+ "moves": [
+  {
+   "date": "2026-12-16",
+   "firm": "Bank of America",
+   "action": "Maintained",
+   "rating": "Buy",
+   "target": null,
+   "url": "https://ca.finance.yahoo.com/news/alphabet-could-turn-gemini-shopping-172500485.html"
+  },
+  {
+   "date": "2026-12-11",
+   "firm": "JPMorgan",
+   "action": "Named a top 2027 internet pick",
+   "rating": null,
+   "target": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html"
+  },
+  {
+   "date": "2026-12-11",
+   "firm": "Piper Sandler",
+   "action": "Lowered target",
+   "rating": null,
+   "target": "$342 (from $345)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-dropped-friday-175959910.html"
+  },
+  {
+   "date": "2026-11-02",
+   "firm": "Wells Fargo",
+   "action": "Lowered target",
+   "rating": "Overweight",
+   "target": "$365 (from $371)",
+   "url": "https://finance.yahoo.com/quote/GOOGL/analyst-insights/"
+  }
+ ],
+ "catalysts": [
+  "Alphabet's Q4 2026 earnings report (expected early 2027; date not yet confirmed in the sources used), especially capex guidance for 2027 and whether free cash flow turns positive.",
+  "Search revenue growth versus estimates, given worries that AI assistants are pulling ad budgets away from traditional search.",
+  "Google Cloud growth and its reported $561 billion backlog of signed contracts turning into revenue.",
+  "New ways to make money from Gemini, such as agent-driven shopping fees and AI content licensing deals like the expanded New York Times agreement.",
+  "Changes in credit-market signals (credit default swap spreads) and Alphabet's debt and equity financing of AI spending."
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: GOOGL analyst insights",
+   "url": "https://finance.yahoo.com/quote/GOOGL/analyst-insights/"
+  },
+  {
+   "title": "Yahoo Finance: GOOGL key statistics (Dec 16, 2026 close)",
+   "url": "https://sg.finance.yahoo.com/quote/GOOGL/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Alphabet Has 53 Buy Ratings and No Sells. So Why Is the Stock Down 15% This Year?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-53-buy-ratings-no-174734499.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): How Is Alphabet's Stock Performance Compared to Other Mega-Caps?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-performance-compared-other-083004977.html"
+  },
+  {
+   "title": "Yahoo Finance (Investing.com): These are JPMorgan's top internet picks for 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-top-internet-picks-2027-125142320.html"
+  },
+  {
+   "title": "Yahoo Finance (Verdict): Google owner Alphabet reports 25% revenue growth in Q3 2026",
+   "url": "https://finance.yahoo.com/news/google-owner-alphabet-reports-25-222600571.html"
+  },
+  {
+   "title": "Yahoo Finance (Proactive): Alphabet could turn Gemini into a shopping engine, Bank of America says",
+   "url": "https://ca.finance.yahoo.com/news/alphabet-could-turn-gemini-shopping-172500485.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Alphabet Stocks Edge Higher After New York Times Expands Google AI Licensing Deal",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stocks-edge-higher-york-170739150.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Alphabet Stocks Rise 1.53% After JPMorgan Names It a Top 2027 Internet Pick",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stocks-rise-1-53-175044613.html"
+  },
+  {
+   "title": "Yahoo Finance (The Motley Fool): Why Alphabet Stock Dropped on Friday",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-alphabet-stock-dropped-friday-175959910.html"
+  },
+  {
+   "title": "Yahoo Finance: Google has an AI problem Wall Street can't ignore: Rising credit risk and falling profit estimates",
+   "url": "https://finance.yahoo.com/markets/stocks/article/google-has-an-ai-problem-wall-street-cant-ignore-rising-credit-risk-and-falling-profit-estimates-150542644.html"
+  }
+ ]
+}

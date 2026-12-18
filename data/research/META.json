@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-18",
+ "ticker": "META",
+ "name": "Meta Platforms, Inc.",
+ "exchange": "Nasdaq (NasdaqGS)",
+ "sector": "Communication Services",
+ "industry": "Internet Content & Information",
+ "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
+ "asOf": "Dec 16, 2026 close, Yahoo Finance (freshest quote found; Dec 17 close not available in sources)",
+ "price": 677.91,
+ "change": 3.07,
+ "marketCap": 1680,
+ "sharesOut": 2.48,
+ "beta": 1.28,
+ "dividendYield": 0.31,
+ "week52High": 779.82,
+ "week52Low": 520.26,
+ "pe": 22.49,
+ "forwardPe": 19.09,
+ "eps": 29.32,
+ "financials": {
+  "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
+  "revenue": 241.61,
+  "revenuePrior": 200.97,
+  "grossProfit": 195.78,
+  "operatingIncome": 79.38,
+  "netIncome": 75.25,
+  "ebitda": 103.4,
+  "fcf": 28.65,
+  "cash": 82.45,
+  "debt": 114.84,
+  "equity": 272.39,
+  "currentAssets": 119.9,
+  "currentLiabilities": 63.01
+ },
+ "analyst": {
+  "targetMean": 841.31,
+  "rating": "Strong Buy"
+ },
+ "history": {
+  "monthly": [
+   {
+    "m": "2025-12",
+    "close": 660.09
+   },
+   {
+    "m": "2026-01",
+    "close": 716.5
+   },
+   {
+    "m": "2026-02",
+    "close": 648.18
+   },
+   {
+    "m": "2026-03",
+    "close": 572.13
+   },
+   {
+    "m": "2026-04",
+    "close": 611.91
+   },
+   {
+    "m": "2026-05",
+    "close": 632.51
+   },
+   {
+    "m": "2026-06",
+    "close": 563.29
+   },
+   {
+    "m": "2026-07",
+    "close": 556.71
+   },
+   {
+    "m": "2026-08",
+    "close": 572.34
+   },
+   {
+    "m": "2026-09",
+    "close": 725.18
+   },
+   {
+    "m": "2026-10",
+    "close": 614.99
+   },
+   {
+    "m": "2026-11",
+    "close": 633.47
+   },
+   {
+    "m": "2026-12",
+    "close": 677.91
+   }
+  ],
+  "yearly": [
+   {
+    "y": 2021,
+    "close": null
+   },
+   {
+    "y": 2022,
+    "close": null
+   },
+   {
+    "y": 2023,
+    "close": null
+   },
+   {
+    "y": 2024,
+    "close": null
+   },
+   {
+    "y": 2025,
+    "close": 660.09
+   },
+   {
+    "y": 2026,
+    "close": 677.91
+   }
+  ]
+ },
+ "news": [
+  {
+   "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-employees-monthly-ai-token-183235260.html",
+   "summary": "A reported internal memo says Meta will give staff monthly budgets for using AI models starting in January, as the company tries to manage expenses it expects to total $175-179 billion in 2026."
+  },
+  {
+   "title": "Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won't Settle Meta's Spending Debate on Its Own.",
+   "source": "Yahoo Finance (Barchart)",
+   "date": "2026-12-13",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-launched-muse-ember-1-222449169.html",
+   "summary": "Meta released a cheaper AI model that roughly halves the cost per task, but the article argues it does not fix concerns about negative free cash flow."
+  },
+  {
+   "title": "Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-12",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html",
+   "summary": "Meta closed at $687.34 on Dec 11, up about 10% for the week while the S&P 500 fell 3.16%, though heavy AI capex has turned free cash flow negative."
+  },
+  {
+   "title": "Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
+   "source": "Yahoo Finance",
+   "date": "2026-12-11",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
+   "summary": "JPMorgan named Meta a top internet pick for 2027 and expects 2027 to be the low point for big tech free cash flow before it improves."
+  },
+  {
+   "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-09",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html",
+   "summary": "Stifel restarted coverage with a Buy rating and a $765 target, citing AI-driven ad gains and the Muse AI agent."
+  }
+ ],
+ "peers": [
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "marketCap": 3250,
+   "pe": 13.92,
+   "evEbitda": 10.04,
+   "ps": 6.96,
+   "grossMargin": 60.9,
+   "netMargin": 49.9
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "marketCap": 3720,
+   "pe": 27.74,
+   "evEbitda": 17.72,
+   "ps": 11.18,
+   "grossMargin": 67.9,
+   "netMargin": 40.31
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "marketCap": 2810,
+   "pe": 20.97,
+   "evEbitda": 11.7,
+   "ps": 3.54,
+   "grossMargin": null,
+   "netMargin": null
+  },
+  {
+   "ticker": "PINS",
+   "name": "Pinterest",
+   "marketCap": 10.45,
+   "pe": 54.26,
+   "evEbitda": 32.46,
+   "ps": 2.6,
+   "grossMargin": 79.4,
+   "netMargin": 5.46
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yahoo Finance: META key statistics (Dec 16, 2026 close)",
+   "url": "https://sg.finance.yahoo.com/quote/META/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: META quote and profile (Nov 20, 2026 snapshot: beta, 52-week range, dividend)",
+   "url": "https://finance.yahoo.com/quote/META/"
+  },
+  {
+   "title": "Yahoo Finance: META income statement (TTM through Q3 2026)",
+   "url": "https://finance.yahoo.com/quote/META/financials/?fr=sycsrp_catchall%2F"
+  },
+  {
+   "title": "Yahoo Finance: META cash flow (TTM through Q3 2026)",
+   "url": "https://ca.finance.yahoo.com/quote/META/cash-flow/"
+  },
+  {
+   "title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"
+  },
+  {
+   "title": "Yahoo Finance: META historical prices (through Dec 15, 2026)",
+   "url": "https://nz.finance.yahoo.com/quote/META/history/"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Will Give Employees Monthly AI Token Budgets Starting in January",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-employees-monthly-ai-token-183235260.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won't Settle Meta's Spending Debate on Its Own.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-launched-muse-ember-1-222449169.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
+  },
+  {
+   "title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
+  },
+  {
+   "title": "Yahoo Finance: Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)",
+   "url": "https://uk.finance.yahoo.com/quote/MSFT/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Amazon (AMZN) key statistics (undated snapshot)",
+   "url": "https://au.finance.yahoo.com/quote/AMZN/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)",
+   "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"
+  }
+ ]
+}

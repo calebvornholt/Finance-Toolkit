@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-18",
+ "ticker": "AMZN",
+ "name": "Amazon.com, Inc.",
+ "exchange": "Nasdaq (NasdaqGS)",
+ "sector": "Consumer Cyclical",
+ "industry": "Internet Retail",
+ "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
+ "asOf": "Dec 17, 2026 close ($259.43, +3.7%) as reported in a Yahoo Finance article dated Dec 18; prior close $250.29 (Dec 16) from Yahoo Finance key statistics",
+ "price": 259.43,
+ "change": 3.65,
+ "marketCap": 2804.4,
+ "sharesOut": 10.81,
+ "beta": 1.5,
+ "dividendYield": 0,
+ "week52High": 287.2,
+ "week52Low": 196.0,
+ "pe": 20.97,
+ "forwardPe": 24.1,
+ "eps": 12.37,
+ "financials": {
+  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter.",
+  "revenue": 797.46,
+  "revenuePrior": null,
+  "grossProfit": 409.68,
+  "operatingIncome": 110.85,
+  "netIncome": 134.78,
+  "ebitda": 183.72,
+  "fcf": -46.89,
+  "cash": 114.23,
+  "debt": 304.84,
+  "equity": 613.6,
+  "currentAssets": null,
+  "currentLiabilities": null
+ },
+ "analyst": {"targetMean": 326.65, "rating": "Buy"},
+ "history": {
+  "monthly": [
+   {"m": "2025-12", "close": 230.82},
+   {"m": "2026-01", "close": 239.30},
+   {"m": "2026-02", "close": 210.00},
+   {"m": "2026-03", "close": 208.27},
+   {"m": "2026-04", "close": 265.06},
+   {"m": "2026-05", "close": 270.64},
+   {"m": "2026-06", "close": 238.34},
+   {"m": "2026-07", "close": 271.58},
+   {"m": "2026-08", "close": 259.77},
+   {"m": "2026-09", "close": 249.15},
+   {"m": "2026-10", "close": null},
+   {"m": "2026-11", "close": null},
+   {"m": "2026-12", "close": 259.43}
+  ],
+  "yearly": [
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 230.82},
+   {"y": 2026, "close": 259.43}
+  ]
+ },
+ "news": [
+  {"title": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act", "source": "Yahoo Finance", "date": "2026-12-18", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html", "summary": "New York City's Council passed a law limiting how Amazon controls its delivery contractors; Amazon says it could add up to $5 per order and put 5,000 jobs at risk."},
+  {"title": "Jim Cramer Says AMZN Stock Is Ready To 'Break Out' Even As Amazon's NYC Delivery Model Faces Major Shake-Up", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-amzn-stock-061425717.html", "summary": "Cramer pointed to AWS revenue growth of 39% in the third quarter, its fastest in nearly five years, as a reason the stock could break out."},
+  {"title": "Amazon (AMZN) Stock May Be A Bargain Despite Fresh AI Chip Spending", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-stock-may-bargain-111304367.html", "summary": "A Simply Wall St analysis asks whether heavy spending on AI chips and data centers is justified, noting a P/E of about 20x."},
+  {"title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants", "source": "Yahoo Finance", "date": "2026-12-16", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html", "summary": "AWS signed a second multiyear supply deal with STMicroelectronics for lasers used in AI data centers, receiving warrants for up to 13.6 million ST shares."},
+  {"title": "Wells Fargo Raises Its Amazon Target to $360. Is It Still Too Low?", "source": "Yahoo Finance", "date": "2026-12-15", "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-raises-amazon-target-135150448.html", "summary": "Wells Fargo kept an Overweight rating and raised its target to $360 from $326, expecting AWS growth to keep accelerating."}
+ ],
+ "peers": [
+  {"ticker": "WMT", "name": "Walmart", "marketCap": 876.92, "pe": 40.05, "evEbitda": 20.08, "ps": 1.2, "grossMargin": 24.8, "netMargin": 3.0},
+  {"ticker": "COST", "name": "Costco", "marketCap": 401.22, "pe": 45.51, "evEbitda": 26.92, "ps": 1.37, "grossMargin": 12.8, "netMargin": 3.04},
+  {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3720, "pe": 27.74, "evEbitda": 17.72, "ps": 11.18, "grossMargin": 67.9, "netMargin": 40.31},
+  {"ticker": "GOOGL", "name": "Alphabet", "marketCap": 4230, "pe": 17.62, "evEbitda": 12.74, "ps": 9.64, "grossMargin": 60.9, "netMargin": 54.77}
+ ],
+ "sources": [
+  {"title": "Yahoo Finance: AMZN key statistics (Dec 16, 2026 close)", "url": "https://nz.finance.yahoo.com/quote/AMZN/key-statistics/"},
+  {"title": "Yahoo Finance: AMZN key statistics (TTM to Sep 30, 2026)", "url": "https://finance.yahoo.com/quote/AMZN/key-statistics/?fr=sycsrp_catchall"},
+  {"title": "Yahoo Finance: Amazon Warns of 5,000 Jobs at Risk (Dec 17 close $259.43)", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html"},
+  {"title": "Yahoo Finance: AMZN quote summary (beta, EPS, 52-week range)", "url": "https://finance.yahoo.com/quote/AMZN/"},
+  {"title": "Yahoo Finance: AMZN cash flow", "url": "https://finance.yahoo.com/quote/AMZN/cash-flow/?fr=sycsrp_catchall"},
+  {"title": "Yahoo Finance: AMZN historical prices (month-end closes through Sep 2026)", "url": "https://au.finance.yahoo.com/quote/AMZN/history/"},
+  {"title": "Yahoo Finance: AMZN company profile", "url": "https://finance.yahoo.com/quote/AMZN/profile/"},
+  {"title": "Yahoo Finance: AMZN analyst insights (price targets)", "url": "https://finance.yahoo.com/quote/AMZN/analyst-insights/"},
+  {"title": "Yahoo Finance: WMT key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/WMT/key-statistics/"},
+  {"title": "Yahoo Finance: COST key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/COST/key-statistics/"},
+  {"title": "Yahoo Finance: MSFT key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/?p=MSFT"},
+  {"title": "Yahoo Finance: GOOGL key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/GOOGL/key-statistics/"}
+ ]
+}

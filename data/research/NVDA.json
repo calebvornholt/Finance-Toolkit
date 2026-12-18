@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-18",
+ "ticker": "NVDA",
+ "name": "NVIDIA Corporation",
+ "exchange": "Nasdaq (NasdaqGS)",
+ "sector": "Technology",
+ "industry": "Semiconductors",
+ "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
+ "asOf": "Dec 17, 2026 close, Yahoo Finance (historical prices page)",
+ "price": 137.77,
+ "change": 11.75,
+ "marketCap": 3327.1,
+ "sharesOut": 24.15,
+ "beta": 2.32,
+ "dividendYield": 0.73,
+ "week52High": 243.37,
+ "week52Low": 118.25,
+ "pe": 14.8,
+ "forwardPe": 8.7,
+ "eps": 9.31,
+ "financials": {
+  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash, debt as of the Oct 25, 2026 quarter.",
+  "revenue": 361.81,
+  "revenuePrior": null,
+  "grossProfit": 271.07,
+  "operatingIncome": 239.08,
+  "netIncome": 226.26,
+  "ebitda": 243.28,
+  "fcf": null,
+  "cash": 97.73,
+  "debt": 38.15,
+  "equity": 267.1,
+  "currentAssets": null,
+  "currentLiabilities": null
+ },
+ "analyst": {"targetMean": 239.11, "rating": "Strong Buy"},
+ "history": {
+  "monthly": [
+   {"m": "2025-12", "close": 186.50},
+   {"m": "2026-01", "close": 191.13},
+   {"m": "2026-02", "close": 177.19},
+   {"m": "2026-03", "close": 174.40},
+   {"m": "2026-04", "close": 199.57},
+   {"m": "2026-05", "close": 211.14},
+   {"m": "2026-06", "close": 200.09},
+   {"m": "2026-07", "close": 200.75},
+   {"m": "2026-08", "close": 220.78},
+   {"m": "2026-09", "close": 228.38},
+   {"m": "2026-10", "close": 204.64},
+   {"m": "2026-11", "close": 152.55},
+   {"m": "2026-12", "close": 137.77}
+  ],
+  "yearly": [
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 186.50},
+   {"y": 2026, "close": 137.77}
+  ]
+ },
+ "news": [
+  {"title": "Nvidia stock jumps on renewed AI-chip demand as investors eye Lutnick hearing, Micron earnings", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html", "summary": "Shares bounced more than 10% from their lowest level since May 2025 after reports that Anthropic is in talks to buy about $17 billion of Nvidia hardware."},
+  {"title": "Stock Market Today, Dec. 17: Nvidia Jumps on Renewed AI-Chip Demand Ahead of Micron Earnings", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-17-220654811.html", "summary": "Nvidia led a broad chip rally on heavy volume (about 74% above its three-month average) as the Nasdaq rose about 4%."},
+  {"title": "Nvidia Stock Hits a New Low. Where Does The Price Target Stand?", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-low-where-124753466.html", "summary": "Before the rebound, the stock hit a 52-week low of $118.25 on governance worries (CEO Jensen Huang's resignation and reinstatement), a delayed 10-Q disclosing a material weakness in internal controls, SEC and DOJ probes, and China risks."},
+  {"title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak", "source": "Yahoo Finance", "date": "2026-12-15", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html", "summary": "The stock fell below $120, losing roughly $2.9 trillion in value since October, amid congressional scrutiny over chips reaching China and competition from Amazon and Google custom chips."},
+  {"title": "Nvidia Stock Price Forecast — What Top Analysts Expect After 21% Slide in NVDA Shares", "source": "Yahoo Finance", "date": "2026-12-08", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html", "summary": "TipRanks data showed a Strong Buy consensus from 44 ratings and an average target of $229.74, with Citi cutting its target to $190 from $225."}
+ ],
+ "peers": [
+  {"ticker": "AVGO", "name": "Broadcom", "marketCap": 1740, "pe": 46.5, "evEbitda": 33.92, "ps": 19.99, "grossMargin": 75.5, "netMargin": 42.94},
+  {"ticker": "AMD", "name": "Advanced Micro Devices", "marketCap": 843.65, "pe": 131.83, "evEbitda": 79.48, "ps": 20.64, "grossMargin": 55.7, "netMargin": 15.58},
+  {"ticker": "INTC", "name": "Intel", "marketCap": 648.08, "pe": null, "evEbitda": 181.96, "ps": 10.55, "grossMargin": 38.9, "netMargin": -19.79},
+  {"ticker": "QCOM", "name": "Qualcomm", "marketCap": 191.78, "pe": 20.36, "evEbitda": 15.31, "ps": 4.29, "grossMargin": 54.2, "netMargin": 21.01}
+ ],
+ "sources": [
+  {"title": "Yahoo Finance: NVDA historical prices (Dec 17, 2026 close and month-end closes)", "url": "https://finance.yahoo.com/quote/NVDA/history/"},
+  {"title": "Yahoo Finance: NVDA quote summary (Dec 4, 2026 snapshot: beta, EPS, dividend, 1y target)", "url": "https://finance.yahoo.com/quote/NVDA/"},
+  {"title": "Yahoo Finance: NVDA key statistics (Nov 20, 2026 snapshot; TTM to Oct 25, 2026)", "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"},
+  {"title": "Yahoo Finance: NVDA income statement", "url": "https://finance.yahoo.com/quote/NVDA/financials/"},
+  {"title": "Yahoo Finance: NVDA cash flow", "url": "https://finance.yahoo.com/quote/NVDA/cash-flow/?_guc_consent_skip=1600839002"},
+  {"title": "Yahoo Finance: NVDA company profile", "url": "https://finance.yahoo.com/quote/NVDA/profile/"},
+  {"title": "Yahoo Finance: Nvidia Stock Hits a New Low (52-week low $118.25)", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-low-where-124753466.html"},
+  {"title": "Yahoo Finance: AVGO key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/AVGO/key-statistics/"},
+  {"title": "Yahoo Finance: AMD key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/AMD/key-statistics/"},
+  {"title": "Yahoo Finance: INTC key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/INTC/key-statistics/"},
+  {"title": "Yahoo Finance: QCOM key statistics (Oct 2026 snapshot)", "url": "https://finance.yahoo.com/quote/QCOM/key-statistics/"}
+ ]
+}
