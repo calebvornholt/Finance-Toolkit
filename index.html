@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Finance analyst toolkit</title>
-<meta name="claude:search" content="A four-tab finance toolkit: an equity research terminal that pulls a company's market data, price chart, news, ratios and peers and values it with an interactive DCF and comparable-company multiples; a portfolio rebalancer that turns holdings and target weights into buy and sell orders; and a daily market briefing with index levels, a market overview, Yahoo Finance headlines and movers, sector news and ten stocks to research, refreshed from the web each day; and a price-target page showing analyst targets, ratings, a bullish or bearish verdict and the bull and bear case for any ticker. Clean white analyst workbench with serif type and carmine and blue accents.">
+<meta name="claude:search" content="A five-tab finance toolkit, including a monthly budget planner: an equity research terminal that pulls a company's market data, price chart, news, ratios and peers and values it with an interactive DCF and comparable-company multiples; a portfolio rebalancer that turns holdings and target weights into buy and sell orders; and a daily market briefing with index levels, a market overview, Yahoo Finance headlines and movers, sector news and ten stocks to research, refreshed from the web each day; and a price-target page showing analyst targets, ratings, a bullish or bearish verdict and the bull and bear case for any ticker. Clean white analyst workbench with serif type and carmine and blue accents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
 <style>
@@ -40,8 +40,8 @@ nav a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
 </style>
 <header><div class="wrap">
 <h1>Finance analyst toolkit</h1>
-<p>Four tools in one place: research and value a stock, rebalance a portfolio, catch up with a morning briefing and an after-the-bell recap, and see analysts' price targets with the bull and bear case. Market data refreshes every weekday at 8 a.m. and 5 p.m. ET.</p>
-<nav id="nav"><a href="#research">Equity research</a><a href="#rebalance">Portfolio rebalancer</a><a href="#market">Market briefing</a><a href="#targets">Price targets</a></nav>
+<p>Five tools in one place: research and value a stock, rebalance a portfolio, catch up with a morning briefing and an after-the-bell recap, see analysts' price targets with the bull and bear case, and plan your monthly budget. Market data refreshes every weekday at 8 a.m. and 5 p.m. ET.</p>
+<nav id="nav"><a href="#research">Equity research</a><a href="#rebalance">Portfolio rebalancer</a><a href="#market">Market briefing</a><a href="#targets">Price targets</a><a href="#budget">Budget</a></nav>
 </div></header>
 
 <style>
@@ -285,6 +285,68 @@ svg text{fill:var(--mut);font-size:12px}
 </div>
 </section>
 
+<section class="tool" id="t-budget">
+<style>
+.b-bars .bl{display:grid;grid-template-columns:minmax(90px,1.2fr) 3fr auto;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:15px}
+.b-bars .bt{height:14px;background:var(--line);border-radius:7px;position:relative;overflow:hidden}
+.b-bars .bt i{position:absolute;inset:0 auto 0 0;border-radius:7px}
+.b-bars .bt u{position:absolute;top:0;bottom:0;width:2px;background:var(--ink)}
+.b-ex{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:8px;align-items:end;margin-bottom:8px}
+.b-ex button{padding:8px 12px}
+@media(max-width:600px){.b-ex{grid-template-columns:1fr 1fr;padding:10px 0;border-bottom:1px solid var(--line)}.b-ex>div:first-child{grid-column:1/-1}}
+.b-split{display:flex;height:22px;border-radius:6px;overflow:hidden;background:var(--line);margin:8px 0}
+.b-split i{display:block;height:100%}
+.b-key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut)}
+.b-key s{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;text-decoration:none}
+.b-msg{border-radius:8px;padding:12px 16px;margin:10px 0;font-size:16px}
+.b-ok{background:light-dark(#e6f4ec,#13301f)}.b-bad{background:light-dark(#fdeced,#3a1518)}
+</style>
+<h2>Monthly budget planner</h2>
+<p class="lede">Enter your salary, your expenses and how much you want to save. The planner turns everything into a monthly budget, shows whether your savings goal fits, and compares your plan with the 50/30/20 rule.</p>
+<div class="kpis" id="b-kpis"></div>
+<div id="b-msg"></div>
+<div class="grid2">
+<div>
+<h3>Where your take-home pay goes</h3>
+<div class="b-split" id="b-split" role="img"></div>
+<div class="b-key" id="b-key"></div>
+<h3>50/30/20 check</h3>
+<p class="small mut" style="margin:0 0 6px">A common rule of thumb: about 50% of take-home pay on needs, 30% on wants and 20% on savings. The black line marks the guideline.</p>
+<div class="b-bars" id="b-rule"></div>
+</div>
+<div>
+<h3>Biggest expenses</h3>
+<div class="b-bars" id="b-top"></div>
+<div id="b-goalout"></div>
+</div>
+</div>
+
+<h3>Income</h3>
+<div class="f">
+<div><label for="b-sal">Salary or pay ($)</label><input id="b-sal" data-b="sal" type="number" inputmode="decimal" placeholder="e.g. 60000"></div>
+<div><label for="b-per">Per</label><select id="b-per" data-b="per"><option value="year">Year</option><option value="month">Month</option><option value="biweekly">Paycheck, every 2 weeks</option><option value="semimonthly">Paycheck, twice a month</option><option value="week">Week</option><option value="hour">Hour (40 hrs a week)</option></select></div>
+<div><label for="b-gross">This amount is</label><select id="b-gross" data-b="gross"><option value="1">Before taxes</option><option value="0">After taxes (take-home)</option></select></div>
+<div id="b-taxw"><label for="b-tax">Taxes and deductions (%)</label><input id="b-tax" data-b="tax" type="number" inputmode="decimal"></div>
+<div><label for="b-other">Other income per month ($)</label><input id="b-other" data-b="other" type="number" inputmode="decimal" placeholder="0"></div>
+</div>
+<p class="note" id="b-taxnote" style="margin-top:0">Taxes and deductions cover federal, state and local income tax, Social Security and Medicare, plus things like 401(k) and health insurance taken out of your check. 20–30% is a typical range; your pay stub shows your real number.</p>
+
+<h3>Savings goal</h3>
+<div class="f">
+<div><label for="b-smode">Save a</label><select id="b-smode" data-b="smode"><option value="amt">Set dollar amount each month</option><option value="pct">Percent of take-home pay</option></select></div>
+<div><label for="b-save" id="b-savel">Amount to save per month ($)</label><input id="b-save" data-b="save" type="number" inputmode="decimal"></div>
+<div><label for="b-gname">Saving for (optional)</label><input id="b-gname" data-b="gname" placeholder="e.g. Emergency fund"></div>
+<div><label for="b-gamt">Goal amount ($)</label><input id="b-gamt" data-b="gamt" type="number" inputmode="decimal"></div>
+<div><label for="b-have">Already saved ($)</label><input id="b-have" data-b="have" type="number" inputmode="decimal" placeholder="0"></div>
+</div>
+
+<h3>Expenses</h3>
+<p class="small mut" style="margin:0 0 10px">Mark each one as a need (rent, groceries, insurance, loan payments) or a want (dining out, shopping, trips). Leave an amount blank to skip it.</p>
+<div id="b-rows"></div>
+<div class="row"><button class="pri" id="b-addrow">Add expense</button><button id="b-sample">Load example budget</button><button id="b-clear">Clear all</button></div>
+<p class="note">Everything you type is saved in this browser only; nothing is sent anywhere. Figures are estimates for planning, not tax or financial advice.</p>
+</section>
+
 </main>
 
 <script>
@@ -303,7 +365,7 @@ function save(){try{localStorage.setItem('fintoolkit-v1',JSON.stringify(S))}catc
 window.claude?.hot?.snapshot?.(()=>({S}));
 
 /* ---------- routing ---------- */
-const TABS=['research','rebalance','market','targets'];
+const TABS=['research','rebalance','market','targets','budget'];
 function route(){if(location.hash==='#fraud')location.hash='#market';if(location.hash==='#earnings')location.hash='#research';const t=TABS.includes(location.hash.slice(1))?location.hash.slice(1):'research';
  TABS.forEach(x=>$('t-'+x).classList.toggle('on',x===t));
  document.querySelectorAll('#nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+t?'page':'false'));
@@ -819,12 +881,85 @@ async function ptOpen(t){
 $('p-form').addEventListener('submit',e=>{e.preventDefault();const t=$('p-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)ptOpen(t)});
 function ptLoad(){fhPanel('p-key');ptRecent();if(S.pt&&S.pt!=='ACME')ptOpen(S.pt);else{$('p-body').hidden=true;$('p-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
 
+
+/* ================= BUDGET ================= */
+const BK='fintoolkit-budget';
+const BSTART=[['Rent or mortgage','need'],['Utilities','need'],['Groceries','need'],['Car payment and gas','need'],['Insurance','need'],['Phone and internet','need'],['Student loans','need'],['Dining out','want'],['Entertainment and subscriptions','want'],['Shopping','want']];
+let B;
+function bDef(){return{sal:'',per:'year',gross:'1',tax:'25',other:'',smode:'amt',save:'',gname:'',gamt:'',have:'',ex:BSTART.map(([n,c])=>({n,c,a:'',f:'month'}))}}
+function bSave(){try{localStorage.setItem(BK,JSON.stringify(B))}catch(e){}}
+const bN=v=>{const n=parseFloat(String(v).replace(/[$,\s]/g,''));return isFinite(n)?n:0};
+const B_PER={year:1/12,month:1,biweekly:26/12,semimonthly:2,week:52/12,hour:40*52/12};
+const B_FREQ={month:1,week:52/12,biweekly:26/12,quarter:1/3,year:1/12};
+function bFill(){document.querySelectorAll('#t-budget [data-b]').forEach(e=>e.value=B[e.dataset.b]??'')}
+function bRows(){
+ $('b-rows').innerHTML=B.ex.map((x,i)=>`<div class="b-ex">
+<div><label for="b-n${i}">Expense</label><input id="b-n${i}" data-i="${i}" data-k="n" value="${esc(x.n)}"></div>
+<div><label for="b-a${i}">Amount ($)</label><input id="b-a${i}" data-i="${i}" data-k="a" type="number" inputmode="decimal" value="${esc(x.a)}"></div>
+<div><label for="b-f${i}">How often</label><select id="b-f${i}" data-i="${i}" data-k="f">${[['month','Monthly'],['week','Weekly'],['biweekly','Every 2 weeks'],['quarter','Quarterly'],['year','Yearly']].map(([v,l])=>`<option value="${v}"${x.f===v?' selected':''}>${l}</option>`).join('')}</select></div>
+<div><label for="b-c${i}">Type</label><select id="b-c${i}" data-i="${i}" data-k="c"><option value="need"${x.c==='need'?' selected':''}>Need</option><option value="want"${x.c==='want'?' selected':''}>Want</option></select></div>
+<div><button data-del="${i}" aria-label="Remove ${esc(x.n||'expense')}">Remove</button></div></div>`).join('')||'<p class="mut">No expenses yet. Add one below.</p>'}
+function bCalc(){
+ const gross=B.gross==='1',tax=Math.min(Math.max(bN(B.tax),0),90);
+ $('b-taxw').hidden=!gross;$('b-taxnote').hidden=!gross;
+ $('b-savel').textContent=B.smode==='pct'?'Percent of take-home to save (%)':'Amount to save per month ($)';
+ const payM=bN(B.sal)*(B_PER[B.per]||1);
+ const take=(gross?payM*(1-tax/100):payM)+bN(B.other);
+ const items=B.ex.map(x=>({n:x.n||'Unnamed expense',c:x.c,m:bN(x.a)*(B_FREQ[x.f]||1)})).filter(x=>x.m>0);
+ const need=items.filter(x=>x.c==='need').reduce((s,x)=>s+x.m,0),want=items.filter(x=>x.c==='want').reduce((s,x)=>s+x.m,0),exp=need+want;
+ const save=B.smode==='pct'?take*bN(B.save)/100:bN(B.save);
+ const left=take-exp-save,canSave=take-exp;
+ const pctT=v=>take>0?Math.round(v/take*100)+'%':'—';
+ $('b-kpis').innerHTML=[['Take-home pay',money(take),gross&&payM?`${money(payM)} before taxes`:'per month'],['Expenses',money(exp),`${pctT(exp)} of take-home`],['Savings goal',money(save),`${pctT(save)} of take-home`],['Left over',`<span class="${left<0?'dn':'up'}">${money(left)}</span>`,left<0?'short each month':'unassigned each month']].map(([l,v,s])=>`<div class="kpi"><span>${l} / month</span><b>${v}</b><span>${s}</span></div>`).join('');
+ let msg='';
+ if(take<=0)msg=`<div class="b-msg" style="background:var(--panel)">Enter your salary to see your budget.</div>`;
+ else if(left>=0)msg=`<div class="b-msg b-ok"><b class="up">Your savings goal fits.</b> After ${money(exp)} of expenses and ${money(save)} of savings, you have ${money(left)} a month left over${left>0?`. You could put it toward savings too, which would raise your savings rate to ${pctT(save+left)}`:''}.</div>`;
+ else{const gap=-left;let cut=0;const picks=[];for(const x of items.filter(x=>x.c==='want').sort((a,b)=>b.m-a.m)){if(cut>=gap)break;const c=Math.min(x.m,gap-cut);cut+=c;picks.push(`${money(c)} from ${esc(x.n.toLowerCase())}`)}
+  msg=`<div class="b-msg b-bad"><b class="dn">You're ${money(gap)} a month short of your savings goal.</b> ${canSave>0?`With these expenses you can save up to ${money(canSave)} a month (${pctT(canSave)}).`:`Your expenses already use ${canSave<0?'more than ':''}all of your take-home pay.`} ${picks.length?(cut>=gap?`To close the gap, you could trim ${picks.join(', ')}.`:`Cutting every want (${money(want)}) still leaves you ${money(gap-want)} short, so you'd need to lower needs or the savings goal.`):'You have no wants to cut, so you would need to lower needs, raise income or lower the savings goal.'}</div>`}
+ $('b-msg').innerHTML=msg;
+ const free=Math.max(left,0),tot=Math.max(take,exp+save);
+ const segs=[['Needs',need,'var(--blue)'],['Wants',want,'light-dark(#e08a00,#f2b04a)'],['Savings',save,'var(--grn)'],['Left over',free,'light-dark(#9aa1b0,#5a6070)']];
+ $('b-split').innerHTML=tot>0?segs.map(([l,v,c])=>v>0?`<i style="width:${v/tot*100}%;background:${c}" title="${l} ${money(v)}"></i>`:'').join(''):'';
+ $('b-split').setAttribute('aria-label',segs.map(([l,v])=>`${l} ${money(v)}`).join(', '));
+ $('b-key').innerHTML=segs.map(([l,v,c])=>`<span><s style="background:${c}"></s>${l} ${money(v)} (${pctT(v)})</span>`).join('');
+ const row=(l,v,goal,c,txt)=>`<div class="bl"><span>${l}</span><div class="bt"><i style="width:${Math.min(v,100)}%;background:${c}"></i>${goal!=null?`<u style="left:${goal}%"></u>`:''}</div><span class="small">${txt}</span></div>`;
+ const P=v=>take>0?v/take*100:0;
+ $('b-rule').innerHTML=take>0?[['Needs',need,50,'var(--blue)',x=>x<=50],['Wants',want,30,'light-dark(#e08a00,#f2b04a)',x=>x<=30],['Savings',save,20,'var(--grn)',x=>x>=20]].map(([l,v,g,c,ok])=>row(l,P(v),g,c,`${Math.round(P(v))}% <span class="tag ${ok(P(v))?'t-g':'t-r'}">${ok(P(v))?'OK':(l==='Savings'?'Below':'Over')} ${g}%</span>`)).join(''):'<p class="mut small">Enter your salary to see the check.</p>';
+ const top=[...items].sort((a,b)=>b.m-a.m).slice(0,8),mx=top[0]?.m||1;
+ $('b-top').innerHTML=top.length?top.map(x=>row(esc(x.n),x.m/mx*100,null,x.c==='need'?'var(--blue)':'light-dark(#e08a00,#f2b04a)',`${money(x.m)} <span class="mut">${pctT(x.m)}</span>`)).join(''):'<p class="mut small">Add amounts to your expenses to see them here.</p>';
+ const gA=bN(B.gamt),have=bN(B.have),gName=esc(B.gname||'your goal');let g='';
+ if(gA>0){const rem=gA-have;
+  if(rem<=0)g=`<p class="up"><b>You've already reached ${gName}.</b></p>`;
+  else{const rate=left>=0?save:Math.max(canSave,0);
+   if(rate<=0)g=`<p>You need ${money(rem)} more for ${gName}, but there's no money left to save each month yet.</p>`;
+   else{const m=Math.ceil(rem/rate),d=new Date();d.setMonth(d.getMonth()+m);
+    g=`<p>Saving ${money(rate)} a month${left<0?' (all you can save right now)':''}, you'll reach ${gName} (${money(gA)}) in about <b>${m} month${m>1?'s':''}</b>, around <b>${d.toLocaleDateString(undefined,{month:'long',year:'numeric'})}</b>.</p>
+<div class="bar" style="height:14px"><i style="width:${Math.min(have/gA*100,100)}%;background:var(--grn)"></i></div><p class="small mut">${money(have)} of ${money(gA)} saved (${Math.round(have/gA*100)}%).</p>`}}
+  g=`<h3>Goal: ${esc(B.gname||'Savings goal')}</h3>`+g}
+ const yr=take>0?`<h3>Over a year</h3><p class="small" style="margin:0">Take-home ${money(take*12)} · expenses ${money(exp*12)} · savings ${money(save*12)} · left over ${money(left*12)}</p>`:'';
+ $('b-goalout').innerHTML=g+yr;
+ bSave()}
+function bInit(){
+ try{B=JSON.parse(localStorage.getItem(BK))}catch(e){}
+ B={...bDef(),...(B||{})};if(!Array.isArray(B.ex))B.ex=bDef().ex;
+ bFill();bRows();bCalc();
+ const T=$('t-budget');
+ T.addEventListener('input',e=>{const t=e.target;if(t.dataset.b){B[t.dataset.b]=t.value;bCalc()}else if(t.dataset.k){B.ex[+t.dataset.i][t.dataset.k]=t.value;bCalc()}});
+ T.addEventListener('change',e=>{const t=e.target;if(t.dataset.b){B[t.dataset.b]=t.value;bCalc()}else if(t.dataset.k){B.ex[+t.dataset.i][t.dataset.k]=t.value;bCalc()}});
+ T.addEventListener('click',e=>{const d=e.target.closest('[data-del]');if(d){B.ex.splice(+d.dataset.del,1);bRows();bCalc()}});
+ $('b-addrow').onclick=()=>{B.ex.push({n:'',c:'need',a:'',f:'month'});bRows();bCalc();$('b-n'+(B.ex.length-1)).focus()};
+ $('b-sample').onclick=()=>{if(B.sal||B.ex.some(x=>x.a)){if(!confirm('Replace what you entered with the example budget?'))return}
+  B={...bDef(),sal:'58000',save:'500',gname:'Emergency fund',gamt:'9000',have:'1500',ex:[['Rent','need','1100'],['Utilities','need','140'],['Groceries','need','350'],['Car payment','need','320'],['Gas','need','35','week'],['Car insurance','need','900','year'],['Phone and internet','need','110'],['Student loans','need','280'],['Dining out','want','220'],['Subscriptions','want','45'],['Shopping','want','150'],['Travel','want','1200','year']].map(([n,c,a,f])=>({n,c,a,f:f||'month'}))};
+  bFill();bRows();bCalc()};
+ $('b-clear').onclick=()=>{if(!confirm('Clear your whole budget?'))return;B=bDef();bFill();bRows();bCalc()};
+}
+
 /* ---------- boot ---------- */
 function start(d){
  S=d?.S;if(!S){try{S=JSON.parse(localStorage.getItem('fintoolkit-v1'))}catch(e){}}
  if(!S){S=DEF();S.hold=[{t:'VOO',sh:'230',px:'560',tg:'40'},{t:'VXUS',sh:'380',px:'66',tg:'15'},{t:'BND',sh:'610',px:'73',tg:'30'},{t:'GLD',sh:'125',px:'245',tg:'10'}];Object.assign(S.rb,{cash:'19800',cashTg:'5'});}
  S={...DEF(),...S};
- rFill();rRender();route();GET('data/config.json').then(c=>{CFG={tickers:arr(c.tickers).map(t=>String(t).toUpperCase())}}).catch(()=>{}).finally(()=>{mLoad();eqLoad();ptLoad()});
+ rFill();rRender();try{bInit()}catch(e){console.error(e)}route();GET('data/config.json').then(c=>{CFG={tickers:arr(c.tickers).map(t=>String(t).toUpperCase())}}).catch(()=>{}).finally(()=>{mLoad();eqLoad();ptLoad()});
 }
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }
