@@ -93,6 +93,7 @@ Dollar amounts in `financials` and all market caps are in **billions of US dolla
 }
 ```
 
+- `fcf` is required for the DCF: if the cash-flow statement is available, always fill it.
 - `change` and `dividendYield` are percents. `fcf` is operating cash flow minus capital expenditures. `cash` includes short-term investments.
 - `history.monthly`: month-end closes for the last 12 months plus the current price as the last entry. `history.yearly`: year-end closes for 5 years plus the current price.
 - `news`: 5 recent items. `peers`: 4-5 close competitors (margins in percent).
@@ -102,7 +103,7 @@ Dollar amounts in `financials` and all market caps are in **billions of US dolla
 
 ```json
 {
- "date": "YYYY-MM-DD", "ticker": "AAPL", "name": "", "asOf": "", "price": 0,
+ "date": "YYYY-MM-DD", "ticker": "AAPL", "name": "", "exchange": "NASDAQ or NYSE", "asOf": "", "price": 0,
  "sentiment": "Bullish | Bearish | Mixed (the overall view of analysts and recent news, not your own recommendation)",
  "oneLine": "one sentence on why",
  "targets": {"low": 0, "mean": 0, "median": 0, "high": 0, "count": 0},

@@ -125,7 +125,7 @@ svg text{fill:var(--mut);font-size:12px}
 <div id="q-s-ratios"><h3>Ratios</h3><div class="scroll"><table class="stack" id="q-ratios"></table></div></div>
 
 <div id="q-s-dcf"><h3>DCF valuation</h3>
-<p class="small mut" style="max-width:75ch">A discounted cash flow model projects free cash flow for ten years, adds a terminal value for everything after, and discounts it all back at your required return. Inputs start from the company's figures; change any of them.</p>
+<p class="small mut" style="max-width:75ch">A discounted cash flow model projects free cash flow for ten years, adds a terminal value for everything after, and discounts it all back at your required return. Inputs start from the company's figures (if free cash flow isn't available, it starts at 80% of net income); change any of them.</p>
 <div class="f" id="q-dcfin"></div>
 <div class="grid2"><div><div class="kpis" id="q-dcfk" style="margin-top:6px"></div><svg id="q-fcf" style="width:100%;height:200px" role="img" aria-label="Projected free cash flow"></svg></div>
 <div><h4 style="margin:6px 0">Value per share: discount rate vs. terminal growth</h4><div class="scroll"><table class="sens" id="q-sens"></table></div></div></div></div>
@@ -475,7 +475,7 @@ let Q=null,qRange='1Y';
 function eqCacheGet(){try{return JSON.parse(localStorage.getItem('fintoolkit-eq2'))||{}}catch(e){return{}}}
 function eqCacheSet(c){try{localStorage.setItem('fintoolkit-eq2',JSON.stringify(c))}catch(e){}}
 function dcfDefaults(D){const f=D.financials||{};const g=N(f.revenue)/N(f.revenuePrior)-1;const g1=isFinite(g)?Math.max(-5,Math.min(15,g*100)):6;
- return{fcf:N(f.fcf),g1:+g1.toFixed(1),g2:+(g1/2).toFixed(1),tg:2.5,wacc:9,netDebt:+((N(f.debt)||0)-(N(f.cash)||0)).toFixed(2),shares:N(D.sharesOut)}}
+ return{fcf:isFinite(N(f.fcf))?N(f.fcf):isFinite(N(f.netIncome))?+(N(f.netIncome)*0.8).toFixed(2):NaN,g1:+g1.toFixed(1),g2:+(g1/2).toFixed(1),tg:2.5,wacc:9,netDebt:+((N(f.debt)||0)-(N(f.cash)||0)).toFixed(2),shares:N(D.sharesOut)}}
 function eqShow(D,keepInputs){
  Q=D;$('q-body').hidden=false;
  if(!keepInputs||!S.eq.dcf||S.eq.dcfFor!==D.ticker){S.eq.dcf=dcfDefaults(D);S.eq.dcfFor=D.ticker}
@@ -730,7 +730,7 @@ function ptShow(D){
  $('p-why-l').textContent=s.toLowerCase();
  $('p-why').innerHTML=arr(D.why).map(p=>`<p>${esc(p)}</p>`).join('');
  const T=D.targets||{};const lo=N(T.low),hi=N(T.high),mn=N(T.mean);
- $('p-k').innerHTML=[[usd(mn),'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—','Lowest to highest target'],[isFinite(N(T.count))?N(T.count):'—','Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+ $('p-k').innerHTML=[[usd(mn),'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—','Lowest to highest target'],[isFinite(N(T.count))&&N(T.count)>0?N(T.count):(()=>{const r=D.ratings||{};const n=['strongBuy','buy','hold','sell','strongSell'].reduce((a,k)=>a+(N(r[k])||0),0);return n||'—'})(),'Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
  if(!(isFinite(lo)&&isFinite(hi))&&isFinite(mn)&&px){const a=Math.min(mn,px)*0.9,b=Math.max(mn,px)*1.1,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(Math.min(px,mn))}%;width:${Math.abs(X(mn)-X(px))}%"></div><div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div><div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average target ${usd(mn)}</div>`}
  else if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
@@ -765,7 +765,7 @@ $('p-demo').onclick=()=>{ptShow(PDEMO);$('p-status').textContent='Showing the fi
 async function ptOpen(t){
  $('p-status').textContent='Loading '+t+'…';
  let D=null;
- try{D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase()}catch(x){D=null}
+ try{D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase();if(!D.exchange){try{const r=await GET('data/research/'+encodeURIComponent(t)+'.json');D.exchange=r.exchange||''}catch(e){}}if(!D.exchange&&fhKey()){try{const p=await FH('stock/profile2',{symbol:t});D.exchange=p.exchange||''}catch(e){}}}catch(x){D=null}
  if(!D){try{D=await fhTargets(t)}catch(x){$('p-status').textContent=CFG.tickers.includes(t)&&x?.code==='nokey'?`${t}'s price targets will appear after the next 8 a.m. update.`:fhErr(x,t);return}}
  ptShow(D);
  $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage\'s daily limit is used up, so price targets return tomorrow':'; no price target was found for this stock'):'; add a free Alpha Vantage key above for price targets'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
