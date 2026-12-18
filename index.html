@@ -910,7 +910,7 @@ function bCalc(){
  const save=B.smode==='pct'?take*bN(B.save)/100:bN(B.save);
  const left=take-exp-save,canSave=take-exp;
  const pctT=v=>take>0?Math.round(v/take*100)+'%':'—';
- $('b-kpis').innerHTML=[['Take-home pay',money(take),gross&&payM?`${money(payM)} before taxes`:'per month'],['Expenses',money(exp),`${pctT(exp)} of take-home`],['Savings goal',money(save),`${pctT(save)} of take-home`],['Left over',`<span class="${left<0?'dn':'up'}">${money(left)}</span>`,left<0?'short each month':'unassigned each month']].map(([l,v,s])=>`<div class="kpi"><span>${l} / month</span><b>${v}</b><span>${s}</span></div>`).join('');
+ $('b-kpis').innerHTML=[['Take-home pay',money(take),gross&&payM?`${money(payM)} before taxes`:'per month'],['Expenses',money(exp),`${pctT(exp)} of take-home`],['Savings goal',money(save),`${pctT(save)} of take-home`],['Left over',money(left),left<0?'short each month':'unassigned each month',left<0?'dn':'up']].map(([l,v,s,c])=>`<div class="kpi"><span>${l} / month</span><b class="${c||''}">${v}</b><span>${s}</span></div>`).join('');
  let msg='';
  if(take<=0)msg=`<div class="b-msg" style="background:var(--panel)">Enter your salary to see your budget.</div>`;
  else if(left>=0)msg=`<div class="b-msg b-ok"><b class="up">Your savings goal fits.</b> After ${money(exp)} of expenses and ${money(save)} of savings, you have ${money(left)} a month left over${left>0?`. You could put it toward savings too, which would raise your savings rate to ${pctT(save+left)}`:''}.</div>`;
