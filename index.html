@@ -275,7 +275,8 @@ svg text{fill:var(--mut);font-size:12px}
 </div>
 <h3>Bull case vs. bear case</h3>
 <div class="bb"><div class="card bull"><h4 class="up">Bull case</h4><p class="small" id="p-bullt"></p><ul id="p-bull"></ul></div><div class="card bear"><h4 class="dn">Bear case</h4><p class="small" id="p-beart"></p><ul id="p-bear"></ul></div></div>
-<h3>Recent analyst moves</h3>
+<div id="p-tech-w"><h3>Technical signals</h3><p class="small mut" style="max-width:75ch">A gauge from TradingView based on moving averages and momentum indicators. It reflects recent price action, not analysts' opinions.</p><div id="p-tech" style="height:430px;max-width:480px"></div></div>
+<h3 id="p-movh">Recent analyst moves</h3><div id="p-hist"></div>
 <div class="scroll"><table class="stack" id="p-moves"></table></div>
 <h3 id="p-cath">What could change the view</h3><ul id="p-cat"></ul>
 <p class="note" id="p-src"></p>
@@ -581,10 +582,40 @@ async function FH(path,params){const k=fhKey();if(!k)throw{code:'nokey'};
  let r;try{r=await fetch(u,{headers:{'X-Finnhub-Token':k}})}catch(e){u.searchParams.set('token',k);r=await fetch(u)}
  if(r.status===429)throw{code:'rate'};if(r.status===401)throw{code:'badkey'};if(r.status===403)throw{code:'premium'};if(!r.ok)throw{code:'http',status:r.status};
  return r.json()}
+/* ---------- Alpha Vantage (free analyst price targets, 25 lookups a day) ---------- */
+const avKey=()=>{try{return localStorage.getItem('fintoolkit-avkey')||''}catch(e){return''}};
+async function AV(t){const k=avKey();if(!k)return null;const ck='fintoolkit-av-'+t;
+ try{const c=JSON.parse(localStorage.getItem(ck)||'null');if(c&&c.day===today())return c.d}catch(e){}
+ try{const r=await fetch('https://www.alphavantage.co/query?function=OVERVIEW&symbol='+encodeURIComponent(t)+'&apikey='+encodeURIComponent(k));if(!r.ok)return null;const d=await r.json();
+  if(!d||d.Note||d.Information||d['Error Message']||!d.Symbol){if(d&&(d.Note||d.Information))avLimited=true;return null}
+  try{localStorage.setItem(ck,JSON.stringify({day:today(),d}))}catch(e){}return d}catch(e){return null}}
+let avLimited=false;
+function autoCase(t,g,E,trend,T,px,ss){
+ const bull=[],bear=[],f=(v,d=1)=>v.toFixed(d);
+ const rg=g('revenueGrowthTTMYoy','revenueGrowthQuarterlyYoy'),eg=g('epsGrowthTTMYoy','epsGrowthQuarterlyYoy'),nm=g('netProfitMarginTTM','netProfitMarginAnnual'),roe=g('roeTTM','roeRfy'),pe=g('peTTM','peExclExtraTTM','peBasicExclExtraTTM'),de=g('totalDebt/totalEquityQuarterly','totalDebt/totalEquityAnnual'),cr=g('currentRatioQuarterly','currentRatioAnnual'),r13=g('13WeekPriceReturnDaily'),r52=g('52WeekPriceReturnDaily'),rel=g('priceRelativeToS&P50052Week'),dy=g('currentDividendYieldTTM','dividendYieldIndicatedAnnual'),hi=g('52WeekHigh');
+ if(rg>10)bull.push(`Revenue grew ${f(rg)}% over the past year.`);else if(rg<0)bear.push(`Revenue shrank ${f(-rg)}% over the past year.`);
+ if(eg>10)bull.push(`Earnings per share grew ${f(eg)}% over the past year.`);else if(eg<-5)bear.push(`Earnings per share fell ${f(-eg)}% over the past year.`);
+ if(nm>15)bull.push(`High profitability: it keeps ${f(nm)} cents of profit from every dollar of sales.`);else if(isFinite(nm)&&nm<5)bear.push(nm<0?`It is losing money, with a net margin of ${f(nm)}%.`:`Thin profit margins of ${f(nm)}% leave little room for error.`);
+ if(roe>15)bull.push(`Strong return on equity of ${f(roe)}%.`);
+ if(pe>40)bear.push(`Expensive valuation: about ${f(pe,0)}× earnings, so the price already assumes strong growth.`);else if(pe>0&&pe<15)bull.push(`Inexpensive valuation at about ${f(pe,0)}× earnings.`);
+ if(de>1.5)bear.push(`Heavy debt: about ${f(de,2)}× shareholders' equity.`);else if(isFinite(de)&&de<0.5)bull.push(`Conservative balance sheet, with debt at ${f(de,2)}× equity.`);
+ if(isFinite(cr)&&cr<1)bear.push(`Current ratio of ${f(cr,2)}: short-term bills exceed short-term assets.`);
+ if(E.length){const b=E.filter(e=>num(e.surprisePercent)>0).length;if(b>=3)bull.push(`Beat earnings estimates in ${b} of the last ${E.length} quarters.`);else if(E.length-b>=2)bear.push(`Missed earnings estimates in ${E.length-b} of the last ${E.length} quarters.`)}
+ if(trend>2)bull.push(`Analysts are getting more positive: Buy ratings are up ${trend} points over recent months.`);else if(trend<-2)bear.push(`Analysts are cooling: Buy ratings are down ${-trend} points over recent months.`);
+ if(ss>=0.2)bear.push(`${Math.round(ss*100)}% of analysts rate it a Sell.`);
+ if(isFinite(T.mean)&&px){const u=(T.mean/px-1)*100;if(u>10)bull.push(`The average price target is ${f(u,0)}% above today's price.`);else if(u<0)bear.push(`The stock already trades ${f(-u,0)}% above the average price target.`)}
+ if(rel>10)bull.push(`It has beaten the S&P 500 by ${f(rel,0)} points over the past year.`);else if(rel<-10)bear.push(`It has trailed the S&P 500 by ${f(-rel,0)} points over the past year.`);
+ if(r13<-10)bear.push(`Down ${f(-r13,0)}% over the past three months.`);else if(r13>15)bull.push(`Strong momentum: up ${f(r13,0)}% over the past three months.`);
+ if(dy>2.5)bull.push(`Pays a ${f(dy)}% dividend yield.`);
+ if(isFinite(hi)&&px&&px<hi*0.7)bear.push(`Trades ${f((1-px/hi)*100,0)}% below its 52-week high.`);
+ return{bull:{thesis:bull.length?`The numbers that support ${t}:`:'',points:bull},bear:{thesis:bear.length?`The numbers that work against ${t}:`:'',points:bear}};
+}
 function fhPanel(id){const el=$(id);const k=fhKey();
- el.innerHTML=k?`<p class="small mut" style="margin:0">Live data for any US stock from Finnhub is on. <button type="button" class="fhx" style="min-height:32px;padding:2px 10px;font-size:13px">Change key</button></p>`:
+ el.innerHTML=k?`<p class="small mut" style="margin:0">Live data for any US stock from Finnhub is on. <button type="button" class="fhx" style="min-height:32px;padding:2px 10px;font-size:13px">Change key</button></p>`+(avKey()?`<p class="small mut" style="margin:4px 0 0">Analyst price targets from Alpha Vantage are on (about 25 new stocks a day). <button type="button" class="avx" style="min-height:32px;padding:2px 10px;font-size:13px">Change key</button></p>`:`<div class="card" style="max-width:720px;margin-top:8px"><b>Add analyst price targets (optional)</b><p class="small" style="margin:6px 0">Finnhub's free plan doesn't include price targets. Get a free key at <a href="https://www.alphavantage.co/support/#api-key" target="_blank" rel="noopener">alphavantage.co/support/#api-key</a> and paste it here for average analyst targets on about 25 stocks a day. It stays in this browser only.</p><form class="row avf" style="margin:6px 0 0"><input type="password" autocomplete="off" placeholder="Alpha Vantage API key" aria-label="Alpha Vantage API key" style="max-width:320px" class="avi"><button class="pri" type="submit">Save key</button></form></div>`):
  `<div class="card" style="max-width:720px"><b>Look up any US stock</b><p class="small" style="margin:6px 0">Stocks outside your daily list use free live data from Finnhub. One-time setup: create a free account at <a href="https://finnhub.io/register" target="_blank" rel="noopener">finnhub.io/register</a>, copy the API key from your dashboard, and paste it here. It stays in this browser only and is never added to your website's code.</p><form class="row fhf" style="margin:6px 0 0"><input type="password" autocomplete="off" placeholder="Finnhub API key" aria-label="Finnhub API key" style="max-width:320px" class="fhi"><button class="pri" type="submit">Save key</button></form></div>`;
  const f=el.querySelector('.fhf');if(f)f.addEventListener('submit',e=>{e.preventDefault();const v=el.querySelector('.fhi').value.trim();if(!v)return;try{localStorage.setItem('fintoolkit-fhkey',v)}catch(x){}fhPanel('q-key');fhPanel('p-key')});
+ const af=el.querySelector('.avf');if(af)af.addEventListener('submit',e=>{e.preventDefault();const v=el.querySelector('.avi').value.trim();if(!v)return;try{localStorage.setItem('fintoolkit-avkey',v)}catch(x){}fhPanel('q-key');fhPanel('p-key')});
+ const ax=el.querySelector('.avx');if(ax)ax.onclick=()=>{try{localStorage.removeItem('fintoolkit-avkey')}catch(e){}fhPanel('q-key');fhPanel('p-key')};
  const x=el.querySelector('.fhx');if(x)x.onclick=()=>{try{localStorage.removeItem('fintoolkit-fhkey')}catch(e){}fhPanel('q-key');fhPanel('p-key')};}
 const fhErr=(x,t)=>x?.code==='nokey'?`${t} isn't on your daily list. Add your free Finnhub key above to look up any stock.`:x?.code==='badkey'?'Finnhub did not accept the key. Check it on your Finnhub dashboard and save it again.':x?.code==='rate'?'Finnhub\'s free limit is about 60 requests a minute. Wait a minute and try again.':x?.code==='notfound'?`Couldn't find a US stock with the ticker ${t}.`:`Couldn't load ${t} from Finnhub${x?.status?' (error '+x.status+')':''}. Try again shortly.`;
 function fhM(M){return(...ks)=>{for(const k of ks){const v=M&&M[k];if(v!==undefined&&v!==null&&v!==''&&isFinite(+v))return +v}return NaN}}
@@ -605,39 +636,56 @@ async function fhResearch(t){
  const now=new Date(),from=new Date(now-14*864e5);
  const [news,peers,pt,rec]=await Promise.all([FH('company-news',{symbol:t,from:ymd(from),to:ymd(now)}).catch(()=>[]),FH('stock/peers',{symbol:t}).catch(()=>[]),FH('stock/price-target',{symbol:t}).catch(()=>null),FH('stock/recommendation',{symbol:t}).catch(()=>[])]);
  D.news=arr(news).slice(0,6).map(n=>({title:n.headline,source:n.source,date:n.datetime?new Date(n.datetime*1000).toLocaleDateString([], {month:'short',day:'numeric'}):'',url:n.url,summary:String(n.summary||'').slice(0,220)}));
- if(pt&&isFinite(num(pt.targetMean)))D.analyst.targetMean=num(pt.targetMean);
+ if(pt&&isFinite(num(pt.targetMean))&&num(pt.targetMean)>0)D.analyst.targetMean=num(pt.targetMean);
+ const av=await AV(t);if(av){if(!isFinite(D.analyst.targetMean)&&num(av.AnalystTargetPrice)>0)D.analyst.targetMean=num(av.AnalystTargetPrice);if(num(av.ForwardPE)>0)D.forwardPe=num(av.ForwardPE);if(av.Description)D.description=String(av.Description).slice(0,600);if(av.Industry)D.industry=String(av.Industry).replace(/\b\w/g,c=>c.toUpperCase()).toLowerCase().replace(/^./,c=>c.toUpperCase())}
  const r0=arr(rec)[0];if(r0){const b=(r0.strongBuy||0)+(r0.buy||0),s=(r0.sell||0)+(r0.strongSell||0),tot=b+s+(r0.hold||0);if(tot)D.analyst.rating=b/tot>=0.6?'Mostly Buy':s/tot>=0.25?'Leaning Sell':'Mostly Hold'}
  const pl=arr(peers).filter(x=>x&&x!==t).slice(0,5);
  D.peers=(await Promise.all(pl.map(x=>FH('stock/metric',{symbol:x,metric:'all'}).then(r=>{const h=fhM(r.metric);return{ticker:x,name:'',marketCap:h('marketCapitalization')/1000,pe:h('peTTM','peExclExtraTTM','peBasicExclExtraTTM'),evEbitda:h('evEbitdaTTM','currentEv/ebitdaTTM'),ps:h('psTTM','psAnnual'),grossMargin:h('grossMarginTTM','grossMarginAnnual'),netMargin:h('netProfitMarginTTM','netProfitMarginAnnual')}}).catch(()=>null)))).filter(Boolean);
  return D;
 }
 async function fhTargets(t){
- const [p,q,rec,pt,ern]=await Promise.all([FH('stock/profile2',{symbol:t}),FH('quote',{symbol:t}),FH('stock/recommendation',{symbol:t}).catch(()=>[]),FH('stock/price-target',{symbol:t}).catch(()=>null),FH('stock/earnings',{symbol:t}).catch(()=>[])]);
+ const [p,q,rec,pt,ern,m]=await Promise.all([FH('stock/profile2',{symbol:t}),FH('quote',{symbol:t}),FH('stock/recommendation',{symbol:t}).catch(()=>[]),FH('stock/price-target',{symbol:t}).catch(()=>null),FH('stock/earnings',{symbol:t}).catch(()=>[]),FH('stock/metric',{symbol:t,metric:'all'}).catch(()=>({}))]);
  if((!p||!p.name)&&!(q&&q.c))throw{code:'notfound'};
+ const av=await AV(t);
  const px=num(q.c),R=arr(rec),r0=R[0]||{},r3=R[3]||R[R.length-1]||{};
- const cnt=r=>({b:(r.strongBuy||0)+(r.buy||0),h:r.hold||0,s:(r.sell||0)+(r.strongSell||0)});const c0=cnt(r0),c3=cnt(r3),tot=c0.b+c0.h+c0.s;
+ const ar=av?{strongBuy:num(av.AnalystRatingStrongBuy)||0,buy:num(av.AnalystRatingBuy)||0,hold:num(av.AnalystRatingHold)||0,sell:num(av.AnalystRatingSell)||0,strongSell:num(av.AnalystRatingStrongSell)||0}:null;
+ const rr=R.length?{strongBuy:r0.strongBuy||0,buy:r0.buy||0,hold:r0.hold||0,sell:r0.sell||0,strongSell:r0.strongSell||0}:ar||{strongBuy:0,buy:0,hold:0,sell:0,strongSell:0};
+ const cnt=r=>({b:(r.strongBuy||0)+(r.buy||0),h:r.hold||0,s:(r.sell||0)+(r.strongSell||0)});const c0=cnt(rr),c3=cnt(r3),tot=c0.b+c0.h+c0.s;
  const bs=tot?c0.b/tot:NaN,ss=tot?c0.s/tot:NaN;
  const sentiment=!tot?'Mixed':bs>=0.6&&ss<0.15?'Bullish':(ss>=0.25||bs<0.3)?'Bearish':'Mixed';
- const T=pt&&isFinite(num(pt.targetMean))?{low:num(pt.targetLow),mean:num(pt.targetMean),median:num(pt.targetMedian),high:num(pt.targetHigh),count:num(pt.numberOfAnalysts)}:{count:tot};
+ let T={count:tot},tsrc='';
+ if(pt&&isFinite(num(pt.targetMean))&&num(pt.targetMean)>0){T={low:num(pt.targetLow),mean:num(pt.targetMean),median:num(pt.targetMedian),high:num(pt.targetHigh),count:num(pt.numberOfAnalysts)||tot};tsrc='Finnhub'}
+ else if(av&&num(av.AnalystTargetPrice)>0){T={mean:num(av.AnalystTargetPrice),count:ar?Object.values(ar).reduce((a,b)=>a+b,0):tot};tsrc='Alpha Vantage'}
+ const t3=c3.b+c3.h+c3.s,trend=R.length>1&&tot&&t3&&r3!==r0?Math.round((bs-c3.b/t3)*100):0;
  const why=[];
- if(tot)why.push(`Of the ${tot} analysts Finnhub tracks, ${c0.b} rate ${t} a Buy or Strong Buy, ${c0.h} a Hold and ${c0.s} a Sell or Strong Sell (${Math.round(bs*100)}% buy-rated, as of ${r0.period||'the latest month'}).`);
- const t3=c3.b+c3.h+c3.s;if(tot&&t3&&r3!==r0){const d=Math.round((bs-c3.b/t3)*100);why.push(d>2?`Sentiment has improved recently: the share of Buy ratings rose ${d} points since ${r3.period}.`:d<-2?`Sentiment has cooled recently: the share of Buy ratings fell ${-d} points since ${r3.period}.`:`Ratings have been steady since ${r3.period}.`)}
- if(isFinite(T.mean))why.push(`The average price target of ${usd(T.mean)} implies ${pct((T.mean/px-1)*100)} from today's price.`);
+ if(tot)why.push(`Of the ${tot} analysts covering ${t}, ${c0.b} rate it a Buy or Strong Buy, ${c0.h} a Hold and ${c0.s} a Sell or Strong Sell (${Math.round(bs*100)}% buy-rated${r0.period?', as of '+r0.period:''}).`);
+ if(R.length>1&&tot&&t3&&r3!==r0)why.push(trend>2?`Sentiment has improved recently: the share of Buy ratings rose ${trend} points since ${r3.period}.`:trend<-2?`Sentiment has cooled recently: the share of Buy ratings fell ${-trend} points since ${r3.period}.`:`Ratings have been steady since ${r3.period}.`);
+ if(isFinite(T.mean))why.push(`The average analyst price target of ${usd(T.mean)} implies ${pct((T.mean/px-1)*100)} from today's price${tsrc?' (target data from '+tsrc+')':''}.`);
  const E=arr(ern).slice(0,4).filter(e=>isFinite(num(e.surprisePercent)));if(E.length){const beats=E.filter(e=>num(e.surprisePercent)>0).length;why.push(`Earnings track record: the company beat EPS estimates in ${beats} of the last ${E.length} quarters.`)}
- return{src:'finnhub',ticker:t,name:p.name||t,asOf:'Live from Finnhub · '+new Date().toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}),price:px,sentiment,
-  oneLine:tot?`${Math.round(bs*100)}% of covering analysts rate it a Buy and ${Math.round(ss*100)}% a Sell.`:'No analyst rating data found.',
-  targets:T,ratings:{strongBuy:r0.strongBuy||0,buy:r0.buy||0,hold:r0.hold||0,sell:r0.sell||0,strongSell:r0.strongSell||0},consensus:'',why,
-  bull:{thesis:'',points:[]},bear:{thesis:'',points:[]},moves:[],catalysts:E.length?E.map(e=>`${e.period}: EPS ${num(e.actual).toFixed(2)} vs. estimate ${num(e.estimate).toFixed(2)} (${num(e.surprisePercent)>0?'beat':'miss'} by ${Math.abs(num(e.surprisePercent)).toFixed(1)}%)`):[],
-  sources:[{title:'Finnhub analyst data',url:'https://finnhub.io/'},{title:'Yahoo Finance analysis: '+t,url:YF+'quote/'+encodeURIComponent(t)+'/analysis/'},{title:'WSJ research ratings: '+t,url:'https://www.wsj.com/market-data/quotes/'+encodeURIComponent(t)+'/research-ratings'}]};
+ const cases=autoCase(t,fhM(m&&m.metric),E,trend,T,px,ss);
+ if(cases.bull.points.length||cases.bear.points.length)why.push(`On the fundamentals, ${cases.bull.points.length} data points lean bullish and ${cases.bear.points.length} lean bearish (see the bull and bear case below).`);
+ const src=[{title:'Finnhub analyst data',url:'https://finnhub.io/'}];if(tsrc==='Alpha Vantage')src.push({title:'Alpha Vantage company overview',url:'https://www.alphavantage.co/'});
+ src.push({title:'Yahoo Finance analysis: '+t,url:YF+'quote/'+encodeURIComponent(t)+'/analysis/'},{title:'WSJ research ratings: '+t,url:'https://www.wsj.com/market-data/quotes/'+encodeURIComponent(t)+'/research-ratings'});
+ return{src:'finnhub',auto:true,ticker:t,name:p.name||t,exchange:p.exchange||'',asOf:'Live from Finnhub · '+new Date().toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}),price:px,sentiment,
+  oneLine:tot?`${Math.round(bs*100)}% of covering analysts rate it a Buy and ${Math.round(ss*100)}% a Sell${isFinite(T.mean)?`, with an average target ${pct((T.mean/px-1)*100,0)} from today`:''}.`:'No analyst rating data found.',
+  targets:T,ratings:rr,consensus:av&&av.AnalystTargetPrice&&!R.length?'':'',why,bull:cases.bull,bear:cases.bear,moves:[],history:R.slice(0,6).reverse(),
+  catalysts:E.length?E.map(e=>`${e.period}: EPS ${num(e.actual).toFixed(2)} vs. estimate ${num(e.estimate).toFixed(2)} (${num(e.surprisePercent)>0?'beat':'miss'} by ${Math.abs(num(e.surprisePercent)).toFixed(1)}%)`):[],sources:src};
 }
+function tvSymbol(D){const ex=String(D.exchange||'').toUpperCase();return(/NASDAQ/.test(ex)?'NASDAQ:':/NYSE ARCA|ARCA/.test(ex)?'AMEX:':/NYSE/.test(ex)?'NYSE:':/AMEX|AMERICAN/.test(ex)?'AMEX:':'')+String(D.ticker||'').toUpperCase()}
+let ptSym='';
+function ptTech(D){const box=$('p-tech'),w=$('p-tech-w');if(D===PDEMO){w.hidden=true;box.innerHTML='';ptSym='';return}w.hidden=false;const sym=tvSymbol(D);if(sym===ptSym&&box.innerHTML)return;ptSym=sym;
+ const dark=document.documentElement.dataset.theme==='dark'||(document.documentElement.dataset.theme!=='light'&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);
+ box.innerHTML='<div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget"></div></div>';
+ const sc=document.createElement('script');sc.src='https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js';sc.async=true;
+ sc.textContent=JSON.stringify({interval:'1D',width:'100%',isTransparent:true,height:'100%',symbol:sym,showIntervalTabs:true,displayMode:'single',locale:'en',colorTheme:dark?'dark':'light'});
+ box.firstChild.appendChild(sc)}
 /* ---------- TradingView chart (free embed, any stock) ---------- */
 let tvSym='';
 function tvChart(D){
  const box=$('q-tv'),svg=$('q-chart'),rng=$('q-rng');
  const own=D===DEMO||arr(D.daily).length>0;
  if(own){box.hidden=true;box.innerHTML='';tvSym='';svg.style.display='';rng.style.display='';return}
- const ex=String(D.exchange||'').toUpperCase();const pre=/NASDAQ/.test(ex)?'NASDAQ:':/NYSE ARCA|ARCA/.test(ex)?'AMEX:':/NYSE/.test(ex)?'NYSE:':/AMEX|AMERICAN/.test(ex)?'AMEX:':'';
- const sym=pre+String(D.ticker||'').toUpperCase();
+ const sym=tvSymbol(D);
  svg.style.display='none';rng.style.display='none';box.hidden=false;
  $('q-chnote').textContent='Interactive chart from TradingView. Use the buttons along the bottom to change the time range, and the indicator menu to add moving averages. To chart your own Yahoo Finance CSV instead, load it with the button above.';
  if(sym===tvSym&&box.innerHTML)return;tvSym=sym;
@@ -683,7 +731,9 @@ function ptShow(D){
  $('p-why').innerHTML=arr(D.why).map(p=>`<p>${esc(p)}</p>`).join('');
  const T=D.targets||{};const lo=N(T.low),hi=N(T.high),mn=N(T.mean);
  $('p-k').innerHTML=[[usd(mn),'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—','Lowest to highest target'],[isFinite(N(T.count))?N(T.count):'—','Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
- if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
+ if(!(isFinite(lo)&&isFinite(hi))&&isFinite(mn)&&px){const a=Math.min(mn,px)*0.9,b=Math.max(mn,px)*1.1,X=v=>(v-a)/(b-a)*100;
+  $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(Math.min(px,mn))}%;width:${Math.abs(X(mn)-X(px))}%"></div><div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div><div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average target ${usd(mn)}</div>`}
+ else if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(lo)}%;width:${X(hi)-X(lo)}%"></div>
   <div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div>
   ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average ${usd(mn)}</div>`:''}
@@ -693,9 +743,14 @@ function ptShow(D){
  $('p-rn').textContent=D.consensus?'Consensus rating: '+D.consensus:'';
  const B=D.bull||{},E=D.bear||{};
  $('p-bullt').textContent=B.thesis||'';$('p-beart').textContent=E.thesis||'';
- const noCase='<li class="mut">Written bull and bear cases are produced each morning for stocks on your daily list.</li>';
+ const noCase=D.auto?'<li class="mut">Not enough data to list points on this side.</li>':'<li class="mut">Written bull and bear cases are produced each morning for stocks on your daily list.</li>';
  $('p-bull').innerHTML=arr(B.points).map(x=>`<li>${esc(x)}</li>`).join('')||noCase;$('p-bear').innerHTML=arr(E.points).map(x=>`<li>${esc(x)}</li>`).join('')||noCase;
  $('p-moves').innerHTML='<thead><tr><th>Date</th><th>Firm</th><th>Action</th><th>Rating</th><th>Price target</th></tr></thead><tbody>'+(arr(D.moves).map(m=>`<tr><td>${esc(m.date)}</td><td>${https(m.url)?lnk(m.url,m.firm):esc(m.firm)}</td><td class="${/upgrad|rais|initiat.*buy/i.test(m.action)?'up':/downgrad|cut|lower/i.test(m.action)?'dn':''}">${esc(m.action)}</td><td>${esc(m.rating)}</td><td>${esc(m.target)}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">No recent rating changes found.</td></tr>')+'</tbody>';
+ const H=arr(D.history).filter(h=>h&&h.period);
+ $('p-movh').textContent=H.length&&!arr(D.moves).length?'Analyst ratings over time':'Recent analyst moves';
+ $('p-moves').parentElement.hidden=!!(H.length&&!arr(D.moves).length);
+ $('p-hist').innerHTML=H.length&&!arr(D.moves).length?H.map(h=>{const v=[h.strongBuy||0,h.buy||0,h.hold||0,h.sell||0,h.strongSell||0],t=v.reduce((a,b)=>a+b,0)||1,col=['var(--grn)','var(--grn)','var(--mut)','var(--red)','var(--red)'],op=[1,.55,.45,.55,1];return`<div class="rd" style="grid-template-columns:6em minmax(0,1fr) 7em"><span>${esc(String(h.period).slice(0,7))}</span><div class="tr" style="display:flex;height:20px">${v.map((x,i)=>`<i style="width:${x/t*100}%;background:${col[i]};opacity:${op[i]}"></i>`).join('')}</div><span class="small">${Math.round((v[0]+v[1])/t*100)}% buy</span></div>`}).join('')+'<p class="small mut">Green is buy and strong buy, gray is hold, red is sell and strong sell.</p>':'';
+ ptTech(D);
  $('p-cath').textContent=D.src==='finnhub'?'Recent earnings vs. estimates':'What could change the view';
  $('p-cat').innerHTML=arr(D.catalysts).map(x=>`<li>${esc(x)}</li>`).join('');
  const src=arr(D.sources).filter(s=>https(s.url));
@@ -713,7 +768,7 @@ async function ptOpen(t){
  try{D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase()}catch(x){D=null}
  if(!D){try{D=await fhTargets(t)}catch(x){$('p-status').textContent=CFG.tickers.includes(t)&&x?.code==='nokey'?`${t}'s price targets will appear after the next 8 a.m. update.`:fhErr(x,t);return}}
  ptShow(D);
- $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The free plan doesn't include written bull and bear cases or every price target; add ${D.ticker} to your daily list for the full WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
+ $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage\'s daily limit is used up, so price targets return tomorrow':'; no price target was found for this stock'):'; add a free Alpha Vantage key above for price targets'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
 $('p-form').addEventListener('submit',e=>{e.preventDefault();const t=$('p-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)ptOpen(t)});
 function ptLoad(){fhPanel('p-key');ptRecent();if(S.pt&&S.pt!=='ACME')ptOpen(S.pt);else{$('p-body').hidden=true;$('p-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
 
