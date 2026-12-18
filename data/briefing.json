@@ -1,0 +1,355 @@
+{
+ "asOf": "Fri, Dec 18, 2026 · about 1:45 p.m. ET · built-in snapshot",
+ "headline": "Every S&P 500 sector is up as stocks head for their best three-day run since April 2025",
+ "overview": [
+  "Stocks are building on Thursday's big rally. On Thursday the S&P 500 jumped 3.2%, its second-biggest one-day gain of the year, and the Nasdaq jumped 4.1%. The spark was Nvidia, which rose almost 12% after Commerce Secretary Lutnick's Senate testimony eased fears of tighter limits on chip exports. Today the S&P 500 is up about another 1.3–1.5%, the Dow is up more than 600 points, and about 9 in 10 S&P 500 stocks are higher. That is a broad rally, not just a few big tech names.",
+  "The surprise is that the rally is happening while borrowing costs climb. The 10-year Treasury yield closed at 4.99% Thursday, up 15 basis points in two days. A hot producer-price reading (core PPI up 0.4% in a month) and comments from the New York Fed's John Williams have traders putting about 86% odds on a Fed rate hike at the January 27 meeting. Higher yields usually weigh on stocks, especially expensive growth stocks, because future profits are worth less when safe bonds pay close to 5%.",
+  "Leadership has also changed since the morning. Chip stocks are flat to lower because Micron fell about 8% even after a record quarter: its guidance was not as strong as the most hopeful forecasts, and management warned about weak consumer demand for NAND memory. Money has moved into consumer discretionary and energy instead. Energy is getting a boost from new tanker attacks near the Strait of Hormuz. Today is also triple witching, when about $7.6 trillion of options expire at once, so prices can swing sharply near the 4 p.m. close."
+ ],
+ "indices": [
+  {
+   "name": "S&P 500",
+   "value": "7,293",
+   "change": "+1.34%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "value": "24,776",
+   "change": "+1.46%"
+  },
+  {
+   "name": "Dow Jones",
+   "value": "49,599",
+   "change": "+1.28%"
+  },
+  {
+   "name": "Russell 2000",
+   "value": "2,690",
+   "change": "+0.83%"
+  },
+  {
+   "name": "10-yr Treasury yield",
+   "value": "4.98%",
+   "change": "near 5%"
+  },
+  {
+   "name": "Brent crude",
+   "value": "~$89/bbl",
+   "change": "+50% vs. a year ago"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,657/oz",
+   "change": "-0.7%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "~$44,400",
+   "change": "-31% in a month"
+  },
+  {
+   "name": "VIX (Thu close)",
+   "value": "20.38",
+   "change": "-14.3%"
+  }
+ ],
+ "sectors": [
+  {
+   "name": "Consumer discretionary",
+   "change": 2.5
+  },
+  {
+   "name": "Energy",
+   "change": 2.4
+  },
+  {
+   "name": "Consumer staples",
+   "change": 1.9
+  },
+  {
+   "name": "Technology",
+   "change": 1.4
+  },
+  {
+   "name": "Health care",
+   "change": 0.5
+  }
+ ],
+ "yahoo": {
+  "headlines": [
+   {
+    "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
+    "summary": "Yahoo Finance's live blog says its basket of 62 chip stocks gained about $1.6 trillion in market value over the two-day rally, before Micron's forecast cooled the group."
+   },
+   {
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html",
+    "summary": "Micron dropped about 8% to roughly $788 despite the biggest quarter in its history, briefly pulling the S&P 500 lower at the open while small caps held up."
+   },
+   {
+    "title": "S&P 500 Futures Ease As Rising Yields Test Risk Appetite",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html",
+    "summary": "Treasury yields pressing against 5% were the morning's main story. Spotify fell about 5% and TKO Group about 4.9% after a downgrade."
+   },
+   {
+    "title": "The stock market just staged a monster rally. Don't believe the hype.",
+    "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
+    "summary": "A skeptical take: Thursday's jump was led by beaten-down names like Nvidia, and the writer argues one big day doesn't confirm a new uptrend."
+   }
+  ],
+  "movers": [
+   {
+    "ticker": "BB",
+    "change": "+14%",
+    "note": "BlackBerry, biggest midday jump"
+   },
+   {
+    "ticker": "CRWD",
+    "change": "+6–8%",
+    "note": "Cybersecurity as a safer AI play"
+   },
+   {
+    "ticker": "TSLA",
+    "change": "+3.8%",
+    "note": "Leads consumer discretionary"
+   },
+   {
+    "ticker": "AAPL",
+    "change": "+2.5%",
+    "note": "Megacap tech higher"
+   },
+   {
+    "ticker": "MU",
+    "change": "-7.5%",
+    "note": "Cautious memory outlook"
+   },
+   {
+    "ticker": "SPOT",
+    "change": "-5.0%",
+    "note": "Lagging ahead of earnings"
+   },
+   {
+    "ticker": "NKE",
+    "change": "-4.1%",
+    "note": "Missed on sales and profit"
+   }
+  ]
+ },
+ "news": [
+  {
+   "sector": "Technology",
+   "text": "Tech led Thursday's rally: the tech sector fund XLK rose 5.7% and Nvidia gained 11.8%, its biggest one-day gain since late November, after export-control fears eased. Today the picture is more mixed. The semiconductor index is slightly negative because Micron fell about 8%. Micron forecast next-quarter revenue of $66.5–69.5 billion, a record, but investors had expected even more, and management warned about NAND memory demand, export controls and China. Other chipmakers such as Intel, AMD and Broadcom slipped before the open. There is also a new worry about Nvidia: reports say it is giving big customers longer to pay, with up to a year for Amazon and 90 days for Meta. That can make sales look strong while the cash arrives later. Outside chips, software and cybersecurity are doing well. CrowdStrike is up 6–8% and BlackBerry is up about 14%.",
+   "sources": [
+    {
+     "title": "TheStreet: Stock Market Today",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
+    {
+     "title": "Zacks: Stock Market News for Dec 18",
+     "url": "https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026"
+    },
+    {
+     "title": "Motley Fool: Midday Dec 18",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/"
+    }
+   ]
+  },
+  {
+   "sector": "Energy",
+   "text": "Energy is one of today's best sectors, up about 2.4%, after rising 2.6% on Thursday. The cause is the Middle East: two more tankers hit sea mines east of the Strait of Hormuz, making four in one day, and Iran's foreign minister said there are no serious talks with the US. About a fifth of the world's oil passes through Hormuz, so any threat to shipping raises prices. Brent crude is around $89–90 a barrel, about 50% higher than a year ago, and WTI is around $81. Energy has been one of 2026's strongest sectors for this reason. The risk is that energy stocks could drop quickly if tensions ease.",
+   "sources": [
+    {
+     "title": "Newsquawk: Daily US Opening News",
+     "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026"
+    },
+    {
+     "title": "Fortune: Price of oil Dec 18",
+     "url": "https://fortune.com/article/price-of-oil-12-18-2026"
+    },
+    {
+     "title": "Value Plays: Weekly Market Brief",
+     "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
+    }
+   ]
+  },
+  {
+   "sector": "Financials, rates and the Fed",
+   "text": "The bond market matters most for financials right now. The 2-year Treasury yield jumped 10 basis points to 4.81% Thursday, and the 10-year is at about 4.98%. That is a slightly steeper yield curve, which tends to help banks because they borrow short-term and lend long-term. Traders now see about an 86% chance that the Fed raises rates at its January 27 meeting, after a hot producer-price report and hawkish comments from the New York Fed's John Williams. Central banks abroad are also tightening: the Bank of Japan raised rates to 1.50% and the ECB hiked, which lifted European bank stocks today. The downside of higher rates for financials is slower loan demand and more strain on borrowers.",
+   "sources": [
+    {
+     "title": "FinancialMarkets.com: Bonds kept the hike",
+     "url": "https://www.financialmarkets.com/article/bonds-kept-the-hike-after-stocks-best-day-since-november-brent-rose-4-as-u-s-gas-fell-7-micron-beat"
+    },
+    {
+     "title": "Value Plays: Weekly Market Brief",
+     "url": "https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/"
+    },
+    {
+     "title": "Centrino Capital: Dec 18 markets",
+     "url": "https://centrinocapital.com/insights/market-news-2026-12-18"
+    }
+   ]
+  },
+  {
+   "sector": "Consumer",
+   "text": "Consumer discretionary leads all sectors today, up about 2.5%, with Tesla up about 4% and Amazon about 2%. Not every consumer name is rising. Nike fell about 4% after missing Wall Street's sales and profit estimates: quarterly revenue fell 11% and sales in Greater China dropped sharply. Nike did keep its fiscal 2027 forecast, so the debate is whether its turnaround is late or broken. Darden Restaurants, which owns Olive Garden, rose after its quarterly results. Consumer staples are up about 1.9%, heading for a second gain after an eight-day losing streak ended Thursday.",
+   "sources": [
+    {
+     "title": "TheStreet: Stock Market Today",
+     "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+    },
+    {
+     "title": "Unusual Whales: Premarket brief",
+     "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+    },
+    {
+     "title": "CNBC: Stocks making the biggest moves",
+     "url": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html"
+    }
+   ]
+  },
+  {
+   "sector": "Health care",
+   "text": "Health care is today's weakest sector, up only about 0.5%, and it also lagged Thursday's rally with a gain of 0.8%. Investors are favoring growth and cyclical sectors over defensive ones like health care. In Europe, Novo Nordisk gave up its early gains and fell about 2%, even after the FDA approved a new GLP-1 combination drug. That suggests investors already expected the approval and are focused on competition in weight-loss drugs.",
+   "sources": [
+    {
+     "title": "Newsquawk: European Market Wrap",
+     "url": "https://stocknow.ai/en/breaking-news/s32mqar26hyzpgc4torj3wt8/newsquawk-european-market-wrap-18th-december-2026"
+    },
+    {
+     "title": "Oninvest: Morning in New York",
+     "url": "https://en.oninvest.com/article/morning-in-new-york-the-rally-may-take-a-breather"
+    }
+   ]
+  },
+  {
+   "sector": "Industrials and communication services",
+   "text": "Industrials rose 2.2% on Thursday as the rally broadened beyond tech, and they are higher again today with the rest of the market. In communication services, the media and entertainment stocks are lagging: Spotify fell about 5% ahead of its next earnings report, and TKO Group, which owns UFC and WWE, fell about 4.9% after an analyst downgraded it to Neutral from Buy.",
+   "sources": [
+    {
+     "title": "Zacks: Stock Market News for Dec 18",
+     "url": "https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026"
+    },
+    {
+     "title": "Yahoo Finance: The Morning Bull",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html"
+    }
+   ]
+  },
+  {
+   "sector": "Crypto",
+   "text": "Bitcoin is near $44,400, down about 31% in a month and 48% from a year ago. It trades well below its 50-day average (about $58,000) and 200-day average (about $70,000), which means its trend is down. One reason given is that Treasuries pay close to 5% with almost no risk, while bitcoin pays no income. Crypto stocks like Strategy and Circle slipped before the open.",
+   "sources": [
+    {
+     "title": "Fortune: Price of Bitcoin Dec 18",
+     "url": "https://fortune.com/article/price-of-bitcoin-12-18-2026"
+    },
+    {
+     "title": "TokenPost: Bitcoin vs. Treasury yields",
+     "url": "https://www.tokenpost.com/news/investing/78035"
+    }
+   ]
+  }
+ ],
+ "watch": [
+  "Triple witching today: about $7.6 trillion in options expire, which can cause sharp moves near the close.",
+  "The Fed meeting on January 27, where markets expect a rate hike.",
+  "Strait of Hormuz tanker attacks and what they do to oil prices.",
+  "Whether the 10-year yield breaks above 5%, which puts pressure on stock valuations.",
+  "A possible year-end \"Santa rally\" in the last trading days of December."
+ ],
+ "picks": [
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "change": "+6–8%",
+   "why": "Investors are moving into cybersecurity as a less risky way to benefit from AI spending than chipmakers, and CrowdStrike is a leader in the space.",
+   "risk": "It already trades at a high valuation, so any growth slowdown could hit the stock hard."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": "+11.8% Thu",
+   "why": "Fears of tighter chip-export rules eased in Senate testimony, which removed a major worry hanging over the stock.",
+   "risk": "Reports say Nvidia is giving customers more time to pay, which can make sales look stronger than the cash coming in."
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "change": "-7.5%",
+   "why": "It just had a record quarter and forecast record revenue, and the selloff came from expectations being too high, not from weak results.",
+   "risk": "Management warned about NAND demand, export controls and China, and memory chips are a famously boom-and-bust business."
+  },
+  {
+   "ticker": "DRI",
+   "name": "Darden Restaurants",
+   "change": "Up after earnings",
+   "why": "The Olive Garden owner rose after its quarterly results, which can be a sign consumer spending on dining out is holding up.",
+   "risk": "Higher interest rates and food costs could squeeze both customers and restaurant margins."
+  },
+  {
+   "ticker": "XOM",
+   "name": "Exxon Mobil",
+   "change": "Energy +2.4%",
+   "why": "It is the largest US energy company, and energy is benefiting directly from tanker attacks near Hormuz and Brent crude around $89.",
+   "risk": "Oil prices, and energy stocks with them, could fall fast if Middle East tensions ease."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": "+3.8%",
+   "why": "It is leading consumer discretionary, the best sector today, as money moves out of chips and into other growth names.",
+   "risk": "The stock swings widely on news and trades at a valuation far above other carmakers."
+  },
+  {
+   "ticker": "ACN",
+   "name": "Accenture",
+   "change": "Up premarket",
+   "why": "It rose before the open on its own news, standing out while most of tech was cooling, as companies pay for help adopting AI.",
+   "risk": "AI tools could also reduce demand for traditional consulting work over time."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": "+2.2%",
+   "why": "It is rising with consumer stocks, and it gets Nvidia chips on favorable terms, with up to a year to pay.",
+   "risk": "Heavy AI data-center spending has to pay off in future profits."
+  },
+  {
+   "ticker": "NKE",
+   "name": "Nike",
+   "change": "-4.1%",
+   "why": "For turnaround investors: the stock trades around $33 after a long decline, and the company kept its fiscal 2027 forecast.",
+   "risk": "Revenue fell 11% and China sales plunged, so the turnaround may take longer than hoped."
+  },
+  {
+   "ticker": "BB",
+   "name": "BlackBerry",
+   "change": "+14%",
+   "why": "It is one of the day's biggest gainers, part of the same move into cybersecurity and software.",
+   "risk": "It is a small, volatile stock, and it was down 5% before the open, so big one-day jumps often reverse."
+  }
+ ],
+ "term": {
+  "term": "Triple witching",
+  "definition": "Triple witching is the quarterly day when three kinds of derivatives expire at the same time: stock options, stock index options and stock index futures. It happens on the third Friday of March, June, September and December. Traders closing or rolling over their positions can create very heavy volume and sudden price moves, especially in the last hour of trading.",
+  "today": "Today is a December triple witching, with about $7.6 trillion of options expiring. That is part of why trading volume is unusually high and why prices could swing sharply near the close."
+ },
+ "talking": [
+  {
+   "topic": "\"Should I do something about this rally?\"",
+   "line": "Stocks have risen sharply for three days, but a few strong days don't change a long-term plan any more than a few bad days should. If the rally has pushed your stock allocation above its target, that is a reason to rebalance, not to chase the move."
+  },
+  {
+   "topic": "\"Why is my bond fund down when stocks are up?\"",
+   "line": "Bond prices move the opposite way from interest rates, and the 10-year Treasury yield has climbed to nearly 5%. That hurts existing bond prices in the short run, but new bonds now pay noticeably more income, which helps long-term bond investors."
+  },
+  {
+   "topic": "\"What does the news about oil mean for me?\"",
+   "line": "Attacks on oil tankers in the Middle East have pushed oil to about $89 a barrel. That can show up in gas prices and inflation, and it is one reason the Fed may raise rates in January. It is also a reminder of why a diversified portfolio holds more than one kind of investment."
+  }
+ ],
+ "watchlist": [],
+ "date": "2026-12-18"
+}

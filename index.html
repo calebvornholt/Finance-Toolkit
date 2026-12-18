@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance analyst toolkit</title>
+<meta name="claude:search" content="A four-tab finance toolkit: an equity research terminal that pulls a company's market data, price chart, news, ratios and peers and values it with an interactive DCF and comparable-company multiples; a portfolio rebalancer that turns holdings and target weights into buy and sell orders; and a daily market briefing with index levels, a market overview, Yahoo Finance headlines and movers, sector news and ten stocks to research, refreshed from the web each day; and a price-target page showing analyst targets, ratings, a bullish or bearish verdict and the bull and bear case for any ticker. Clean white analyst workbench with serif type and carmine and blue accents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#e8eaef);--mut:light-dark(#5a6070,#9aa1b0);--line:light-dark(#e3e5ea,#262b35);--panel:light-dark(#f6f7f9,#161a22);--red:light-dark(#c1121f,#ff5a63);--blue:light-dark(#0b4f8a,#5aa7ec);--grn:light-dark(#1d7a46,#4fc983)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Literata,Georgia,serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}
+h1,h2,h3{line-height:1.08;margin:0}
+input,textarea,select,button{font:inherit;font-size:16px;color:inherit}
+input,textarea,select{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:44px;width:100%}
+textarea{min-height:140px;font-size:14px;line-height:1.45}
+button{min-height:44px;padding:8px 16px;border-radius:6px;border:1px solid var(--line);background:var(--panel);cursor:pointer;font-weight:600}
+button.pri{background:var(--blue);border-color:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}th{font-weight:600;color:var(--mut);font-size:13px}th:first-child,td:first-child{text-align:left}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.up{color:var(--grn)}.dn{color:var(--red)}.mut{color:var(--mut)}.small{font-size:13px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header{background:var(--blue);color:#fff;padding:28px 0 0}
+header h1{font-size:clamp(30px,5vw,46px);font-weight:700}
+header p{margin:8px 0 18px;max-width:68ch;opacity:.9}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px 8px 0 0;font-weight:600;opacity:.8}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink);opacity:1}
+</style>
+<header><div class="wrap">
+<h1>Finance analyst toolkit</h1>
+<p>Four tools in one place: research and value a stock, rebalance a portfolio, catch up with a morning briefing and an after-the-bell recap, and see analysts' price targets with the bull and bear case. Market data refreshes every weekday at 8 a.m. and 5 p.m. ET.</p>
+<nav id="nav"><a href="#research">Equity research</a><a href="#rebalance">Portfolio rebalancer</a><a href="#market">Market briefing</a><a href="#targets">Price targets</a></nav>
+</div></header>
+
+<style>
+main{padding:28px 0 48px}
+section.tool{display:none}section.tool.on{display:block}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px;margin:18px 0}
+.kpi{background:var(--panel);border-radius:8px;padding:14px 16px}
+.kpi b{display:block;font-size:32px;line-height:1.1;font-weight:700}
+.kpi span{font-size:13px;color:var(--mut)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:14px 0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px;align-items:start}
+.card{border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:12px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px;margin-bottom:10px}
+label{font-size:13px;color:var(--mut);display:block}
+.bar{height:10px;background:var(--line);border-radius:5px;position:relative;min-width:80px}
+.bar i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:var(--blue)}
+.bar u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--red)}
+.warn{background:light-dark(#fdeced,#3a1518);color:var(--red);padding:10px 14px;border-radius:8px;margin:10px 0}
+.note{font-size:13px;color:var(--mut);margin:14px 0}
+h2{font-size:clamp(26px,4vw,36px);margin-top:4px}h3{font-size:20px;margin:26px 0 8px}
+.lede{max-width:70ch;color:var(--mut);margin:8px 0 0}
+pre{background:var(--panel);padding:12px;border-radius:8px;font-size:14px;white-space:pre-wrap}
+.tag{display:inline-block;padding:2px 8px;border-radius:20px;font-size:13px;font-weight:600}
+.t-r{background:light-dark(#fdeced,#3a1518);color:var(--red)}.t-g{background:light-dark(#e6f4ec,#13301f);color:var(--grn)}.t-n{background:var(--panel);color:var(--mut)}
+svg text{fill:var(--mut);font-size:12px}
+</style>
+<main class="wrap">
+
+<section class="tool" id="t-research">
+<style>
+.eqbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.eqbar input{max-width:220px;text-transform:uppercase}
+.jump{display:flex;gap:6px;overflow-x:auto;padding:10px 0;margin:8px 0;border-block:1px solid var(--line)}
+.jump a{flex:none;color:var(--blue);text-decoration:none;font-weight:600;padding:6px 10px;border-radius:6px}
+.jump a:hover{background:var(--panel)}
+@media(min-width:900px){.jump{position:sticky;top:0;background:var(--bg);z-index:2}}
+.eqhead{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;margin-top:14px}
+.eqhead h2{font-size:clamp(28px,4.5vw,44px)}
+.eqhead .px{font-size:34px;font-weight:700}
+.dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.dl div{background:var(--bg);padding:10px 12px}
+.dl span{display:block;font-size:13px;color:var(--mut)}
+.dl b{font-size:18px}
+.rng{display:flex;gap:6px;flex-wrap:wrap}
+.rng button{min-height:36px;padding:4px 12px;font-size:14px}
+.rng button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+#q-chart{width:100%;height:340px;display:block}
+.nl{list-style:none;padding:0;margin:0}
+.nl li{border-bottom:1px solid var(--line);padding:12px 0}
+.nl a{color:var(--ink);font-weight:600}
+.ff{display:grid;grid-template-columns:10em minmax(0,1fr);gap:8px 12px;align-items:center;font-size:15px}
+.ff .tr{height:22px;background:var(--panel);border-radius:4px;position:relative}
+.ff .tr i{position:absolute;top:3px;bottom:3px;border-radius:3px;background:var(--blue);opacity:.8}
+.ff .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--red)}
+.ff .tr em{position:absolute;top:2px;font-style:normal;font-size:12px;white-space:nowrap}
+.sens td.hit{background:light-dark(#e6eef7,#16263a);font-weight:700}
+.big{font-size:40px;font-weight:700;line-height:1.1}
+</style>
+<h2>Equity research terminal</h2>
+<p class="lede">Pick a stock from your daily list to see its market data, news, ratios and peers from WSJ and Yahoo Finance, refreshed every weekday at 8 a.m. Then value it yourself with a DCF and comparable companies.</p>
+<form class="eqbar row" id="q-form"><input id="q-in" placeholder="Ticker, e.g. AAPL" autocomplete="off" aria-label="Ticker"><button class="pri" type="submit" id="q-go">Open</button><button type="button" id="q-demo">Demo company</button></form>
+<div class="chips" id="q-recent"></div>
+<p class="small mut" id="q-status"></p>
+<div id="q-body" hidden>
+<nav class="jump" aria-label="Terminal sections"><a href="#research" data-j="q-s-data">Data</a><a href="#research" data-j="q-s-chart">Chart</a><a href="#research" data-j="q-s-news">News</a><a href="#research" data-j="q-s-ratios">Ratios</a><a href="#research" data-j="q-s-dcf">DCF valuation</a><a href="#research" data-j="q-s-comps">Comps</a><a href="#research" data-j="q-s-sum">Summary</a><a href="#research" data-j="q-s-notes">Notes</a></nav>
+
+<div id="q-s-data"><div class="eqhead"><h2 id="q-name"></h2><span class="px" id="q-px"></span><span id="q-chg"></span></div>
+<p class="small mut" id="q-meta"></p><p class="src" id="q-links"></p><p id="q-desc" style="max-width:75ch"></p>
+<div class="dl" id="q-dl"></div></div>
+
+<div id="q-s-chart"><h3>Price chart</h3>
+<div class="row" style="justify-content:space-between"><div class="rng" id="q-rng"></div>
+<label class="small" style="display:flex;gap:8px;align-items:center;color:var(--ink)"><span>Load daily prices (Yahoo Finance CSV)</span><input type="file" id="q-csv" accept=".csv,text/csv" style="width:auto;min-height:auto;border:0;padding:0"></label></div>
+<svg id="q-chart" role="img" aria-label="Price chart"></svg>
+<p class="small mut" id="q-chnote"></p></div>
+
+<div id="q-s-news"><h3>News</h3><ul class="nl" id="q-news"></ul></div>
+
+<div id="q-s-ratios"><h3>Ratios</h3><div class="scroll"><table class="stack" id="q-ratios"></table></div></div>
+
+<div id="q-s-dcf"><h3>DCF valuation</h3>
+<p class="small mut" style="max-width:75ch">A discounted cash flow model projects free cash flow for ten years, adds a terminal value for everything after, and discounts it all back at your required return. Inputs start from the company's figures; change any of them.</p>
+<div class="f" id="q-dcfin"></div>
+<div class="grid2"><div><div class="kpis" id="q-dcfk" style="margin-top:6px"></div><svg id="q-fcf" style="width:100%;height:200px" role="img" aria-label="Projected free cash flow"></svg></div>
+<div><h4 style="margin:6px 0">Value per share: discount rate vs. terminal growth</h4><div class="scroll"><table class="sens" id="q-sens"></table></div></div></div></div>
+
+<div id="q-s-comps"><h3>Comparable companies</h3>
+<p class="small mut" style="max-width:75ch">Peers' valuation multiples applied to this company's earnings, EBITDA and sales. The median avoids one outlier skewing the result.</p>
+<div class="scroll"><table class="stack" id="q-comps"></table></div>
+<div class="kpis" id="q-compk"></div></div>
+
+<div id="q-s-sum"><h3>Valuation summary</h3><div class="ff" id="q-ff"></div><p class="small mut">The red line is today's price. Bars show the range each method implies.</p></div>
+
+<div id="q-s-notes"><h3>Notes</h3><textarea id="q-notes" placeholder="Your thesis, risks, questions to research…"></textarea><p class="small mut">Saved in this browser for this ticker.</p></div>
+<div class="note" id="q-src"></div>
+</div>
+</section>
+
+<section class="tool" id="t-rebalance">
+<h2>What to buy and sell to get back on target</h2>
+<p class="lede">Enter your holdings, current prices and target weights. The tool shows how far each one has drifted and the exact orders to fix it, either a full rebalance or by only putting new money to work.</p>
+<div class="kpis" id="r-kpis"></div>
+<div id="r-warn"></div>
+<div class="scroll"><table class="stack" id="r-table"></table></div>
+<h3>Order blotter</h3>
+<pre id="r-orders"></pre>
+<div class="row"><button id="r-copy">Copy orders</button></div>
+<h3>Your portfolio</h3>
+<div class="f">
+<div><label for="r-cash">Cash on hand ($)</label><input id="r-cash" type="number" inputmode="decimal"></div>
+<div><label for="r-cashtg">Cash target (%)</label><input id="r-cashtg" type="number" inputmode="decimal"></div>
+<div><label for="r-add">New money to add ($)</label><input id="r-add" type="number" inputmode="decimal"></div>
+<div><label for="r-band">Ignore drift under (pts)</label><input id="r-band" type="number" inputmode="decimal"></div>
+<div><label for="r-mode">Method</label><select id="r-mode"><option value="full">Full rebalance (buy and sell)</option><option value="buy">Buy only, no sells</option></select></div>
+<div><label for="r-whole">Share size</label><select id="r-whole"><option value="1">Whole shares</option><option value="0">Fractional shares</option></select></div>
+</div>
+<div id="r-rows"></div>
+<div class="row"><button class="pri" id="r-addrow">Add holding</button><button id="r-sample">Load sample portfolio</button></div>
+<p class="note">Sample prices are placeholders; enter today's prices. This is arithmetic, not investment advice: it ignores taxes, trading costs and wash-sale rules.</p>
+</section>
+
+<section class="tool" id="t-market">
+<style>
+.mhead{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+.ix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:18px 0}
+.ix div{background:var(--panel);border-radius:8px;padding:12px 14px}
+.ix b{display:block;font-size:22px;line-height:1.15}
+.ix span{font-size:13px;color:var(--mut)}
+.sb{display:grid;grid-template-columns:9em minmax(0,1fr) 4.5em;gap:10px;align-items:center;margin:6px 0;font-size:15px}
+.sb .tr{height:14px;background:var(--line);border-radius:4px;position:relative}
+.sb .tr i{position:absolute;top:0;bottom:0;border-radius:4px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:14px}
+.news .card h4,.yh h4,.pk h4{margin:0 0 6px;font-size:18px}
+.news .card p{margin:0 0 10px}
+.src a{color:var(--blue);font-size:13px;margin-right:12px;display:inline-block}
+#m-status{min-height:1.5em}
+#m-overview p{max-width:75ch;margin:0 0 12px}
+.yh{background:light-dark(#f3f0ff,#1b1830);border-radius:12px;padding:18px;margin-top:24px}
+.yh .lbl{color:#6001d2;font-weight:700;font-size:15px}
+:root[data-theme=dark] .yh .lbl{color:#b48cff}
+.yh ul{padding-left:1.1em;margin:8px 0}
+.yh li{margin:0 0 10px}
+.yh a{color:inherit;font-weight:600}
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.pk .card{margin:0}
+.pk .tk{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.pk .tk b{font-size:22px}
+.pk p{margin:6px 0 0;font-size:15px}
+.term{border-left:4px solid var(--blue);padding:4px 0 4px 16px}
+.term h4{font-size:26px;margin:0 0 6px}
+.tp{list-style:none;padding:0;margin:0}
+.tp li{background:var(--panel);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.tp b{display:block;margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chip{display:inline-flex;align-items:center;gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:2px 4px 2px 12px;font-weight:600}
+.chip button{min-height:32px;padding:2px 10px;border:0;background:none;font-weight:400}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+</style>
+<div class="rng" id="m-mode" style="margin:4px 0 10px"><button type="button" data-m="am" aria-pressed="true">Morning briefing · 8 a.m.</button><button type="button" data-m="pm" aria-pressed="false">After the bell · 5 p.m.</button></div>
+<p id="m-status" class="small mut"></p>
+<div id="m-am">
+<div class="mhead"><div><h2 id="m-headline"></h2><p class="small mut" id="m-asof"></p></div></div>
+<div class="ix" id="m-ix"></div>
+<h3>Market overview</h3>
+<div id="m-overview"></div>
+<h3>Your watchlist</h3>
+<p class="small mut" id="w-note"></p>
+<div class="wl" id="m-wl"></div>
+<div class="grid2">
+<div><h3>Sector moves today</h3><div id="m-sec"></div></div>
+<div><h3>What to watch</h3><ul id="m-watch"></ul></div>
+</div>
+<div class="grid2">
+<div><h3>Term of the day</h3><div class="term" id="m-term"></div></div>
+<div><h3>Client talking points</h3><p class="small mut">How a financial planner might explain today to a client, in plain English.</p><ul class="tp" id="m-talk"></ul></div>
+</div>
+<div class="yh"><div class="lbl">From Yahoo Finance</div><h4 style="margin-top:4px">Headlines and movers</h4><div class="grid2"><div><ul id="m-yh"></ul></div><div><div class="scroll"><table id="m-ymov"></table></div></div></div></div>
+<h3>Sector news</h3>
+<div class="news" id="m-news"></div>
+<h3>10 stocks that could be attractive today</h3>
+<p class="small mut" style="max-width:75ch">Stocks in the day's news that may be worth researching, each with the case for it and the main risk. This is a starting list for your own research, not advice to buy anything.</p>
+<div class="pk" id="m-picks"></div>
+</div>
+<div id="m-pm" hidden>
+<h2 id="a-headline"></h2><p class="small mut" id="a-asof"></p>
+<div class="ix" id="a-ix"></div>
+<h3>How the day ended</h3><div id="a-sum" style="max-width:75ch"></div>
+<div class="grid2"><div><h3>Sector performance</h3><div id="a-sec"></div></div><div><h3>Biggest movers</h3><div class="scroll"><table id="a-mov"></table></div></div></div>
+<h3>After-hours news and earnings</h3><div class="news" id="a-ah"></div>
+<h3>Your watchlist at the close</h3><div class="wl" id="a-wl"></div>
+<h3>What to watch tomorrow</h3><ul id="a-tom"></ul>
+<p class="note" id="a-src"></p>
+</div>
+<p class="note">Figures are intraday and change through the session. Everything on this tab is generated from news sources and can contain errors; check a quote on Yahoo Finance before relying on it.</p>
+</section>
+
+<section class="tool" id="t-targets">
+<style>
+.badge{display:inline-block;padding:6px 16px;border-radius:30px;font-weight:700;font-size:20px}
+.b-bull{background:light-dark(#e6f4ec,#13301f);color:var(--grn)}.b-bear{background:light-dark(#fdeced,#3a1518);color:var(--red)}.b-mix{background:var(--panel);color:var(--mut)}
+.tbar{position:relative;height:56px;margin:26px 8px 34px}
+.tbar .ln{position:absolute;top:24px;left:0;right:0;height:8px;background:var(--line);border-radius:4px}
+.tbar .rg{position:absolute;top:24px;height:8px;background:var(--blue);opacity:.35;border-radius:4px}
+.tbar .mk{position:absolute;top:14px;width:3px;height:28px;transform:translateX(-1px)}
+.tbar .lb{position:absolute;font-size:13px;white-space:nowrap;transform:translateX(-50%)}
+.rd{display:grid;grid-template-columns:7em minmax(0,1fr) 2.5em;gap:8px;align-items:center;margin:5px 0;font-size:15px}
+.rd .tr{height:16px;background:var(--panel);border-radius:4px;overflow:hidden}.rd .tr i{display:block;height:100%}
+.bb{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.bb .card{margin:0}.bb h4{margin:0 0 8px;font-size:20px}
+.bb ul{margin:0;padding-left:1.1em}.bb li{margin-bottom:10px}
+.bull{border-top:4px solid var(--grn)}.bear{border-top:4px solid var(--red)}
+</style>
+<h2>Price targets and the bull vs. bear case</h2>
+<p class="lede">Pick a stock from your daily list to see, from WSJ and Yahoo Finance, where analysts think it is headed, whether the overall view is bullish or bearish, and the strongest arguments on each side.</p>
+<form class="row" id="p-form"><input id="p-in" placeholder="Ticker, e.g. NVDA" autocomplete="off" aria-label="Ticker" style="max-width:220px;text-transform:uppercase"><button class="pri" type="submit" id="p-go">Open</button><button type="button" id="p-demo">Demo company</button></form>
+<div class="chips" id="p-recent"></div>
+<p class="small mut" id="p-status"></p>
+<div id="p-body" hidden>
+<div class="eqhead"><h2 id="p-name"></h2><span class="px" id="p-px"></span></div>
+<p class="small mut" id="p-asof"></p><p class="src" id="p-links"></p>
+<div class="row" style="gap:16px;align-items:center"><span class="badge" id="p-badge"></span><span id="p-one" style="max-width:65ch;font-size:18px"></span></div>
+<h3>Analyst price targets</h3>
+<div class="kpis" id="p-k"></div>
+<div class="tbar" id="p-bar"></div>
+<div class="grid2">
+<div><h3>Why the view is <span id="p-why-l"></span></h3><div id="p-why"></div></div>
+<div><h3>Analyst ratings</h3><div id="p-rd"></div><p class="small mut" id="p-rn"></p></div>
+</div>
+<h3>Bull case vs. bear case</h3>
+<div class="bb"><div class="card bull"><h4 class="up">Bull case</h4><p class="small" id="p-bullt"></p><ul id="p-bull"></ul></div><div class="card bear"><h4 class="dn">Bear case</h4><p class="small" id="p-beart"></p><ul id="p-bear"></ul></div></div>
+<h3>Recent analyst moves</h3>
+<div class="scroll"><table class="stack" id="p-moves"></table></div>
+<h3>What could change the view</h3><ul id="p-cat"></ul>
+<p class="note" id="p-src"></p>
+<p class="note">This tab summarizes what analysts and news sources are saying. Price targets are opinions, are often wrong, and are no guarantee of future prices. It is not a recommendation to buy or sell.</p>
+</div>
+</section>
+
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>{const n=parseFloat(String(v).replace(/[,$%\s]/g,''));return isFinite(n)?n:NaN};
+const money=n=>(n<0?'-$':'$')+Math.abs(n).toLocaleString(undefined,{maximumFractionDigits:0});
+const pct=(n,d=1)=>isFinite(n)?(n>0?'+':'')+n.toFixed(d)+'%':'—';
+const f2=n=>isFinite(n)?n.toFixed(2):'—';
+
+/* ---------- state ---------- */
+let S;
+const DEF=()=>({hold:[],watch:[],eq:{notes:{}},rb:{cash:'',cashTg:'0',add:'',band:'1',mode:'full',whole:'1'}});
+function save(){try{localStorage.setItem('fintoolkit-v1',JSON.stringify(S))}catch(e){}}
+window.claude?.hot?.snapshot?.(()=>({S}));
+
+/* ---------- routing ---------- */
+const TABS=['research','rebalance','market','targets'];
+function route(){if(location.hash==='#fraud')location.hash='#market';if(location.hash==='#earnings')location.hash='#research';const t=TABS.includes(location.hash.slice(1))?location.hash.slice(1):'research';
+ TABS.forEach(x=>$('t-'+x).classList.toggle('on',x===t));
+ document.querySelectorAll('#nav a').forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+t?'page':'false'));
+ if(t==='research'){eqDraw();eqCalc()}}
+addEventListener('hashchange',route);
+
+/* ================= REBALANCER ================= */
+function rRender(){
+ $('r-rows').innerHTML=S.hold.map((h,i)=>`<div class="card"><div class="f">
+ <div><label for="r-t${i}">Ticker</label><input id="r-t${i}" data-i="${i}" data-k="t" value="${esc(h.t)}"></div>
+ <div><label for="r-s${i}">Shares</label><input id="r-s${i}" data-i="${i}" data-k="sh" inputmode="decimal" value="${esc(h.sh)}"></div>
+ <div><label for="r-p${i}">Price ($)</label><input id="r-p${i}" data-i="${i}" data-k="px" inputmode="decimal" value="${esc(h.px)}"></div>
+ <div><label for="r-g${i}">Target (%)</label><input id="r-g${i}" data-i="${i}" data-k="tg" inputmode="decimal" value="${esc(h.tg)}"></div>
+ <div style="align-self:end"><button data-del="${i}">Remove</button></div></div></div>`).join('')||'<p class="mut">No holdings yet.</p>';
+ rCalc();
+}
+function rCalc(){
+ const rb=S.rb,whole=rb.whole==='1';
+ const H=S.hold.map(h=>({t:(h.t||'?').toUpperCase(),sh:num(h.sh)||0,px:num(h.px)||0,tg:num(h.tg)||0})).map(h=>({...h,v:h.sh*h.px}));
+ const cash=num(rb.cash)||0,add=num(rb.add)||0,ctg=num(rb.cashTg)||0,band=num(rb.band)||0;
+ const tot=H.reduce((s,h)=>s+h.v,0)+cash,nt=tot+add;
+ const tsum=H.reduce((s,h)=>s+h.tg,0)+ctg;
+ $('r-warn').innerHTML=H.length&&Math.abs(tsum-100)>0.01?`<div class="warn">Targets add up to ${tsum.toFixed(1)}%, not 100%. Adjust them so the orders make sense.</div>`:'';
+ H.forEach(h=>{h.w=tot?h.v/tot*100:0;h.dr=h.w-h.tg;h.T=h.tg/100*nt});
+ if(rb.mode==='buy'){
+  const avail=Math.max(0,cash+add-ctg/100*nt);const sf=H.map(h=>Math.max(0,h.T-h.v)),ss=sf.reduce((a,b)=>a+b,0);
+  H.forEach((h,i)=>{let d=ss?sf[i]*Math.min(1,avail/ss):0;h.q=h.px?(whole?Math.floor(d/h.px):d/h.px):0});
+ }else H.forEach(h=>{let d=h.T-h.v;if(Math.abs(h.dr)<band&&!add)d=0;h.q=h.px?(whole?Math.trunc(d/h.px):d/h.px):0});
+ H.forEach(h=>{h.tr=h.q*h.px;h.after=h.v+h.tr});
+ const cashAfter=cash+add-H.reduce((s,h)=>s+h.tr,0);
+ const md=H.reduce((m,h)=>Math.abs(h.dr)>Math.abs(m)?h.dr:m,0);
+ $('r-kpis').innerHTML=[[money(tot),'Portfolio value now'],[(md>0?'+':'')+md.toFixed(1)+' pts','Largest drift'],[money(H.filter(h=>h.tr<0).reduce((s,h)=>s-h.tr,0)),'To sell'],[money(H.filter(h=>h.tr>0).reduce((s,h)=>s+h.tr,0)),'To buy']].map(([v,l],i)=>`<div class="kpi"><b class="${i===1&&Math.abs(md)>=5?'dn':''}">${v}</b><span>${l}</span></div>`).join('');
+ const fq=q=>whole?Math.abs(q).toFixed(0):Math.abs(q).toFixed(3);
+ const scale=Math.max(60,...H.map(h=>Math.max(h.w,h.tg)))*1.1;
+ $('r-table').innerHTML='<thead><tr><th>Holding</th><th>Weight vs target</th><th>Now</th><th>Target</th><th>Drift</th><th>Action</th><th>Trade</th><th>After</th></tr></thead><tbody>'+H.map(h=>{const act=h.q>0?'Buy':h.q<0?'Sell':'Hold';const nw=nt?h.after/nt*100:0;
+  return`<tr><td><b>${esc(h.t)}</b></td><td><div class="bar"><i style="width:${h.w/scale*100}%"></i><u style="left:${h.tg/scale*100}%"></u></div></td><td>${h.w.toFixed(1)}%</td><td>${h.tg.toFixed(1)}%</td><td class="${Math.abs(h.dr)>=5?'dn':''}">${h.dr>0?'+':''}${h.dr.toFixed(1)}</td><td><span class="tag ${act==='Buy'?'t-g':act==='Sell'?'t-r':'t-n'}">${act}</span></td><td>${h.q?fq(h.q)+' sh · '+money(Math.abs(h.tr)):'—'}</td><td>${nw.toFixed(1)}%</td></tr>`}).join('')+(H.length?`<tr><td><b>Cash</b></td><td></td><td>${tot?(cash/tot*100).toFixed(1):'0.0'}%</td><td>${ctg.toFixed(1)}%</td><td>${tot?((cash/tot*100)-ctg>0?'+':'')+((cash/tot*100)-ctg).toFixed(1):''}</td><td></td><td>${add?'+'+money(add)+' added':''}</td><td>${nt?(cashAfter/nt*100).toFixed(1):'0.0'}%</td></tr>`:'')+'</tbody>';
+ const ord=H.filter(h=>h.q).sort((a,b)=>a.q-b.q).map(h=>`${h.q<0?'SELL':'BUY '} ${fq(h.q).padStart(8)} ${h.t.padEnd(6)} @ $${h.px.toFixed(2)}  ≈ ${money(Math.abs(h.tr))}`);
+ $('r-orders').textContent=ord.length?ord.join('\n')+`\n\nCash left after orders: ${money(cashAfter)}`:'No trades needed. Everything is within your drift band.';
+}
+const rb=['cash','cashTg','add','band','mode','whole'],rid={cash:'r-cash',cashTg:'r-cashtg',add:'r-add',band:'r-band',mode:'r-mode',whole:'r-whole'};
+rb.forEach(k=>$(rid[k]).addEventListener('input',e=>{S.rb[k]=e.target.value;save();rCalc()}));
+$('r-rows').addEventListener('input',e=>{const t=e.target;if(t.dataset.k){S.hold[t.dataset.i][t.dataset.k]=t.value;save();rCalc()}});
+$('r-rows').addEventListener('click',e=>{const d=e.target.dataset.del;if(d!==undefined){S.hold.splice(+d,1);save();rRender()}});
+$('r-addrow').onclick=()=>{S.hold.push({t:'',sh:'',px:'',tg:''});save();rRender();$('r-t'+(S.hold.length-1)).focus()};
+$('r-sample').onclick=()=>{S.hold=[{t:'VOO',sh:'230',px:'560',tg:'40'},{t:'VXUS',sh:'380',px:'66',tg:'15'},{t:'BND',sh:'610',px:'73',tg:'30'},{t:'GLD',sh:'125',px:'245',tg:'10'}];Object.assign(S.rb,{cash:'19800',cashTg:'5',add:'',band:'1',mode:'full',whole:'1'});save();rFill();rRender()};
+$('r-copy').onclick=async e=>{try{await navigator.clipboard.writeText($('r-orders').textContent);e.target.textContent='Copied'}catch(x){e.target.textContent='Copy blocked'}setTimeout(()=>e.target.textContent='Copy orders',1500)};
+function rFill(){rb.forEach(k=>$(rid[k]).value=S.rb[k])}
+
+/* ================= MARKET BRIEFING ================= */
+const YF='https://finance.yahoo.com/';
+const SNAP={day:'2026-12-18',asOf:'Fri, Dec 18, 2026 · about 1:45 p.m. ET · built-in snapshot',
+headline:'Every S&P 500 sector is up as stocks head for their best three-day run since April 2025',
+overview:[
+"Stocks are building on Thursday's big rally. On Thursday the S&P 500 jumped 3.2%, its second-biggest one-day gain of the year, and the Nasdaq jumped 4.1%. The spark was Nvidia, which rose almost 12% after Commerce Secretary Lutnick's Senate testimony eased fears of tighter limits on chip exports. Today the S&P 500 is up about another 1.3–1.5%, the Dow is up more than 600 points, and about 9 in 10 S&P 500 stocks are higher. That is a broad rally, not just a few big tech names.",
+"The surprise is that the rally is happening while borrowing costs climb. The 10-year Treasury yield closed at 4.99% Thursday, up 15 basis points in two days. A hot producer-price reading (core PPI up 0.4% in a month) and comments from the New York Fed's John Williams have traders putting about 86% odds on a Fed rate hike at the January 27 meeting. Higher yields usually weigh on stocks, especially expensive growth stocks, because future profits are worth less when safe bonds pay close to 5%.",
+"Leadership has also changed since the morning. Chip stocks are flat to lower because Micron fell about 8% even after a record quarter: its guidance was not as strong as the most hopeful forecasts, and management warned about weak consumer demand for NAND memory. Money has moved into consumer discretionary and energy instead. Energy is getting a boost from new tanker attacks near the Strait of Hormuz. Today is also triple witching, when about $7.6 trillion of options expire at once, so prices can swing sharply near the 4 p.m. close."],
+indices:[{name:'S&P 500',value:'7,293',change:'+1.34%'},{name:'Nasdaq Composite',value:'24,776',change:'+1.46%'},{name:'Dow Jones',value:'49,599',change:'+1.28%'},{name:'Russell 2000',value:'2,690',change:'+0.83%'},{name:'10-yr Treasury yield',value:'4.98%',change:'near 5%'},{name:'Brent crude',value:'~$89/bbl',change:'+50% vs. a year ago'},{name:'Gold',value:'$3,657/oz',change:'-0.7%'},{name:'Bitcoin',value:'~$44,400',change:'-31% in a month'},{name:'VIX (Thu close)',value:'20.38',change:'-14.3%'}],
+sectors:[{name:'Consumer discretionary',change:2.5},{name:'Energy',change:2.4},{name:'Consumer staples',change:1.9},{name:'Technology',change:1.4},{name:'Health care',change:0.5}],
+yahoo:{headlines:[
+{title:'Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings',url:'https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html',summary:"Yahoo Finance's live blog says its basket of 62 chip stocks gained about $1.6 trillion in market value over the two-day rally, before Micron's forecast cooled the group."},
+{title:'Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell',url:'https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-150807900.html',summary:'Micron dropped about 8% to roughly $788 despite the biggest quarter in its history, briefly pulling the S&P 500 lower at the open while small caps held up.'},
+{title:'S&P 500 Futures Ease As Rising Yields Test Risk Appetite',url:'https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html',summary:"Treasury yields pressing against 5% were the morning's main story. Spotify fell about 5% and TKO Group about 4.9% after a downgrade."},
+{title:"The stock market just staged a monster rally. Don't believe the hype.",url:'https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html',summary:"A skeptical take: Thursday's jump was led by beaten-down names like Nvidia, and the writer argues one big day doesn't confirm a new uptrend."}],
+movers:[{ticker:'BB',change:'+14%',note:'BlackBerry, biggest midday jump'},{ticker:'CRWD',change:'+6–8%',note:'Cybersecurity as a safer AI play'},{ticker:'TSLA',change:'+3.8%',note:'Leads consumer discretionary'},{ticker:'AAPL',change:'+2.5%',note:'Megacap tech higher'},{ticker:'MU',change:'-7.5%',note:'Cautious memory outlook'},{ticker:'SPOT',change:'-5.0%',note:'Lagging ahead of earnings'},{ticker:'NKE',change:'-4.1%',note:'Missed on sales and profit'}]},
+news:[
+{sector:'Technology',text:"Tech led Thursday's rally: the tech sector fund XLK rose 5.7% and Nvidia gained 11.8%, its biggest one-day gain since late November, after export-control fears eased. Today the picture is more mixed. The semiconductor index is slightly negative because Micron fell about 8%. Micron forecast next-quarter revenue of $66.5–69.5 billion, a record, but investors had expected even more, and management warned about NAND memory demand, export controls and China. Other chipmakers such as Intel, AMD and Broadcom slipped before the open. There is also a new worry about Nvidia: reports say it is giving big customers longer to pay, with up to a year for Amazon and 90 days for Meta. That can make sales look strong while the cash arrives later. Outside chips, software and cybersecurity are doing well. CrowdStrike is up 6–8% and BlackBerry is up about 14%.",sources:[{title:'TheStreet: Stock Market Today',url:'https://pro.thestreet.com/stock-market-today/2026-12-18'},{title:'Zacks: Stock Market News for Dec 18',url:'https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026'},{title:'Motley Fool: Midday Dec 18',url:'https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/'}]},
+{sector:'Energy',text:"Energy is one of today's best sectors, up about 2.4%, after rising 2.6% on Thursday. The cause is the Middle East: two more tankers hit sea mines east of the Strait of Hormuz, making four in one day, and Iran's foreign minister said there are no serious talks with the US. About a fifth of the world's oil passes through Hormuz, so any threat to shipping raises prices. Brent crude is around $89–90 a barrel, about 50% higher than a year ago, and WTI is around $81. Energy has been one of 2026's strongest sectors for this reason. The risk is that energy stocks could drop quickly if tensions ease.",sources:[{title:'Newsquawk: Daily US Opening News',url:'https://www.newsquawk.com/headlines/daily-us-opening-news---18th-december-2026'},{title:'Fortune: Price of oil Dec 18',url:'https://fortune.com/article/price-of-oil-12-18-2026'},{title:'Value Plays: Weekly Market Brief',url:'https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/'}]},
+{sector:'Financials, rates and the Fed',text:"The bond market matters most for financials right now. The 2-year Treasury yield jumped 10 basis points to 4.81% Thursday, and the 10-year is at about 4.98%. That is a slightly steeper yield curve, which tends to help banks because they borrow short-term and lend long-term. Traders now see about an 86% chance that the Fed raises rates at its January 27 meeting, after a hot producer-price report and hawkish comments from the New York Fed's John Williams. Central banks abroad are also tightening: the Bank of Japan raised rates to 1.50% and the ECB hiked, which lifted European bank stocks today. The downside of higher rates for financials is slower loan demand and more strain on borrowers.",sources:[{title:'FinancialMarkets.com: Bonds kept the hike',url:'https://www.financialmarkets.com/article/bonds-kept-the-hike-after-stocks-best-day-since-november-brent-rose-4-as-u-s-gas-fell-7-micron-beat'},{title:'Value Plays: Weekly Market Brief',url:'https://www.valueplays.net/2026/12/18/weekly-market-brief-dec-18-2026/'},{title:'Centrino Capital: Dec 18 markets',url:'https://centrinocapital.com/insights/market-news-2026-12-18'}]},
+{sector:'Consumer',text:"Consumer discretionary leads all sectors today, up about 2.5%, with Tesla up about 4% and Amazon about 2%. Not every consumer name is rising. Nike fell about 4% after missing Wall Street's sales and profit estimates: quarterly revenue fell 11% and sales in Greater China dropped sharply. Nike did keep its fiscal 2027 forecast, so the debate is whether its turnaround is late or broken. Darden Restaurants, which owns Olive Garden, rose after its quarterly results. Consumer staples are up about 1.9%, heading for a second gain after an eight-day losing streak ended Thursday.",sources:[{title:'TheStreet: Stock Market Today',url:'https://pro.thestreet.com/stock-market-today/2026-12-18'},{title:'Unusual Whales: Premarket brief',url:'https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18'},{title:'CNBC: Stocks making the biggest moves',url:'https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html'}]},
+{sector:'Health care',text:"Health care is today's weakest sector, up only about 0.5%, and it also lagged Thursday's rally with a gain of 0.8%. Investors are favoring growth and cyclical sectors over defensive ones like health care. In Europe, Novo Nordisk gave up its early gains and fell about 2%, even after the FDA approved a new GLP-1 combination drug. That suggests investors already expected the approval and are focused on competition in weight-loss drugs.",sources:[{title:'Newsquawk: European Market Wrap',url:'https://stocknow.ai/en/breaking-news/s32mqar26hyzpgc4torj3wt8/newsquawk-european-market-wrap-18th-december-2026'},{title:'Oninvest: Morning in New York',url:'https://en.oninvest.com/article/morning-in-new-york-the-rally-may-take-a-breather'}]},
+{sector:'Industrials and communication services',text:"Industrials rose 2.2% on Thursday as the rally broadened beyond tech, and they are higher again today with the rest of the market. In communication services, the media and entertainment stocks are lagging: Spotify fell about 5% ahead of its next earnings report, and TKO Group, which owns UFC and WWE, fell about 4.9% after an analyst downgraded it to Neutral from Buy.",sources:[{title:'Zacks: Stock Market News for Dec 18',url:'https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026'},{title:'Yahoo Finance: The Morning Bull',url:'https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131048771.html'}]},
+{sector:'Crypto',text:"Bitcoin is near $44,400, down about 31% in a month and 48% from a year ago. It trades well below its 50-day average (about $58,000) and 200-day average (about $70,000), which means its trend is down. One reason given is that Treasuries pay close to 5% with almost no risk, while bitcoin pays no income. Crypto stocks like Strategy and Circle slipped before the open.",sources:[{title:'Fortune: Price of Bitcoin Dec 18',url:'https://fortune.com/article/price-of-bitcoin-12-18-2026'},{title:'TokenPost: Bitcoin vs. Treasury yields',url:'https://www.tokenpost.com/news/investing/78035'}]}],
+watch:['Triple witching today: about $7.6 trillion in options expire, which can cause sharp moves near the close.','The Fed meeting on January 27, where markets expect a rate hike.','Strait of Hormuz tanker attacks and what they do to oil prices.','Whether the 10-year yield breaks above 5%, which puts pressure on stock valuations.','A possible year-end "Santa rally" in the last trading days of December.'],
+picks:[
+{ticker:'CRWD',name:'CrowdStrike',change:'+6–8%',why:'Investors are moving into cybersecurity as a less risky way to benefit from AI spending than chipmakers, and CrowdStrike is a leader in the space.',risk:'It already trades at a high valuation, so any growth slowdown could hit the stock hard.'},
+{ticker:'NVDA',name:'Nvidia',change:'+11.8% Thu',why:'Fears of tighter chip-export rules eased in Senate testimony, which removed a major worry hanging over the stock.',risk:'Reports say Nvidia is giving customers more time to pay, which can make sales look stronger than the cash coming in.'},
+{ticker:'MU',name:'Micron Technology',change:'-7.5%',why:'It just had a record quarter and forecast record revenue, and the selloff came from expectations being too high, not from weak results.',risk:'Management warned about NAND demand, export controls and China, and memory chips are a famously boom-and-bust business.'},
+{ticker:'DRI',name:'Darden Restaurants',change:'Up after earnings',why:'The Olive Garden owner rose after its quarterly results, which can be a sign consumer spending on dining out is holding up.',risk:'Higher interest rates and food costs could squeeze both customers and restaurant margins.'},
+{ticker:'XOM',name:'Exxon Mobil',change:'Energy +2.4%',why:'It is the largest US energy company, and energy is benefiting directly from tanker attacks near Hormuz and Brent crude around $89.',risk:'Oil prices, and energy stocks with them, could fall fast if Middle East tensions ease.'},
+{ticker:'TSLA',name:'Tesla',change:'+3.8%',why:'It is leading consumer discretionary, the best sector today, as money moves out of chips and into other growth names.',risk:'The stock swings widely on news and trades at a valuation far above other carmakers.'},
+{ticker:'ACN',name:'Accenture',change:'Up premarket',why:'It rose before the open on its own news, standing out while most of tech was cooling, as companies pay for help adopting AI.',risk:'AI tools could also reduce demand for traditional consulting work over time.'},
+{ticker:'AMZN',name:'Amazon',change:'+2.2%',why:'It is rising with consumer stocks, and it gets Nvidia chips on favorable terms, with up to a year to pay.',risk:'Heavy AI data-center spending has to pay off in future profits.'},
+{ticker:'NKE',name:'Nike',change:'-4.1%',why:'For turnaround investors: the stock trades around $33 after a long decline, and the company kept its fiscal 2027 forecast.',risk:'Revenue fell 11% and China sales plunged, so the turnaround may take longer than hoped.'},
+{ticker:'BB',name:'BlackBerry',change:'+14%',why:"It is one of the day's biggest gainers, part of the same move into cybersecurity and software.",risk:'It is a small, volatile stock, and it was down 5% before the open, so big one-day jumps often reverse.'}],
+sources:[],
+term:{term:'Triple witching',definition:'Triple witching is the quarterly day when three kinds of derivatives expire at the same time: stock options, stock index options and stock index futures. It happens on the third Friday of March, June, September and December. Traders closing or rolling over their positions can create very heavy volume and sudden price moves, especially in the last hour of trading.',today:"Today is a December triple witching, with about $7.6 trillion of options expiring. That is part of why trading volume is unusually high and why prices could swing sharply near the close."},
+talking:[
+{topic:'"Should I do something about this rally?"',line:"Stocks have risen sharply for three days, but a few strong days don't change a long-term plan any more than a few bad days should. If the rally has pushed your stock allocation above its target, that is a reason to rebalance, not to chase the move."},
+{topic:'"Why is my bond fund down when stocks are up?"',line:"Bond prices move the opposite way from interest rates, and the 10-year Treasury yield has climbed to nearly 5%. That hurts existing bond prices in the short run, but new bonds now pay noticeably more income, which helps long-term bond investors."},
+{topic:'"What does the news about oil mean for me?"',line:"Attacks on oil tankers in the Middle East have pushed oil to about $89 a barrel. That can show up in gas prices and inflation, and it is one reason the Fed may raise rates in January. It is also a reminder of why a diversified portfolio holds more than one kind of investment."}],
+watchlist:[]};
+
+const https=u=>/^https:\/\//i.test(String(u||''));
+const lnk=(u,t)=>https(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t||u)}</a>`:esc(t||'');
+function chgClass(c){if(typeof c==='number')return c>0?'up':c<0?'dn':'';const s=String(c??'').trim();return /^\+|^up/i.test(s)?'up':/^-|^−|^down/i.test(s)?'dn':''}
+const arr=x=>Array.isArray(x)?x:[];
+function mRender(B){
+ $('m-headline').textContent=B.headline||'Market briefing';
+ $('m-asof').textContent=B.asOf||'';
+ const ov=arr(B.overview).length?arr(B.overview):B.summary?[B.summary]:[];
+ $('m-overview').innerHTML=ov.map(p=>`<p>${esc(p)}</p>`).join('');
+ $('m-ix').innerHTML=arr(B.indices).map(x=>`<div><span>${esc(x.name)}</span><b>${esc(x.value||'—')}</b><span class="${chgClass(x.change)}">${esc(x.change)}</span></div>`).join('');
+ const sec=arr(B.sectors).filter(s=>isFinite(num(s.change))).sort((a,b)=>num(b.change)-num(a.change));
+ const mx=Math.max(1,...sec.map(s=>Math.abs(num(s.change))));const anyNeg=sec.some(s=>num(s.change)<0);
+ $('m-sec').innerHTML=sec.length?sec.map(s=>{const v=num(s.change),w=Math.abs(v)/mx*(anyNeg?50:100);return`<div class="sb"><span>${esc(s.name)}</span><div class="tr"><i style="${v>=0?`left:${anyNeg?50:0}%`:`right:50%`};width:${w}%;background:${v>=0?'var(--grn)':'var(--red)'}"></i></div><b class="${v>=0?'up':'dn'}" style="text-align:right">${v>0?'+':''}${v.toFixed(1)}%</b></div>`}).join(''):'<p class="mut">No sector figures yet.</p>';
+ $('m-watch').innerHTML=arr(B.watch).map(w=>`<li>${esc(w)}</li>`).join('');
+ const Y=B.yahoo||{};
+ $('m-yh').innerHTML=arr(Y.headlines).map(h=>`<li>${lnk(h.url,h.title)}<div class="small">${esc(h.summary)}</div></li>`).join('')||'<li class="mut">No Yahoo Finance headlines found.</li>';
+ $('m-ymov').innerHTML='<thead><tr><th>Ticker</th><th>Move</th><th>Why</th></tr></thead><tbody>'+arr(Y.movers).map(m=>`<tr><td>${lnk(YF+'quote/'+encodeURIComponent(String(m.ticker||'').trim())+'/',m.ticker)}</td><td class="${chgClass(m.change)}">${esc(m.change)}</td><td style="text-align:left" class="small">${esc(m.note)}</td></tr>`).join('')+'</tbody>';
+ $('m-news').innerHTML=arr(B.news).map(n=>`<div class="card"><h4>${esc(n.sector)}</h4><p>${esc(n.text)}</p><div class="src">${arr(n.sources).filter(s=>https(s.url)).map(s=>lnk(s.url,s.title)).join('')}</div></div>`).join('');
+ const T=B.term;
+ if(T&&T.term){$('m-term').innerHTML=`<h4>${esc(T.term)}</h4><p>${esc(T.definition)}</p>${T.today?`<p><b>In today's market:</b> ${esc(T.today)}</p>`:''}`}
+ else $('m-term').innerHTML='<p class="mut">No term today.</p>';
+ $('m-talk').innerHTML=arr(B.talking).map(t=>`<li><b>${esc(t.topic)}</b>${esc(t.line)}</li>`).join('');
+ mWatch(B);
+ $('m-picks').innerHTML=arr(B.picks).slice(0,10).map((p,i)=>`<div class="card"><div class="tk"><span><b>${esc(p.ticker)}</b> <span class="mut">${esc(p.name)}</span></span><span class="${chgClass(p.change)}">${esc(p.change)}</span></div><p><b>Why it stands out:</b> ${esc(p.why)}</p><p><b>Main risk:</b> ${esc(p.risk)}</p><div class="src" style="margin-top:6px">${lnk(YF+'quote/'+encodeURIComponent(String(p.ticker||'').trim())+'/','See it on Yahoo Finance')}</div></div>`).join('');
+}
+function mWatch(B){
+ const W=arr(B&&B.watchlist);
+ $('w-note').textContent=CFG.tickers.length?'Covering '+CFG.tickers.join(', ')+'. To change the list, edit data/config.json in your GitHub repository or ask Claude.':'';
+ $('m-wl').innerHTML=W.length?W.map(w=>{const t=String(w.ticker||'').toUpperCase();return`<div class="card" style="margin:0"><div class="pk"><div class="tk"><span><b style="font-size:20px">${esc(t)}</b> <span class="mut">${esc(w.name)}</span></span><span class="${chgClass(w.change)}">${esc(w.change)}</span></div></div><p style="margin:6px 0">${esc(w.news)}</p><div class="src">${lnk(YF+'quote/'+encodeURIComponent(t)+'/','Yahoo Finance quote')}</div></div>`}).join(''):'<p class="mut small">Watchlist news appears with the next 8 a.m. update.</p>';
+}
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const GET=p=>fetch(p+'?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+let CFG={tickers:[]},AFTER=null,MORN=null;
+function aRender(A){
+ $('a-headline').textContent=A.headline||'After the bell';
+ $('a-asof').textContent=A.asOf||'';
+ $('a-ix').innerHTML=arr(A.closes).map(x=>`<div><span>${esc(x.name)}</span><b>${esc(x.value||'—')}</b><span class="${chgClass(x.change)}">${esc(x.change)}</span></div>`).join('');
+ $('a-sum').innerHTML=arr(A.summary).map(p=>`<p>${esc(p)}</p>`).join('');
+ const sec=arr(A.sectors).filter(s=>isFinite(num(s.change))).sort((a,b)=>num(b.change)-num(a.change));
+ const mx=Math.max(1,...sec.map(s=>Math.abs(num(s.change))));const anyNeg=sec.some(s=>num(s.change)<0);
+ $('a-sec').innerHTML=sec.length?sec.map(s=>{const v=num(s.change),w=Math.abs(v)/mx*(anyNeg?50:100);return`<div class="sb"><span>${esc(s.name)}</span><div class="tr"><i style="${v>=0?`left:${anyNeg?50:0}%`:`right:50%`};width:${w}%;background:${v>=0?'var(--grn)':'var(--red)'}"></i></div><b class="${v>=0?'up':'dn'}" style="text-align:right">${v>0?'+':''}${v.toFixed(1)}%</b></div>`}).join(''):'<p class="mut">No sector figures.</p>';
+ $('a-mov').innerHTML='<thead><tr><th>Stock</th><th>Move</th><th>Why</th></tr></thead><tbody>'+arr(A.movers).map(m=>`<tr><td>${lnk(YF+'quote/'+encodeURIComponent(String(m.ticker||'').trim())+'/',m.ticker)}</td><td class="${chgClass(m.change)}">${esc(m.change)}</td><td style="text-align:left" class="small">${esc(m.why)}</td></tr>`).join('')+'</tbody>';
+ $('a-ah').innerHTML=arr(A.afterHours).map(n=>`<div class="card"><h4>${esc(n.ticker)} <span class="mut" style="font-weight:400">${esc(n.name)}</span> <span class="${chgClass(n.change)}" style="font-size:15px">${esc(n.change)}</span></h4><p>${esc(n.text)}</p><div class="src">${arr(n.sources).filter(s=>https(s.url)).map(s=>lnk(s.url,s.title)).join('')}</div></div>`).join('')||'<p class="mut">No major after-hours news.</p>';
+ $('a-wl').innerHTML=arr(A.watchlist).map(w=>`<div class="card" style="margin:0"><div class="pk"><div class="tk"><span><b style="font-size:20px">${esc(w.ticker)}</b> <span class="mut">${esc(w.name)}</span></span><span class="${chgClass(w.change)}">${esc(w.change)}</span></div></div><p style="margin:4px 0" class="small mut">Close ${esc(w.close)}</p><p style="margin:6px 0">${esc(w.news)}</p></div>`).join('')||'<p class="mut small">No watchlist data.</p>';
+ $('a-tom').innerHTML=arr(A.tomorrow).map(t=>`<li>${esc(t)}</li>`).join('');
+ const src=arr(A.sources).filter(s=>https(s.url));$('a-src').innerHTML=src.length?'Sources: '+src.map(s=>lnk(s.url,s.title)).join(' · '):'';
+}
+function mMode(m){$('m-am').hidden=m!=='am';$('m-pm').hidden=m!=='pm';$('m-mode').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));
+ const D=m==='am'?MORN:AFTER;$('m-status').textContent=D?(m==='am'?'Morning briefing for ':'Closing recap for ')+(D.date||'')+(m==='am'?'. Updates weekdays at 8 a.m. ET.':'. Updates weekdays at 5 p.m. ET.'):(m==='am'?'The first morning briefing arrives with the next 8 a.m. update.':'The first after-the-bell recap arrives with the next 5 p.m. update.')}
+$('m-mode').addEventListener('click',e=>{const m=e.target.dataset.m;if(m)mMode(m)});
+async function mLoad(){
+ try{MORN=await GET('data/briefing.json');mRender(MORN)}catch(e){mRender(SNAP)}
+ try{AFTER=await GET('data/afterbell.json');aRender(AFTER)}catch(e){AFTER=null}
+ const late=new Date().getHours()>=16;
+ mMode(AFTER&&((AFTER.date===today()&&late)||(MORN&&AFTER.date>MORN.date)||!MORN)?'pm':'am');
+}
+
+/* ================= EQUITY RESEARCH TERMINAL ================= */
+function srcLinks(t,kind){const e=encodeURIComponent(String(t||'').trim());const w='https://www.wsj.com/market-data/quotes/'+e,y='https://finance.yahoo.com/quote/'+e+'/';
+ const L=kind==='targets'?[[w+'/research-ratings','WSJ analyst ratings'],[y+'analysis/','Yahoo Finance analysis'],[w,'WSJ quote'],[y,'Yahoo Finance quote']]:[[w,'WSJ quote'],[w+'/financials','WSJ financials'],[y,'Yahoo Finance quote'],[y+'key-statistics/','Yahoo Finance statistics']];
+ return 'Data from WSJ and Yahoo Finance. Check it yourself: '+L.map(([u,l])=>lnk(u,l)).join('')}
+const bn=n=>!isFinite(n)?'—':Math.abs(n)>=1000?'$'+(n/1000).toFixed(2)+'T':Math.abs(n)>=1?'$'+n.toFixed(1)+'B':'$'+(n*1000).toFixed(0)+'M';
+const xx=n=>isFinite(n)?n.toFixed(1)+'×':'—';
+const pc=n=>isFinite(n)?n.toFixed(1)+'%':'—';
+const usd=n=>isFinite(n)?'$'+n.toLocaleString(undefined,{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
+const N=v=>v===null||v===undefined||v===''?NaN:num(v);
+const med=a=>{a=a.filter(isFinite).sort((x,y)=>x-y);if(!a.length)return NaN;const m=a.length>>1;return a.length%2?a[m]:(a[m-1]+a[m])/2};
+function seeded(n){let s=n;return()=>(s=(s*16807)%2147483647)/2147483647}
+function demoDaily(){const r=seeded(42),out=[];let p=24.2;const d=new Date(2025,11,18);for(let i=0;i<252;i++){const dt=new Date(d);dt.setDate(d.getDate()+Math.floor(i*365/252));const drift=(i>150&&i<190)?0.0035:(i>60&&i<110)?-0.0015:0.0013;const o=p;const c=o*(1+drift+(r()-.5)*0.03);const h=Math.max(o,c)*(1+r()*0.012),l=Math.min(o,c)*(1-r()*0.012);out.push({d:dt.toISOString().slice(0,10),o,h,l,c,v:Math.round(2e6+r()*4e6)});p=c}const k=32.98/p;return out.map(x=>({...x,o:x.o*k,h:x.h*k,l:x.l*k,c:x.c*k}))}
+const DEMO={ticker:'ACME',name:'ACME Co. (fictional demo)',exchange:'Demo',sector:'Industrials',industry:'Industrial machinery',description:'A made-up industrial company used to show how the terminal works. Load a real ticker to see real data.',asOf:'Demo data',price:32.98,change:1.2,marketCap:39.6,sharesOut:1.2,beta:1.1,dividendYield:1.4,week52High:33.9,week52Low:23.1,pe:31.7,forwardPe:26.5,eps:1.04,
+financials:{period:'Trailing 12 months',revenue:11.5,revenuePrior:10.2,grossProfit:4.4,operatingIncome:1.9,netIncome:1.25,ebitda:2.6,fcf:1.6,cash:2.1,debt:4.3,equity:5.4,currentAssets:6.0,currentLiabilities:2.8},
+analyst:{targetMean:36,rating:'Buy'},
+history:{monthly:[],yearly:[{y:2021,close:18.4},{y:2022,close:15.9},{y:2023,close:21.2},{y:2024,close:22.8},{y:2025,close:24.4},{y:2026,close:32.98}]},
+news:[{title:'ACME lifts full-year revenue guidance on strong orders',source:'Demo wire',date:'Dec 2026',summary:'Fictional headline for the demo.'},{title:'ACME announces $2B buyback program',source:'Demo wire',date:'Nov 2026',summary:'Fictional headline for the demo.'}],
+peers:[{ticker:'BOLT',name:'Bolt Industrial (fictional)',marketCap:28,pe:24,evEbitda:15,ps:2.9,grossMargin:36,netMargin:10.5},{ticker:'CRUX',name:'Crux Machines (fictional)',marketCap:51,pe:29,evEbitda:17.5,ps:3.6,grossMargin:41,netMargin:12},{ticker:'DYNA',name:'Dyna Systems (fictional)',marketCap:19,pe:21,evEbitda:12.8,ps:2.2,grossMargin:33,netMargin:9},{ticker:'EMBR',name:'Ember Tools (fictional)',marketCap:33,pe:26,evEbitda:16,ps:3.1,grossMargin:38,netMargin:11}],daily:null,sources:[]};
+DEMO.daily=demoDaily();
+let Q=null,qRange='1Y';
+function eqCacheGet(){try{return JSON.parse(localStorage.getItem('fintoolkit-eq2'))||{}}catch(e){return{}}}
+function eqCacheSet(c){try{localStorage.setItem('fintoolkit-eq2',JSON.stringify(c))}catch(e){}}
+function dcfDefaults(D){const f=D.financials||{};const g=N(f.revenue)/N(f.revenuePrior)-1;const g1=isFinite(g)?Math.max(-5,Math.min(25,g*100)):6;
+ return{fcf:N(f.fcf),g1:+g1.toFixed(1),g2:+(g1/2).toFixed(1),tg:2.5,wacc:9,netDebt:+((N(f.debt)||0)-(N(f.cash)||0)).toFixed(2),shares:N(D.sharesOut)}}
+function eqShow(D,keepInputs){
+ Q=D;$('q-body').hidden=false;
+ if(!keepInputs||!S.eq.dcf||S.eq.dcfFor!==D.ticker){S.eq.dcf=dcfDefaults(D);S.eq.dcfFor=D.ticker}
+ S.eq.cur=D.ticker;save();
+ $('q-name').textContent=`${D.name||D.ticker} (${D.ticker})`;
+ $('q-px').textContent=usd(N(D.price));const ch=N(D.change);$('q-chg').className=ch>0?'up':ch<0?'dn':'';$('q-chg').textContent=isFinite(ch)?(ch>0?'+':'')+ch.toFixed(2)+'% today':'';
+ $('q-meta').textContent=[D.exchange,D.sector,D.industry,D.asOf?'Data as of '+D.asOf:''].filter(Boolean).join(' · ');
+ $('q-desc').textContent=D.description||'';
+ $('q-links').innerHTML=D===DEMO?'':srcLinks(D.ticker,'');
+ const f=D.financials||{};
+ $('q-dl').innerHTML=[['Market cap',bn(N(D.marketCap))],['Shares outstanding',isFinite(N(D.sharesOut))?N(D.sharesOut).toFixed(2)+'B':'—'],['52-week range',isFinite(N(D.week52Low))?usd(N(D.week52Low))+' – '+usd(N(D.week52High)):'—'],['P/E (trailing)',xx(N(D.pe))],['P/E (forward)',xx(N(D.forwardPe))],['EPS',usd(N(D.eps))],['Dividend yield',pc(N(D.dividendYield))],['Beta',isFinite(N(D.beta))?N(D.beta).toFixed(2):'—'],[`Revenue (${f.period||'latest'})`,bn(N(f.revenue))],['Net income',bn(N(f.netIncome))],['Free cash flow',bn(N(f.fcf))],['Analyst target',D.analyst&&isFinite(N(D.analyst.targetMean))?usd(N(D.analyst.targetMean))+(D.analyst.rating?' · '+D.analyst.rating:''):'—']].map(([l,v])=>`<div><span>${esc(l)}</span><b>${esc(v)}</b></div>`).join('');
+ $('q-news').innerHTML=arr(D.news).map(n=>`<li>${https(n.url)?lnk(n.url,n.title):`<b>${esc(n.title)}</b>`}<div class="small mut">${esc([n.source,n.date].filter(Boolean).join(' · '))}</div>${n.summary?`<div class="small">${esc(n.summary)}</div>`:''}</li>`).join('')||'<li class="mut">No recent news found.</li>';
+ // ratios
+ const mc=N(D.marketCap),ev=mc+(N(f.debt)||0)-(N(f.cash)||0),rv=N(f.revenue);
+ const R=[['Valuation','P/E',xx(isFinite(N(D.pe))?N(D.pe):mc/N(f.netIncome)),'Price ÷ earnings per share. What investors pay for $1 of profit.'],['Valuation','Price / sales',xx(mc/rv),'Market cap ÷ revenue.'],['Valuation','EV / EBITDA',xx(ev/N(f.ebitda)),'Enterprise value (market cap + debt − cash) ÷ EBITDA. Compares companies with different debt.'],['Valuation','Free cash flow yield',pc(N(f.fcf)/mc*100),'Free cash flow ÷ market cap. Higher means more cash per dollar invested.'],['Growth','Revenue growth',pc((rv/N(f.revenuePrior)-1)*100),'Change in revenue from the prior period.'],['Profitability','Gross margin',pc(N(f.grossProfit)/rv*100),'Profit after the direct cost of goods.'],['Profitability','Operating margin',pc(N(f.operatingIncome)/rv*100),'Profit from operations before interest and taxes.'],['Profitability','Net margin',pc(N(f.netIncome)/rv*100),'Bottom-line profit per dollar of sales.'],['Profitability','Return on equity',pc(N(f.netIncome)/N(f.equity)*100),'Net income ÷ shareholders\' equity.'],['Balance sheet','Debt / equity',xx(N(f.debt)/N(f.equity)),'Total debt ÷ shareholders\' equity. Higher means more leverage.'],['Balance sheet','Current ratio',xx(N(f.currentAssets)/N(f.currentLiabilities)),'Current assets ÷ current liabilities. Above 1 means short-term bills are covered.'],['Balance sheet','Net debt',bn((N(f.debt)||0)-(N(f.cash)||0)),'Debt minus cash. Negative means more cash than debt.']];
+ $('q-ratios').innerHTML='<thead><tr><th>Group</th><th>Ratio</th><th>Value</th><th>What it means</th></tr></thead><tbody>'+R.map(r=>`<tr><td class="mut">${r[0]}</td><td><b>${r[1]}</b></td><td>${r[2]}</td><td class="small" style="text-align:left">${r[3]}</td></tr>`).join('')+'</tbody>';
+ // dcf inputs
+ const I=[['fcf','Starting free cash flow ($B)'],['g1','Growth, years 1–5 (%)'],['g2','Growth, years 6–10 (%)'],['tg','Terminal growth (%)'],['wacc','Discount rate / WACC (%)'],['netDebt','Net debt ($B)'],['shares','Shares outstanding (B)']];
+ $('q-dcfin').innerHTML=I.map(([k,l])=>`<div><label for="qd-${k}">${l}</label><input id="qd-${k}" data-k="${k}" inputmode="decimal" value="${esc(isFinite(S.eq.dcf[k])?S.eq.dcf[k]:'')}"></div>`).join('')+`<div style="align-self:end"><button type="button" id="qd-reset">Reset to company figures</button></div>`;
+ $('qd-reset').onclick=()=>{S.eq.dcf=dcfDefaults(Q);save();eqShow(Q,true)};
+ $('q-notes').value=(S.eq.notes||{})[D.ticker]||'';
+ const src=arr(D.sources).filter(s=>https(s.url));
+ $('q-src').innerHTML=src.length?'Sources: '+src.map(s=>lnk(s.url,s.title)).join(' · ')+'. Figures gathered from the web can be out of date or wrong; check key numbers on Yahoo Finance or the company\'s filings.':D===DEMO?'All demo figures are made up.':'';
+ const hasDaily=arr(D.daily).length>0;
+ const opts=hasDaily?['1M','3M','6M','1Y','All']:['1Y','5Y'];if(!opts.includes(qRange))qRange=opts.includes('1Y')?'1Y':opts[0];
+ $('q-rng').innerHTML=opts.map(o=>`<button type="button" data-r="${o}" aria-pressed="${o===qRange}">${o}</button>`).join('');
+ eqDraw();eqCalc();
+}
+function eqCalc(){
+ if(!Q)return;const d=S.eq.dcf,D=Q,f=D.financials||{};
+ const val=(w,t)=>{let fc=N(d.fcf),pv=0;const r=w/100;const rows=[];for(let y=1;y<=10;y++){fc*=1+(y<=5?N(d.g1):N(d.g2))/100;const p=fc/Math.pow(1+r,y);pv+=p;rows.push({y,fc,p})}
+  const tv=fc*(1+t/100)/(r-t/100),ptv=tv/Math.pow(1+r,10),evv=pv+ptv,eq=evv-(N(d.netDebt)||0);return{rows,pv,ptv,ev:evv,ps:eq/N(d.shares)}};
+ const ok=isFinite(N(d.fcf))&&isFinite(N(d.shares))&&N(d.wacc)>N(d.tg);
+ const V=ok?val(N(d.wacc),N(d.tg)):null,px=N(D.price);
+ $('q-dcfk').innerHTML=V?[[usd(V.ps),'Value per share'],[`<span class="${V.ps>px?'up':'dn'}">${pct((V.ps/px-1)*100)}</span>`,'vs. current price'],[bn(V.ev),'Enterprise value'],[pc(V.ptv/V.ev*100),'Share from terminal value']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join(''):`<p class="warn">${N(d.wacc)<=N(d.tg)?'The discount rate must be higher than terminal growth.':'Enter free cash flow and shares outstanding to run the model.'}</p>`;
+ // fcf chart
+ const svg=$('q-fcf'),W=svg.clientWidth||400,H=200;
+ if(V){const mx=Math.max(...V.rows.map(r=>r.fc),0.001),bw=(W-40)/10;svg.innerHTML=V.rows.map((r,i)=>{const h=Math.max(0,r.fc)/mx*(H-46),hp=Math.max(0,r.p)/mx*(H-46);return`<rect x="${30+i*bw+4}" y="${H-24-h}" width="${bw-8}" height="${h}" fill="var(--blue)" opacity=".25"/><rect x="${30+i*bw+4}" y="${H-24-hp}" width="${bw-8}" height="${hp}" fill="var(--blue)"/><text x="${30+i*bw+bw/2}" y="${H-8}" text-anchor="middle">Y${r.y}</text>`}).join('')+`<text x="30" y="12">Projected FCF (light) and its present value (dark), $B</text>`}else svg.innerHTML='';
+ // sensitivity
+ if(ok){const ws=[-1,-0.5,0,0.5,1].map(x=>N(d.wacc)+x),ts=[-0.5,-0.25,0,0.25,0.5].map(x=>N(d.tg)+x);
+  $('q-sens').innerHTML=`<thead><tr><th>WACC ↓ / g →</th>${ts.map(t=>`<th>${t.toFixed(2)}%</th>`).join('')}</tr></thead><tbody>`+ws.map(w=>`<tr><td><b>${w.toFixed(1)}%</b></td>${ts.map(t=>{const v=w>t?val(w,t).ps:NaN;return`<td class="${w===N(d.wacc)&&t===N(d.tg)?'hit':''} ${v>px?'up':'dn'}">${isFinite(v)?'$'+v.toFixed(2):'—'}</td>`}).join('')}</tr>`).join('')+'</tbody>'}else $('q-sens').innerHTML='';
+ // comps
+ const P=arr(D.peers);const mPE=med(P.map(p=>N(p.pe))),mEV=med(P.map(p=>N(p.evEbitda))),mPS=med(P.map(p=>N(p.ps)));
+ const sh=N(D.sharesOut),nd=(N(f.debt)||0)-(N(f.cash)||0);
+ const imp={pe:mPE*N(D.eps),ev:(mEV*N(f.ebitda)-nd)/sh,ps:mPS*N(f.revenue)/sh};
+ const fmt=v=>isFinite(v)?v.toFixed(1):'—';
+ const mc=N(D.marketCap),evc=mc+nd;
+ $('q-comps').innerHTML='<thead><tr><th>Company</th><th>Market cap</th><th>P/E</th><th>EV/EBITDA</th><th>P/S</th><th>Gross margin</th><th>Net margin</th></tr></thead><tbody>'+
+  `<tr style="background:var(--panel)"><td><b>${esc(D.ticker)}</b> (this company)</td><td>${bn(mc)}</td><td>${fmt(isFinite(N(D.pe))?N(D.pe):mc/N(f.netIncome))}</td><td>${fmt(evc/N(f.ebitda))}</td><td>${fmt(mc/N(f.revenue))}</td><td>${pc(N(f.grossProfit)/N(f.revenue)*100)}</td><td>${pc(N(f.netIncome)/N(f.revenue)*100)}</td></tr>`+
+  P.map(p=>`<tr><td><b>${esc(p.ticker)}</b> <span class="small mut">${esc(p.name)}</span></td><td>${bn(N(p.marketCap))}</td><td>${fmt(N(p.pe))}</td><td>${fmt(N(p.evEbitda))}</td><td>${fmt(N(p.ps))}</td><td>${pc(N(p.grossMargin))}</td><td>${pc(N(p.netMargin))}</td></tr>`).join('')+
+  `<tr><td><b>Peer median</b></td><td></td><td><b>${fmt(mPE)}</b></td><td><b>${fmt(mEV)}</b></td><td><b>${fmt(mPS)}</b></td><td></td><td></td></tr></tbody>`;
+ $('q-compk').innerHTML=[['P/E',imp.pe],['EV/EBITDA',imp.ev],['P/S',imp.ps]].map(([l,v])=>`<div class="kpi"><b class="${v>px?'up':v<px?'dn':''}">${usd(v)}</b><span>Implied price at peer median ${l}</span></div>`).join('');
+ // football field
+ const cv=[imp.pe,imp.ev,imp.ps].filter(isFinite);
+ const rows=[];
+ if(ok){const g=[];[-1,0,1].forEach(a=>[-0.5,0,0.5].forEach(b=>{const w=N(d.wacc)+a,t=N(d.tg)+b;if(w>t)g.push(val(w,t).ps)}));rows.push(['DCF (±1% WACC, ±0.5% g)',Math.min(...g),Math.max(...g)])}
+ if(cv.length)rows.push(['Peer multiples',Math.min(...cv),Math.max(...cv)]);
+ if(isFinite(N(D.week52Low)))rows.push(['52-week trading range',N(D.week52Low),N(D.week52High)]);
+ if(D.analyst&&isFinite(N(D.analyst.targetMean)))rows.push(['Analyst average target',N(D.analyst.targetMean),N(D.analyst.targetMean)]);
+ const lo=Math.min(px,...rows.map(r=>r[1]))*0.85,hi=Math.max(px,...rows.map(r=>r[2]))*1.08,X=v=>(v-lo)/(hi-lo)*100;
+ $('q-ff').innerHTML=rows.map(r=>`<span>${esc(r[0])}</span><div class="tr"><i style="left:${X(r[1])}%;width:${Math.max(0.8,X(r[2])-X(r[1]))}%"></i><u style="left:${X(px)}%"></u><em style="left:calc(${Math.min(X(r[2]),82)}% + 6px)">${r[1]===r[2]?'$'+r[1].toFixed(2):'$'+r[1].toFixed(2)+'–$'+r[2].toFixed(2)}</em></div>`).join('')||'<p class="mut">Not enough data.</p>';
+}
+function eqDraw(){
+ const svg=$('q-chart');if(!Q||!svg)return;const W=svg.clientWidth||600,H=340;if(!W)return;
+ const p={l:8,r:52,t:16,b:24};let g='';
+ const daily=arr(Q.daily);
+ if(daily.length){
+  const n={'1M':22,'3M':63,'6M':126,'1Y':252,'All':1e9}[qRange]||252;const d=daily.slice(-n);
+  const ma=daily.map((x,i,a)=>i>=19?a.slice(i-19,i+1).reduce((s,y)=>s+y.c,0)/20:NaN).slice(-n);
+  const lo=Math.min(...d.map(x=>x.l)),hi=Math.max(...d.map(x=>x.h)),vh=H*0.18,ch=H-p.t-p.b-vh-6;
+  const X=i=>p.l+(i+0.5)*(W-p.l-p.r)/d.length,Y=v=>p.t+(hi-v)/(hi-lo||1)*ch,bw=Math.max(1,(W-p.l-p.r)/d.length*0.65),vm=Math.max(...d.map(x=>x.v||0))||1;
+  for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;g+=`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${W-p.r+6}" y="${Y(v)+4}">${v.toFixed(2)}</text>`}
+  g+=d.map((x,i)=>{const up=x.c>=x.o,col=up?'var(--grn)':'var(--red)';return`<line x1="${X(i)}" x2="${X(i)}" y1="${Y(x.h)}" y2="${Y(x.l)}" stroke="${col}"/><rect x="${X(i)-bw/2}" y="${Y(Math.max(x.o,x.c))}" width="${bw}" height="${Math.max(1,Math.abs(Y(x.o)-Y(x.c)))}" fill="${col}"/><rect x="${X(i)-bw/2}" y="${H-p.b-(x.v||0)/vm*vh}" width="${bw}" height="${(x.v||0)/vm*vh}" fill="${col}" opacity=".35"/>`}).join('');
+  g+=`<polyline fill="none" stroke="#e8a33d" stroke-width="2" points="${ma.map((v,i)=>isFinite(v)?X(i)+','+Y(v):'').filter(Boolean).join(' ')}"/>`;
+  g+=`<text x="${p.l}" y="${H-6}">${esc(d[0].d)}</text><text x="${W-p.r}" y="${H-6}" text-anchor="end">${esc(d[d.length-1].d)}</text><text x="${p.l+4}" y="12" fill="#e8a33d">— 20-day moving average</text>`;
+  $('q-chnote').textContent=Q===DEMO?'Demo prices are simulated.':'Daily prices from your uploaded file.';
+ }else{
+  const pts=qRange==='5Y'?arr(Q.history&&Q.history.yearly).map(x=>({k:String(x.y),c:N(x.close)})):arr(Q.history&&Q.history.monthly).map(x=>({k:String(x.m),c:N(x.close)}));
+  const d=pts.filter(x=>isFinite(x.c));
+  if(d.length<2){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">No price history found. Upload a Yahoo Finance CSV to see a full chart.</text>`;$('q-chnote').textContent='';return}
+  const lo=Math.min(...d.map(x=>x.c))*0.95,hi=Math.max(...d.map(x=>x.c))*1.03,X=i=>p.l+i/(d.length-1)*(W-p.l-p.r),Y=v=>p.t+(hi-v)/(hi-lo)*(H-p.t-p.b);
+  for(let k=0;k<=4;k++){const v=lo+(hi-lo)*k/4;g+=`<line x1="${p.l}" x2="${W-p.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${W-p.r+6}" y="${Y(v)+4}">${v.toFixed(2)}</text>`}
+  const up=d[d.length-1].c>=d[0].c;
+  g+=`<polyline fill="none" stroke="${up?'var(--grn)':'var(--red)'}" stroke-width="2.5" points="${d.map((x,i)=>X(i)+','+Y(x.c)).join(' ')}"/>`+d.map((x,i)=>`<circle cx="${X(i)}" cy="${Y(x.c)}" r="3" fill="${up?'var(--grn)':'var(--red)'}"><title>${esc(x.k)}: ${x.c.toFixed(2)}</title></circle>`).join('');
+  g+=`<text x="${p.l}" y="${H-6}">${esc(d[0].k)}</text><text x="${W-p.r}" y="${H-6}" text-anchor="end">${esc(d[d.length-1].k)}</text>`;
+  $('q-chnote').textContent=(qRange==='5Y'?'Year-end closes':'Month-end closes')+' gathered from the web, so treat them as approximate. For a full daily chart, download Historical Data from the stock\'s Yahoo Finance page and load the CSV here.';
+ }
+ svg.innerHTML=g;
+}
+new ResizeObserver(()=>{eqDraw();if(Q)eqCalc()}).observe($('q-chart'));
+$('q-rng').addEventListener('click',e=>{const r=e.target.dataset.r;if(r){qRange=r;$('q-rng').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===r));eqDraw()}});
+$('q-dcfin').addEventListener('input',e=>{const k=e.target.dataset.k;if(k){S.eq.dcf[k]=N(e.target.value);save();eqCalc()}});
+$('q-notes').addEventListener('input',e=>{if(!Q)return;S.eq.notes=S.eq.notes||{};S.eq.notes[Q.ticker]=e.target.value;save()});
+document.querySelector('.jump').addEventListener('click',e=>{const j=e.target.dataset.j;if(j){e.preventDefault();$(j).scrollIntoView({behavior:'smooth'})}});
+$('q-csv').addEventListener('change',async e=>{const file=e.target.files[0];if(!file||!Q)return;const txt=await file.text();const lines=txt.trim().split(/\r?\n/);const h=lines[0].toLowerCase().split(',');const ix=k=>h.findIndex(x=>x.trim()===k);
+ const iD=ix('date'),iO=ix('open'),iH=ix('high'),iL=ix('low'),iC=ix('close'),iV=ix('volume');
+ if(iD<0||iC<0){$('q-chnote').textContent='That file does not look like Yahoo Finance historical data (it needs Date and Close columns).';return}
+ const rows=lines.slice(1).map(l=>l.split(',')).map(c=>({d:c[iD],o:num(c[iO>=0?iO:iC]),h:num(c[iH>=0?iH:iC]),l:num(c[iL>=0?iL:iC]),c:num(c[iC]),v:iV>=0?num(c[iV]):0})).filter(r=>isFinite(r.c)).sort((a,b)=>a.d<b.d?-1:1);
+ Q.daily=rows;qRange='1Y';if(Q!==DEMO){const c=eqCacheGet();if(c[Q.ticker]){c[Q.ticker].data.daily=rows;eqCacheSet(c)}}eqShow(Q,true)});
+function eqRecent(){$('q-recent').innerHTML=CFG.tickers.map(t=>`<span class="chip"><button type="button" data-qo="${esc(t)}" style="font-weight:600;padding:2px 10px">${esc(t)}</button></span>`).join('')}
+$('q-recent').addEventListener('click',e=>{const o=e.target.dataset.qo;if(o)eqOpen(o)});
+$('q-demo').onclick=()=>{eqShow(DEMO);$('q-status').textContent='Showing the fictional demo company.'};
+async function eqOpen(t){
+ $('q-status').textContent='Loading '+t+'…';
+ try{const D=await GET('data/research/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase();
+  const c=eqCacheGet();const old=c[D.ticker]&&c[D.ticker].data&&c[D.ticker].data.daily;if(old)D.daily=old;c[D.ticker]={day:D.date||'',t:Date.now(),data:D};eqCacheSet(c);
+  eqShow(D,S.eq&&S.eq.dcfFor===D.ticker);$('q-status').textContent=`${D.ticker} research from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;
+ }catch(x){$('q-status').textContent=CFG.tickers.includes(t)?`${t}'s research will appear after the next 8 a.m. update.`:`${t} isn't on your daily list. Add it to data/config.json in your repository (or ask Claude), and it will be covered from the next 8 a.m. update.`}}
+$('q-form').addEventListener('submit',e=>{e.preventDefault();const t=$('q-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)eqOpen(t)});
+function eqLoad(){eqRecent();const cur=S.eq&&S.eq.cur;if(cur&&cur!=='ACME')eqOpen(cur);else{$('q-body').hidden=true;$('q-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
+
+/* ================= PRICE TARGETS ================= */
+const PDEMO={ticker:'ACME',name:'ACME Co. (fictional demo)',asOf:'Demo data',price:32.98,sentiment:'Bullish',oneLine:'Most analysts expect modest upside as orders and margins improve, but the stock already trades above its peers.',
+targets:{low:27,mean:36,median:36.5,high:44,count:14},ratings:{strongBuy:4,buy:5,hold:4,sell:1,strongSell:0},consensus:'Buy',
+why:['Nine of 14 analysts rate the stock a Buy or Strong Buy, and the average target is about 9% above the current price.','Recent target changes have mostly been increases after the company raised its full-year revenue guidance.','The view is not one-sided: the stock trades at a higher P/E than its peers, which limits upside if growth slows.'],
+bull:{thesis:'Growing orders and a new buyback could push earnings above expectations.',points:['Raised full-year revenue guidance on strong orders.','A $2B share buyback lowers the share count and lifts EPS.','Margins have improved for several quarters.']},
+bear:{thesis:'The valuation already assumes a lot of good news.',points:['Trades at about 32× earnings vs. a peer median near 25×.','Industrial demand could slow if interest rates stay high.','Debt is higher than its cash, which limits flexibility.']},
+moves:[{date:'Dec 2026',firm:'Demo Securities',action:'Raised target',rating:'Buy',target:'$40 (from $35)'},{date:'Nov 2026',firm:'Example Capital',action:'Downgraded',rating:'Hold',target:'$31'}],
+catalysts:['Next quarterly earnings report and guidance.','Interest-rate decisions that affect industrial spending.','Progress on the share buyback.'],sources:[]};
+function ptShow(D){
+ $('p-body').hidden=false;
+ $('p-name').textContent=`${D.name||D.ticker} (${D.ticker})`;const px=N(D.price);$('p-px').textContent=usd(px);
+ $('p-asof').textContent=D.asOf?'As of '+D.asOf:'';
+ $('p-links').innerHTML=D===PDEMO?'':srcLinks(D.ticker,'targets');
+ const s=String(D.sentiment||'Mixed');const cls=/bull/i.test(s)?'b-bull':/bear/i.test(s)?'b-bear':'b-mix';
+ $('p-badge').className='badge '+cls;$('p-badge').textContent=s;$('p-one').textContent=D.oneLine||'';
+ $('p-why-l').textContent=s.toLowerCase();
+ $('p-why').innerHTML=arr(D.why).map(p=>`<p>${esc(p)}</p>`).join('');
+ const T=D.targets||{};const lo=N(T.low),hi=N(T.high),mn=N(T.mean);
+ $('p-k').innerHTML=[[usd(mn),'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—','Lowest to highest target'],[isFinite(N(T.count))?N(T.count):'—','Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+ if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
+  $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(lo)}%;width:${X(hi)-X(lo)}%"></div>
+  <div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div>
+  ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average ${usd(mn)}</div>`:''}
+  <div class="lb mut" style="left:${X(lo)}%;top:46px;transform:none">Low ${usd(lo)}</div><div class="lb mut" style="left:${X(hi)}%;top:46px;transform:translateX(-100%)">High ${usd(hi)}</div>`}else $('p-bar').innerHTML='';
+ const r=D.ratings||{};const L=[['Strong buy','strongBuy','var(--grn)'],['Buy','buy','var(--grn)'],['Hold','hold','var(--mut)'],['Sell','sell','var(--red)'],['Strong sell','strongSell','var(--red)']];const tot=L.reduce((x,l)=>x+(N(r[l[1]])||0),0);
+ $('p-rd').innerHTML=tot?L.map(([n,k,c])=>{const v=N(r[k])||0;return`<div class="rd"><span>${n}</span><div class="tr"><i style="width:${v/tot*100}%;background:${c};opacity:${/Strong/.test(n)?1:.6}"></i></div><b style="text-align:right">${v}</b></div>`}).join(''):'<p class="mut">No rating breakdown found.</p>';
+ $('p-rn').textContent=D.consensus?'Consensus rating: '+D.consensus:'';
+ const B=D.bull||{},E=D.bear||{};
+ $('p-bullt').textContent=B.thesis||'';$('p-beart').textContent=E.thesis||'';
+ $('p-bull').innerHTML=arr(B.points).map(x=>`<li>${esc(x)}</li>`).join('');$('p-bear').innerHTML=arr(E.points).map(x=>`<li>${esc(x)}</li>`).join('');
+ $('p-moves').innerHTML='<thead><tr><th>Date</th><th>Firm</th><th>Action</th><th>Rating</th><th>Price target</th></tr></thead><tbody>'+(arr(D.moves).map(m=>`<tr><td>${esc(m.date)}</td><td>${https(m.url)?lnk(m.url,m.firm):esc(m.firm)}</td><td class="${/upgrad|rais|initiat.*buy/i.test(m.action)?'up':/downgrad|cut|lower/i.test(m.action)?'dn':''}">${esc(m.action)}</td><td>${esc(m.rating)}</td><td>${esc(m.target)}</td></tr>`).join('')||'<tr><td colspan="5" class="mut">No recent rating changes found.</td></tr>')+'</tbody>';
+ $('p-cat').innerHTML=arr(D.catalysts).map(x=>`<li>${esc(x)}</li>`).join('');
+ const src=arr(D.sources).filter(s=>https(s.url));
+ $('p-src').innerHTML=src.length?'Sources: '+src.map(s=>lnk(s.url,s.title)).join(' · '):D===PDEMO?'All demo figures and firms are made up.':'';
+ S.pt=D.ticker;save();
+}
+function ptCache(){try{return JSON.parse(localStorage.getItem('fintoolkit-pt2'))||{}}catch(e){return{}}}
+function ptCacheSet(c){try{localStorage.setItem('fintoolkit-pt2',JSON.stringify(c))}catch(e){}}
+function ptRecent(){$('p-recent').innerHTML=CFG.tickers.map(t=>`<span class="chip"><button type="button" data-po="${esc(t)}" style="font-weight:600;padding:2px 10px">${esc(t)}</button></span>`).join('')}
+$('p-recent').addEventListener('click',e=>{const o=e.target.dataset.po;if(o)ptOpen(o)});
+$('p-demo').onclick=()=>{ptShow(PDEMO);$('p-status').textContent='Showing the fictional demo company.'};
+async function ptOpen(t){
+ $('p-status').textContent='Loading '+t+'…';
+ try{const D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase();ptShow(D);$('p-status').textContent=`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;
+ }catch(x){$('p-status').textContent=CFG.tickers.includes(t)?`${t}'s price targets will appear after the next 8 a.m. update.`:`${t} isn't on your daily list. Add it to data/config.json in your repository (or ask Claude), and it will be covered from the next 8 a.m. update.`}}
+$('p-form').addEventListener('submit',e=>{e.preventDefault();const t=$('p-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)ptOpen(t)});
+function ptLoad(){ptRecent();if(S.pt&&S.pt!=='ACME')ptOpen(S.pt);else{$('p-body').hidden=true;$('p-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
+
+/* ---------- boot ---------- */
+function start(d){
+ S=d?.S;if(!S){try{S=JSON.parse(localStorage.getItem('fintoolkit-v1'))}catch(e){}}
+ if(!S){S=DEF();S.hold=[{t:'VOO',sh:'230',px:'560',tg:'40'},{t:'VXUS',sh:'380',px:'66',tg:'15'},{t:'BND',sh:'610',px:'73',tg:'30'},{t:'GLD',sh:'125',px:'245',tg:'10'}];Object.assign(S.rb,{cash:'19800',cashTg:'5'});}
+ S={...DEF(),...S};
+ rFill();rRender();route();GET('data/config.json').then(c=>{CFG={tickers:arr(c.tickers).map(t=>String(t).toUpperCase())}}).catch(()=>{}).finally(()=>{mLoad();eqLoad();ptLoad()});
+}
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
