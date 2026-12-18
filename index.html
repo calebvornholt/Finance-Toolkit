@@ -269,6 +269,7 @@ svg text{fill:var(--mut);font-size:12px}
 <h3>Analyst price targets</h3>
 <div class="kpis" id="p-k"></div>
 <div class="tbar" id="p-bar"></div>
+<div id="p-scen-w" hidden><h3>Bear, base and bull price</h3><div class="kpis" id="p-scen"></div><p class="small mut" id="p-scen-n" style="max-width:80ch"></p></div>
 <div class="grid2">
 <div><h3>Why the view is <span id="p-why-l"></span></h3><div id="p-why"></div></div>
 <div><h3>Analyst ratings</h3><div id="p-rd"></div><p class="small mut" id="p-rn"></p></div>
@@ -587,9 +588,9 @@ const avKey=()=>{try{return localStorage.getItem('fintoolkit-avkey')||''}catch(e
 async function AV(t){const k=avKey();if(!k)return null;const ck='fintoolkit-av-'+t;
  try{const c=JSON.parse(localStorage.getItem(ck)||'null');if(c&&c.day===today())return c.d}catch(e){}
  try{const r=await fetch('https://www.alphavantage.co/query?function=OVERVIEW&symbol='+encodeURIComponent(t)+'&apikey='+encodeURIComponent(k));if(!r.ok)return null;const d=await r.json();
-  if(!d||d.Note||d.Information||d['Error Message']||!d.Symbol){if(d&&(d.Note||d.Information))avLimited=true;return null}
+  if(!d||d.Note||d.Information||d['Error Message']||!d.Symbol){if(d&&(d.Note||d.Information)){avLimited=true;avMsg=String(d.Note||d.Information).slice(0,200)}return null}
   try{localStorage.setItem(ck,JSON.stringify({day:today(),d}))}catch(e){}return d}catch(e){return null}}
-let avLimited=false;
+let avLimited=false,avMsg='';
 function autoCase(t,g,E,trend,T,px,ss){
  const bull=[],bear=[],f=(v,d=1)=>v.toFixed(d);
  const rg=g('revenueGrowthTTMYoy','revenueGrowthQuarterlyYoy'),eg=g('epsGrowthTTMYoy','epsGrowthQuarterlyYoy'),nm=g('netProfitMarginTTM','netProfitMarginAnnual'),roe=g('roeTTM','roeRfy'),pe=g('peTTM','peExclExtraTTM','peBasicExclExtraTTM'),de=g('totalDebt/totalEquityQuarterly','totalDebt/totalEquityAnnual'),cr=g('currentRatioQuarterly','currentRatioAnnual'),r13=g('13WeekPriceReturnDaily'),r52=g('52WeekPriceReturnDaily'),rel=g('priceRelativeToS&P50052Week'),dy=g('currentDividendYieldTTM','dividendYieldIndicatedAnnual'),hi=g('52WeekHigh');
@@ -730,15 +731,16 @@ function ptShow(D){
  $('p-why-l').textContent=s.toLowerCase();
  $('p-why').innerHTML=arr(D.why).map(p=>`<p>${esc(p)}</p>`).join('');
  const T=D.targets||{};const lo=N(T.low),hi=N(T.high),mn=N(T.mean);
- $('p-k').innerHTML=[[usd(mn),'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—','Lowest to highest target'],[isFinite(N(T.count))&&N(T.count)>0?N(T.count):(()=>{const r=D.ratings||{};const n=['strongBuy','buy','hold','sell','strongSell'].reduce((a,k)=>a+(N(r[k])||0),0);return n||'—'})(),'Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
+ $('p-k').innerHTML=[[usd(mn),T.research?'Research target (base case)':'Average target'],[`<span class="${mn>px?'up':'dn'}">${pct((mn/px-1)*100)}</span>`,'Implied move from today'],[isFinite(lo)?usd(lo)+' – '+usd(hi):'—',T.research?'Bear to bull range':'Lowest to highest target'],[isFinite(N(T.count))&&N(T.count)>0?N(T.count):(()=>{const r=D.ratings||{};const n=['strongBuy','buy','hold','sell','strongSell'].reduce((a,k)=>a+(N(r[k])||0),0);return n||'—'})(),'Analysts covering']].map(([v,l])=>`<div class="kpi"><b>${v}</b><span>${l}</span></div>`).join('');
  if(!(isFinite(lo)&&isFinite(hi))&&isFinite(mn)&&px){const a=Math.min(mn,px)*0.9,b=Math.max(mn,px)*1.1,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(Math.min(px,mn))}%;width:${Math.abs(X(mn)-X(px))}%"></div><div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div><div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average target ${usd(mn)}</div>`}
  else if(isFinite(lo)&&isFinite(hi)){const a=Math.min(lo,px)*0.95,b=Math.max(hi,px)*1.05,X=v=>(v-a)/(b-a)*100;
   $('p-bar').innerHTML=`<div class="ln"></div><div class="rg" style="left:${X(lo)}%;width:${X(hi)-X(lo)}%"></div>
   <div class="mk" style="left:${X(px)}%;background:var(--ink)"></div><div class="lb" style="left:${X(px)}%;top:-6px"><b>Today ${usd(px)}</b></div>
-  ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">Average ${usd(mn)}</div>`:''}
-  <div class="lb mut" style="left:${X(lo)}%;top:46px;transform:none">Low ${usd(lo)}</div><div class="lb mut" style="left:${X(hi)}%;top:46px;transform:translateX(-100%)">High ${usd(hi)}</div>`}else $('p-bar').innerHTML='';
+  ${isFinite(mn)?`<div class="mk" style="left:${X(mn)}%;background:var(--blue)"></div><div class="lb" style="left:${X(mn)}%;top:46px;color:var(--blue)">${T.research?'Base case':'Average'} ${usd(mn)}</div>`:''}
+  <div class="lb mut" style="left:${X(lo)}%;top:46px;transform:none">${T.research?'Bear':'Low'} ${usd(lo)}</div><div class="lb mut" style="left:${X(hi)}%;top:46px;transform:translateX(-100%)">${T.research?'Bull':'High'} ${usd(hi)}</div>`}else $('p-bar').innerHTML='';
  const r=D.ratings||{};const L=[['Strong buy','strongBuy','var(--grn)'],['Buy','buy','var(--grn)'],['Hold','hold','var(--mut)'],['Sell','sell','var(--red)'],['Strong sell','strongSell','var(--red)']];const tot=L.reduce((x,l)=>x+(N(r[l[1]])||0),0);
+ ptScenShow(D);
  $('p-rd').innerHTML=tot?L.map(([n,k,c])=>{const v=N(r[k])||0;return`<div class="rd"><span>${n}</span><div class="tr"><i style="width:${v/tot*100}%;background:${c};opacity:${/Strong/.test(n)?1:.6}"></i></div><b style="text-align:right">${v}</b></div>`}).join(''):'<p class="mut">No rating breakdown found.</p>';
  $('p-rn').textContent=D.consensus?'Consensus rating: '+D.consensus:'';
  const B=D.bull||{},E=D.bear||{};
@@ -762,13 +764,36 @@ function ptCacheSet(c){try{localStorage.setItem('fintoolkit-pt2',JSON.stringify(
 function ptRecent(){$('p-recent').innerHTML=CFG.tickers.map(t=>`<span class="chip"><button type="button" data-po="${esc(t)}" style="font-weight:600;padding:2px 10px">${esc(t)}</button></span>`).join('')}
 $('p-recent').addEventListener('click',e=>{const o=e.target.dataset.po;if(o)ptOpen(o)});
 $('p-demo').onclick=()=>{ptShow(PDEMO);$('p-status').textContent='Showing the fictional demo company.'};
+/* ---------- Bear / base / bull price from the equity research valuation ---------- */
+function dcfPS(d,w,t){if(!(isFinite(d.fcf)&&isFinite(d.shares)&&d.shares>0&&w>t))return NaN;let fc=d.fcf,pv=0;const r=w/100;for(let y=1;y<=10;y++){fc*=1+(y<=5?d.g1:d.g2)/100;pv+=fc/Math.pow(1+r,y)}const tv=fc*(1+t/100)/(r-t/100);return(pv+tv/Math.pow(1+r,10)-(d.netDebt||0))/d.shares}
+function compsImplied(R){const f=R.financials||{},P=arr(R.peers),sh=N(R.sharesOut),nd=(N(f.debt)||0)-(N(f.cash)||0);
+ const v=[med(P.map(p=>N(p.pe)))*N(R.eps),(med(P.map(p=>N(p.evEbitda)))*N(f.ebitda)-nd)/sh,med(P.map(p=>N(p.ps)))*N(f.revenue)/sh];return v.filter(x=>isFinite(x)&&x>0)}
+function scenarios(R){
+ const b=dcfDefaults(R);const c=compsImplied(R);
+ const mk=(g1,tg,w)=>dcfPS({...b,g1,g2:g1/2},w,tg);
+ const d={bear:mk(Math.max(-5,b.g1-5),2,10.5),base:mk(b.g1,2.5,9),bull:mk(b.g1+5,3,8)};
+ const cp={bear:c.length?Math.min(...c):NaN,base:c.length?med(c):NaN,bull:c.length?Math.max(...c):NaN};
+ const out={};for(const k of['bear','base','bull']){const xs=[d[k],cp[k]].filter(x=>isFinite(x)&&x>0);out[k]={price:xs.length?xs.reduce((a,b)=>a+b,0)/xs.length:NaN,dcf:d[k],comps:cp[k]}}
+ out.g1=b.g1;return isFinite(out.base.price)?out:null}
+async function ptScen(t,D){
+ let Rs=null;try{Rs=await GET('data/research/'+encodeURIComponent(t)+'.json')}catch(e){}
+ if(!Rs){const c=eqCacheGet();if(c[t]&&c[t].day===today())Rs=c[t].data}
+ if(!Rs&&fhKey()){try{Rs=await fhResearch(t);const c=eqCacheGet();c[t]={day:today(),t:Date.now(),data:Rs};eqCacheSet(c)}catch(e){}}
+ if(!Rs||S.pt!==t)return;
+ const sc=scenarios(Rs);if(!sc)return;D.scen=sc;
+ if(!isFinite(N(D.targets&&D.targets.mean)))D.targets=Object.assign({},D.targets,{mean:sc.base.price,low:sc.bear.price,high:sc.bull.price,research:true});
+ ptShow(D)}
+function ptScenShow(D){const w=$('p-scen-w'),sc=D.scen;if(!sc||D===PDEMO){w.hidden=true;return}w.hidden=false;const px=N(D.price);
+ const fmt=v=>isFinite(v)?usd(v):'—';
+ $('p-scen').innerHTML=[['bear','Bear case','dn'],['base','Base case',''],['bull','Bull case','up']].map(([k,l,c])=>`<div class="kpi"><span>${l}</span><b class="${c}">${fmt(sc[k].price)}</b><span class="${sc[k].price>px?'up':'dn'}">${pct((sc[k].price/px-1)*100)} from today</span><span class="small" style="display:block;margin-top:4px">DCF ${fmt(sc[k].dcf)} · Peer multiples ${fmt(sc[k].comps)}</span></div>`).join('');
+ $('p-scen-n').textContent=`Each case averages a discounted cash flow value and a peer-multiple value from the Equity research tab. Bear: growth ${Math.max(-5,sc.g1-5).toFixed(1)}%, 10.5% discount rate, lowest peer multiple. Base: growth ${sc.g1.toFixed(1)}%, 9% discount rate, median peer multiple. Bull: growth ${(sc.g1+5).toFixed(1)}%, 8% discount rate, highest peer multiple. These are model estimates, not analyst targets.`}
 async function ptOpen(t){
  $('p-status').textContent='Loading '+t+'…';
  let D=null;
  try{D=await GET('data/targets/'+encodeURIComponent(t)+'.json');D.ticker=String(D.ticker||t).toUpperCase();if(!D.exchange){try{const r=await GET('data/research/'+encodeURIComponent(t)+'.json');D.exchange=r.exchange||''}catch(e){}}if(!D.exchange&&fhKey()){try{const p=await FH('stock/profile2',{symbol:t});D.exchange=p.exchange||''}catch(e){}}}catch(x){D=null}
  if(!D){try{D=await fhTargets(t)}catch(x){$('p-status').textContent=CFG.tickers.includes(t)&&x?.code==='nokey'?`${t}'s price targets will appear after the next 8 a.m. update.`:fhErr(x,t);return}}
- ptShow(D);
- $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage\'s daily limit is used up, so price targets return tomorrow':'; no price target was found for this stock'):'; add a free Alpha Vantage key above for price targets'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
+ ptShow(D);ptScen(t,D);
+ $('p-status').textContent=D.src==='finnhub'?`${D.ticker}: live analyst ratings from Finnhub. The bull and bear points are generated from the numbers${isFinite(N(D.targets&&D.targets.mean))?'':avKey()?(avLimited?'; Alpha Vantage did not return a price target (it said: '+avMsg+'), so the target shown is the equity research base case':'; Alpha Vantage had no price target for this stock, so the target shown is the equity research base case'):'; the target shown is the equity research base case (add a free Alpha Vantage key above for analyst targets)'}. Add ${D.ticker} to your daily list for written WSJ and Yahoo Finance analysis.`:`${D.ticker} analyst view from ${D.date||'the latest update'}. Refreshed weekdays at 8 a.m. ET.`;}
 $('p-form').addEventListener('submit',e=>{e.preventDefault();const t=$('p-in').value.toUpperCase().replace(/[^A-Z0-9.\-^=]/g,'').slice(0,12);if(t)ptOpen(t)});
 function ptLoad(){fhPanel('p-key');ptRecent();if(S.pt&&S.pt!=='ACME')ptOpen(S.pt);else{$('p-body').hidden=true;$('p-status').textContent=CFG.tickers.length?'Pick a stock from your daily list above.':'Enter a ticker to get started.'}}
 
