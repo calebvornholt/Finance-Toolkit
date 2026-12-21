@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-21",
+ "asOf": "Mon, Dec 21, 2026 · market close (watchlist closing prices could not be confirmed; intraday moves noted where available)",
+ "headline": "Stocks rose for a fourth straight day as big tech and AI news lifted communication services, while consumer staples sank and the 10-year Treasury yield held near 5%.",
+ "summary": [
+  "The S&P 500 gained about 0.65% to roughly 7,349 on Monday, its fourth straight daily gain, while the Dow added about 0.45% to near 49,799 and the Nasdaq Composite rose about 0.52% to around 25,017. The Russell 2000 of smaller companies climbed about 0.32%. Technology and AI headlines did much of the lifting: Anthropic and OpenAI released new AI models and Google launched a new Gemini model, which helped large-cap names such as Alphabet, Meta, Microsoft and Amazon. The VIX, Wall Street's 'fear gauge' that tracks expected S&P 500 swings, eased further to about 17. It is a holiday-shortened week, so trading volume may thin out as Christmas approaches.",
+  "Interest rates remain the market's main worry. The 10-year Treasury yield edged up to about 5.01%, a level that makes borrowing more expensive for companies and homeowners and gives investors a 'risk-free' alternative to stocks. Hawkish Fed commentary (talk that leans toward keeping rates high or raising them) kept the dollar firm, and traders are pricing roughly an 83% chance of a rate hike in January. Oil rose, with WTI crude up about 1.2% to $81.67 a barrel and Brent near $90.61, as attacks on shipping and energy infrastructure around the Persian Gulf continued with no sign of progress toward ending the Iran war. Gold fell about 1.1% to around $3,636 an ounce. Core PCE inflation, the Fed's preferred inflation gauge, and GDP data are due later this week.",
+  "Communication services was the best sector (about +1.1%), followed by energy (+0.8%) and industrials (+0.5%). Consumer staples was the clear laggard, falling about 2.1%, with Target and Clorox among the day's worst decliners and General Mills hitting a new 52-week low; real estate and utilities also slipped. Semiconductor stocks slipped below their 50-day average, a sign the earlier chip rally has lost some steam, even as the House passed an AI chip export controls bill and sent it to President Trump. Among single stocks, Rivian and General Motors rallied, AST SpaceMobile jumped on a partnership with the big US wireless carriers, and Viking Therapeutics plunged after AbbVie licensed a rival obesity drug."
+ ],
+ "closes": [
+  {"name": "S&P 500", "value": "7,349", "change": "+0.65%"},
+  {"name": "Nasdaq Composite", "value": "25,017", "change": "+0.52%"},
+  {"name": "Dow Jones", "value": "49,799", "change": "+0.45%"},
+  {"name": "Russell 2000", "value": "2,695", "change": "+0.32%"},
+  {"name": "VIX", "value": "16.97", "change": "-2.42%"},
+  {"name": "10-year Treasury yield", "value": "5.01%", "change": "+0.03 pts"},
+  {"name": "Oil (WTI)", "value": "$81.67", "change": "+1.21%"},
+  {"name": "Gold", "value": "$3,635.90", "change": "-1.14%"},
+  {"name": "Bitcoin", "value": null, "change": null}
+ ],
+ "sectors": [
+  {"name": "Communication Services", "change": 1.1},
+  {"name": "Energy", "change": 0.8},
+  {"name": "Industrials", "change": 0.5},
+  {"name": "Utilities", "change": -0.3},
+  {"name": "Real Estate", "change": -0.8},
+  {"name": "Consumer Staples", "change": -2.1}
+ ],
+ "movers": [
+  {"ticker": "ASTS", "change": "+16.8%", "why": "Announced a direct-to-device satellite partnership with T-Mobile, Verizon and AT&T."},
+  {"ticker": "RIVN", "change": "+10.3%", "why": "Among the S&P's biggest gainers alongside a rally in automakers; no single cause reported."},
+  {"ticker": "RBLX", "change": "+8.7%", "why": "One of the day's top large-cap gainers; no specific cause reported."},
+  {"ticker": "GM", "change": "+7.4%", "why": "Closed at $91.43, among the best performers in a strong day for automakers; no specific cause reported."},
+  {"ticker": "VKTX", "change": "-27.7%", "why": "Fell after AbbVie licensed a competing obesity drug from Raynovent in a deal worth up to $2.2 billion."},
+  {"ticker": "ALAB", "change": "-6.7%", "why": "Chip stocks cooled, with the semiconductor index slipping below its 50-day average."},
+  {"ticker": "HAS", "change": "-6.5%", "why": "Among the S&P 500's biggest decliners; no specific cause reported."},
+  {"ticker": "NBIS", "change": "-6.4%", "why": "Downgraded to Neutral at Cantor Fitzgerald over data-center capacity delays."},
+  {"ticker": "TGT", "change": "-4.6%", "why": "Led a broad slide in consumer staples, the day's worst sector."},
+  {"ticker": "CLX", "change": "-4.3%", "why": "Fell with the rest of consumer staples."}
+ ],
+ "afterHours": [
+  {"ticker": "JPM", "name": "JPMorgan Chase", "change": null, "text": "After the close, the Federal Reserve said the extra capital requirement (the 'G-SIB surcharge', a cushion the largest banks must hold) will stay at 2026 levels through the end of 2027. Holding the surcharge steady means the biggest banks do not face a higher capital bill next year, which can leave more room for buybacks and dividends. No after-hours price move was confirmed.", "sources": [{"title": "Unusual Whales: SPY rises 0.6% as communication services lead and consumer staples slide", "url": "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21"}]}
+ ],
+ "watchlist": [
+  {"ticker": "AAPL", "name": "Apple", "close": null, "change": null, "news": "Closing price not confirmed. Apple traded at $341.69, up 1.16%, at 3:33 p.m. ET, rising with the broad tech rally from Friday's close of $337.76."},
+  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": null, "news": "Closing price not confirmed. Microsoft was up about 2.4% in afternoon trading as large-cap tech led the market on a wave of new AI model releases."},
+  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": null, "news": "Closing price not confirmed; shares were near $140.87 at 2:33 p.m. ET. CEO Jensen Huang told staff in a year-end letter that the Vera Rubin AI data-center platform is in full production. The House also passed an AI chip export controls bill and sent it to President Trump, a risk for China sales."},
+  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": null, "news": "Closing price not confirmed. Amazon was up about 1.5% in afternoon trading after Bloomberg reported plans to fund 12 small modular nuclear reactors (up to 960 MW) at a Vistra plant in Pennsylvania; Vistra itself rose 6.5%."},
+  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": null, "news": "Closing price not confirmed. Alphabet was up about 4.4% in afternoon trading after Artificial Analysis found its new Gemini Helium model matched a rival's top model at about a third of the cost per task; it also extended a U.S. Army cloud contract by $395.9 million."},
+  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": null, "news": "Closing price not confirmed. Meta was up about 3% to $733.71 in the morning and about 2.2% in the afternoon after RBC named it a top 'Best Idea' for 2027, citing growing use of its Muse AI products."},
+  {"ticker": "TSLA", "name": "Tesla", "close": null, "change": null, "news": "Closing price not confirmed. Tesla was up about 2.3% in afternoon trading as investors focused on self-driving news, including EU states backing plans that could allow wider use of Full Self-Driving and reports of a possible $8 billion chip plant near Giga Texas."},
+  {"ticker": "JPM", "name": "JPMorgan Chase", "close": null, "change": null, "news": "Closing price not confirmed. After the bell, the Fed said the extra capital surcharge for the largest banks will stay at 2026 levels through end-2027, a modest positive for JPMorgan's capital plans."}
+ ],
+ "tomorrow": [
+  "Core PCE inflation and GDP data due later this week; a hot inflation reading would add to bets on a January Fed rate hike (traders currently see about an 83% chance).",
+  "Whether the 10-year Treasury yield breaks decisively above 5%, which would pressure stock valuations and mortgage rates.",
+  "President Trump's decision on the AI chip export controls bill passed by the House, a key risk for Nvidia and other chipmakers.",
+  "Oil and Persian Gulf headlines, including any progress in Iran talks after Trump said Iran is 'desperate to make a deal'.",
+  "Holiday schedule: US stock markets close early on Thursday and are closed Friday for Christmas."
+ ],
+ "sources": [
+  {"title": "Investrade: Market Review: December 21, 2026", "url": "https://investrade.com/market-review-december-21-2026/"},
+  {"title": "Unusual Whales: SPY rises 0.6% as communication services lead and consumer staples slide", "url": "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21"},
+  {"title": "Everhint: Market Snapshot — Daily Wrap — Dec 21, 2026", "url": "https://www.everhint.com/market-snapshot-daily-wrap-dec-21-2026/"},
+  {"title": "Business Upturn: Top Movers: Agility Robotics Surges Nearly 20% as Viking Therapeutics Tumbles on Monday", "url": "https://businessupturn.com/usa/money/us-markets/top-movers-agility-robotics-surges-nearly-20-as-viking-therapeutics-tumbles-on-monday/"},
+  {"title": "KuCoin News: US Tech Stocks Rise in Afternoon Trading, Google Up 4.4%", "url": "https://www.kucoin.com/news/flash/us-tech-stocks-rise-in-afternoon-trading-google-up-4-4"},
+  {"title": "Yahoo Finance: RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%", "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"},
+  {"title": "Yahoo Finance: Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html"},
+  {"title": "Oninvest: U.S. Stock Market Overview for Today, December 21, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"},
+  {"title": "Stock Analysis: Apple (AAPL) Stock Price", "url": "https://stockanalysis.com/stocks/aapl/"},
+  {"title": "piQ Markets: Nvidia CEO Huang says Vera Rubin in full production", "url": "https://piqmarkets.com/story/nvidia-ceo-huang-says-vera-rubin-in-full-production-apologizes-to-staff"}
+ ]
+}
