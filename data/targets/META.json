@@ -1,11 +1,11 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Price: Dec 16, 2026 close (Yahoo Finance). Mean target: Yahoo Finance (24/7 Wall St.), Dec 17, 2026. High target, analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
- "price": 677.91,
+ "asOf": "Price: Dec 18, 2026 close (Yahoo Finance); pre-market Dec 21 $727.14 (+2.06%). Mean target: Yahoo Finance quote page, Dec 18, 2026. High target, analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
+ "price": 712.46,
  "sentiment": "Bullish",
- "oneLine": "Almost all analysts rate Meta a Buy with an average target about 24% above the price, and the stock rallied in December after JPMorgan named it a top 2027 pick, though negative free cash flow is the key worry.",
+ "oneLine": "Almost all analysts rate Meta a Buy with an average target about 18% above the Dec 18 close, and the stock has rallied in December after JPMorgan named it a top 2027 pick, though negative free cash flow from AI spending is the key worry.",
  "targets": {
   "low": null,
   "mean": 841.31,
@@ -22,8 +22,8 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and the average 12-month price target of $841.31 is about 24% above the Dec 16 close of $677.91.",
-  "Recent news has helped. JPMorgan named Meta a top internet pick for 2027 and kept its $775 target, Stifel restarted coverage at Buy with a $765 target, and the stock rose about 10% in the week to Dec 11 while the S&P 500 fell. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
+  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and Yahoo's average 12-month price target of $841.31 is about 18% above the Dec 18 close of $712.46. A price target is an analyst's estimate of where the stock could trade in a year.",
+  "Recent news has helped, and the stock has climbed from $633.47 at the end of November to $712.46 on Dec 18 (up about 12% this month). JPMorgan named Meta a top internet pick for 2027 and kept its $775 target, Stifel restarted coverage at Buy with a $765 target, and the stock rose about 10% in the week to Dec 11 while the S&P 500 fell. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
   "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months."
  ],
  "bull": {
@@ -32,7 +32,7 @@
    "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
    "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
    "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
-   "Forward P/E of about 19 (Yahoo) is below the 5-year average of about 21 cited by Yahoo Finance.",
+   "The trailing P/E (price divided by the last 12 months of earnings per share) is about 24 at the Dec 18 close (Yahoo), and Yahoo's average target of $841.31 implies roughly 18% upside.",
    "The Muse AI agent passed 10 million signups, and JPMorgan expects it to start generating revenue around the second half of 2027."
   ]
  },
@@ -89,8 +89,8 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: META key statistics (Dec 16, 2026 close)",
-   "url": "https://sg.finance.yahoo.com/quote/META/key-statistics/"
+   "title": "Yahoo Finance: META quote (Dec 18, 2026 close, pre-market Dec 21, 1y target estimate)",
+   "url": "https://finance.yahoo.com/quote/META?webview=1"
   },
   {
    "title": "Yahoo Finance: META quote (1y target estimate, earnings date)",

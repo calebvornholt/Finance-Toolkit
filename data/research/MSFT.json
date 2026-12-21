@@ -1,21 +1,21 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 17, 2026 close, Yahoo Finance",
- "price": 439.2,
- "change": 4.0,
- "marketCap": 3263.3,
+ "asOf": "Dec 18, 2026 close (4:00 p.m. ET), Yahoo Finance",
+ "price": 452.15,
+ "change": 2.95,
+ "marketCap": 3358,
  "sharesOut": 7.43,
- "beta": 1.04,
+ "beta": 1.06,
  "dividendYield": 0.89,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 22.92,
+ "pe": 23.6,
  "forwardPe": null,
  "eps": 19.16,
  "financials": {
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 636.55,
+  "targetMean": 634.14,
   "rating": "Buy (no Sell ratings among about 58 analysts)"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 439.2
+    "close": 452.15
    }
   ],
   "yearly": [
@@ -115,17 +115,24 @@
    },
    {
     "y": 2026,
-    "close": 439.2
+    "close": 452.15
    }
   ]
  },
  "news": [
   {
-   "title": "Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
+   "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
    "source": "Yahoo Finance",
    "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html",
-   "summary": "Citi kept its Buy rating but cut its target to $650 from $680 after trimming its Microsoft 365 cloud growth estimate to about 17.4%, partly because of a November Outlook outage."
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-still-051917484.html",
+   "summary": "Citi trimmed its target to $650 from $680 but kept a Buy rating; the target is about 44% above Friday’s $452.15 close after the stock rose 3%."
+  },
+  {
+   "title": "Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-appears-attractively-valued-130743053.html",
+   "summary": "Barchart notes 42 of 51 analysts are bullish and the stock trades at about 21.5 times forward earnings, below its historical average, after falling more than 12% this year."
   },
   {
    "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
@@ -135,33 +142,26 @@
    "summary": "Morgan Stanley rates Microsoft Overweight with a $650 target and named it its top large-cap software pick for 2027, citing demand for Azure, Copilot and security products."
   },
   {
+   "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-2027-rebound-625-110259689.html",
+   "summary": "Trefis notes the stock closed Dec 17 about 21% below its Nov. 4 record of $555.80 and takes a more cautious \"hold or buy gradually\" view based on fiscal 2027 EPS of about $20."
+  },
+  {
    "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
    "source": "Yahoo Finance",
    "date": "2026-12-17",
    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-55-buy-ratings-no-131737756.html",
    "summary": "JPMorgan reiterated its Overweight rating and added Microsoft to its Analyst Focus List after the stock fell about 17% in a month on worries about AI spending."
-  },
-  {
-   "title": "Tigress Financial Raises Its Microsoft Target to $710. Is It Still Too Low?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tigress-financial-raises-microsoft-target-143659481.html",
-   "summary": "Tigress Financial raised its target to $710 from $690, pointing to 48% Azure growth and a $677 billion backlog of contracted future revenue."
-  },
-  {
-   "title": "Dear Microsoft Stock Fans, Mark Your Calendars for December 8",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-microsoft-stock-fans-mark-150530682.html",
-   "summary": "Microsoft held its annual shareholder meeting with AI strategy in focus, and declared a $0.98 quarterly dividend payable March 11, 2027."
   }
  ],
  "peers": [
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "marketCap": 4750,
-   "pe": 36.37,
+   "marketCap": 4908,
+   "pe": 36.59,
    "evEbitda": 29.8,
    "ps": 10.84,
    "grossMargin": 48.79,
@@ -201,11 +201,27 @@
  "sources": [
   {
    "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/MSFT/"
+   "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) historical prices",
    "url": "https://finance.yahoo.com/quote/MSFT/history/"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Citi Cut Its Microsoft Target, but Still Sees 44% Upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-still-051917484.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-appears-attractively-valued-130743053.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) quote",
+   "url": "https://finance.yahoo.com/quote/AAPL"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) key statistics",
@@ -226,14 +242,6 @@
   {
    "title": "Yahoo Finance: Microsoft (MSFT) company profile",
    "url": "https://finance.yahoo.com/quote/MSFT/profile/?_guc_consent_skip=1593012216"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) key statistics",
-   "url": "https://ca.finance.yahoo.com/quote/AAPL/key-statistics/?_guc_consent_skip=1600989136"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Sinks to Its Lowest Since September",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-sinks-lowest-since-142217564.html"
   },
   {
    "title": "Yahoo Finance: Alphabet (GOOGL) key statistics",

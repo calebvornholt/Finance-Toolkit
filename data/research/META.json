@@ -1,23 +1,23 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Dec 16, 2026 close, Yahoo Finance (freshest quote found; Dec 17 close not available in sources)",
- "price": 677.91,
- "change": 3.07,
- "marketCap": 1680,
+ "asOf": "Dec 18, 2026 close (Yahoo Finance); pre-market Dec 21 at 7:44 a.m. ET was $727.14 (+2.06%)",
+ "price": 712.46,
+ "change": 1.23,
+ "marketCap": 1821,
  "sharesOut": 2.48,
- "beta": 1.28,
- "dividendYield": 0.31,
+ "beta": 1.26,
+ "dividendYield": 0.3,
  "week52High": 779.82,
  "week52Low": 520.26,
- "pe": 22.49,
- "forwardPe": 19.09,
- "eps": 29.32,
+ "pe": 24.31,
+ "forwardPe": 20.06,
+ "eps": 29.31,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
   "revenue": 241.61,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 677.91
+    "close": 712.46
    }
   ],
   "yearly": [
@@ -115,7 +115,7 @@
    },
    {
     "y": 2026,
-    "close": 677.91
+    "close": 712.46
    }
   ]
  },
@@ -200,7 +200,11 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: META key statistics (Dec 16, 2026 close)",
+   "title": "Yahoo Finance: META quote (Dec 18, 2026 close, pre-market Dec 21, market cap, P/E, EPS, beta, dividend, 1y target)",
+   "url": "https://finance.yahoo.com/quote/META?webview=1"
+  },
+  {
+   "title": "Yahoo Finance: META key statistics (Dec 16, 2026: forward P/E basis)",
    "url": "https://sg.finance.yahoo.com/quote/META/key-statistics/"
   },
   {

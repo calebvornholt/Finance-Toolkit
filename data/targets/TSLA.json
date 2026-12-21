@@ -1,60 +1,140 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "asOf": "Dec 18, 2026, 2:35 PM ET (intraday, market open; delayed quote), Yahoo Finance. Mean target from Yahoo Finance quote page as of Dec 7, 2026.",
- "price": 388.62,
+ "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; pre-market Dec 21 at 7:35 AM ET $400.36 (+1.79%). Mean target $406.91 as reported on Yahoo Finance (24/7 Wall St.) on Dec 20, 2026.",
+ "price": 393.33,
  "sentiment": "Mixed",
- "oneLine": "Analysts are split roughly evenly between Buy and Hold, and several cut their targets after SpaceX merger talks collapsed, but the average target ($422.71) still sits about 9% above the current price on hopes for self-driving and energy storage.",
- "targets": {"low": null, "mean": 422.71, "median": null, "high": null, "count": null},
- "ratings": {"strongBuy": null, "buy": null, "hold": null, "sell": null, "strongSell": null},
+ "oneLine": "Self-driving news and a Seaport target hike lifted Tesla 13% last week, but analysts remain split between Buy and Hold and the average target ($406.91) is now only about 3.5% above the price, as the stock trades at about 432 times trailing earnings.",
+ "targets": {
+  "low": null,
+  "mean": 406.91,
+  "median": null,
+  "high": null,
+  "count": null
+ },
+ "ratings": {
+  "strongBuy": null,
+  "buy": null,
+  "hold": null,
+  "sell": null,
+  "strongSell": null
+ },
  "consensus": "Moderate Buy",
  "why": [
-  "Wall Street is divided on Tesla. A Barchart survey published on Yahoo Finance on Oct 30, 2026 counted 16 Strong Buy, 2 Moderate Buy, 20 Hold and 3 Strong Sell ratings among 41 analysts, for a 'Moderate Buy' consensus. That means almost half the analysts say 'wait and see' rather than 'buy'. Yahoo Finance's current price-target page did not load, so exact low/high/median targets and up-to-date rating counts are left blank here.",
-  "The news in December has leaned negative. Tesla and SpaceX ended merger talks on Dec 7 because they could not agree on valuation, and the stock fell about 14% in a week. Baird downgraded the stock to Neutral (a 'hold' type rating) and cut its target to $375, and Stifel kept its Buy rating but cut its target to $426 from $491. Tesla's latest quarter also showed operating income down about 56% and free cash flow (cash left after capital spending) down about 62%.",
-  "The bullish case rests on things that are only starting to show up in results: paid Full Self-Driving software (more than 1.7 million paying customers), an EU vote on Dec 15 in favor of supervised FSD, robotaxis and the Megapack battery business, which Elon Musk says is almost sold out for 2027. The stock bounced about 7% over Dec 17-18 alongside a tech rally. Because the price already assumes a lot of future growth (about 427 times trailing earnings), opinions differ sharply on whether those bets justify the valuation."
+  "Wall Street is still divided on Tesla. Koyfin data cited on Yahoo Finance in late October counted 19 Buy-or-better ratings, 22 Holds and 2 Sells among 43 analysts, and a Barchart survey around the same time gave a 'Moderate Buy' consensus. The average 12-month price target reported on Dec 20 is $406.91, only about 3.5% above Friday's close of $393.33, so after last week's rally the typical analyst sees little further upside. Exact low/high/median targets and current rating counts were not available from Yahoo Finance, so they are left blank.",
+  "The news flow turned more positive last week. Tesla rose about 13% in the week to Dec 18, recovering most of the drop that followed the end of SpaceX merger talks on Dec 7. EU member states voted to approve Tesla's supervised driver-assist software (formerly 'FSD Supervised') across all 27 countries, with a final European Commission decision expected in January; FSD is also coming to Chile, Colombia, Uruguay and Argentina; and the California DMV confirmed it is reviewing Tesla's application to test cars with no safety driver. Seaport Global raised its target to $483 from $475 on Dec 18, and Texas announced a $40 million grant toward an $8 billion chip research fab at Giga Texas.",
+  "The worries have not gone away. The stock trades at about 432 times trailing earnings and about 185 times forward earnings (versus a five-year average near 109), so a lot of future robotaxi success is already in the price. Earlier in December Baird downgraded to Neutral with a $375 target and Stifel cut its target to $426, and a driverless Cybercab crashed into a guardrail in Round Rock, Texas on Dec 15. With good news on autonomy but a stretched valuation and soft car sales, the overall picture is mixed."
  ],
  "bull": {
   "thesis": "Software and energy could turn Tesla from a car maker with thin margins into a higher-margin technology company.",
   "points": [
-   "Tesla reported more than 1.7 million paid FSD customers in Q3 2026, with active subscriptions up 67% year over year and over 75% of new North American buyers signing up at delivery.",
-   "EU member states voted on Dec 15, 2026 in favor of supervised FSD, opening a large new market for the software.",
-   "Musk says Tesla is 'almost sold out of all Megapacks for 2027', and Tesla ended Q3 with its largest order backlog in four years.",
-   "Analysts expect 2027 revenue to grow about 14% to $122 billion and EPS to rise about 25%, with earnings growth accelerating to about 50% in 2028.",
-   "The balance sheet is strong: about $45.5 billion of cash and short-term investments against about $16.4 billion of debt (Sep 30, 2026)."
+   "Tesla had about 1.74 million active FSD subscriptions at the end of September, up 67% year over year, and says FSD annual recurring revenue is nearing $1 billion.",
+   "EU member states voted to approve Tesla's supervised driver-assist software in all 27 countries (Commission decision expected in January), and FSD is coming to four South American countries.",
+   "Seaport Global raised its target to $483 from $475 (Buy) on Dec 18, expecting $2-4 billion of recurring robotaxi revenue by the end of 2027; Musk says robotaxi revenue should become 'noticeable' around Q2 2027.",
+   "Texas awarded a $40 million grant to support an $8 billion, roughly 500-job chip research fab expansion at Giga Texas, part of Tesla's plan to make its own AI chips.",
+   "The balance sheet is strong: about $45.5 billion of cash and short-term investments against about $16.4 billion of debt, or about $29 billion of net cash."
   ]
  },
  "bear": {
   "thesis": "Tesla's price assumes big future profits from unproven businesses while its current car business is shrinking in profitability.",
   "points": [
-   "The stock trades at about 427 times trailing earnings (EPS $0.91) and roughly 171 times forward earnings, versus a five-year average forward P/E of about 109.",
-   "Q3 2026 operating income fell about 56% and free cash flow fell about 62% to $1.53 billion, while R&D spending rose to $2.76 billion from $1.63 billion.",
-   "Q3 revenue was roughly flat and deliveries fell 2% year over year, showing weak demand for the core car business.",
-   "The SpaceX merger talks ended on Dec 7, 2026; Baird downgraded to Neutral with a $375 target and Stifel cut its target to $426 from $491.",
-   "Trailing 12-month capital spending of about $15.4 billion leaves only about $3.3 billion of free cash flow from $18.7 billion of operating cash flow."
+   "The stock trades at about 432 times trailing earnings (EPS $0.91), about 185 times forward earnings and about 15 times sales, all far above its own history.",
+   "Analysts' normalized EPS estimates of about $2.15 for 2027 and $3.23 for 2028 are barely above 2023's $3.12, so profits are not expected to catch up with the price quickly.",
+   "Q3 2026 revenue was flat at $28.05 billion and net income fell to $787 million from $1.37 billion; trailing free cash flow is only about $3.3 billion after roughly $15.4 billion of capex.",
+   "A driverless Cybercab crashed in Round Rock, Texas on Dec 15 and NHTSA is in contact with Tesla, a reminder of regulatory and safety risk for the robotaxi story.",
+   "After last week's 13% rally the average analyst target ($406.91) is only about 3.5% above the price, and Baird (Neutral, $375) and Stifel (cut to $426) trimmed their views earlier in December."
   ]
  },
  "moves": [
-  {"date": "2026-12-14", "firm": "Stifel", "action": "Lowered target", "rating": "Buy", "target": "$426 (from $491)", "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html"},
-  {"date": "2026-12-07", "firm": "Baird", "action": "Downgraded", "rating": "Neutral (from Outperform)", "target": "$375 (from $475)", "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-cuts-tesla-price-target-161805485.html"}
+  {
+   "date": "2026-12-18",
+   "firm": "Seaport Global",
+   "action": "Raised target",
+   "rating": "Buy",
+   "target": "$483 (from $475)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html"
+  },
+  {
+   "date": "2026-12-14",
+   "firm": "Stifel",
+   "action": "Lowered target",
+   "rating": "Buy",
+   "target": "$426 (from $491)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html"
+  },
+  {
+   "date": "2026-12-07",
+   "firm": "Jefferies",
+   "action": "Rating/target update (change not stated)",
+   "rating": "Hold",
+   "target": "$435",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/analyst-insights/"
+  },
+  {
+   "date": "2026-12-07",
+   "firm": "Baird",
+   "action": "Downgraded",
+   "rating": "Neutral (from Outperform)",
+   "target": "$375 (from $475)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-cuts-tesla-price-target-161805485.html"
+  },
+  {
+   "date": "2026-12-05",
+   "firm": "Morgan Stanley",
+   "action": "Rating/target update (change not stated)",
+   "rating": "Equal-Weight",
+   "target": "$440",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/analyst-insights/"
+  }
  ],
  "catalysts": [
-  "Q4 2026 earnings, estimated by Yahoo Finance for Jan 27, 2027, including profit margins and free cash flow.",
-  "Final publication of the EU approval for supervised Full Self-Driving and its rollout across member states.",
-  "Progress on Tesla's application to test driverless robotaxis in California.",
-  "Megapack energy-storage orders and deliveries for 2027.",
-  "Any renewed SpaceX deal talks or further analyst target changes after the merger collapse."
+  "Q4 2026 delivery numbers in early January, a first read on whether car demand is stabilizing.",
+  "European Commission decision on Tesla's supervised driver-assist software, expected in January 2027, and rollout across EU countries.",
+  "Q4 2026 earnings, expected Jan 27, 2027 after the close, including margins, free cash flow and FSD/robotaxi updates.",
+  "California DMV decision on Tesla's driverless testing permit, one of three approvals needed for paid driverless rides there.",
+  "Any regulatory follow-up on the Dec 15 Cybercab crash in Texas, and progress toward 'noticeable' robotaxi revenue by Q2 2027."
  ],
  "sources": [
-  {"title": "Yahoo Finance: TSLA historical prices (live intraday quote Dec 18, 2026)", "url": "https://nz.finance.yahoo.com/quote/TSLA/history/"},
-  {"title": "Yahoo Finance: TSLA quote summary (1y target est. $422.71, earnings date)", "url": "https://uk.finance.yahoo.com/quote/TSLA/"},
-  {"title": "Yahoo Finance (Barchart): Are Wall Street Analysts Bullish on Tesla Stock?", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-bullish-tesla-122550290.html"},
-  {"title": "Yahoo Finance: Stifel Cut Its Tesla Target to $426 From $491", "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html"},
-  {"title": "Yahoo Finance: An Analyst Cuts Tesla's Price Target to $375", "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-cuts-tesla-price-target-161805485.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Tesla Is Down 14% in a Week", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-down-14-week-now-190359423.html"},
-  {"title": "Yahoo Finance (Motley Fool): Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-down-18-2026-232002399.html"},
-  {"title": "Yahoo Finance: Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-4-ai-rally-183338426.html"},
-  {"title": "Yahoo Finance: TSLA key statistics", "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/?.tsrc=applewf"},
-  {"title": "Yahoo Finance: TSLA cash flow", "url": "https://finance.yahoo.com/quote/TSLA/cash-flow/"}
+  {
+   "title": "Yahoo Finance: TSLA analyst insights (Dec 18 close, Dec 21 pre-market, latest analyst ratings)",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/analyst-insights/"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-jumped-13-week-145239222.html"
+  },
+  {
+   "title": "Yahoo Finance: Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-week-135142088.html"
+  },
+  {
+   "title": "Yahoo Finance: Tesla Rises 3% as Seaport Lifts Target to $483",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-recovers-bulk-losses-spacex-223404239.html"
+  },
+  {
+   "title": "Yahoo Finance: TSLA Analyst Ratings Hit Highest Since 2023 (Koyfin rating counts, Oct 26, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-analyst-ratings-hit-highest-233504436.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Are Wall Street Analysts Bullish on Tesla Stock?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-bullish-tesla-122550290.html"
+  },
+  {
+   "title": "Yahoo Finance: Stifel Cut Its Tesla Target to $426 From $491",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html"
+  },
+  {
+   "title": "Yahoo Finance: An Analyst Cuts Tesla's Price Target to $375",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-cuts-tesla-price-target-161805485.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-down-18-2026-232002399.html"
+  }
  ]
 }

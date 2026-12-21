@@ -1,66 +1,180 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "asOf": "Dec 17, 2026 close, Yahoo Finance",
- "price": 137.77,
+ "asOf": "Dec 18, 2026 close, Yahoo Finance",
+ "price": 141.22,
  "sentiment": "Mixed",
- "oneLine": "Most analysts still rate Nvidia a Buy and see big upside, but they have been cutting price targets as governance, legal and China worries pushed the stock down about half from its October peak.",
- "targets": {"low": null, "mean": 239.11, "median": null, "high": null, "count": null},
- "ratings": {"strongBuy": 38, "buy": 3, "hold": 10, "sell": 0, "strongSell": 1},
+ "oneLine": "Most analysts still rate Nvidia a Buy, but many have slashed price targets in December over governance, legal, China-export and AI-financing worries, even as the stock bounced about 14% in the last two sessions of the week.",
+ "targets": {
+  "low": null,
+  "mean": 239.11,
+  "median": 230.0,
+  "high": null,
+  "count": null
+ },
+ "ratings": {
+  "strongBuy": 38,
+  "buy": 3,
+  "hold": 10,
+  "sell": 0,
+  "strongSell": 1
+ },
  "consensus": "Strong Buy",
  "why": [
-  "On paper, Wall Street is still very positive. Yahoo Finance's one-year average price target was $239.11 in early December, well above the $137.77 close on Dec 17, and a Barchart tally in mid-November counted 41 of 52 analysts at Buy or Strong Buy. Business results remain strong: trailing-12-month revenue was about $362 billion with a net profit margin above 60%.",
-  "The news flow, however, has been negative. Yahoo Finance reported that CEO Jensen Huang's resignation was disclosed with quarterly results and that the board reinstated him on Nov 23; a delayed quarterly report (10-Q) then disclosed a 'material weakness' in internal controls (a flaw in how the company checks its own accounting) along with SEC and DOJ probes. Congress is also scrutinizing chips reaching China. The stock fell to a 52-week low of $118.25 on Dec 16.",
-  "Analysts have responded by keeping Buy ratings while lowering targets (Citi, Mizuho, TD Cowen, CLSA) and a few downgraded to Hold (HSBC, Aletheia). The Dec 17 jump of about 12% on reports of a large Anthropic chip purchase shows demand for its products is intact, so the overall picture is mixed: strong fundamentals and bullish ratings against unusual governance and legal uncertainty."
+  "Ratings remain positive. LSEG data cited by Yahoo Finance on Dec 15 showed 52 of 64 analysts at Buy or Strong Buy, 10 at Hold and 2 at Sell, with a median price target of $230, about 63% above the $141.22 close on Dec 18. Yahoo Finance's average one-year target was $239.11 in early December. The business itself is still growing fast: trailing-12-month revenue was about $362 billion with a profit margin above 60%.",
+  "Targets, however, keep coming down. In December Bank of America cut its target to $180 from $280, StoneX to $200 from $270, Citi to $190 from $240, UBS to $170 from $220 and Rosenblatt to $250 from $300. Reasons include CEO Jensen Huang's resignation and reinstatement, a 'material weakness' in internal controls (a flaw in how the company checks its own accounting) disclosed in a delayed 10-Q, SEC and DOJ probes, tighter China export rules, and worries that AI customers are struggling to finance their spending. On Dec 18 a board letter to Sen. Cory Booker raised fresh questions about when the board decided to bring Huang back.",
+  "Late in the week the news improved. The stock jumped 11.75% on Dec 17 after Commerce Secretary Howard Lutnick said Huang should not face charges and Bloomberg reported Anthropic was seeking about $17 billion to buy Nvidia chips, then added 2.5% on Dec 18 despite Micron's disappointing forecast. Overall the view is mixed: strong demand and bullish ratings versus governance, legal and policy uncertainty and falling targets."
  ],
  "bull": {
-  "thesis": "AI demand is still growing fast and the stock now trades at a low multiple of earnings compared with its own history.",
+  "thesis": "AI demand is still strong and the stock trades at a low multiple of earnings after a roughly 42% fall from its high.",
   "points": [
    "Trailing-12-month revenue was $361.8 billion with a 62.5% profit margin, and quarterly revenue grew 103% year over year (Yahoo Finance key statistics).",
-   "At $137.77 the stock trades at about 14.8 times trailing earnings per share of $9.31, and about 8.7 times Yahoo's forward earnings estimate; a forward P/E compares price with expected next-year profit.",
-   "Yahoo Finance reported Anthropic was in talks to buy about $17 billion of Nvidia hardware, a sign that big AI customers are still spending.",
-   "The balance sheet is strong: about $97.7 billion of cash and short-term investments against $38.2 billion of debt.",
-   "Many analysts kept Buy ratings after the selloff, for example Bank of America ($280 target) and Goldman Sachs ($300 target)."
+   "At $141.22 the stock trades at about 15 times trailing earnings per share of $9.31 and roughly 9 times forward (expected next-year) earnings.",
+   "Bloomberg, cited by Yahoo Finance, reported Anthropic is seeking about $17 billion to buy Nvidia chips, a sign that big AI customers are still buying.",
+   "The LSEG median target of $230 implies about 63% upside from the Dec 18 close, and 52 of 64 analysts still rate it Buy or Strong Buy.",
+   "Commerce Secretary Lutnick told the Senate he did not think Huang should be indicted, which analyst Dan Ives called a win for Huang and Nvidia."
   ]
  },
  "bear": {
-  "thesis": "Governance, legal and political risks have made the outlook harder to judge, and price targets are falling.",
+  "thesis": "Governance, legal, export-policy and customer-financing risks are pushing analysts to cut estimates and targets.",
   "points": [
-   "The delayed 10-Q disclosed a material weakness in internal controls plus SEC and DOJ probes, according to a Dec 17 Yahoo Finance article.",
-   "Leadership uncertainty: Jensen Huang's resignation and later reinstatement by the board unsettled investors.",
-   "The stock lost nearly 50% (about $2.9 trillion) from its October peak to mid-December, and beta of 2.32 means it has historically moved more than twice as much as the market.",
-   "Congressional concerns about chips reaching China and testimony on export controls could limit sales; Baird's Ted Mortensen also flagged competition from Amazon and Google custom chips.",
-   "Several firms cut targets sharply, such as CLSA to $255 from $425 and TD Cowen to $200 from $275, and HSBC downgraded to Hold with a $170 target."
+   "The delayed 10-Q disclosed a material weakness in internal controls plus SEC and DOJ probes, and a Dec 18 board letter contradicted the chairman's earlier statement about Huang's return.",
+   "Bank of America cut its target to $180 from $280, UBS to $170 from $220 and Argus to $175 from $220 in December.",
+   "StoneX estimates that renting rather than selling Vera Rubin systems abroad could shift about $31 billion a year of upfront sales into multi-year rentals, and argues financing, not demand, is now the main limit on AI projects.",
+   "Citi cut its 2028 EPS forecast about 10% and now values the stock at 12 times projected 2027 earnings, down from 15 times, citing expected tighter controls on AI chip shipments through Southeast Asia.",
+   "The stock hit a 52-week low of $118.25 on Dec 16, and its beta of 2.25 means it has historically moved more than twice as much as the market."
   ]
  },
  "moves": [
-  {"date": "Reported Dec 8, 2026", "firm": "Citi", "action": "Lowered target", "rating": "Buy", "target": "$190 (from $225)", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html"},
-  {"date": "Reported Dec 8, 2026", "firm": "Bank of America", "action": "Maintained", "rating": "Buy", "target": "$280", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html"},
-  {"date": "Reported Dec 8, 2026", "firm": "Bernstein", "action": "Reiterated", "rating": "Outperform", "target": "$200", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html"},
-  {"date": "Reported Nov 16, 2026", "firm": "HSBC", "action": "Downgraded", "rating": "Hold (from Buy)", "target": "$170", "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"},
-  {"date": "Reported Nov 16, 2026", "firm": "CLSA", "action": "Downgraded", "rating": "Outperform (from High-Conviction Outperform)", "target": "$255 (from $425)", "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"},
-  {"date": "Reported Nov 16, 2026", "firm": "TD Cowen", "action": "Lowered target", "rating": "Buy", "target": "$200 (from $275)", "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"},
-  {"date": "Reported Nov 16, 2026", "firm": "Mizuho", "action": "Lowered target", "rating": "Outperform", "target": "$220 (from $250)", "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"},
-  {"date": "Reported Nov 9, 2026", "firm": "Aletheia Capital", "action": "Downgraded", "rating": "Hold (from Buy)", "target": "Withdrawn (was $340)", "url": "https://finance.yahoo.com/markets/stocks/articles/only-one-analyst-rates-nvidia-122724930.html"},
-  {"date": "Reported Nov 9, 2026", "firm": "Goldman Sachs", "action": "Reiterated", "rating": "Buy", "target": "$300", "url": "https://finance.yahoo.com/markets/stocks/articles/only-one-analyst-rates-nvidia-122724930.html"}
+  {
+   "date": "2026-12-15",
+   "firm": "Bank of America",
+   "action": "Lowered target",
+   "rating": "Buy",
+   "target": "$180 (from $280)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
+  },
+  {
+   "date": "Reported Dec 15, 2026",
+   "firm": "Argus",
+   "action": "Lowered target",
+   "rating": "Not stated",
+   "target": "$175 (from $220)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
+  },
+  {
+   "date": "2026-12-11",
+   "firm": "StoneX",
+   "action": "Lowered target",
+   "rating": "Buy",
+   "target": "$200 (from $270)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-star-analyst-revamps-nvidia-020300372.html"
+  },
+  {
+   "date": "2026-12-10",
+   "firm": "Rosenblatt",
+   "action": "Lowered target",
+   "rating": "Not stated",
+   "target": "$250 (from $300)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
+  },
+  {
+   "date": "2026-12-07",
+   "firm": "UBS",
+   "action": "Lowered target",
+   "rating": "Not stated",
+   "target": "$170 (from $220)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
+  },
+  {
+   "date": "Reported Dec 7, 2026",
+   "firm": "Citi",
+   "action": "Lowered target",
+   "rating": "Buy",
+   "target": "$190 (from $240)",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html"
+  },
+  {
+   "date": "Reported Nov 16, 2026",
+   "firm": "HSBC",
+   "action": "Downgraded",
+   "rating": "Hold (from Buy)",
+   "target": "$170",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"
+  },
+  {
+   "date": "Reported Nov 16, 2026",
+   "firm": "CLSA",
+   "action": "Downgraded",
+   "rating": "Outperform (from High-Conviction Outperform)",
+   "target": "$255 (from $425)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"
+  },
+  {
+   "date": "Reported Nov 16, 2026",
+   "firm": "TD Cowen",
+   "action": "Lowered target",
+   "rating": "Buy",
+   "target": "$200 (from $275)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"
+  },
+  {
+   "date": "Reported Nov 16, 2026",
+   "firm": "Mizuho",
+   "action": "Lowered target",
+   "rating": "Outperform",
+   "target": "$220 (from $250)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"
+  }
  ],
  "catalysts": [
   "Fourth-quarter fiscal 2027 earnings, listed by Yahoo Finance for Feb 24, 2027.",
-  "Progress on the SEC and DOJ probes and on fixing the internal-controls weakness disclosed in the delayed 10-Q.",
-  "Board and leadership decisions around CEO Jensen Huang.",
-  "U.S. chip export-control policy toward China following Commerce Secretary Lutnick's congressional testimony.",
-  "Confirmation of large AI customer orders, such as the reported Anthropic hardware purchase."
+  "Progress on the SEC and DOJ probes, fixing the internal-controls weakness, and further questions from Congress about the board's decision to reinstate Jensen Huang.",
+  "Commerce Department rules on chip location-verification and China export controls, and final terms of Nvidia's proposed overseas chip-rental model.",
+  "Confirmation of large AI customer orders, such as Anthropic's reported $17 billion chip purchase, and signs of whether AI customers can keep financing their spending.",
+  "Further analyst target changes as estimates are reset."
  ],
  "sources": [
-  {"title": "Yahoo Finance: NVDA historical prices", "url": "https://finance.yahoo.com/quote/NVDA/history/"},
-  {"title": "Yahoo Finance: NVDA quote summary (1y target estimate, earnings date)", "url": "https://finance.yahoo.com/quote/NVDA/"},
-  {"title": "Yahoo Finance: NVDA key statistics", "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"},
-  {"title": "Yahoo Finance (Barchart): Why at Least 1 Analyst Says Nvidia Stock Has Already Bottomed (rating counts)", "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"},
-  {"title": "Yahoo Finance (TipRanks): Nvidia Stock Price Forecast", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-price-forecast-top-215240354.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Only One Analyst Rates Nvidia a Sell", "url": "https://finance.yahoo.com/markets/stocks/articles/only-one-analyst-rates-nvidia-122724930.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Nvidia Stock Hits a New Low", "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-low-where-124753466.html"},
-  {"title": "Yahoo Finance: Nvidia stock jumps as investors eye Lutnick hearing, Micron earnings", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-jumps-as-investors-eye-lutnick-hearing-micron-earnings-145240840.html"},
-  {"title": "Yahoo Finance: Nvidia stock sinks further, erases 50% of its market cap", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html"}
+  {
+   "title": "Yahoo Finance: Letter raises questions about when Nvidia board decided to bring back Jensen Huang (Dec 18 close)",
+   "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia Stock Erases Its Comeback Rally (LSEG counts, median target, target cuts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
+  },
+  {
+   "title": "Yahoo Finance (TheStreet): 5-star analyst revamps Nvidia target (StoneX)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/5-star-analyst-revamps-nvidia-020300372.html"
+  },
+  {
+   "title": "Yahoo Finance: Citi cuts Nvidia price target 20%",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-stock-warning-citi-cuts-price-target-20-on-governance-worries-and-ai-chip-curbs-095636674.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia shares jump nearly 12% as Lutnick says Huang should not face charges",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia reportedly puts finishing touches on chip rental plan",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-puts-finishing-touches-042254523.html"
+  },
+  {
+   "title": "Yahoo Finance: Micron's disappointing guidance drags down Nvidia and other chip stocks",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html"
+  },
+  {
+   "title": "Yahoo Finance: NVDA quote summary (1y target estimate, earnings date)",
+   "url": "https://finance.yahoo.com/quote/NVDA/"
+  },
+  {
+   "title": "Yahoo Finance: NVDA key statistics",
+   "url": "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Why at Least 1 Analyst Says Nvidia Stock Has Already Bottomed (rating split, HSBC/CLSA/TD Cowen/Mizuho moves)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-least-1-analyst-says-154858884.html"
+  }
  ]
 }

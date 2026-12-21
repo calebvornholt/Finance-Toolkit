@@ -1,22 +1,22 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
  "exchange": "NasdaqGS",
  "sector": "Consumer Cyclical",
  "industry": "Auto Manufacturers",
  "description": "Tesla designs, builds and sells electric cars and SUVs, and earns extra automotive revenue from regulatory credits, service, insurance, Supercharging, financing and its paid Full Self-Driving (FSD) software. Its second business, Energy Generation and Storage, sells and leases solar systems and batteries such as Powerwall for homes and Megapack for utilities. Investors also value the company on future bets such as robotaxis and the Optimus humanoid robot, which do not yet produce meaningful profit.",
- "asOf": "Dec 18, 2026, 2:35 PM ET (intraday, market open; delayed quote), Yahoo Finance. Previous close $376.03 on Dec 17, 2026.",
- "price": 388.62,
- "change": 3.35,
- "marketCap": 1535.0,
+ "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; previous close $376.03 on Dec 17. Pre-market Dec 21 at 7:35 AM ET: $400.36 (+1.79%).",
+ "price": 393.33,
+ "change": 4.6,
+ "marketCap": 1550.0,
  "sharesOut": 3.95,
  "beta": 1.71,
  "dividendYield": 0,
  "week52High": 498.83,
  "week52Low": 297.38,
- "pe": 427.1,
- "forwardPe": 182.8,
+ "pe": 432.0,
+ "forwardPe": 185.0,
  "eps": 0.91,
  "financials": {
   "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics; operating income derived from the 3.03% operating margin, FCF = operating cash flow $18.71B minus capex $15.41B, equity derived from the 18.3% debt-to-equity ratio)",
@@ -33,56 +33,217 @@
   "currentAssets": null,
   "currentLiabilities": null
  },
- "analyst": {"targetMean": 422.71, "rating": "Moderate Buy"},
+ "analyst": {
+  "targetMean": 406.91,
+  "rating": "Moderate Buy"
+ },
  "history": {
   "monthly": [
-   {"m": "2025-12", "close": 449.72},
-   {"m": "2026-01", "close": 430.41},
-   {"m": "2026-02", "close": 402.51},
-   {"m": "2026-03", "close": 371.75},
-   {"m": "2026-04", "close": 381.63},
-   {"m": "2026-05", "close": 435.79},
-   {"m": "2026-06", "close": 420.60},
-   {"m": "2026-07", "close": 311.21},
-   {"m": "2026-08", "close": 367.95},
-   {"m": "2026-09", "close": 354.81},
-   {"m": "2026-10", "close": 399.81},
-   {"m": "2026-11", "close": 413.73},
-   {"m": "2026-12", "close": 388.62}
+   {
+    "m": "2025-12",
+    "close": 449.72
+   },
+   {
+    "m": "2026-01",
+    "close": 430.41
+   },
+   {
+    "m": "2026-02",
+    "close": 402.51
+   },
+   {
+    "m": "2026-03",
+    "close": 371.75
+   },
+   {
+    "m": "2026-04",
+    "close": 381.63
+   },
+   {
+    "m": "2026-05",
+    "close": 435.79
+   },
+   {
+    "m": "2026-06",
+    "close": 420.6
+   },
+   {
+    "m": "2026-07",
+    "close": 311.21
+   },
+   {
+    "m": "2026-08",
+    "close": 367.95
+   },
+   {
+    "m": "2026-09",
+    "close": 354.81
+   },
+   {
+    "m": "2026-10",
+    "close": 399.81
+   },
+   {
+    "m": "2026-11",
+    "close": 413.73
+   },
+   {
+    "m": "2026-12",
+    "close": 393.33
+   }
   ],
   "yearly": [
-   {"y": 2021, "close": null},
-   {"y": 2022, "close": null},
-   {"y": 2023, "close": null},
-   {"y": 2024, "close": null},
-   {"y": 2025, "close": 449.72},
-   {"y": 2026, "close": 388.62}
+   {
+    "y": 2021,
+    "close": null
+   },
+   {
+    "y": 2022,
+    "close": null
+   },
+   {
+    "y": 2023,
+    "close": null
+   },
+   {
+    "y": 2024,
+    "close": null
+   },
+   {
+    "y": 2025,
+    "close": 449.72
+   },
+   {
+    "y": 2026,
+    "close": 393.33
+   }
   ]
  },
  "news": [
-  {"title": "Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-4-ai-rally-183338426.html", "summary": "Tesla rose with a broad AI-driven tech rally on no company news, while the author notes the stock trades at about 171 times forward earnings versus a five-year average of 109."},
-  {"title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.", "source": "Yahoo Finance", "date": "2026-12-17", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-down-18-2026-232002399.html", "summary": "EU member states voted on Dec. 15 in favor of Tesla's supervised Full Self-Driving system, which could widen paid FSD subscriptions after a year of flat revenue and a failed SpaceX merger."},
-  {"title": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside", "source": "Yahoo Finance", "date": "2026-12-14", "url": "https://finance.yahoo.com/markets/stocks/articles/stifel-cut-tesla-target-426-060035058.html", "summary": "Stifel kept its Buy rating but lowered its price target, pointing to FSD adoption, Robotaxi growth and Optimus as long-term drivers."},
-  {"title": "An Analyst Cuts Tesla's \"Price Target to $375.\" Here's What His 2030 EBITDA Math Needs", "source": "Yahoo Finance", "date": "2026-12-10", "url": "https://finance.yahoo.com/markets/stocks/articles/analyst-cuts-tesla-price-target-161805485.html", "summary": "Baird downgraded Tesla to Neutral from Outperform and cut its target to $375 from $475 after SpaceX merger talks ended on Dec. 7."},
-  {"title": "Tesla Is Down 14% in a Week and Now Flat Over Five Years. Could a $450 Offer Revive the SpaceX Deal?", "source": "Yahoo Finance", "date": "2026-12-09", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-down-14-week-now-190359423.html", "summary": "Tesla fell about 14% in a week after special committees could not agree on valuation for a SpaceX merger; Q3 revenue was $28.0B and free cash flow fell 62% to $1.53B."}
+  {
+   "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-20",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-week-135142088.html",
+   "summary": "Tesla rose 13% in the week to Dec. 18, helped by an EU vote backing its supervised driver-assist software in all 27 countries, planned FSD launches in four South American countries and a California DMV review of its driverless-testing application."
+  },
+  {
+   "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-20",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-jumped-13-week-145239222.html",
+   "summary": "Tesla closed Friday at $393.33 (+4.60%), its highest close since Dec. 4, and Texas announced a $40 million grant toward an $8 billion chip research fab expansion at Giga Texas, but the stock trades at 432 times trailing earnings."
+  },
+  {
+   "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees \"Legitimate Multitrillion-Dollar Opportunity\"",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
+   "summary": "Seaport Global kept its Buy rating and raised its target to $483 from $475 on the robotaxi opportunity, while regulators said they are in contact with Tesla about a driverless Cybercab crash in Round Rock, Texas."
+  },
+  {
+   "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-recovers-bulk-losses-spacex-223404239.html",
+   "summary": "Tesla gained nearly 13% on the week, recovering most of the prior week's 15% drop after SpaceX merger talks ended, and the California DMV confirmed it is reviewing Tesla's driverless testing permit application."
+  },
+  {
+   "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-down-18-2026-232002399.html",
+   "summary": "EU member states voted on Dec. 15 in favor of Tesla's supervised Full Self-Driving system, which could widen paid FSD subscriptions after a year of flat revenue and a failed SpaceX merger."
+  }
  ],
  "peers": [
-  {"ticker": "GM", "name": "General Motors", "marketCap": 64.46, "pe": 16.61, "evEbitda": 9.16, "ps": 0.37, "grossMargin": 11.44, "netMargin": 2.12},
-  {"ticker": "F", "name": "Ford Motor", "marketCap": 47.56, "pe": null, "evEbitda": 67.80, "ps": 0.26, "grossMargin": null, "netMargin": null},
-  {"ticker": "RIVN", "name": "Rivian Automotive", "marketCap": 20.52, "pe": null, "evEbitda": null, "ps": 2.69, "grossMargin": 9.17, "netMargin": -45.88}
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "marketCap": 64.46,
+   "pe": 16.61,
+   "evEbitda": 9.16,
+   "ps": 0.37,
+   "grossMargin": 11.44,
+   "netMargin": 2.12
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor",
+   "marketCap": 47.56,
+   "pe": null,
+   "evEbitda": 67.8,
+   "ps": 0.26,
+   "grossMargin": null,
+   "netMargin": null
+  },
+  {
+   "ticker": "RIVN",
+   "name": "Rivian Automotive",
+   "marketCap": 20.52,
+   "pe": null,
+   "evEbitda": null,
+   "ps": 2.69,
+   "grossMargin": 9.17,
+   "netMargin": -45.88
+  }
  ],
  "sources": [
-  {"title": "Yahoo Finance: TSLA historical prices (live intraday quote Dec 18, 2026; daily closes Oct-Dec 2026)", "url": "https://nz.finance.yahoo.com/quote/TSLA/history/"},
-  {"title": "Yahoo Finance: TSLA historical prices (daily closes Oct 2025 - Oct 2026)", "url": "https://finance.yahoo.com/quote/TSLA/history/"},
-  {"title": "Yahoo Finance: TSLA news page (Dec 17, 2026 close $376.10)", "url": "https://nz.finance.yahoo.com/quote/TSLA/news/"},
-  {"title": "Yahoo Finance: TSLA quote summary (beta, 52-week range, 1y target $422.71, as of Dec 7, 2026)", "url": "https://uk.finance.yahoo.com/quote/TSLA/"},
-  {"title": "Yahoo Finance: TSLA key statistics (TTM to Sep 30, 2026)", "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/?.tsrc=applewf"},
-  {"title": "Yahoo Finance: TSLA cash flow (TTM capex)", "url": "https://finance.yahoo.com/quote/TSLA/cash-flow/"},
-  {"title": "Yahoo Finance: TSLA company profile", "url": "https://finance.yahoo.com/quote/TSLA/profile/"},
-  {"title": "Yahoo Finance: GM key statistics (as of Oct 26, 2026 close)", "url": "https://finance.yahoo.com/quote/GM/key-statistics/"},
-  {"title": "Yahoo Finance: Ford key statistics (as of Nov 13, 2026 close)", "url": "https://nz.finance.yahoo.com/quote/F/key-statistics/"},
-  {"title": "Yahoo Finance: Rivian key statistics (as of Nov 4, 2026 close)", "url": "https://finance.yahoo.com/quote/RIVN/key-statistics/"},
-  {"title": "Yahoo Finance: Tesla Rises 4% as AI Rally Lifts Nasdaq Ahead of Micron Earnings", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-4-ai-rally-183338426.html"},
-  {"title": "Yahoo Finance: A 65-Year-Old Who Bought 1,000 Tesla Shares at $311... (Dec 16 close $363.56)", "url": "https://finance.yahoo.com/markets/stocks/articles/65-old-bought-1-000-170400841.html"}
+  {
+   "title": "Yahoo Finance: TSLA analyst insights (Dec 18, 2026 close $393.33, Dec 21 pre-market, latest analyst ratings)",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/analyst-insights/"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Tesla Stock Jumped 13% in a Week. At 432 Times Earnings (market cap, P/E, consensus target $406.91, TTM financials)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-jumped-13-week-145239222.html"
+  },
+  {
+   "title": "Yahoo Finance: Tesla Just Gained 13% in a Week on Self-Driving Wins",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-week-135142088.html"
+  },
+  {
+   "title": "Yahoo Finance: Tesla Rises 3% as Seaport Lifts Target to $483",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-recovers-bulk-losses-spacex-223404239.html"
+  },
+  {
+   "title": "Yahoo Finance: TSLA quote summary (beta, 52-week range, earnings date)",
+   "url": "https://finance.yahoo.com/quote/TSLA"
+  },
+  {
+   "title": "Yahoo Finance: TSLA historical prices (live intraday quote Dec 18, 2026; daily closes Oct-Dec 2026)",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/history/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA historical prices (daily closes Oct 2025 - Oct 2026)",
+   "url": "https://finance.yahoo.com/quote/TSLA/history/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA key statistics (TTM to Sep 30, 2026)",
+   "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/?.tsrc=applewf"
+  },
+  {
+   "title": "Yahoo Finance: TSLA cash flow (TTM capex)",
+   "url": "https://finance.yahoo.com/quote/TSLA/cash-flow/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA company profile",
+   "url": "https://finance.yahoo.com/quote/TSLA/profile/"
+  },
+  {
+   "title": "Yahoo Finance: GM key statistics (as of Oct 26, 2026 close)",
+   "url": "https://finance.yahoo.com/quote/GM/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Ford key statistics (as of Nov 13, 2026 close)",
+   "url": "https://nz.finance.yahoo.com/quote/F/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Rivian key statistics (as of Nov 4, 2026 close)",
+   "url": "https://finance.yahoo.com/quote/RIVN/key-statistics/"
+  }
  ]
 }

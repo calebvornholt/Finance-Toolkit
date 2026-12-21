@@ -1,23 +1,23 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "description": "Apple designs and sells the iPhone, Mac computers, iPads and wearables such as Apple Watch and AirPods. The iPhone is the biggest money-maker, while a fast-growing services business (App Store fees, AppleCare, iCloud, Apple Pay, advertising and subscriptions like Apple Music and Apple TV) earns much higher profit margins than hardware.",
- "asOf": "Dec 16, 2026 close, Yahoo Finance (latest confirmed AAPL close; Dec 17 close not available from sources)",
- "price": 326.57,
- "change": -0.34,
- "marketCap": 4750,
+ "asOf": "Dec 18, 2026 close (4:00 p.m. ET), Yahoo Finance",
+ "price": 337.76,
+ "change": 2.75,
+ "marketCap": 4908,
  "sharesOut": 14.53,
  "beta": 1.07,
  "dividendYield": 0.33,
  "week52High": 360.83,
  "week52Low": 243.42,
- "pe": 36.37,
- "forwardPe": 34.7,
- "eps": 8.98,
+ "pe": 36.59,
+ "forwardPe": null,
+ "eps": 9.23,
  "financials": {
   "period": "FY2026 (fiscal year ended Sep 2026)",
   "revenue": 478.834,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 326.57
+    "close": 337.76
    }
   ],
   "yearly": [
@@ -115,53 +115,53 @@
    },
    {
     "y": 2026,
-    "close": 326.57
+    "close": 337.76
    }
   ]
  },
  "news": [
   {
-   "title": "Apple Stock Sinks to Its Lowest Since September",
+   "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html",
+   "summary": "Apple rose 2.75% to $337.76 on Friday on about 130 million shares, nearly triple normal volume, as investors weighed how its $8.5 billion Micron memory deal could affect costs and margins."
+  },
+  {
+   "title": "1 Major Red Flag for Apple Investors in 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/1-major-red-flag-apple-030002881.html",
+   "summary": "A Motley Fool column argues Apple looks expensive at about 37 times earnings (35 times fiscal 2027 estimates), versus about 17 for Alphabet and 23 for Amazon."
+  },
+  {
+   "title": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html",
+   "summary": "Apple is up about 21% in 2026, the best of the \"Magnificent Seven\" big tech stocks, and plans a busy 2027 product lineup including the iPhone 18, a redesigned iPhone 20 Pro and possible smart glasses."
+  },
+  {
+   "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
    "source": "Yahoo Finance",
    "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-sinks-lowest-since-142217564.html",
-   "summary": "Apple fell for a sixth straight session to $326.57, its lowest close since early September, as investors questioned whether its roughly 36x earnings valuation leaves room for disappointment."
+   "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html",
+   "summary": "MoffettNathanson warns Apple trades near 40 times forward earnings and that Google search payments, which could be up to a quarter of operating profit, are a risk."
   },
   {
    "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
    "source": "Yahoo Finance",
    "date": "2026-12-16",
    "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
-   "summary": "Apple expanded its memory-chip partnership with Micron, committing about $8.5 billion to buy memory from Micron's Virginia plant, with production expected to start in 2028."
-  },
-  {
-   "title": "Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List. Here's Why Some Analysts Are Wary",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html",
-   "summary": "Analysts worry about Apple's 37x forward price-to-earnings ratio, higher memory costs and slower AI progress, even as services revenue hit a record $31.57 billion last quarter."
-  },
-  {
-   "title": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-first-193959922.html",
-   "summary": "Apple began shipping Mac minis built at its Houston facility, part of its push to make more products in the U.S."
-  },
-  {
-   "title": "Citi Raises Apple Price Target to $400 on iPhone Outlook",
-   "source": "Yahoo Finance",
-   "date": "2026-12-14",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html",
-   "summary": "Citi kept its Buy rating and raised its target to $400 from $365, expecting iPhone shipments to grow to about 257 million in 2027 even as the overall smartphone market shrinks."
+   "summary": "Apple committed about $8.5 billion to buy memory chips from Micron's Virginia plant, with production expected to start in 2028."
   }
  ],
  "peers": [
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "marketCap": 3263.3,
-   "pe": 22.92,
+   "marketCap": 3358,
+   "pe": 23.6,
    "evEbitda": 17.6,
    "ps": 11.22,
    "grossMargin": 67.66,
@@ -201,15 +201,35 @@
  "sources": [
   {
    "title": "Yahoo Finance: Apple (AAPL) quote",
-   "url": "https://finance.yahoo.com/quote/AAPL/"
+   "url": "https://finance.yahoo.com/quote/AAPL"
   },
   {
-   "title": "Yahoo Finance: Apple (AAPL) quote (Dec 16 snapshot)",
-   "url": "https://finance-nimbus-production.finance.yahoo.com/quote/AAPL/"
+   "title": "Yahoo Finance: Apple (AAPL) analyst price targets",
+   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
   },
   {
    "title": "Yahoo Finance: Apple (AAPL) historical prices",
    "url": "https://finance.yahoo.com/quote/AAPL/history/"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) monthly historical prices",
+   "url": "https://sg.finance.yahoo.com/quote/AAPL/history/?interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
+  },
+  {
+   "title": "Yahoo Finance (Zacks): Stock Market News for Dec 18, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-18-140800609.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner",
+   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) quote",
+   "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"
   },
   {
    "title": "Yahoo Finance: Apple (AAPL) key statistics",
@@ -222,18 +242,6 @@
   {
    "title": "Yahoo Finance: Apple (AAPL) company profile",
    "url": "https://finance.yahoo.com/quote/AAPL/profile/?p=AAPL"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Sinks to Its Lowest Since September",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-sinks-lowest-since-142217564.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Bank of America Is Doubling Down on Apple",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-doubling-down-apple-140332802.html"
-  },
-  {
-   "title": "Yahoo Finance: Microsoft (MSFT) historical prices",
-   "url": "https://finance.yahoo.com/quote/MSFT/history/"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) key statistics",

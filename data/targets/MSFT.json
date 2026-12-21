@@ -1,14 +1,14 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "asOf": "Dec 17, 2026 close, Yahoo Finance; rating split as reported Nov 24, 2026",
- "price": 439.2,
+ "asOf": "Dec 18, 2026 close, Yahoo Finance; mean target from Yahoo Finance Dec 18; low/high and rating split as last reported (Nov 24 split, Dec 17 range)",
+ "price": 452.15,
  "sentiment": "Bullish",
- "oneLine": "Not one analyst rates Microsoft a Sell and the average target of about $637 is roughly 45% above the price, though the stock has dropped sharply since its last earnings report on worries about AI spending and cloud margins.",
+ "oneLine": "Not one analyst rates Microsoft a Sell and the average target of about $634 is roughly 40% above the price; the stock bounced about 3% on Friday, though it is still far below its November record on worries about AI spending.",
  "targets": {
   "low": 440,
-  "mean": 636.55,
+  "mean": 634.14,
   "median": null,
   "high": 870,
   "count": 58
@@ -22,9 +22,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analysts are overwhelmingly positive: about 58 cover the stock and none rate it a Sell. A Dec 17 tally counted 55 Buy or Strong Buy ratings and 3 Holds. The average 12-month price target, about $636.55, is far above the Dec 17 close of $439.20.",
-  "Several big firms backed the stock this month even as it fell. JPMorgan added it to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Tigress raised its target to $710. Citi trimmed its target to $650 from $680 on Dec 18 but kept a Buy rating.",
-  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026), which shrank free cash flow, and investors fear that much AI revenue depends on a few AI labs. Those concerns pushed the stock down about 17% in a month and about 10% for the year before Thursday's rebound."
+  "Analysts are overwhelmingly positive: about 58 cover the stock and none rate it a Sell. A Dec 17 tally counted 55 Buy or Strong Buy ratings and 3 Holds, and Barchart counts 42 of 51 as bullish. The average 12-month price target on Yahoo Finance, about $634, is roughly 40% above Friday's close of $452.15.",
+  "Big firms backed the stock as it fell. JPMorgan added it to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Citi trimmed its target to $650 from $680 on Dec 18 but kept a Buy rating. The stock trades at about 21.5 times forward earnings (price divided by expected next-year earnings), below its historical average, which bulls see as a discount.",
+  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026), which shrank free cash flow, and investors fear much AI revenue depends on a few AI labs. The stock closed Dec 17 about 21% below its Nov. 4 record of $555.80, then rose 4% Thursday and 2.95% Friday in a broad tech rally; Trefis takes a more cautious \"hold\" view."
  ],
  "bull": {
   "thesis": "Booming Azure cloud and AI demand, backed by a huge contracted backlog, should drive strong earnings growth.",
@@ -43,7 +43,7 @@
    "Quarterly free cash flow was $18.6 billion against $45.2 billion of capex in fiscal Q1 2027, and calendar-year capex is running near $170 billion.",
    "Cloud gross margin is expected to fall to roughly 65%.",
    "Citi cut its Microsoft 365 cloud growth estimate to 17.4% from 19% after the Nov. 12-13 Outlook outage, and sees Azure growth possibly slowing toward 38% once a revenue-share cap with an AI lab is hit.",
-   "The shares have underperformed peers by 17% since the last earnings report and are down about 10% this year."
+   "The shares were about 21% below their Nov. 4 record of $555.80 as of Dec 17 and are down for 2026 even after Friday's rebound; Trefis values the stock at about $402-$482 using 20-24 times fiscal 2027 EPS."
   ]
  },
  "moves": [
@@ -53,7 +53,7 @@
    "action": "Lowered target",
    "rating": "Buy",
    "target": "$650 (from $680)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-near-131514731.html"
   },
   {
    "date": "2026-12-18",
@@ -88,6 +88,22 @@
   "News on AI partners such as OpenAI and how much of Microsoft's AI revenue depends on them"
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) quote",
+   "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Citi Cut Its Microsoft Target, but Still Sees 44% Upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-still-051917484.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-appears-attractively-valued-130743053.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-2027-rebound-625-110259689.html"
+  },
   {
    "title": "Yahoo Finance: Citi cuts Microsoft target on near-term headwinds, says shares attractive for 2027",
    "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html"
