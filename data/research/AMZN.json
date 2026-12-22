@@ -1,25 +1,25 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Dec 18, 2026 close ($264.38, +1.91%), as reported in a Yahoo Finance article dated Dec 20",
- "price": 264.38,
- "change": 1.91,
- "marketCap": 2860.0,
+ "asOf": "Dec 21, 2026 close ($269.62, +5.24, +1.98%) per Yahoo Finance; pre-market Dec 22 at 7:44 a.m. ET was $269.75 (+0.05%)",
+ "price": 269.62,
+ "change": 1.98,
+ "marketCap": 2916.7,
  "sharesOut": 10.81,
  "beta": 1.5,
  "dividendYield": 0,
  "week52High": 287.2,
  "week52Low": 196.0,
- "pe": 21.37,
- "forwardPe": 24.56,
+ "pe": 21.8,
+ "forwardPe": 25.05,
  "eps": 12.37,
  "financials": {
-  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter. Market cap ($2.86T at the Dec 18 close) from Yahoo Finance; P/E = Dec 18 close / TTM EPS $12.37; forward P/E rescaled from Yahoo's 24.1 to the Dec 18 price.",
+  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter. Market cap rescaled from Yahoo's $2.86T (Dec 18 close) to the Dec 21 close of $269.62; P/E = Dec 21 close / TTM EPS $12.37; forward P/E rescaled from Yahoo's 24.1 to the Dec 21 price.",
   "revenue": 797.46,
   "revenuePrior": null,
   "grossProfit": 409.68,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 264.38
+    "close": 269.62
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 264.38
+    "close": 269.62
    }
   ]
  },
  "news": [
+  {
+   "title": "Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://ca.finance.yahoo.com/news/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html",
+   "summary": "Yahoo Finance reports that Amazon's new nuclear power deal lifted shares of power producer Vistra and reactor developer X-Energy on Monday."
+  },
+  {
+   "title": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-21",
+   "url": "https://ca.finance.yahoo.com/news/amazon-stock-rises-locks-1-192554434.html",
+   "summary": "Amazon shares rose after it secured 1,872 megawatts of nuclear power to run its data centers; the stock closed up 1.98% at $269.62."
+  },
+  {
+   "title": "Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-21",
+   "url": "https://ca.finance.yahoo.com/news/amazon-signs-20-1-872-192634558.html",
+   "summary": "Amazon signed a 20-year agreement covering 1,872 megawatts of nuclear power, and shares of power producer Vistra rose 5% on the news."
+  },
+  {
+   "title": "X-energy Stock Surges 17% on Amazon-Backed Nuclear Project",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-21",
+   "url": "https://ca.finance.yahoo.com/news/x-energy-stock-surges-17-180207088.html",
+   "summary": "Shares of reactor developer X-Energy jumped 17% after news of a nuclear project backed by Amazon."
+  },
   {
    "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
    "source": "Yahoo Finance",
    "date": "2026-12-20",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html",
    "summary": "Amazon closed at $264.38 (+1.91%) on Dec 18; its Anthropic stake has lifted reported profit through paper gains that could reverse, so AWS growth is the number to watch at the next earnings report, likely in early February."
-  },
-  {
-   "title": "Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This Much by the End of 2027",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-10-000-investment-amazon-142002522.html",
-   "summary": "A Motley Fool writer points to AWS growth above 39%, a $578 billion backlog and a $25 billion custom-chip run rate, and argues the stock could reach about $421 by the end of 2027."
-  },
-  {
-   "title": "Amazon Stock Just Flashed a Rare Signal That Typically Signals a Big Move Higher",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-just-flashed-rare-154222346.html",
-   "summary": "A Barchart technical analysis notes 8 of the last 10 weekly candles were down, a pattern that has often preceded a rebound, while noting the stock has traded sideways since late summer."
-  },
-  {
-   "title": "Amazon Warns of 5,000 Jobs at Risk as New York Approves Delivery Protection Act",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-warns-5-000-jobs-182632453.html",
-   "summary": "New York City's Council passed a law limiting how Amazon controls its delivery contractors; Amazon says it could add up to $5 per order and put 5,000 jobs at risk."
-  },
-  {
-   "title": "Jim Cramer Says AMZN Stock Is Ready To 'Break Out' Even As Amazon's NYC Delivery Model Faces Major Shake-Up",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-amzn-stock-061425717.html",
-   "summary": "Cramer pointed to AWS revenue growth of 39% in the third quarter, its fastest in nearly five years, as a reason the stock could break out."
   }
  ],
  "peers": [
@@ -199,6 +199,26 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: AMZN news and quote (Dec 21 close $269.62, Dec 22 pre-market)",
+   "url": "https://ca.finance.yahoo.com/quote/AMZN/news/"
+  },
+  {
+   "title": "Yahoo Finance: Amazon's nuclear deal lights up Vistra and X-Energy stocks",
+   "url": "https://ca.finance.yahoo.com/news/amazons-nuclear-deal-lights-up-vistra-and-x-energy-stocks-211624283.html"
+  },
+  {
+   "title": "Yahoo Finance: Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
+   "url": "https://ca.finance.yahoo.com/news/amazon-stock-rises-locks-1-192554434.html"
+  },
+  {
+   "title": "Yahoo Finance: Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5%",
+   "url": "https://ca.finance.yahoo.com/news/amazon-signs-20-1-872-192634558.html"
+  },
+  {
+   "title": "Yahoo Finance: X-energy Stock Surges 17% on Amazon-Backed Nuclear Project",
+   "url": "https://ca.finance.yahoo.com/news/x-energy-stock-surges-17-180207088.html"
+  },
   {
    "title": "Yahoo Finance: Amazon and Google Now Own About $575 Billion of Anthropic Stock (Dec 18 close and market value)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html"

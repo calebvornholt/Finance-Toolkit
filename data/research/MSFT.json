@@ -1,21 +1,21 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 18, 2026 close (4:00 p.m. ET), Yahoo Finance",
- "price": 452.15,
- "change": 2.95,
- "marketCap": 3358,
+ "asOf": "Dec 21, 2026 close (4:00 p.m. ET), Yahoo Finance; pre-market Dec 22 at 7:44 a.m. ET was $461.45 (+0.59%)",
+ "price": 458.76,
+ "change": 1.46,
+ "marketCap": 3407,
  "sharesOut": 7.43,
  "beta": 1.06,
  "dividendYield": 0.89,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 23.6,
+ "pe": 23.94,
  "forwardPe": null,
  "eps": 19.16,
  "financials": {
@@ -35,7 +35,7 @@
  },
  "analyst": {
   "targetMean": 634.14,
-  "rating": "Buy (no Sell ratings among about 58 analysts)"
+  "rating": "Buy (14 Strong Buy, 41 Buy, 3 Hold, no Sells among 58 analysts)"
  },
  "history": {
   "monthly": [
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 452.15
+    "close": 458.76
    }
   ],
   "yearly": [
@@ -115,11 +115,18 @@
    },
    {
     "y": 2026,
-    "close": 452.15
+    "close": 458.76
    }
   ]
  },
  "news": [
+  {
+   "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-investors-lost-10-month-120703057.html",
+   "summary": "24/7 Wall St. notes Microsoft closed Monday at $458.76 after a 7% rebound last week; Tigress Financial's $710 target is the highest active call, versus a $634.14 consensus."
+  },
   {
    "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
    "source": "Yahoo Finance",
@@ -147,13 +154,6 @@
    "date": "2026-12-18",
    "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-2027-rebound-625-110259689.html",
    "summary": "Trefis notes the stock closed Dec 17 about 21% below its Nov. 4 record of $555.80 and takes a more cautious \"hold or buy gradually\" view based on fiscal 2027 EPS of about $20."
-  },
-  {
-   "title": "Microsoft Has 55 Buy Ratings and No Sells. JPMorgan Says the Selloff Is a Buying Opportunity",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-55-buy-ratings-no-131737756.html",
-   "summary": "JPMorgan reiterated its Overweight rating and added Microsoft to its Analyst Focus List after the stock fell about 17% in a month on worries about AI spending."
   }
  ],
  "peers": [
@@ -199,6 +199,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance Hong Kong: Microsoft (MSFT) quote",
+   "url": "https://hk.finance.yahoo.com/quote/msft"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-investors-lost-10-month-120703057.html"
+  },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) quote",
    "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"

@@ -1,22 +1,22 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Dec 18, 2026 close (Yahoo Finance); pre-market Dec 21 at 7:44 a.m. ET was $727.14 (+2.06%)",
- "price": 712.46,
- "change": 1.23,
- "marketCap": 1821,
+ "asOf": "Dec 21, 2026 close (Yahoo Finance); pre-market Dec 22 at 7:44 a.m. ET was $726.22 (+0.52%)",
+ "price": 722.49,
+ "change": 1.41,
+ "marketCap": 1847,
  "sharesOut": 2.48,
  "beta": 1.26,
  "dividendYield": 0.3,
  "week52High": 779.82,
  "week52Low": 520.26,
- "pe": 24.31,
- "forwardPe": 20.06,
+ "pe": 24.65,
+ "forwardPe": null,
  "eps": 29.31,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 712.46
+    "close": 722.49
    }
   ],
   "yearly": [
@@ -115,11 +115,18 @@
    },
    {
     "y": 2026,
-    "close": 712.46
+    "close": 722.49
    }
   ]
  },
  "news": [
+  {
+   "title": "RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html",
+   "summary": "RBC named Meta a top 'Best Idea' for 2027, citing growing use of its Muse AI products, and the article notes Muse just launched in India with paid plans of about $17 and $98 a month plus a free tier."
+  },
   {
    "title": "Meta Will Give Employees Monthly AI Token Budgets Starting in January",
    "source": "Yahoo Finance (24/7 Wall St.)",
@@ -147,13 +154,6 @@
    "date": "2026-12-11",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
    "summary": "JPMorgan named Meta a top internet pick for 2027 and expects 2027 to be the low point for big tech free cash flow before it improves."
-  },
-  {
-   "title": "Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-09",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html",
-   "summary": "Stifel restarted coverage with a Buy rating and a $765 target, citing AI-driven ad gains and the Muse AI agent."
   }
  ],
  "peers": [
@@ -200,8 +200,12 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: META quote (Dec 18, 2026 close, pre-market Dec 21, market cap, P/E, EPS, beta, dividend, 1y target)",
-   "url": "https://finance.yahoo.com/quote/META?webview=1"
+   "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, market cap, P/E, EPS, beta, dividend, 52-week range, 1y target)",
+   "url": "https://finance.yahoo.com/quote/meta"
+  },
+  {
+   "title": "Yahoo Finance: META technical analysis page (Dec 21, 2026 close)",
+   "url": "https://finance.yahoo.com/quote/META/technical-analysis"
   },
   {
    "title": "Yahoo Finance: META key statistics (Dec 16, 2026: forward P/E basis)",
@@ -232,6 +236,10 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
   },
   {
+   "title": "Yahoo Finance (GuruFocus): RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
+  },
+  {
    "title": "Yahoo Finance (24/7 Wall St.): Meta Will Give Employees Monthly AI Token Budgets Starting in January",
    "url": "https://finance.yahoo.com/technology/ai/articles/meta-employees-monthly-ai-token-183235260.html"
   },
@@ -246,10 +254,6 @@
   {
    "title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
-  },
-  {
-   "title": "Yahoo Finance: Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)",

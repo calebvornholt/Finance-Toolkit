@@ -1,11 +1,11 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "asOf": "Dec 18, 2026 close, as reported by Yahoo Finance",
- "price": 264.38,
+ "asOf": "Dec 21, 2026 close ($269.62, +5.24, +1.98%) per Yahoo Finance; pre-market Dec 22 at 7:44 a.m. ET was $269.75 (+0.05%)",
+ "price": 269.62,
  "sentiment": "Bullish",
- "oneLine": "Nearly all analysts rate Amazon a Buy and several raised targets in December on faster AWS cloud growth, though heavy AI spending has pushed free cash flow negative.",
+ "oneLine": "Nearly all analysts rate Amazon a Buy on faster AWS cloud growth, and the stock rose 2% on Dec 21 after a long-term nuclear power deal, though heavy AI spending has pushed free cash flow negative.",
  "targets": {
   "low": 230.0,
   "mean": 326.65,
@@ -22,8 +22,8 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analyst support is close to unanimous. A late-November count published on Yahoo Finance showed 59 of 61 analysts rating Amazon a Buy or Strong Buy and none rating it a Sell. Yahoo Finance's average price target was $326.65 in mid-December, about 24% above the $264.38 close on Dec 18.",
-  "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick.",
+  "Analyst support is close to unanimous. A late-November count published on Yahoo Finance showed 59 of 61 analysts rating Amazon a Buy or Strong Buy and none rating it a Sell. Yahoo Finance's average price target was $326.65 in mid-December, about 21% above the $269.62 close on Dec 21.",
+  "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick. On Dec 21 the stock rose 1.98% after Amazon signed a 20-year deal for 1,872 megawatts of nuclear power from Vistra, which helps secure the electricity its AI data centers need.",
   "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; TD Cowen estimates Amazon could burn $152 billion over two years. Part of recent profit also comes from paper gains on its Anthropic stake, which can reverse. New delivery rules in New York City are a smaller, local risk. Overall the view is bullish, with spending discipline as the key question."
  ],
  "bull": {
@@ -32,14 +32,15 @@
    "AWS revenue grew 39.3% to $46.0 billion in the third quarter, and AWS produced about 63% of Amazon's operating income while making up under a quarter of sales.",
    "UBS cited a $578 billion AWS backlog (signed contracts not yet billed) and management's outlook for AWS growth above 40% in 2027 and 2028.",
    "North America operating income rose to $8.7 billion from $4.8 billion, helped by advertising, which Wells Fargo expects to keep supporting retail margins.",
-   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $264.38 the stock trades at about 21 times trailing earnings, versus a 5-year average forward P/E of about 47x cited by TIKR.",
-   "December target increases: Wells Fargo to $360 from $326, TD Cowen to $360 from $340, and Rosenblatt reiterated $360."
+   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $269.62 the stock trades at about 22 times trailing earnings, versus a 5-year average forward P/E of about 47x cited by TIKR.",
+   "December target increases: Wells Fargo to $360 from $326, TD Cowen to $360 from $340, and Rosenblatt reiterated $360.",
+   "Power supply: a 20-year, 1,872 MW nuclear deal with Vistra (announced Dec 21) helps lock in the electricity AWS needs to grow AI capacity."
   ]
  },
  "bear": {
   "thesis": "Huge AI spending is eating up cash, and returns are not yet proven.",
   "points": [
-   "Capital expenditure of about $215.2 billion over the 12 months to Sep 30, 2026 exceeded operating cash flow of $168.3 billion, leaving free cash flow of about -$46.9 billion.",
+   "Capital expenditure of about $215.2 billion over the 12 months to Sep 30, 2026 exceeded operating cash flow of $168.3 billion, leaving free cash flow of about -$46.9 billion. Long-term power deals such as the new 20-year nuclear agreement add to these commitments.",
    "Total debt (including leases) was $304.8 billion versus $114.2 billion of cash, according to Yahoo Finance key statistics.",
    "Stifel noted the risk that AI demand cools after the current spending wave ends.",
    "AWS growth of 39% was below the 'as high as 42%' some investors hoped for, and several firms trimmed targets after the October earnings (Citizens to $275 from $315, Baird to $300 from $310).",
@@ -129,13 +130,25 @@
   }
  ],
  "catalysts": [
-  "Fourth-quarter 2026 earnings, likely in early February 2027 according to Yahoo Finance, including holiday-season retail results and AWS growth.",
+  "Fourth-quarter 2026 earnings, estimated for Feb 4, 2027 by Yahoo Finance, including holiday-season retail results and AWS growth.",
   "Amazon's 2027 capital spending plans and whether free cash flow turns positive.",
   "Evidence that AWS growth accelerates into the low-40% range in 2027, as TD Cowen, BofA and Stifel expect.",
   "Anthropic's valuation, which moves the paper gains in Amazon's reported profit.",
   "New York City's Delivery Protection Act: the mayor's signature and any legal challenge by Amazon."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: AMZN news and quote (Dec 21 close, Dec 22 pre-market)",
+   "url": "https://ca.finance.yahoo.com/quote/AMZN/news/"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Amazon Signs a 20-Year, 1,872 MW Nuclear Deal",
+   "url": "https://ca.finance.yahoo.com/news/amazon-signs-20-1-872-192634558.html"
+  },
+  {
+   "title": "Yahoo Finance: AMZN quote summary (earnings date est. Feb 4, 2027)",
+   "url": "https://finance.yahoo.com/quote/amzn"
+  },
   {
    "title": "Yahoo Finance: Amazon and Google Now Own About $575 Billion of Anthropic Stock (Dec 18 close)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-google-now-own-575-153830228.html"

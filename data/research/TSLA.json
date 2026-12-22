@@ -1,12 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
  "exchange": "NasdaqGS",
  "sector": "Consumer Cyclical",
  "industry": "Auto Manufacturers",
  "description": "Tesla designs, builds and sells electric cars and SUVs, and earns extra automotive revenue from regulatory credits, service, insurance, Supercharging, financing and its paid Full Self-Driving (FSD) software. Its second business, Energy Generation and Storage, sells and leases solar systems and batteries such as Powerwall for homes and Megapack for utilities. Investors also value the company on future bets such as robotaxis and the Optimus humanoid robot, which do not yet produce meaningful profit.",
- "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; previous close $376.03 on Dec 17. Pre-market Dec 21 at 7:35 AM ET: $400.36 (+1.79%).",
+ "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; the Mon Dec 21 close and Dec 22 pre-market price could not be confirmed from Yahoo Finance or WSJ. Yahoo Finance (GuruFocus) reported TSLA around $397.17 in Monday morning trading on Dec 21, up nearly 1%.",
  "price": 393.33,
  "change": 4.6,
  "marketCap": 1550.0,
@@ -121,39 +121,39 @@
  },
  "news": [
   {
+   "title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html",
+   "summary": "Tesla traded around $397.17 on Monday morning, up nearly 1%, as investors weighed an EU path to wider FSD use (possible rollout in late January 2027), California's driverless-testing review and a planned $8 billion chip fab near Giga Texas."
+  },
+  {
+   "title": "Why Did Nearly 710 Million Tesla (TSLA) Shares Vote Against Its Chair?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-nearly-710-million-171600300.html",
+   "summary": "At the Dec. 3 annual meeting nearly 710 million shares voted against board chair Robyn Denholm, far more than the roughly 128 million that opposed Elon Musk's re-election; Musk owns about 19.8% of Tesla."
+  },
+  {
+   "title": "What Must Be True To Buy Tesla Stock Now?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-tesla-stock-121015536.html",
+   "summary": "Trefis notes Tesla trades at about 12 times trailing sales versus about 3 times for the S&P 500, with an operating margin near 3.5% and free cash flow down to about $3.3 billion from $6.8 billion a year earlier."
+  },
+  {
+   "title": "Tom Lee Calls Tesla A 'Granny Shot' As Musk Sees Used Model S And X Outpricing New Ones",
+   "source": "Yahoo Finance",
+   "date": "2026-12-20",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-022301848.html",
+   "summary": "Fundstrat's Tom Lee backed Tesla after Musk said some used Model S/X cars could cost more than new ones; Tesla has dismantled its Fremont Model S/X line to make room for Optimus robots, while Stocktwits retail sentiment has been bearish for a week."
+  },
+  {
    "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
    "source": "Yahoo Finance",
    "date": "2026-12-20",
    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-just-gained-13-week-135142088.html",
    "summary": "Tesla rose 13% in the week to Dec. 18, helped by an EU vote backing its supervised driver-assist software in all 27 countries, planned FSD launches in four South American countries and a California DMV review of its driverless-testing application."
-  },
-  {
-   "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-20",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-jumped-13-week-145239222.html",
-   "summary": "Tesla closed Friday at $393.33 (+4.60%), its highest close since Dec. 4, and Texas announced a $40 million grant toward an $8 billion chip research fab expansion at Giga Texas, but the stock trades at 432 times trailing earnings."
-  },
-  {
-   "title": "Tesla Rises 3% as Seaport Lifts Target to $483, Sees \"Legitimate Multitrillion-Dollar Opportunity\"",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-rises-3-seaport-lifts-200808203.html",
-   "summary": "Seaport Global kept its Buy rating and raised its target to $483 from $475 on the robotaxi opportunity, while regulators said they are in contact with Tesla about a driverless Cybercab crash in Round Rock, Texas."
-  },
-  {
-   "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tsla-recovers-bulk-losses-spacex-223404239.html",
-   "summary": "Tesla gained nearly 13% on the week, recovering most of the prior week's 15% drop after SpaceX merger talks ended, and the California DMV confirmed it is reviewing Tesla's driverless testing permit application."
-  },
-  {
-   "title": "Tesla Stock Is Down 18% in 2026. Europe Could Help in 2027.",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-down-18-2026-232002399.html",
-   "summary": "EU member states voted on Dec. 15 in favor of Tesla's supervised Full Self-Driving system, which could widen paid FSD subscriptions after a year of flat revenue and a failed SpaceX merger."
   }
  ],
  "peers": [
@@ -189,6 +189,22 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (GuruFocus): Tesla Stock Is Back Near $400 (Dec 21 morning price)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html"
+  },
+  {
+   "title": "Yahoo Finance (Insider Monkey): Why Did Nearly 710 Million Tesla Shares Vote Against Its Chair?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-did-nearly-710-million-171600300.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): What Must Be True To Buy Tesla Stock Now?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/must-true-buy-tesla-stock-121015536.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Tom Lee Calls Tesla A 'Granny Shot'",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-022301848.html"
+  },
   {
    "title": "Yahoo Finance: TSLA analyst insights (Dec 18, 2026 close $393.33, Dec 21 pre-market, latest analyst ratings)",
    "url": "https://nz.finance.yahoo.com/quote/TSLA/analyst-insights/"

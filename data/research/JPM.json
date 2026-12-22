@@ -1,12 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
  "exchange": "NYSE",
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
- "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; previous close $300.90 on Dec 17. Pre-market Dec 21 at 7:40 AM ET: $305.44 (+0.36%).",
+ "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance analyst insights page. The Mon Dec 21 close and Dec 22 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning, so price, change and market cap are as of Dec 18.",
  "price": 304.23,
  "change": 1.11,
  "marketCap": 809.3,
@@ -121,6 +121,20 @@
  },
  "news": [
   {
+   "title": "JPMorgan sets July target for post-quantum encryption work - report",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html",
+   "summary": "Citing a Reuters report, JPMorgan aims to start using post-quantum encryption (security designed to resist future quantum computers) in selected parts of its operations by July 1, 2027."
+  },
+  {
+   "title": "JPMorgan Chase's $32 Billion Cushion Against Bad Loans",
+   "source": "Yahoo Finance",
+   "date": "2026-12-20",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html",
+   "summary": "A Motley Fool piece argues JPMorgan's $32 billion loan-loss reserve leaves it well prepared for a weaker economy, though the allowance fell to 1.75% of loans from 1.88% and Q3 net charge-offs were $2.2 billion."
+  },
+  {
    "title": "The Fed Is \"Playing With Fire\" with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
    "source": "Yahoo Finance",
    "date": "2026-12-19",
@@ -128,32 +142,18 @@
    "summary": "JPMorgan sits about 19.7% below its August high, but its Q3 net interest income rose 13% to $27.0 billion and its loan-loss reserves give it more room than peers to absorb further Fed hikes."
   },
   {
+   "title": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+   "source": "Yahoo Finance",
+   "date": "2026-12-17",
+   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html",
+   "summary": "Former House Speaker Paul Ryan joined JPMorgan's board as an independent director and member of its Risk Committee, adding regulatory and policy experience."
+  },
+  {
    "title": "Bank Stocks End Record 12-Day Slide, but the Bear Market Remains",
    "source": "Yahoo Finance",
    "date": "2026-12-16",
    "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html",
    "summary": "Bank stocks snapped a record 12-day losing streak, but a flat yield curve (only 0.20 percentage points between 2-year and 10-year Treasury yields) and cyber incidents keep pressure on lenders."
-  },
-  {
-   "title": "JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High",
-   "source": "Yahoo Finance",
-   "date": "2026-12-14",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html",
-   "summary": "JPM fell 2.9% to about $294 on Dec 14 after the Fed's Dec 9 rate hike, analyst estimate cuts and cyberattack worries."
-  },
-  {
-   "title": "JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market: What Investors Need to Know",
-   "source": "Yahoo Finance",
-   "date": "2026-12-10",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html",
-   "summary": "JPM closed at $303.18, down 3.04%, with Q4 earnings due Jan 14, 2027 and consensus full-year 2026 EPS of $24.91."
-  },
-  {
-   "title": "JPMorgan Stock Has Stalled While the Bank Keeps Winning. Buy, Sell or Hold?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-08",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-stalled-while-bank-153421919.html",
-   "summary": "JPMorgan still earns about a 20% return on tangible equity, but costs are rising faster than revenue and buybacks have slowed sharply."
   }
  ],
  "peers": [
@@ -190,12 +190,24 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: JPM analyst insights (Dec 18, 2026 close $304.23, Dec 21 pre-market, price targets)",
+   "title": "Yahoo Finance: JPM analyst insights (Dec 18, 2026 close $304.23, price targets)",
    "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"
   },
   {
    "title": "Yahoo Finance: The Fed Is Playing With Fire with Rate Hikes (Dec 19, 2026)",
    "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)",
+   "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): JPMorgan Chase Adds Paul Ryan To Board Risk Committee (Dec 17, 2026)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html"
   },
   {
    "title": "Yahoo Finance: JPM quote summary (beta, dividend, Dec 1, 2026 close and Nov 30 previous close)",

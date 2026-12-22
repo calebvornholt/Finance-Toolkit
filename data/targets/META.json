@@ -1,16 +1,16 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Price: Dec 18, 2026 close (Yahoo Finance); pre-market Dec 21 $727.14 (+2.06%). Mean target: Yahoo Finance quote page, Dec 18, 2026. High target, analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
- "price": 712.46,
+ "asOf": "Price: Dec 21, 2026 close (Yahoo Finance); pre-market Dec 22 at 7:44 a.m. ET $726.22 (+0.52%). Mean, low and high targets: Yahoo Finance quote page, Dec 21, 2026. Analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
+ "price": 722.49,
  "sentiment": "Bullish",
- "oneLine": "Almost all analysts rate Meta a Buy with an average target about 18% above the Dec 18 close, and the stock has rallied in December after JPMorgan named it a top 2027 pick, though negative free cash flow from AI spending is the key worry.",
+ "oneLine": "Almost all analysts rate Meta a Buy, with an average target about 16% above the Dec 21 close, and RBC on Dec 21 joined JPMorgan in naming Meta a top 2027 idea, though negative free cash flow from AI spending remains the key worry.",
  "targets": {
-  "low": null,
+  "low": 685.0,
   "mean": 841.31,
   "median": null,
-  "high": 1000.0,
+  "high": 1050.0,
   "count": 63
  },
  "ratings": {
@@ -22,8 +22,8 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and Yahoo's average 12-month price target of $841.31 is about 18% above the Dec 18 close of $712.46. A price target is an analyst's estimate of where the stock could trade in a year.",
-  "Recent news has helped, and the stock has climbed from $633.47 at the end of November to $712.46 on Dec 18 (up about 12% this month). JPMorgan named Meta a top internet pick for 2027 and kept its $775 target, Stifel restarted coverage at Buy with a $765 target, and the stock rose about 10% in the week to Dec 11 while the S&P 500 fell. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
+  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and Yahoo's average 12-month price target of $841.31 (range $685 to $1,050) is about 16% above the Dec 21 close of $722.49. A price target is an analyst's estimate of where the stock could trade in a year.",
+  "Recent news has helped, and the stock has climbed from $633.47 at the end of November to $722.49 on Dec 21 (up about 14% this month). On Dec 21 RBC named Meta a 2027 'Best Idea', citing growing use of the Muse AI agent, a week after JPMorgan named it a top 2027 pick with a $775 target; Stifel also restarted coverage at Buy with a $765 target. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
   "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months."
  ],
  "bull": {
@@ -32,8 +32,8 @@
    "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
    "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
    "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
-   "The trailing P/E (price divided by the last 12 months of earnings per share) is about 24 at the Dec 18 close (Yahoo), and Yahoo's average target of $841.31 implies roughly 18% upside.",
-   "The Muse AI agent passed 10 million signups, and JPMorgan expects it to start generating revenue around the second half of 2027."
+   "The trailing P/E (price divided by the last 12 months of earnings per share) is about 24.7 at the Dec 21 close (Yahoo), and Yahoo's average target of $841.31 implies roughly 16% upside.",
+   "The Muse AI agent passed 10 million U.S. and Canadian signups and has just launched in India, WhatsApp's biggest market, with paid plans of about $17 and $98 a month; RBC cites Muse adoption in naming Meta a 2027 Best Idea."
   ]
  },
  "bear": {
@@ -47,6 +47,14 @@
   ]
  },
  "moves": [
+  {
+   "date": "2026-12-21",
+   "firm": "RBC Capital Markets",
+   "action": "Named a 2027 Best Idea",
+   "rating": null,
+   "target": null,
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
+  },
   {
    "date": "2026-12-11",
    "firm": "JPMorgan",
@@ -83,14 +91,18 @@
  "catalysts": [
   "Meta's Q4 2026 earnings, estimated by Yahoo Finance for Jan 27, 2027, including results against the $73-76 billion revenue guidance.",
   "Meta's 2027 spending budget (capex and expenses), expected with Q4 results, which will show how long free cash flow stays negative.",
-  "Early revenue from the Muse AI agent and cheaper AI models such as Muse Ember 1.1.",
+  "Early revenue from the Muse AI agent, including its new paid plans in India, and cheaper AI models such as Muse Ember 1.1.",
   "Payments and any further developments from the state attorneys general settlement and other legal cases.",
   "Analyst estimate changes as firms update 2027 forecasts after the January report."
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: META quote (Dec 18, 2026 close, pre-market Dec 21, 1y target estimate)",
-   "url": "https://finance.yahoo.com/quote/META?webview=1"
+   "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, 1y target low/mean/high)",
+   "url": "https://finance.yahoo.com/quote/meta"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
   },
   {
    "title": "Yahoo Finance: META quote (1y target estimate, earnings date)",

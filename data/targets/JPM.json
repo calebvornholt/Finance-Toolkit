@@ -1,8 +1,8 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
- "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance analyst insights page; pre-market Dec 21 at 7:40 AM ET $305.44 (+0.36%). Price targets from the same page (13 analysts listed).",
+ "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance analyst insights page. The Mon Dec 21 close and Dec 22 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning, so price, change and market cap are as of Dec 18. Price targets from the same page (13 analysts listed).",
  "price": 304.23,
  "sentiment": "Mixed",
  "oneLine": "Analysts still lean positive, with an average target of $371.83 (about 22% above the price) and even the lowest target ($312) above it, but the stock sits nearly 20% below its August high as rate hikes, rising costs and slower buybacks weigh on banks.",
@@ -24,7 +24,7 @@
  "why": [
   "Analysts remain broadly positive. Yahoo Finance shows an average price target of $371.83 from 13 analysts, with a range from $312 to $425, so even the lowest target is above Friday's close of $304.23. Of the ten firms shown, seven rate the stock Buy, Overweight or Outperform and three (Morgan Stanley, Jefferies, Citigroup) have neutral 'hold'-type ratings; none says Sell. A Barchart survey published on Yahoo Finance on Nov 3, 2026 counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts for a 'Moderate Buy' consensus. Exact current rating counts were not shown, so those fields are left blank.",
   "The stock itself has been weak. JPM fell about 19% from its August high to about $294 on Dec 14, close to a bear market (a 20% drop), and a Yahoo Finance article on Dec 19 put it 19.7% below that high. Bank stocks fell for a record 12 straight days, hurt by the Fed's Dec 9 rate hike to 4.00%-4.25%, a very flat yield curve that squeezes lending margins, and cyberattack worries. JPM has bounced since, rising 1.11% on Friday to $304.23. Jefferies cut earnings forecasts for big banks and Wells Fargo trimmed its JPM price target to $385 (still Overweight).",
-  "Company-specific concerns add to the caution: expenses grew 12% in Q3 while revenue grew 8%, net share buybacks fell to $664 million, and the CET1 capital ratio (a key measure of a bank's loss-absorbing cushion) dropped to 13.9%. On the other hand, JPMorgan still earns about a 20% return on tangible equity and trades near 12 times forward earnings, which is why many analysts see the selloff as overdone. The result is a mixed picture rather than a clear bullish or bearish one."
+  "Company-specific concerns add to the caution: expenses grew 12% in Q3 while revenue grew 8%, net share buybacks fell to $664 million, and the CET1 capital ratio (a key measure of a bank's loss-absorbing cushion) dropped to 13.9%. On the other hand, JPMorgan still earns about a 20% return on tangible equity and trades near 12 times forward earnings, which is why many analysts see the selloff as overdone. The result is a mixed picture rather than a clear bullish or bearish one. Recent news is mostly about risk management rather than earnings: JPMorgan added former House Speaker Paul Ryan to its board Risk Committee (Dec 17), and a Dec 21 report says the bank aims to roll out post-quantum encryption in selected areas by July 1, 2027, a sign it is taking cyber risk seriously after incidents elsewhere in the sector."
  ],
  "bull": {
   "thesis": "A best-in-class bank with high returns is trading at a below-average valuation after a sector-wide selloff.",
@@ -32,7 +32,7 @@
    "Q3 2026 return on tangible common equity was about 20%, above management's 17% target.",
    "The stock trades near 12 times forward earnings, and 2027 consensus EPS of about $25.67 is roughly 7% above 2026.",
    "Management raised 2026 net interest income guidance to about $106.2 billion and gave a preliminary 2027 central case of about $107 billion excluding Markets.",
-   "Jamie Dimon estimates excess capital of 'probably $30 billion or something' that can be returned or invested.",
+   "Jamie Dimon estimates excess capital of 'probably $30 billion or something' that can be returned or invested. Its $32 billion loan-loss reserve is a large cushion against bad loans if the economy weakens.",
    "Equities trading revenue rose 49% in Q3 and wealth clients added $51 billion of long-term net inflows; the dividend is $1.65 a quarter (about 2.2% yield)."
   ]
  },
@@ -77,16 +77,28 @@
   "Updated 2027 guidance for net interest income, expenses and buybacks.",
   "The CFO handover from Jeremy Barnum to Bregje de Best after Q1 2027 reporting.",
   "The Fed's rate path after the Dec 9 hike and projections for two more hikes in 2027; JPMorgan's larger loan-loss cushion (1.75% of loans) is seen as giving it more room than peers.",
-  "Credit quality trends, especially card charge-offs, and any cybersecurity incidents in the banking sector."
+  "Credit quality trends, especially card charge-offs (2.91% in Q3), and any cybersecurity incidents in the banking sector; JPMorgan's push to adopt post-quantum encryption by July 1, 2027."
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: JPM analyst insights (price targets, analyst ratings, Dec 18 close and Dec 21 pre-market)",
+   "title": "Yahoo Finance: JPM analyst insights (price targets, analyst ratings, Dec 18 close)",
    "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"
   },
   {
    "title": "Yahoo Finance: The Fed Is Playing With Fire with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
    "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)",
+   "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): JPMorgan Chase Adds Paul Ryan To Board Risk Committee (Dec 17, 2026)",
+   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html"
   },
   {
    "title": "Yahoo Finance (Barchart): Is Wall Street Bullish or Bearish on JPMorgan Chase Stock?",
