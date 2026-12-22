@@ -1,73 +1,67 @@
 {
- "date": "2026-12-21",
- "asOf": "Mon, Dec 21, 2026 · market close (watchlist closing prices could not be confirmed; intraday moves noted where available)",
- "headline": "Stocks rose for a fourth straight day as big tech and AI news lifted communication services, while consumer staples sank and the 10-year Treasury yield held near 5%.",
+ "date": "2026-12-22",
+ "asOf": "Tue, Dec 22, 2026 · market close (index closes confirmed; watchlist closing prices, sector figures, VIX, 10-year yield, gold and bitcoin closes could not be confirmed when this was published and are left blank)",
+ "headline": "Chip stocks sank after Congress sent an AI chip export-control bill to President Trump, pulling the Nasdaq down about 1.1% and ending the S&P 500's four-day winning streak, while oil jumped more than 3% on new tanker attacks near the Strait of Hormuz.",
  "summary": [
-  "The S&P 500 gained about 0.65% to roughly 7,349 on Monday, its fourth straight daily gain, while the Dow added about 0.45% to near 49,799 and the Nasdaq Composite rose about 0.52% to around 25,017. The Russell 2000 of smaller companies climbed about 0.32%. Technology and AI headlines did much of the lifting: Anthropic and OpenAI released new AI models and Google launched a new Gemini model, which helped large-cap names such as Alphabet, Meta, Microsoft and Amazon. The VIX, Wall Street's 'fear gauge' that tracks expected S&P 500 swings, eased further to about 17. It is a holiday-shortened week, so trading volume may thin out as Christmas approaches.",
-  "Interest rates remain the market's main worry. The 10-year Treasury yield edged up to about 5.01%, a level that makes borrowing more expensive for companies and homeowners and gives investors a 'risk-free' alternative to stocks. Hawkish Fed commentary (talk that leans toward keeping rates high or raising them) kept the dollar firm, and traders are pricing roughly an 83% chance of a rate hike in January. Oil rose, with WTI crude up about 1.2% to $81.67 a barrel and Brent near $90.61, as attacks on shipping and energy infrastructure around the Persian Gulf continued with no sign of progress toward ending the Iran war. Gold fell about 1.1% to around $3,636 an ounce. Core PCE inflation, the Fed's preferred inflation gauge, and GDP data are due later this week.",
-  "Communication services was the best sector (about +1.1%), followed by energy (+0.8%) and industrials (+0.5%). Consumer staples was the clear laggard, falling about 2.1%, with Target and Clorox among the day's worst decliners and General Mills hitting a new 52-week low; real estate and utilities also slipped. Semiconductor stocks slipped below their 50-day average, a sign the earlier chip rally has lost some steam, even as the House passed an AI chip export controls bill and sent it to President Trump. Among single stocks, Rivian and General Motors rallied, AST SpaceMobile jumped on a partnership with the big US wireless carriers, and Viking Therapeutics plunged after AbbVie licensed a rival obesity drug."
+  "Stocks slipped on Tuesday as a sell-off in semiconductor shares snapped a four-session rally. The S&P 500 fell about 0.42% to 7,318.07, the tech-heavy Nasdaq Composite dropped about 1.08% to 24,745.98, and the Dow Jones Industrial Average was nearly flat, down 18.60 points to 49,781.23. The Russell 2000 of smaller companies lost about 0.70% to 2,676.87. The main driver was the Export Controls Modernization Act, which passed both chambers of Congress unanimously and now goes to President Trump. The bill would turn earlier executive limits on advanced AI chip sales to China into law, tighten licensing and anti-smuggling rules, and push US allies to restrict chipmaking equipment, which investors read as a hit to chip sales and equipment orders.",
+  "Nvidia had a second problem: S&P Global Ratings cut its long-term credit rating one notch, from AA to AA-, with a negative outlook, citing concerns about governance and internal controls and the risk of potential export-control violations, while saying the company's finances remain strong. A credit rating measures how likely a company is to repay its debt, so the cut is a signal about risk rather than about sales. On the economic front, the Conference Board's consumer confidence index fell 10.2 points to 92.2 in December, well below the roughly 102 economists expected, as fewer Americans said jobs were plentiful. Oil surged as attacks on tankers near the Strait of Hormuz widened: Brent crude settled at $93.90 a barrel (up about 3.6%) and WTI at $84.34 (up about 3.3%), with thin pre-holiday trading amplifying the move. Higher energy prices matter because they can keep inflation elevated, at a time when traders are already worried about further Fed rate hikes.",
+  "Semiconductors were the clear laggards. Nvidia fell around 4%, AMD dropped more than 5%, Intel lost nearly 4%, Micron about 3% and Broadcom more than 2%, and the VanEck Semiconductor ETF fell about 4%. Chip-adjacent names were hit harder, with Cadence Design Systems, Coherent and AXT each down more than 12%. Energy stocks outperformed thanks to the oil spike, and rare earth miners rallied, led by MP Materials, on expectations of tighter Pentagon limits on Chinese-sourced magnets. Meta and Amazon bucked the tech sell-off with gains, and Gilead Sciences rose after the FDA approved its cell therapy for an advanced blood cancer. Caterpillar's decline weighed on industrials and the Dow, while the blue-chip index held up far better than the Nasdaq because it holds fewer chip stocks."
  ],
  "closes": [
-  {"name": "S&P 500", "value": "7,349", "change": "+0.65%"},
-  {"name": "Nasdaq Composite", "value": "25,017", "change": "+0.52%"},
-  {"name": "Dow Jones", "value": "49,799", "change": "+0.45%"},
-  {"name": "Russell 2000", "value": "2,695", "change": "+0.32%"},
-  {"name": "VIX", "value": "16.97", "change": "-2.42%"},
-  {"name": "10-year Treasury yield", "value": "5.01%", "change": "+0.03 pts"},
-  {"name": "Oil (WTI)", "value": "$81.67", "change": "+1.21%"},
-  {"name": "Gold", "value": "$3,635.90", "change": "-1.14%"},
+  {"name": "S&P 500", "value": "7,318.07", "change": "-0.42%"},
+  {"name": "Nasdaq Composite", "value": "24,745.98", "change": "-1.08%"},
+  {"name": "Dow Jones", "value": "49,781.23", "change": "-0.04%"},
+  {"name": "Russell 2000", "value": "2,676.87", "change": "-0.70%"},
+  {"name": "VIX", "value": null, "change": null},
+  {"name": "10-year Treasury yield", "value": null, "change": null},
+  {"name": "Oil (WTI)", "value": "$84.34", "change": "+3.3%"},
+  {"name": "Oil (Brent)", "value": "$93.90", "change": "+3.6%"},
+  {"name": "Gold", "value": null, "change": null},
   {"name": "Bitcoin", "value": null, "change": null}
  ],
- "sectors": [
-  {"name": "Communication Services", "change": 1.1},
-  {"name": "Energy", "change": 0.8},
-  {"name": "Industrials", "change": 0.5},
-  {"name": "Utilities", "change": -0.3},
-  {"name": "Real Estate", "change": -0.8},
-  {"name": "Consumer Staples", "change": -2.1}
- ],
+ "sectors": [],
  "movers": [
-  {"ticker": "ASTS", "change": "+16.8%", "why": "Announced a direct-to-device satellite partnership with T-Mobile, Verizon and AT&T."},
-  {"ticker": "RIVN", "change": "+10.3%", "why": "Among the S&P's biggest gainers alongside a rally in automakers; no single cause reported."},
-  {"ticker": "RBLX", "change": "+8.7%", "why": "One of the day's top large-cap gainers; no specific cause reported."},
-  {"ticker": "GM", "change": "+7.4%", "why": "Closed at $91.43, among the best performers in a strong day for automakers; no specific cause reported."},
-  {"ticker": "VKTX", "change": "-27.7%", "why": "Fell after AbbVie licensed a competing obesity drug from Raynovent in a deal worth up to $2.2 billion."},
-  {"ticker": "ALAB", "change": "-6.7%", "why": "Chip stocks cooled, with the semiconductor index slipping below its 50-day average."},
-  {"ticker": "HAS", "change": "-6.5%", "why": "Among the S&P 500's biggest decliners; no specific cause reported."},
-  {"ticker": "NBIS", "change": "-6.4%", "why": "Downgraded to Neutral at Cantor Fitzgerald over data-center capacity delays."},
-  {"ticker": "TGT", "change": "-4.6%", "why": "Led a broad slide in consumer staples, the day's worst sector."},
-  {"ticker": "CLX", "change": "-4.3%", "why": "Fell with the rest of consumer staples."}
+  {"ticker": "MP", "change": "+13.95%", "why": "Rare earth miner rallied on expectations of tighter Pentagon restrictions on Chinese-sourced magnets."},
+  {"ticker": "TREX", "change": "+6.18%", "why": "Decking maker was among the day's top gainers; no specific catalyst was reported."},
+  {"ticker": "MSTR", "change": "+6.09%", "why": "Strategy, the bitcoin-holding company, rebounded; no specific catalyst was reported."},
+  {"ticker": "AXTI", "change": "-15.04%", "why": "Semiconductor materials supplier sold off with chip stocks on the export-control bill."},
+  {"ticker": "CDNS", "change": "-13.86%", "why": "Chip design software maker fell sharply in the broad semiconductor sell-off."},
+  {"ticker": "COHR", "change": "-12.62%", "why": "Optical components maker, a favorite AI infrastructure play, reversed sharply lower with chip stocks."},
+  {"ticker": "LEGN", "change": "-12.14%", "why": "Biotech stock fell as biotech names faced heavy selling."},
+  {"ticker": "RGTI", "change": "-10.88%", "why": "Quantum computing stock fell as speculative tech names sold off."},
+  {"ticker": "AMD", "change": "about -5%", "why": "Fell more than 5% after Congress passed the AI chip export-control bill."},
+  {"ticker": "NVDA", "change": "about -4%", "why": "Hit by the chip export bill and an S&P credit rating cut to AA- over governance and export-control concerns; recovered some early losses."}
  ],
- "afterHours": [
-  {"ticker": "JPM", "name": "JPMorgan Chase", "change": null, "text": "After the close, the Federal Reserve said the extra capital requirement (the 'G-SIB surcharge', a cushion the largest banks must hold) will stay at 2026 levels through the end of 2027. Holding the surcharge steady means the biggest banks do not face a higher capital bill next year, which can leave more room for buybacks and dividends. No after-hours price move was confirmed.", "sources": [{"title": "Unusual Whales: SPY rises 0.6% as communication services lead and consumer staples slide", "url": "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21"}]}
- ],
+ "afterHours": [],
  "watchlist": [
-  {"ticker": "AAPL", "name": "Apple", "close": null, "change": null, "news": "Closing price not confirmed. Apple traded at $341.69, up 1.16%, at 3:33 p.m. ET, rising with the broad tech rally from Friday's close of $337.76."},
-  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": null, "news": "Closing price not confirmed. Microsoft was up about 2.4% in afternoon trading as large-cap tech led the market on a wave of new AI model releases."},
-  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": null, "news": "Closing price not confirmed; shares were near $140.87 at 2:33 p.m. ET. CEO Jensen Huang told staff in a year-end letter that the Vera Rubin AI data-center platform is in full production. The House also passed an AI chip export controls bill and sent it to President Trump, a risk for China sales."},
-  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": null, "news": "Closing price not confirmed. Amazon was up about 1.5% in afternoon trading after Bloomberg reported plans to fund 12 small modular nuclear reactors (up to 960 MW) at a Vistra plant in Pennsylvania; Vistra itself rose 6.5%."},
-  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": null, "news": "Closing price not confirmed. Alphabet was up about 4.4% in afternoon trading after Artificial Analysis found its new Gemini Helium model matched a rival's top model at about a third of the cost per task; it also extended a U.S. Army cloud contract by $395.9 million."},
-  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": null, "news": "Closing price not confirmed. Meta was up about 3% to $733.71 in the morning and about 2.2% in the afternoon after RBC named it a top 'Best Idea' for 2027, citing growing use of its Muse AI products."},
-  {"ticker": "TSLA", "name": "Tesla", "close": null, "change": null, "news": "Closing price not confirmed. Tesla was up about 2.3% in afternoon trading as investors focused on self-driving news, including EU states backing plans that could allow wider use of Full Self-Driving and reports of a possible $8 billion chip plant near Giga Texas."},
-  {"ticker": "JPM", "name": "JPMorgan Chase", "close": null, "change": null, "news": "Closing price not confirmed. After the bell, the Fed said the extra capital surcharge for the largest banks will stay at 2026 levels through end-2027, a modest positive for JPMorgan's capital plans."}
+  {"ticker": "AAPL", "name": "Apple", "close": null, "change": null, "news": "Closing figures were not available at publication. Apple opened around $345 and was slightly lower by early afternoon after three straight gains, helped earlier by hopes for tariff relief on India-made iPhones and an expanded memory chip deal with Micron."},
+  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": null, "news": "Closing figures were not available at publication. Microsoft traded about 0.5% lower in late morning as tech stocks broadly slipped; no company-specific news was reported."},
+  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": "about -4%", "news": "Nvidia fell around 4% after Congress sent the AI chip export-control bill to President Trump, which could block sales of its China-specific chips. S&P Global also cut its credit rating to AA- with a negative outlook, citing governance and internal-control concerns."},
+  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": null, "news": "Amazon posted solid gains and bucked the tech sell-off, according to Reuters; an exact closing figure was not available at publication."},
+  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": null, "news": "Closing figures were not available at publication. Alphabet was down about 0.7% in late morning after jumping about 2.7% on Monday on its new Gemini model."},
+  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": null, "news": "Meta posted solid gains and bucked the tech sell-off, according to Reuters; it was up about 1.6% in late morning. An exact closing figure was not available at publication."},
+  {"ticker": "TSLA", "name": "Tesla", "close": null, "change": null, "news": "Closing figures were not available at publication. Tesla traded about 0.6% lower in late morning; no company-specific news was reported."},
+  {"ticker": "JPM", "name": "JPMorgan Chase", "close": null, "change": null, "news": "Closing figures were not available at publication, and no notable company-specific news was reported today."}
  ],
  "tomorrow": [
-  "Core PCE inflation and GDP data due later this week; a hot inflation reading would add to bets on a January Fed rate hike (traders currently see about an 83% chance).",
-  "Whether the 10-year Treasury yield breaks decisively above 5%, which would pressure stock valuations and mortgage rates.",
-  "President Trump's decision on the AI chip export controls bill passed by the House, a key risk for Nvidia and other chipmakers.",
-  "Oil and Persian Gulf headlines, including any progress in Iran talks after Trump said Iran is 'desperate to make a deal'.",
-  "Holiday schedule: US stock markets close early on Thursday and are closed Friday for Christmas."
+  "Third-quarter GDP (third estimate) is released Wednesday morning.",
+  "November core PCE inflation, the Fed's preferred inflation gauge, is due Wednesday; it is expected at about 3.4% from a year earlier, and a hot reading could add to rate-hike worries.",
+  "Whether President Trump signs the Export Controls Modernization Act, and any response from China amid ongoing trade talks.",
+  "Oil and tanker attacks near the Strait of Hormuz after Brent's roughly 13% gain over five sessions.",
+  "Holiday schedule: US stock markets close early on Thursday, Dec. 24, and are closed Friday for Christmas, so trading volume may stay thin."
  ],
  "sources": [
-  {"title": "Investrade: Market Review: December 21, 2026", "url": "https://investrade.com/market-review-december-21-2026/"},
-  {"title": "Unusual Whales: SPY rises 0.6% as communication services lead and consumer staples slide", "url": "https://unusualwhales.com/news/stock-market-close-spy-rises-communication-services-lead-staples-slide-2026-12-21"},
-  {"title": "Everhint: Market Snapshot — Daily Wrap — Dec 21, 2026", "url": "https://www.everhint.com/market-snapshot-daily-wrap-dec-21-2026/"},
-  {"title": "Business Upturn: Top Movers: Agility Robotics Surges Nearly 20% as Viking Therapeutics Tumbles on Monday", "url": "https://businessupturn.com/usa/money/us-markets/top-movers-agility-robotics-surges-nearly-20-as-viking-therapeutics-tumbles-on-monday/"},
-  {"title": "KuCoin News: US Tech Stocks Rise in Afternoon Trading, Google Up 4.4%", "url": "https://www.kucoin.com/news/flash/us-tech-stocks-rise-in-afternoon-trading-google-up-4-4"},
-  {"title": "Yahoo Finance: RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%", "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"},
-  {"title": "Yahoo Finance: Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-back-near-400-183220274.html"},
-  {"title": "Oninvest: U.S. Stock Market Overview for Today, December 21, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"},
-  {"title": "Stock Analysis: Apple (AAPL) Stock Price", "url": "https://stockanalysis.com/stocks/aapl/"},
-  {"title": "piQ Markets: Nvidia CEO Huang says Vera Rubin in full production", "url": "https://piqmarkets.com/story/nvidia-ceo-huang-says-vera-rubin-in-full-production-apologizes-to-staff"}
+  {"title": "Yahoo Finance (AP): How major US stock indexes fared Tuesday 12/22/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html"},
+  {"title": "Yahoo Finance: Nvidia stock sinks as S&P cuts chip giant's credit rating", "url": "https://finance.yahoo.com/markets/article/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"},
+  {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"},
+  {"title": "Reuters via Devdiscourse: S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade", "url": "https://www.devdiscourse.com/article/international/4024737-us-stocks-sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade"},
+  {"title": "Invezz: Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks", "url": "https://invezz.com/news/2026/12/22/nasdaq-closes-lower-as-us-chip-export-controls-hit-nvidia-and-ai-stocks/"},
+  {"title": "Motley Fool: Stock Market Midday, Dec. 22", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/"},
+  {"title": "Motley Fool: Why Nvidia Stock Dropped on Tuesday", "url": "https://www.fool.com/investing/2026/12/22/why-nvidia-stock-dropped-on-tuesday/"},
+  {"title": "Business Upturn: Top Movers: Rare Earth Stocks Surge While Cadence and Coherent Lead Tuesday's Decliners", "url": "https://businessupturn.com/usa/money/us-markets/top-movers-rare-earth-stocks-surge-while-cadence-and-coherent-lead-tuesdays-decliners/"},
+  {"title": "Quartz: Conference Board consumer confidence falls to 92.2 in December", "url": "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226"},
+  {"title": "The Circuitry: Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen", "url": "https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b"},
+  {"title": "Benzinga: What's Going On With Apple Stock Tuesday?", "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64368549/whats-going-on-with-apple-stock-tuesday-3"},
+  {"title": "Admiral Markets: Why Is the Stock Market Down Today? Chip Bill Jolts Nasdaq", "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"}
  ]
 }
