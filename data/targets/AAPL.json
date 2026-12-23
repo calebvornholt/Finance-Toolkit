@@ -1,11 +1,11 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "asOf": "Dec 18, 2026 close, Yahoo Finance; analyst rating counts as reported Dec 18, 2026",
- "price": 337.76,
+ "asOf": "Dec 21, 2026 close, Yahoo Finance historical prices (final Dec 22 close not yet confirmed on Yahoo Finance); $350.33 consensus target confirmed in a Dec 22 article on Yahoo Finance; low/high targets and rating counts as last reported Dec 18, 2026",
+ "price": 342.01,
  "sentiment": "Mixed",
- "oneLine": "Most analysts rate Apple a Buy and the stock bounced 2.75% on Friday, but the average target is only about 4% above the price and critics say its roughly 37x earnings valuation leaves little room for error.",
+ "oneLine": "Most analysts rate Apple a Buy and it has been the best \"Magnificent Seven\" stock of 2026, but the average target of $350.33 is only about 2% above the latest $342.01 close and several writers say its roughly 37x earnings valuation leaves little room for error.",
  "targets": {
   "low": 250,
   "mean": 350.33,
@@ -22,9 +22,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and Apple is up about 21% in 2026, the best of the big tech \"Magnificent Seven.\" Citi raised its target to $400 on Dec 14, and Bernstein says Apple could be a \"safe haven\" in 2027 if the AI trade weakens because it is well placed to benefit if memory prices fall.",
-  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month price target of $350.33 is only about 4% above Friday's close of $337.76. Targets are spread widely, from $250 to $425, which shows real disagreement. MoffettNathanson warns the stock trades near 40 times forward earnings and that Google's search payments to Apple, possibly up to a quarter of operating profit, are a risk.",
-  "The stock reflects that tension: after six straight losses to its lowest close since September on Dec 16, it rebounded 0.7% on Thursday and 2.75% on Friday on nearly triple normal volume, helped by a broad tech rally and its new $8.5 billion memory supply deal with Micron. The core debate is valuation: at about 37 times trailing earnings (the price-to-earnings, or P/E, ratio), investors are paying a premium that holds up only if earnings keep growing."
+  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 20% or more in 2026, ahead of Nvidia (-33.5%) and Microsoft (-10.7%) through Dec 18, according to Trefis. Citi raised its target to $400 on Dec 14, and 24/7 Wall St. set its own $396.12 target in a Dec 22 piece.",
+  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 2% above Monday's $342.01 close. Targets run from $250 to $425, which shows real disagreement. Trefis says Apple trades at 36 times trailing earnings versus 23 for Microsoft, and suggests waiting until it trades nearer 28-30 times forward earnings.",
+  "The stock has bounced since its Dec 16 low: up 2.75% on Dec 18 on its Micron memory deal and another 1.26% on Monday, Dec 21. On Dec 22 the Nasdaq fell 1.1% as chip stocks slid after Congress passed a bill tightening AI chip exports to China. The main debate remains valuation versus memory-cost pressure on margins."
  ],
  "bull": {
   "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
@@ -39,8 +39,8 @@
  "bear": {
   "thesis": "Apple's high valuation leaves little room for error while memory costs squeeze margins and AI features lag rivals.",
   "points": [
-   "The stock trades at about 37 times earnings (35 times fiscal 2027 estimates), versus about 17 for Alphabet and 23 for Amazon, per a Dec 18 Motley Fool column.",
-   "Apple guided December-quarter gross margin to 45%-46%, down from about 48%, because of what management called unprecedented memory pricing.",
+   "The stock trades at about 36-38 times trailing earnings, versus about 23 for Microsoft and 17 times 2027 estimates for Alphabet, per Dec 22 Trefis and 24/7 Wall St. articles.",
+   "Apple guided December-quarter gross margin to 45%-46%, below the 46.3% analysts had projected and the prior quarter's 47.9% (which got about one point of help from tariff refunds), because of rising memory prices.",
    "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch.",
    "Citi expects worldwide smartphone sales to fall about 9% next year as rising memory prices hit makers and buyers.",
    "MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit, a risk if that arrangement changes, and critics say Apple lags rivals in AI."
@@ -65,16 +65,36 @@
   }
  ],
  "catalysts": [
-  "Fiscal Q1 2027 (December-quarter) earnings, expected around Jan 28, 2027",
+  "Fiscal Q1 2027 (December-quarter) earnings, expected Jan 28, 2027",
   "Whether the December-quarter gross margin lands within the 45%-46% guidance as memory costs rise",
-  "Holiday-quarter iPhone demand, including the foldable iPhone Duo, against 7%-10% revenue growth guidance",
-  "Early-2027 product launches (iPhone 18, iPhone 18e, MacBook refreshes) and progress on Siri and AI features",
+  "Holiday-quarter iPhone demand against 7%-10% revenue growth guidance",
+  "Early-2027 product launches and progress on Siri and AI features, plus capital-spending decisions under new CEO John Ternus",
   "Any change to Google's search payments to Apple"
  ],
  "sources": [
   {
+   "title": "Yahoo Finance: Apple (AAPL) historical prices",
+   "url": "https://finance.yahoo.com/quote/AAPL/history/?p=AAPL"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Has Left Nvidia Behind in 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-left-nvidia-behind-2026-173355082.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html"
+  },
+  {
+   "title": "Yahoo Finance: Chip Export Package Clears Congress 331-0 and Heads to the White House (press release)",
+   "url": "https://finance.yahoo.com/news/chip-export-package-clears-congress-151800058.html"
+  },
+  {
    "title": "Yahoo Finance: Apple (AAPL) quote",
-   "url": "https://finance.yahoo.com/quote/AAPL"
+   "url": "https://finance.yahoo.com/quote/AAPl"
   },
   {
    "title": "Yahoo Finance: Apple (AAPL) analyst price targets",
@@ -85,16 +105,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
   },
   {
-   "title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner",
-   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"
-  },
-  {
    "title": "Yahoo Finance: Apple stock could be in serious trouble in 2027 as these risks loom",
    "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): 1 Major Red Flag for Apple Investors in 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/1-major-red-flag-apple-030002881.html"
   },
   {
    "title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook",

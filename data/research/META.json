@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Dec 21, 2026 close (Yahoo Finance); pre-market Dec 22 at 7:44 a.m. ET was $726.22 (+0.52%)",
+ "asOf": "Mon Dec 21, 2026 close ($722.49, +1.41%), per Yahoo Finance. The Tue Dec 22 close and Wed Dec 23 pre-market price could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies), so this is the latest confirmed price; market cap and P/E are based on it.",
  "price": 722.49,
  "change": 1.41,
  "marketCap": 1847,
@@ -121,6 +121,13 @@
  },
  "news": [
   {
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "source": "Yahoo Finance (Investing.com)",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "summary": "Congress passed a bill limiting AI chip sales to China, chip stocks fell on Dec 22 (Nvidia -4.6%, AMD -5.8%), and Trump told the WSJ the bill could push stocks down sharply. The article does not mention Meta, a big buyer of AI chips rather than a seller."
+  },
+  {
    "title": "RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
    "source": "Yahoo Finance (GuruFocus)",
    "date": "2026-12-21",
@@ -147,13 +154,6 @@
    "date": "2026-12-12",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html",
    "summary": "Meta closed at $687.34 on Dec 11, up about 10% for the week while the S&P 500 fell 3.16%, though heavy AI capex has turned free cash flow negative."
-  },
-  {
-   "title": "Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
-   "source": "Yahoo Finance",
-   "date": "2026-12-11",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html",
-   "summary": "JPMorgan named Meta a top internet pick for 2027 and expects 2027 to be the low point for big tech free cash flow before it improves."
   }
  ],
  "peers": [
@@ -199,6 +199,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+  },
+  {
+   "title": "Yahoo Finance live: Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Dec 22, 2026)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  },
   {
    "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, market cap, P/E, EPS, beta, dividend, 52-week range, 1y target)",
    "url": "https://finance.yahoo.com/quote/meta"

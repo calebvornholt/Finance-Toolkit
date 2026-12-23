@@ -1,25 +1,25 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Technology",
  "industry": "Semiconductors",
  "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
- "asOf": "Dec 18, 2026 close (4:00 PM ET), Yahoo Finance; after-hours $141.77 (+0.39%)",
- "price": 141.22,
- "change": 2.5,
- "marketCap": 3410.5,
+ "asOf": "Dec 22, 2026 close (4:00 PM ET), Yahoo Finance: $134.93, -$6.51 (-4.60%); after-hours $134.98 (+0.04%). Pre-market Dec 23 price not confirmed.",
+ "price": 134.93,
+ "change": -4.6,
+ "marketCap": 3258.6,
  "sharesOut": 24.15,
  "beta": 2.25,
- "dividendYield": 0.71,
+ "dividendYield": 0.74,
  "week52High": 243.37,
  "week52Low": 118.25,
- "pe": 15.17,
- "forwardPe": 8.92,
+ "pe": 14.49,
+ "forwardPe": 8.52,
  "eps": 9.31,
  "financials": {
-  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap = Dec 18 close x 24.15B shares; forward P/E derived from Yahoo's forward P/E (7.93 at $125.53) rescaled to the Dec 18 price.",
+  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap = Dec 22 close x 24.15B shares; P/E = Dec 22 close / TTM EPS $9.31; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 22 price; dividend yield = $1.00 forward annual dividend / Dec 22 close.",
   "revenue": 361.81,
   "revenuePrior": null,
   "grossProfit": 271.07,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 141.22
+    "close": 134.93
    }
   ],
   "yearly": [
@@ -115,11 +115,25 @@
    },
    {
     "y": 2026,
-    "close": 141.22
+    "close": 134.93
    }
   ]
  },
  "news": [
+  {
+   "title": "Nvidia stock sinks as S&P cuts chip giant's credit rating",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
+   "summary": "S&P cut Nvidia's long-term credit rating to AA- from AA with a negative outlook over governance, internal-control and export-probe concerns, the House unanimously passed an AI chip export-control bill headed to President Trump, and the stock closed down 4.6% at $134.93."
+  },
+  {
+   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally",
+   "source": "Yahoo Finance (StockTwits)",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
+   "summary": "Nvidia closed up 0.16% on Monday, Dec 21, its fourth straight daily gain, during a broad tech rally."
+  },
   {
    "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
    "source": "Yahoo Finance",
@@ -140,20 +154,6 @@
    "date": "2026-12-18",
    "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
    "summary": "Commerce Secretary Howard Lutnick told senators he did not think Huang should be indicted, and Bloomberg reported Anthropic is seeking about $17 billion to buy Nvidia chips, helping the stock rise 11.75% on Dec 17."
-  },
-  {
-   "title": "Nvidia Reportedly Puts Finishing Touches On Chip Rental Plan — NVDA Stock Falls After Secretary Lutnick Testimony, Micron Results",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-reportedly-puts-finishing-touches-042254523.html",
-   "summary": "Nvidia is reportedly proposing to keep ownership of servers outside the U.S. and share rental revenue with cloud providers, a plan meant to stop its chips being smuggled into China."
-  },
-  {
-   "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year. Some in Wall Street Still See a Big 86% Upside.",
-   "source": "Yahoo Finance",
-   "date": "2026-12-15",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html",
-   "summary": "LSEG data showed 52 of 64 analysts at Buy or Strong Buy with a median target of $230, even as Bank of America, StoneX, UBS, Citi, Argus and Rosenblatt cut their targets."
   }
  ],
  "peers": [
@@ -199,6 +199,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: Nvidia stock sinks as S&P cuts chip giant's credit rating (Dec 22 close $134.93, -4.60%)",
+   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+  },
+  {
+   "title": "Yahoo Finance (StockTwits): Dow, S&P 500 futures climb overnight (Dec 21 moves)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html"
+  },
   {
    "title": "Yahoo Finance: NVDA historical prices (month-end closes)",
    "url": "https://finance.yahoo.com/quote/NVDA/history"

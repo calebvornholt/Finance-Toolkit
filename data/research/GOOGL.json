@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Alphabet is Google's parent company. Most of its money comes from Google Services, mainly ads shown in Search, YouTube and partner sites, plus subscriptions and devices; Google Cloud rents computing power, data tools and AI models to businesses; and 'Other Bets' holds early-stage projects such as Waymo self-driving cars.",
- "asOf": "Mon Dec 21, 2026 close (GOOGL Class A, $290.16, +2.72%), per Yahoo Finance (Motley Fool) market recap; pre-market Dec 22 quote not available. Market cap, P/E and forward P/E recalculated from this price using Yahoo's shares outstanding, trailing EPS and implied forward EPS.",
+ "asOf": "Mon Dec 21, 2026 close (GOOGL Class A, $290.16, +2.72%), per Yahoo Finance (Motley Fool) recap. The Tue Dec 22 close and Wed Dec 23 pre-market price could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies), so this is the latest confirmed price. Market cap, P/E and forward P/E are based on this price.",
  "price": 290.16,
  "change": 2.72,
  "marketCap": 3549.0,
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 400.37,
+  "targetMean": 394.39,
   "rating": "Strong Buy"
  },
  "history": {
@@ -121,6 +121,13 @@
  },
  "news": [
   {
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "source": "Yahoo Finance (Investing.com)",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "summary": "Congress passed a bill limiting AI chip sales to China (House vote 331-0 on Dec 21), and chip stocks fell on Dec 22 (Nvidia -4.6%, AMD -5.8%); Trump told the WSJ the bill could push stocks down sharply. The article does not mention Alphabet, but the bill matters for the AI hardware market Google competes in."
+  },
+  {
    "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
    "source": "Yahoo Finance (The Motley Fool)",
    "date": "2026-12-21",
@@ -147,13 +154,6 @@
    "date": "2026-12-18",
    "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
    "summary": "Google launched Gemini Helium, which it says cuts coding-task costs 20% to 30% and answers up to twice as fast as Gemini 4 Hydrogen, as AI companies compete more on price."
-  },
-  {
-   "title": "Alphabet could turn Gemini into a shopping engine, Bank of America says",
-   "source": "Yahoo Finance (Proactive)",
-   "date": "2026-12-16",
-   "url": "https://ca.finance.yahoo.com/news/alphabet-could-turn-gemini-shopping-172500485.html",
-   "summary": "Bank of America kept its Buy rating and said Alphabet could earn fees when people buy products through its Gemini AI agent, though this may weigh on search revenue in the near term."
   }
  ],
  "peers": [
@@ -199,6 +199,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+  },
+  {
+   "title": "Yahoo Finance live: Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Dec 22, 2026)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+  },
   {
    "title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model (Dec 21 close)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html"
@@ -270,6 +278,10 @@
   {
    "title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)",
    "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: GOOGL quote (snapshot with data as of Dec 3, 2026: 1y target estimate $394.39)",
+   "url": "https://finance.yahoo.com/quote/Googl"
   }
  ]
 }

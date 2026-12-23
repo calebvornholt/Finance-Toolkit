@@ -1,21 +1,21 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 21, 2026 close (4:00 p.m. ET), Yahoo Finance; pre-market Dec 22 at 7:44 a.m. ET was $461.45 (+0.59%)",
- "price": 458.76,
- "change": 1.46,
- "marketCap": 3407,
+ "asOf": "Dec 22, 2026 close (Tuesday, 4:00 p.m. ET), Yahoo Finance; pre-market Dec 23 at 7:44 a.m. ET was $459.17 (+0.06%)",
+ "price": 458.91,
+ "change": 0.03,
+ "marketCap": 3408,
  "sharesOut": 7.43,
  "beta": 1.06,
  "dividendYield": 0.89,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 23.94,
+ "pe": 23.95,
  "forwardPe": null,
  "eps": 19.16,
  "financials": {
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 634.14,
+  "targetMean": 635.32,
   "rating": "Buy (14 Strong Buy, 41 Buy, 3 Hold, no Sells among 58 analysts)"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 458.76
+    "close": 458.91
    }
   ],
   "yearly": [
@@ -115,11 +115,25 @@
    },
    {
     "y": 2026,
-    "close": 458.76
+    "close": 458.91
    }
   ]
  },
  "news": [
+  {
+   "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-price-prediction-could-141506875.html",
+   "summary": "Benzinga notes analysts' average target is about $636 with 14 Strong Buy, 41 Buy and 3 Hold ratings, and lays out 2028 scenarios from $400-$480 (bear) to $700-$800 (bull)."
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
+   "summary": "The Nasdaq fell 1.1% and the S&P 500 0.4% on Dec 22 after the House passed a chip-export bill 331-0 and Nvidia fell 4.6%; Microsoft finished nearly flat, up 0.03% at $458.91."
+  },
   {
    "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
    "source": "Yahoo Finance",
@@ -128,18 +142,11 @@
    "summary": "24/7 Wall St. notes Microsoft closed Monday at $458.76 after a 7% rebound last week; Tigress Financial's $710 target is the highest active call, versus a $634.14 consensus."
   },
   {
-   "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+   "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
    "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-still-051917484.html",
-   "summary": "Citi trimmed its target to $650 from $680 but kept a Buy rating; the target is about 44% above Friday’s $452.15 close after the stock rose 3%."
-  },
-  {
-   "title": "Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-appears-attractively-valued-130743053.html",
-   "summary": "Barchart notes 42 of 51 analysts are bullish and the stock trades at about 21.5 times forward earnings, below its historical average, after falling more than 12% this year."
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html",
+   "summary": "CEO Satya Nadella warned that AI-driven cyberattacks are raising security costs for businesses, which the article frames as tying Microsoft's AI spending to its security business."
   },
   {
    "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
@@ -147,89 +154,86 @@
    "date": "2026-12-18",
    "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html",
    "summary": "Morgan Stanley rates Microsoft Overweight with a $650 target and named it its top large-cap software pick for 2027, citing demand for Azure, Copilot and security products."
-  },
-  {
-   "title": "MSFT Stock In 2027: Is A Rebound To $625 Realistic?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/msft-stock-2027-rebound-625-110259689.html",
-   "summary": "Trefis notes the stock closed Dec 17 about 21% below its Nov. 4 record of $555.80 and takes a more cautious \"hold or buy gradually\" view based on fiscal 2027 EPS of about $20."
   }
  ],
  "peers": [
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "marketCap": 4908,
-   "pe": 36.59,
-   "evEbitda": 29.8,
-   "ps": 10.84,
+   "marketCap": 4969,
+   "pe": 37.05,
+   "evEbitda": null,
+   "ps": 10.38,
    "grossMargin": 48.79,
    "netMargin": 27.6
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "marketCap": 4230,
-   "pe": 17.62,
-   "evEbitda": 12.74,
-   "ps": 9.64,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 60.9,
    "netMargin": 54.77
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "marketCap": 2750,
-   "pe": 19.76,
-   "evEbitda": 11.47,
-   "ps": 3.34,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 51.37,
    "netMargin": 16.9
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "marketCap": 1680,
-   "pe": 22.49,
-   "evEbitda": 16.61,
-   "ps": 7.0,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 81.03,
    "netMargin": 31.15
   }
  ],
  "sources": [
   {
-   "title": "Yahoo Finance Hong Kong: Microsoft (MSFT) quote",
-   "url": "https://hk.finance.yahoo.com/quote/msft"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote",
+   "url": "https://finance.yahoo.com/quote/msft"
+  },
+  {
+   "title": "Yahoo Finance (Benzinga): Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-price-prediction-could-141506875.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html"
+  },
+  {
+   "title": "Yahoo Finance: How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html"
   },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-investors-lost-10-month-120703057.html"
   },
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"
+   "title": "Yahoo Finance: Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html"
+  },
+  {
+   "title": "Yahoo Finance: Markets News, Dec. 21, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-rise-133402899.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) historical prices",
    "url": "https://finance.yahoo.com/quote/MSFT/history/"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Citi Cut Its Microsoft Target, but Still Sees 44% Upside",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-still-051917484.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-appears-attractively-valued-130743053.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) quote",
-   "url": "https://finance.yahoo.com/quote/AAPL"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) key statistics",
@@ -252,16 +256,8 @@
    "url": "https://finance.yahoo.com/quote/MSFT/profile/?_guc_consent_skip=1593012216"
   },
   {
-   "title": "Yahoo Finance: Alphabet (GOOGL) key statistics",
-   "url": "https://finance.yahoo.com/quote/GOOGL/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Amazon (AMZN) key statistics",
-   "url": "https://finance.yahoo.com/quote/AMZN/key-statistics/?_guc_consent_skip=1633971917"
-  },
-  {
-   "title": "Yahoo Finance: Meta Platforms (META) key statistics",
-   "url": "https://finance.yahoo.com/quote/META/key-statistics/?p=META%2F"
+   "title": "Yahoo Finance: Apple (AAPL) historical prices",
+   "url": "https://finance.yahoo.com/quote/AAPL/history/?p=AAPL"
   }
  ]
 }

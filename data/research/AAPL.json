@@ -1,21 +1,21 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "description": "Apple designs and sells the iPhone, Mac computers, iPads and wearables such as Apple Watch and AirPods. The iPhone is the biggest money-maker, while a fast-growing services business (App Store fees, AppleCare, iCloud, Apple Pay, advertising and subscriptions like Apple Music and Apple TV) earns much higher profit margins than hardware.",
- "asOf": "Dec 18, 2026 close (4:00 p.m. ET), Yahoo Finance",
- "price": 337.76,
- "change": 2.75,
- "marketCap": 4908,
+ "asOf": "Dec 21, 2026 close (Monday, 4:00 p.m. ET), Yahoo Finance historical prices. Yahoo had not posted a final Dec 22 close when checked: its last Dec 22 reading, taken at about 3:43 p.m. ET while the market was still open, was $342.23.",
+ "price": 342.01,
+ "change": 1.26,
+ "marketCap": 4969,
  "sharesOut": 14.53,
  "beta": 1.07,
- "dividendYield": 0.33,
+ "dividendYield": 0.32,
  "week52High": 360.83,
  "week52Low": 243.42,
- "pe": 36.59,
+ "pe": 37.05,
  "forwardPe": null,
  "eps": 9.23,
  "financials": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 337.76
+    "close": 342.01
    }
   ],
   "yearly": [
@@ -115,137 +115,141 @@
    },
    {
     "y": 2026,
-    "close": 337.76
+    "close": 342.01
    }
   ]
  },
  "news": [
+  {
+   "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html",
+   "summary": "Trefis says Apple returned about 20% this year through Dec 18, compared with -33.5% for Nvidia and -10.7% for Microsoft, but at 36 times trailing earnings it suggests waiting for a lower valuation as memory costs pressure margins."
+  },
+  {
+   "title": "Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-left-nvidia-behind-2026-173355082.html",
+   "summary": "24/7 Wall St. notes Apple trades at about 38 times trailing earnings, puts its own target at $396.12 against a $350.33 analyst consensus, and flags memory costs as the main risk."
+  },
+  {
+   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "source": "Yahoo Finance",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
+   "summary": "The Nasdaq fell 1.1% and the S&P 500 0.4% on Dec 22 after the House passed the Export Controls Modernization Act 331-0, which aims to keep advanced AI chips such as Nvidia's from reaching China; Nvidia fell 4.6%."
+  },
+  {
+   "title": "Markets News, Dec. 21, 2026: Major Indexes Rise to Extend Winning Streak to Four Days",
+   "source": "Yahoo Finance",
+   "date": "2026-12-21",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-rise-133402899.html",
+   "summary": "Apple rose about 1% early on Monday as the major indexes went for a fourth straight gain; it closed at $342.01, up 1.26%."
+  },
   {
    "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
    "source": "Yahoo Finance",
    "date": "2026-12-18",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html",
    "summary": "Apple rose 2.75% to $337.76 on Friday on about 130 million shares, nearly triple normal volume, as investors weighed how its $8.5 billion Micron memory deal could affect costs and margins."
-  },
-  {
-   "title": "1 Major Red Flag for Apple Investors in 2027",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/1-major-red-flag-apple-030002881.html",
-   "summary": "A Motley Fool column argues Apple looks expensive at about 37 times earnings (35 times fiscal 2027 estimates), versus about 17 for Alphabet and 23 for Amazon."
-  },
-  {
-   "title": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html",
-   "summary": "Apple is up about 21% in 2026, the best of the \"Magnificent Seven\" big tech stocks, and plans a busy 2027 product lineup including the iPhone 18, a redesigned iPhone 20 Pro and possible smart glasses."
-  },
-  {
-   "title": "Apple stock could be in serious trouble in 2027 as these risks loom",
-   "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html",
-   "summary": "MoffettNathanson warns Apple trades near 40 times forward earnings and that Google search payments, which could be up to a quarter of operating profit, are a risk."
-  },
-  {
-   "title": "3 reasons Apple's $8.5 billion Micron deal is great news for Apple stock",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/article/3-reasons-apples-85-billion-micron-deal-is-great-news-for-apple-stock-172636622.html",
-   "summary": "Apple committed about $8.5 billion to buy memory chips from Micron's Virginia plant, with production expected to start in 2028."
   }
  ],
  "peers": [
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "marketCap": 3358,
-   "pe": 23.6,
-   "evEbitda": 17.6,
-   "ps": 11.22,
+   "marketCap": 3408,
+   "pe": 23.95,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 67.66,
    "netMargin": 41.17
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "marketCap": 4230,
-   "pe": 17.62,
-   "evEbitda": 12.74,
-   "ps": 9.64,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 60.9,
    "netMargin": 54.77
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "marketCap": 2750,
-   "pe": 19.76,
-   "evEbitda": 11.47,
-   "ps": 3.34,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 51.37,
    "netMargin": 16.9
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "marketCap": 1680,
-   "pe": 22.49,
-   "evEbitda": 16.61,
-   "ps": 7.0,
+   "marketCap": null,
+   "pe": null,
+   "evEbitda": null,
+   "ps": null,
    "grossMargin": 81.03,
    "netMargin": 31.15
   }
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Apple (AAPL) quote",
-   "url": "https://finance.yahoo.com/quote/AAPL"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) analyst price targets",
-   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
-  },
-  {
    "title": "Yahoo Finance: Apple (AAPL) historical prices",
-   "url": "https://finance.yahoo.com/quote/AAPL/history/"
+   "url": "https://finance.yahoo.com/quote/AAPL/history/?p=AAPL"
   },
   {
-   "title": "Yahoo Finance: Apple (AAPL) monthly historical prices",
-   "url": "https://sg.finance.yahoo.com/quote/AAPL/history/?interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true"
+   "title": "Yahoo Finance: Apple (AAPL) quote",
+   "url": "https://finance.yahoo.com/quote/aapl"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) quote (earlier snapshot, EPS and analyst items)",
+   "url": "https://finance.yahoo.com/quote/AAPl"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Has Left Nvidia Behind in 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-left-nvidia-behind-2026-173355082.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html"
+  },
+  {
+   "title": "Yahoo Finance: Markets News, Dec. 21, 2026",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-rise-133402899.html"
   },
   {
    "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
   },
   {
-   "title": "Yahoo Finance (Zacks): Stock Market News for Dec 18, 2026",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-18-140800609.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner",
-   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"
-  },
-  {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/MSFT/?p=MSFT"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) key statistics",
-   "url": "https://ca.finance.yahoo.com/quote/AAPL/key-statistics/?_guc_consent_skip=1600989136"
+   "title": "Yahoo Finance: Apple (AAPL) monthly historical prices",
+   "url": "https://sg.finance.yahoo.com/quote/AAPL/history/?interval=1mo&filter=history&frequency=1mo&includeAdjustedClose=true"
   },
   {
    "title": "Yahoo Finance: Apple (AAPL) income statement",
    "url": "https://finance.yahoo.com/quote/AAPL/financials/?p=AAPL&nn=1"
   },
   {
+   "title": "Yahoo Finance: Apple (AAPL) key statistics",
+   "url": "https://ca.finance.yahoo.com/quote/AAPL/key-statistics/?_guc_consent_skip=1600989136"
+  },
+  {
    "title": "Yahoo Finance: Apple (AAPL) company profile",
    "url": "https://finance.yahoo.com/quote/AAPL/profile/?p=AAPL"
   },
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) key statistics",
-   "url": "https://finance.yahoo.com/quote/MSFT/key-statistics/?_guc_consent_skip=1633948480"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote",
+   "url": "https://finance.yahoo.com/quote/msft"
   },
   {
    "title": "Yahoo Finance: Alphabet (GOOGL) key statistics",

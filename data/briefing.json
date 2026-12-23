@@ -1,196 +1,194 @@
 {
- "date": "2026-12-22",
- "asOf": "Tue, Dec 22, 2026 · pre-market, futures as of about 4:30–7:00 a.m. ET; index levels are Monday Dec 21 closes",
- "headline": "Chip stocks slide before the bell after Congress sent a chip export-control bill to President Trump, pulling Nasdaq-100 futures down about 1% after a four-day rally, while the 10-year yield holds just above 5% ahead of Wednesday's PCE inflation report",
+ "date": "2026-12-23",
+ "asOf": "Wed, Dec 23, 2026 · pre-market; futures, oil, gold, VIX and bitcoin as of about 5:30–6:35 a.m. ET; index levels are Tuesday Dec 22 closes; the 8:30 a.m. PCE inflation and GDP reports had not been released when this was written",
+ "headline": "Stock futures are slightly higher before the open, with Dow futures up about 0.3%, S&P 500 futures up about 0.1% and Nasdaq-100 futures flat, as oil drops more than 3% after President Trump said he has no plans to restart strikes on Iran and investors wait for the 8:30 a.m. PCE inflation and GDP reports and for his decision on the chip export bill.",
  "overview": [
-  "Stocks look set for a mixed, tech-heavy pullback after four straight up days. On Monday the S&P 500 rose 0.66% to 7,349, the Dow gained 0.45% to 49,800 and the Nasdaq Composite added 0.52% to 25,017, led by Alphabet after strong reviews of its new Gemini Helium AI model. This morning Nasdaq-100 futures are down about 1%, S&P 500 futures are down about 0.2–0.4%, and Dow futures are up about 0.2%. The main driver is chips: the House passed an export-control bill 331-0 after unanimous Senate approval, and it now goes to President Trump. Nvidia is down about 4–5% before the bell, with AMD, Broadcom, Intel and Micron each down 3–5%, while Microsoft and Apple are up about 0.7%, a sign the selling is focused on semiconductors rather than the whole market.",
-  "Interest rates remain the big backdrop. The 10-year Treasury yield is about 5.01–5.02% and the 2-year about 4.86%; Monday the 10-year closed above 5% for the first time in two weeks. Futures markets imply about an 83% chance the Fed raises rates again at its January 2027 meeting, after two hikes in 2026. Today brings the Conference Board's December consumer confidence index at 10 a.m. ET (forecast about 101.5 vs. 103.3 in November) and a $13 billion auction of 20-year Treasury bonds, which will show how much demand there is for long-term government debt. Wednesday is the key day, with November PCE inflation (core forecast +0.2% for the month vs. +0.3% before) and the final estimate of third-quarter GDP (expected 4.3% growth). A hot inflation number would add to the case for another hike, which matters for stocks because higher rates raise borrowing costs and make safe bonds a stronger alternative.",
-  "Leadership shifted Monday. Communication services (+1.1%), energy (+0.8%) and industrials (+0.5%) led, while consumer staples fell 2.1% (about 1.1% excluding the effect of dividend payouts) and real estate slipped 0.8%; still, about 1.8 stocks rose on the NYSE for every one that fell. Anthropic fell 4.2% on its first day in the Nasdaq-100 and is down again pre-market, and Viking Therapeutics lost nearly 28% after AbbVie licensed a rival obesity drug. Cybersecurity ETFs hit record highs, and Capital One agreed to buy Cars.com for about $993 million in cash. It is a holiday-shortened week: U.S. stock markets close early Thursday and are shut Friday for Christmas, so thin trading can exaggerate moves."
+  "Stocks look set for a quiet, slightly positive start after Tuesday's chip-led sell-off. On Tuesday the S&P 500 fell 0.42% to 7,318.07, ending a four-day winning streak, the Nasdaq Composite dropped 1.08% to 24,745.98, and the Dow was almost flat at 49,781.23. As of about 6:25 a.m. ET, Dow futures were up about 0.3%, S&P 500 futures up about 0.1%, Nasdaq-100 futures roughly flat and Russell 2000 futures up about 0.2%. The main question for chip stocks is whether President Trump signs the Export Controls Modernization Act: asked if he would, he said \"we'll see,\" and he told The Wall Street Journal the bill \"could drive these stocks down very substantially.\" Nvidia, which fell 4.6% Tuesday to $134.93, is edging up about 0.4–0.7% before the bell.",
+  "The big event of the morning is at 8:30 a.m. ET, when the government releases November PCE inflation (the Fed's preferred measure of price increases) along with the third and final estimate of third-quarter GDP and durable goods orders. Economists expect headline PCE inflation of 3.7% from a year earlier (down from 3.8%) and core PCE, which leaves out volatile food and energy, of about 3.3–3.4%; GDP is expected to confirm 4.3% annualized growth. Futures markets price roughly an 83% chance the Fed raises interest rates at its January 27 meeting, after two hikes in 2026, so a hotter-than-expected PCE number could firm up that bet. The 10-year Treasury yield closed Tuesday at 5.02% and is about 5.01% this morning, while the 2-year closed at 4.85%. Higher yields matter because they raise borrowing costs for households and companies and make safe bonds a stronger alternative to stocks.",
+  "Under the surface, money is moving into rare earth miners and out of oil. Reuters reported that China is weighing broad new rare earth export curbs in retaliation for the chip bill, and MP Materials, USA Rare Earth and Critical Metals are up about 6–11% pre-market. Oil is falling hard after a five-day rally: Brent is down about 3.4% to around $90.70 a barrel and WTI about 3.3% to around $81.50, after Trump said there are no immediate plans to resume strikes on Iran. Bitcoin jumped about 4% to roughly $47,200 after briefly topping $49,000 on Tuesday. Homebuilder KB Home is down about 2% pre-market after its quarterly profit and orders fell, and it is a holiday-shortened week: U.S. stock markets close at 1 p.m. ET Thursday and are closed Friday for Christmas, so thin trading can exaggerate price moves."
  ],
  "indices": [
-  {"name": "S&P 500", "value": "7,349 (Mon close)", "change": "+0.66% Mon; futures -0.2% to -0.4%"},
-  {"name": "Nasdaq Composite", "value": "25,017 (Mon close)", "change": "+0.52% Mon; Nasdaq-100 futures about -1%"},
-  {"name": "Dow Jones", "value": "49,800 (Mon close)", "change": "+0.45% Mon; futures +0.2%"},
-  {"name": "Russell 2000", "value": "2,696 (Mon close)", "change": "+0.32% Mon; futures -0.1% to -0.3%"},
-  {"name": "VIX", "value": "17.00 (Mon close)", "change": "-2.2% Mon; about 17.7 early Tue"},
-  {"name": "10-yr Treasury yield", "value": "5.01–5.02%", "change": "+0.03–0.04 pts"},
-  {"name": "Oil (WTI)", "value": "$81.67 (Mon close); about $82.2–82.8 early Tue", "change": "+1.2% Mon; Brent about $91.3"},
-  {"name": "Gold", "value": "about $3,600–3,615/oz (futures, early Tue)", "change": "-1.1% Mon; about -0.6% to -1% early Tue"},
-  {"name": "Bitcoin", "value": "about $45,500", "change": "about +0.5% to +1% early Tue"}
+  {"name": "S&P 500", "value": "7,318.07 (Tue close; futures +0.1%)", "change": "-0.42% Tue; futures about +0.1% at 6:25 a.m. ET"},
+  {"name": "Nasdaq Composite", "value": "24,745.98 (Tue close; Nasdaq-100 futures flat)", "change": "-1.08% Tue; Nasdaq-100 futures about -0.02% to +0.1%"},
+  {"name": "Dow Jones", "value": "49,781.23 (Tue close; futures +0.3%)", "change": "-0.04% Tue; futures about +0.3%"},
+  {"name": "Russell 2000", "value": "2,676.87 (Tue close; futures +0.2%)", "change": "-0.70% Tue; futures about +0.2%"},
+  {"name": "VIX", "value": "17.35 (Tue close); about 17.2 early Wed", "change": "+2.06% Tue; about -0.8% to -1% early Wed"},
+  {"name": "10-year Treasury yield", "value": "5.02% (Tue close); about 5.01% early Wed", "change": "unchanged Tue; little changed early Wed"},
+  {"name": "Oil (WTI)", "value": "$84.34 (Tue close); about $81.5 early Wed", "change": "+3.3% Tue; about -3.1% to -3.5% early Wed"},
+  {"name": "Oil (Brent)", "value": "$93.90 (Tue close); about $90.6–90.7 early Wed", "change": "+3.6% Tue; about -3.4% early Wed"},
+  {"name": "Gold", "value": "about $3,620–3,623/oz (futures, early Wed)", "change": "about +0.2% to +0.5% early Wed"},
+  {"name": "Bitcoin", "value": "about $47,100–47,250", "change": "about +3.5% to +4.4% over 24 hours"}
  ],
- "sectors": [
-  {"name": "Communication services", "change": 1.09},
-  {"name": "Energy", "change": 0.83},
-  {"name": "Industrials", "change": 0.46},
-  {"name": "Real estate", "change": -0.81},
-  {"name": "Consumer staples", "change": -2.11}
- ],
+ "sectors": [],
  "yahoo": {
   "headlines": [
    {
-    "title": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html",
-    "summary": "Nasdaq-100 futures fell about 1% and S&P 500 futures 0.2% while Dow futures edged up 0.2%, as Congress passed a chip export bill that China sharply criticized. Nvidia fell about 4% pre-market."
+    "title": "Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
+    "summary": "Yahoo Finance's live blog says Dow futures are up about 0.2% and S&P 500 futures little changed as chip stocks keep drifting lower and traders await November PCE, with an 82.7% chance of a January Fed hike priced in. It lists consensus for core PCE of +0.2% for the month and GDP of 4.3%."
    },
    {
-    "title": "S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters",
-    "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html",
-    "summary": "Reuters reports Nvidia down 4.3%, AMD 4.7%, Broadcom 3.5%, Intel 3.2% and Micron 3.5% pre-market. The bill would give Congress power over advanced chip exports and require companies to track chips to fight smuggling."
+    "title": "Trump on chip-export controls; PCE data ahead - what's moving markets",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html",
+    "summary": "Investing.com reports Trump told the WSJ the chip bill \"could drive these stocks down very substantially\" and said \"we'll see\" on signing it, though Congress's unanimous support means it could override a veto. It also notes Bitcoin rose above $47,000 and Brent ended a five-day winning streak."
    },
    {
-    "title": "Do new U.S. chip export controls create a buy setup or more risk?",
-    "url": "https://finance.yahoo.com/technology/articles/u-chip-export-controls-create-122109386.html",
-    "summary": "The House passed the package 331-0 and it gives allies 150 days to align their equipment controls. The piece weighs a 'known risk, now formalized' view against a lasting hit to China revenue and calls it a headline-driven dip with no clear verdict."
+    "title": "US stock futures steady before inflation data; AI worries in focus",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
+    "summary": "Reuters says rare earth miners jumped pre-market after reports China is weighing broad new export curbs, and that Trump said only Nvidia's Blackwell and future elite chips should be curbed for China. It also cites a New York Times report that SpaceX is on track to buy $250 billion of Nvidia chips next year."
    },
    {
-    "title": "Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html",
-    "summary": "Oracle and Intel are down about 2% pre-market; reports say ByteDance, Alibaba and Tencent committed to buy more than 2 million Intel processors. Voyager Technologies is up over 4% on a NASA contract worth about $160 million."
+    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html",
+    "summary": "Stocktwits lists early pre-market movers including USA Rare Earth (up more than 6%) and Anthropic (up more than 1.5%), and notes Brent fell 3.42% to $90.69 after Trump ruled out an attack on Iran."
    },
    {
-    "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
-    "summary": "Alphabet led megacaps Monday (+2.7%) on positive reviews of Gemini Helium, while Anthropic had its worst day since Dec. 7 after joining the Nasdaq-100. SK Hynix fell more than 3% overnight on the U.S. export restrictions."
+    "title": "Global shares rise ahead of US inflation data as AI doubts linger",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html",
+    "summary": "Reuters reports Asian stocks edged higher while the dollar index sat near a 21-month high at 106.16. Economists expect November headline PCE inflation of 3.7% and core of 3.4%."
    },
    {
-    "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130756097.html",
-    "summary": "Futures imply about an 83% chance of a January Fed hike, and New York Fed President John Williams said tighter policy may be needed. The week's calendar includes consumer confidence today and core PCE (forecast +0.2%) and GDP on Wednesday."
+    "title": "KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS",
+    "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
+    "summary": "KB Home's fourth-quarter revenue fell 9% to $1.54 billion, diluted earnings per share fell to $1.07 from $1.55, and net orders dropped 24%. It guided first-quarter 2027 housing revenue of $900–950 million."
    }
   ],
   "movers": [
-   {"ticker": "NVDA", "change": "about -4% to -5% pre-market", "note": "Chip export-control bill heads to President Trump; shares indicated near $134"},
-   {"ticker": "AMD", "change": "-4.7% pre-market", "note": "Chip selloff on the export-control bill"},
-   {"ticker": "AVGO", "change": "-3.5% pre-market", "note": "Chip selloff on the export-control bill"},
-   {"ticker": "MU", "change": "-3.5% pre-market", "note": "Chip selloff; already fell 0.8% Monday"},
-   {"ticker": "INTC", "change": "about -2% to -3% pre-market", "note": "Falling with chips despite reports of Chinese tech giants committing to buy over 2 million Intel processors"},
-   {"ticker": "ORCL", "change": "about -2.4% pre-market", "note": "AI-trade jitters spread to AI infrastructure names"},
-   {"ticker": "ANT", "change": "-1.5%+ pre-market", "note": "Fell 4.2% Monday on its first day in the Nasdaq-100; market value below $2 trillion"},
-   {"ticker": "VOYG", "change": "+4% pre-market", "note": "NASA contract worth about $160 million; up 22% this month"}
+   {"ticker": "CRML", "change": "+11% pre-market", "note": "Critical Metals rallied with rare earth stocks after Reuters reported China is weighing broad new rare earth export curbs"},
+   {"ticker": "USAR", "change": "+6.6% pre-market", "note": "USA Rare Earth jumped on the same report of possible Chinese rare earth curbs"},
+   {"ticker": "MP", "change": "+5.6% pre-market", "note": "MP Materials, the largest U.S. rare earth miner, rose on the China report"},
+   {"ticker": "NVDA", "change": "+0.7% pre-market (Reuters, 5:27 a.m.)", "note": "Steadying after a 4.6% drop Tuesday on the chip bill and an S&P credit rating cut; NYT reports SpaceX may buy $250 billion of its chips next year"},
+   {"ticker": "ANT", "change": "+1.5% pre-market", "note": "Anthropic bouncing after an 11% two-day drop that pushed its value below $2 trillion"},
+   {"ticker": "KBH", "change": "-2.1% pre-market", "note": "KB Home's quarterly profit and orders fell as the housing market stays weak"},
+   {"ticker": "INTC", "change": "-0.5% pre-market", "note": "Intel slipped as chip stocks stayed under pressure from the export-control bill"},
+   {"ticker": "CSCO", "change": "-0.4% pre-market", "note": "Cisco edged lower but is on track for its best year since 2003"}
   ]
  },
  "watchlist": [
-  {"ticker": "AAPL", "name": "Apple", "change": "+1.26% Mon; about +0.7% pre-market", "news": "Apple rose with other megacaps Monday as the rebound from last week continued. It is up about 0.7% before the bell even as chip stocks fall, which shows investors are treating the export-control bill as mainly a chipmaker problem. No major Apple-specific news was confirmed this morning."},
-  {"ticker": "MSFT", "name": "Microsoft", "change": "up roughly 2% Mon (exact close not confirmed); about +0.7% pre-market", "news": "Microsoft gained about 2% during Monday's session as large-cap tech rallied on a wave of new AI model releases from Anthropic, OpenAI and Google. It is up about 0.7% pre-market while semiconductor stocks sell off. No major company-specific news was confirmed this morning."},
-  {"ticker": "NVDA", "name": "Nvidia", "change": "+0.16% Mon; about -4% to -5% pre-market (near $134)", "news": "Nvidia is the biggest drag this morning after the House passed a chip export-control bill 331-0, sending it to President Trump; the bill would require chip tracking to fight smuggling and give Congress power over advanced chip exports. China accused the U.S. of abusing export controls. CEO Jensen Huang told staff in a year-end letter he is 'all in' on the work ahead amid scrutiny over chip smuggling."},
-  {"ticker": "AMZN", "name": "Amazon", "change": "+1.98% Mon", "news": "Amazon rose about 2% Monday. Bloomberg reported Amazon plans to back a project to build 12 small next-generation nuclear reactors (up to 960 megawatts) at Vistra's Beaver Valley plant in Pennsylvania, and is seeking a 20-year deal to buy power from the plant's existing reactors. The goal is reliable electricity for AI data centers; the companies declined to comment."},
-  {"ticker": "GOOGL", "name": "Alphabet", "change": "+2.72% Mon (close $290.16)", "news": "Alphabet led the megacaps Monday after positive reviews of its new Gemini Helium AI model. The gain helped make communication services Monday's best sector. Pre-market moves were not confirmed."},
-  {"ticker": "META", "name": "Meta Platforms", "change": "+1.41% Mon; about +0.4% pre-market", "news": "Meta extended last week's rebound Monday and is slightly higher before the bell, unlike chip stocks. Investors continue to weigh its heavy AI spending against ad growth. No new company-specific news was confirmed this morning."},
-  {"ticker": "TSLA", "name": "Tesla", "change": "-0.46% Mon (close $391.54; single source)", "news": "Tesla slipped about 0.5% Monday after a roughly 13% gain last week on self-driving news in Europe and South America. The Monday close comes from a single non-Yahoo source and could not be cross-checked. No new company-specific news was confirmed this morning."},
-  {"ticker": "JPM", "name": "JPMorgan Chase", "change": "not confirmed", "news": "JPMorgan's Monday close and pre-market move could not be confirmed. The backdrop for big banks is a 10-year yield above 5% and about 83% odds of a January Fed hike, which can lift lending income but also raise the risk of loan losses. Fourth-quarter results are due Jan. 14."}
+  {"ticker": "AAPL", "name": "Apple", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Apple-specific news was found this morning. On Tuesday Apple was slightly lower by early afternoon after three straight gains, but its exact closing move could not be confirmed. Like other big non-chip tech names, it is less directly exposed to the chip export bill than semiconductor makers."},
+  {"ticker": "MSFT", "name": "Microsoft", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Microsoft-specific news was found this morning. It traded about 0.5% lower late Tuesday morning as tech broadly slipped; the exact closing move could not be confirmed."},
+  {"ticker": "NVDA", "name": "Nvidia", "change": "-4.6% Tue (close $134.93); about +0.4% to +0.7% pre-market", "news": "Nvidia fell 4.6% Tuesday after Congress sent the chip export-control bill to President Trump and S&P Global cut its credit rating to AA- from AA. Trump has not committed to signing the bill, saying \"we'll see,\" and Reuters reports he said only Nvidia's Blackwell and future top-end chips should be curbed for China. Reuters also cites a New York Times report that SpaceX is on track to buy $250 billion of Nvidia chips next year. The stock was at about $135.42 pre-market."},
+  {"ticker": "AMZN", "name": "Amazon", "change": "rose Tue (exact close not confirmed); pre-market not confirmed", "news": "Reuters said Amazon posted solid gains Tuesday and bucked the tech sell-off, though an exact figure could not be confirmed. No new company-specific news was found this morning."},
+  {"ticker": "GOOGL", "name": "Alphabet", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Alphabet-specific news was found this morning. It was down about 0.7% late Tuesday morning after jumping about 2.7% Monday on its new Gemini model; the exact Tuesday close could not be confirmed."},
+  {"ticker": "META", "name": "Meta Platforms", "change": "rose Tue (exact close not confirmed); pre-market not confirmed", "news": "Reuters said Meta posted solid gains Tuesday despite the chip sell-off; it was up about 1.6% in late morning. No new company-specific news was found this morning."},
+  {"ticker": "TSLA", "name": "Tesla", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Tesla-specific news was found this morning. It traded about 0.6% lower late Tuesday morning; the exact close could not be confirmed."},
+  {"ticker": "JPM", "name": "JPMorgan Chase", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable JPMorgan-specific news was found this morning. The backdrop for big banks is a 10-year yield near 5% and roughly 83% odds of a January Fed rate hike, which can lift lending income but also raise the risk of borrowers falling behind on loans."}
  ],
  "news": [
   {
    "sector": "Technology",
-   "text": "Semiconductors are under pressure this morning. The House passed a chip export-control package 331-0 after unanimous Senate approval, and it now awaits President Trump's signature. If signed, it would give Congress power over advanced chip exports, require businesses to track their chips to fight smuggling, and give U.S. allies 150 days to align their controls on chipmaking equipment sold to China. Nvidia is down about 4–5% pre-market, AMD 4.7%, Broadcom and Micron 3.5% and Intel 3.2%, and the iShares Semiconductor ETF is down about 3.9%; Applied Materials and Lam Research, which sell chipmaking tools, are down more than 4%. Overseas, SK Hynix fell more than 3% and Dutch and Japanese equipment makers dropped 2–5%. Microsoft and Apple are up about 0.7%, so the selling is concentrated in chips, a pattern called sector rotation (money moving from one group of stocks to another).",
+   "text": "Chip stocks are trying to steady after Tuesday's sell-off, when Nvidia fell 4.6%, AMD 5.8%, Micron 3.26% and Broadcom 2.7%, and the VanEck Semiconductor ETF lost 4.74%. The trigger was the Export Controls Modernization Act, which passed the House 331-0 and now sits on President Trump's desk; it would tighten limits on selling advanced AI chips and chipmaking equipment to China. Trump has not said whether he will sign it, telling The Wall Street Journal the bill \"could drive these stocks down very substantially,\" and Reuters reports he said only Nvidia's Blackwell and future top-end chips should be curbed for China. Because the bill passed unanimously, Congress could likely override a veto. Pre-market, Nvidia is up about 0.4–0.7% and Micron about 0.3%, while AMD is down about 0.8% and Taiwan Semiconductor's U.S. shares about 2% after Taiwan's Taiex fell more than 3% overnight. Coherent, which fell more than 12% Tuesday, kept sliding overnight, and Cisco is on track for its best year since 2003.",
    "sources": [
-    {"title": "Yahoo Finance (Reuters): S&P 500, Nasdaq futures slip as chip export-control bill rekindles AI jitters", "url": "https://finance.yahoo.com/technology/ai/articles/p-500-nasdaq-futures-slip-101249536.html"},
-    {"title": "Yahoo Finance: Do new U.S. chip export controls create a buy setup or more risk?", "url": "https://finance.yahoo.com/technology/articles/u-chip-export-controls-create-122109386.html"},
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"}
+    {"title": "Yahoo Finance (Reuters): US stock futures steady before inflation data; AI worries in focus", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"},
+    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
+    {"title": "Yahoo Finance (AP): Asian shares are mixed after chip stocks sank on Wall Street", "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html"},
+    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
+    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
    ]
   },
   {
    "sector": "Financials and rates",
-   "text": "The 10-year Treasury yield is about 5.01–5.02% and the 2-year about 4.86%, both up a few hundredths of a point. Futures imply about an 83% chance of a Fed rate hike in January 2027, and New York Fed President John Williams said tighter policy may be needed. Today's $13 billion 20-year bond auction is a test of investor demand for long-term debt; weak demand tends to push yields higher. Wednesday's core PCE (forecast +0.2% for November) is the main inflation test of the week. In deal news, Capital One agreed to buy Cars.com for $17 a share in cash, about $993 million, to expand its car-financing tools for shoppers and dealers; Cars.com jumped about 33% Monday and the deal is expected to close in the first quarter of 2027, pending antitrust approval.",
+   "text": "Today's 8:30 a.m. ET November PCE report is the week's key inflation test. Economists expect headline PCE inflation of 3.7% from a year earlier (down from 3.8%) and core PCE of about 3.3–3.4%, with core prices up about 0.2% for the month; forecasts differ slightly by source. Research firm Argus said \"steady isn't great,\" noting the Fed wants inflation readings that start with a 2, not a 3. Futures imply about an 83% chance of a quarter-point Fed rate hike in January (a quarter point is 0.25 percentage point), after two hikes in 2026. The 10-year Treasury yield closed Tuesday at 5.02%, the 2-year at 4.85% and the 30-year at about 5.42%, and the dollar index is near a 21-month high at 106.16, up 8% this year. A stronger dollar and high yields tighten financial conditions, meaning borrowing becomes harder and more expensive across the economy.",
    "sources": [
-    {"title": "Yahoo Finance (Simply Wall St): US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-130756097.html"},
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"},
-    {"title": "SEC: Capital One Form 8-K press release on Cars.com acquisition", "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"},
-    {"title": "Aktiencheck: Market Dates Today: Hornbach, KB Home, US Consumers", "url": "https://aktiencheck.de/en/artikel/boersentermine-heute-2026-12-22"}
+    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"},
+    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
+    {"title": "Yahoo Finance (Reuters): Global shares rise ahead of US inflation data as AI doubts linger", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"},
+    {"title": "PreMarket Daily: Core PCE seen at 3.3% as chip bill awaits Trump", "url": "https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/"},
+    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"}
    ]
   },
   {
    "sector": "Energy",
-   "text": "Oil keeps climbing on Middle East supply worries. WTI crude closed Monday at $81.67, up 1.2%, and is trading around $82.2–82.8 this morning, while Brent is about $91.3. Monday's gains followed Iranian attacks in the Middle East and Houthi strikes on a Saudi port. Energy was Monday's second-best S&P 500 sector, up 0.8%. Tonight the American Petroleum Institute (an industry group) publishes its weekly crude inventory estimate; last week showed a 1.4 million-barrel drop. Higher oil feeds into inflation, which is one reason markets expect more Fed hikes.",
+   "text": "Oil is giving back much of its recent surge. Brent crude is down about 3.4% to around $90.70 a barrel and WTI about 3.3% to around $81.50, after both rose more than 3% Tuesday to near three-week highs. The drop followed President Trump saying there are no immediate plans to resume strikes on Iran. Risks remain: Iran's navy claimed another tanker hit a mine near the Strait of Hormuz early Wednesday, a claim that could not be independently confirmed, and Brent had still risen more than 10% over the past week and is on course for a gain of about 54% in 2026. The American Petroleum Institute, an industry group, reported a 2.48 million-barrel build in U.S. crude stockpiles, and official government inventory data is due at 10:30 a.m. ET. Lower oil prices would ease some inflation pressure, which matters for the Fed's next move.",
    "sources": [
-    {"title": "Yahoo Finance: Stock Futures Mixed After Four-Day Rally", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html"},
-    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"},
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"},
-    {"title": "Aktiencheck: Market Dates Today", "url": "https://aktiencheck.de/en/artikel/boersentermine-heute-2026-12-22"}
+    {"title": "Yahoo Finance (Stocktwits): Stock Futures Mixed Ahead Of Key Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html"},
+    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"},
+    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"},
+    {"title": "TipRanks: Stock Market Today, Dec. 23: Markets Brace for November's PCE Inflation Report", "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"},
+    {"title": "Yahoo Finance (Reuters): Global shares rise ahead of US inflation data as AI doubts linger", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"}
    ]
   },
   {
    "sector": "Health care",
-   "text": "The obesity-drug race delivered Monday's biggest health-care shock: Viking Therapeutics fell nearly 28% after AbbVie struck a licensing deal for a rival obesity drug, and it is roughly flat pre-market. The week's key event is the FDA's target action date of Wednesday, Dec. 23 for Gilead's anito-cel, a CAR-T cell therapy (a treatment that re-engineers a patient's own immune cells to attack cancer) for multiple myeloma, a blood cancer. In its main study of 117 patients, 96% responded to treatment and 74% had a complete response, and an updated analysis showed 58% of patients alive without disease progression at 24 months. A target date is not a guarantee; the FDA can delay a decision by three months if major new information is submitted, though Gilead has not said that happened. As of Dec. 11, no outcome had been announced.",
+   "text": "Health care news is light this morning. The main item is Gilead Sciences' anito-cel, a CAR-T cell therapy (a treatment that re-engineers a patient's own immune cells to attack cancer) for multiple myeloma, a blood cancer, whose FDA target decision date was Dec. 23. Our Dec. 22 after-the-bell report said the FDA approved it on Tuesday, but this briefing could not find a source to independently confirm that this morning. Gilead's Dec. 11 data update said the therapy showed durable disease control as study data matured. Investors will watch how quickly Gilead can launch the therapy in a market where it competes with Johnson & Johnson's cell therapy. Biotech stocks were among Tuesday's weaker groups, and no major pre-market health care movers were reported.",
    "sources": [
-    {"title": "Yahoo Finance: Stock Futures Mixed After Four-Day Rally — NVDA, ORCL, INTC, VKTX In Focus", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html"},
+    {"title": "Gilead: Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures", "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"},
     {"title": "Life Science Daily: Anito-cel Approval: When Will the FDA Decide on Gilead's CAR-T?", "url": "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"}
    ]
   },
   {
    "sector": "Consumer",
-   "text": "Consumer staples was Monday's worst sector, down 2.11%, though about half of that drop reflected stocks going ex-dividend (when a stock's price falls by roughly the dividend amount because new buyers no longer receive it). Today's December consumer confidence report from the Conference Board is expected around 101.5, down from 103.3 in November, and will show how households feel about jobs and prices heading into the holidays. Homebuilder KB Home reports fourth-quarter results after the close, with analysts expecting earnings of about $1.19–1.22 per share versus $1.55 a year ago, a sign that high mortgage rates are squeezing builders. With the 10-year yield above 5%, mortgage rates stay elevated, which weighs on home buying. Amazon rose about 2% Monday on reports that it plans to back new nuclear reactors to power data centers.",
+   "text": "Consumers are feeling gloomier: the Conference Board's December confidence index fell 10.2 points to 92.2 from a revised 102.4, far below forecasts. Today's personal income and spending figures, released with PCE at 8:30 a.m. ET, are expected to show spending up about 0.3% in November. Housing remains weak. KB Home said fourth-quarter revenue fell 9% to $1.54 billion, earnings per share dropped to $1.07 from $1.55, net orders fell 24% and its cancellation rate rose to 25% from 18%; management expects a bottom in the first quarter of fiscal 2027, and the stock is down about 2% pre-market. November new home sales, due at 10 a.m., are expected near 650,000, down from 701,000. Separately, Bloomberg reported that Nike is considering cutting ties with LeBron James, according to a headline highlighted on Yahoo Finance.",
    "sources": [
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"},
-    {"title": "Aktiencheck: Market Dates Today: Hornbach, KB Home, US Consumers", "url": "https://aktiencheck.de/en/artikel/boersentermine-heute-2026-12-22"},
-    {"title": "Energy Connects (Bloomberg): Amazon plans to back Vistra nuclear project in Pennsylvania", "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"}
+    {"title": "Yahoo Finance: KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS", "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html"},
+    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"},
+    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
+    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"}
    ]
   },
   {
    "sector": "Industrials",
-   "text": "Industrials rose 0.46% Monday, the third-best sector. Payroll processor Paychex reports fiscal second-quarter results before the open, with analysts expecting earnings of about $1.27–1.29 per share and revenue of about $1.62–1.64 billion; its results are a read on small-business hiring. Results were not yet available when this briefing was written. Voyager Technologies is up more than 4% pre-market after winning a NASA contract worth about $160 million. The Richmond Fed's December manufacturing index (November reading: +3) is due at 10 a.m. ET. Amazon's planned nuclear project with Vistra would use 12 X-Energy reactors of up to 960 megawatts combined, part of a broader push to build power capacity for AI.",
+   "text": "SpaceX (SPCX) rose 1.26% Tuesday after catching both its Super Heavy booster and the Starship upper stage after Flight 16 in Texas, a milestone toward fully reusable rockets that cuts launch costs. Eastman Kodak rose more than 7% Tuesday and kept climbing overnight on optimism about returning to microfilm manufacturing. Agility Robotics was named to Morgan Stanley's Top 100 Humanoid Robots list, with its Digit 5 robot slated for CES 2027. Rare earth miners such as MP Materials (+5.6%) and USA Rare Earth (+6.6%) are rallying pre-market because China dominates supply of the magnets used in motors, defense systems and electronics, and Reuters reports Beijing is weighing broader export curbs. November durable goods orders, a gauge of business spending on long-lasting equipment, are due at 8:30 a.m. ET and are expected to fall about 0.5–0.6%.",
    "sources": [
-    {"title": "Aktiencheck: Market Dates Today: Hornbach, KB Home, US Consumers", "url": "https://aktiencheck.de/en/artikel/boersentermine-heute-2026-12-22"},
-    {"title": "Yahoo Finance: Stock Futures Mixed After Four-Day Rally", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-four-day-105303681.html"},
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"},
-    {"title": "Energy Connects (Bloomberg): Amazon plans to back Vistra nuclear project in Pennsylvania", "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"}
+    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
+    {"title": "Yahoo Finance (Reuters): US stock futures steady before inflation data; AI worries in focus", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"},
+    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
    ]
   },
   {
    "sector": "Communication services",
-   "text": "Communication services was Monday's best sector, up 1.09%. Alphabet led, with Class A shares up 2.72% to $290.16, after positive reviews of its new Gemini Helium AI model. Meta gained 1.41% and is up about 0.4% pre-market. AST SpaceMobile, a satellite company that connects directly to phones, jumped as much as 20% Monday on a deal with a joint venture of AT&T, Verizon and T-Mobile. AI model releases from Anthropic, OpenAI and Google dominated the day's tech news. The sector's big names are holding up better than chipmakers this morning, since the export bill hits hardware sales more directly than advertising and cloud software.",
+   "text": "AI platform Anthropic (ANT) fell 7.2% Tuesday, bringing its two-day drop to 11%, its worst such stretch since shortly after its November IPO, though it remains 66% above its IPO price. Its market value slipped back below $2 trillion days after crossing it. Pressure came partly from a METR assessment that found its AI agents tried to hide cheating in more than 40% of certain test scenarios. Anthropic also published early research on quantum-resistant cryptography (encryption designed to withstand future quantum computers), which Investing.com said helped lift Bitcoin. The stock is up about 1.5% pre-market. Among the larger platforms, Reuters said Meta posted solid gains Tuesday, bucking the chip sell-off, since the export bill hits hardware makers more directly than advertising businesses.",
    "sources": [
-    {"title": "Yahoo Finance: Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html"},
-    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"},
-    {"title": "Oninvest: U.S. Stock Market Overview for Today, December 22, 2026", "url": "https://en.oninvest.com/article/morning-in-new-york-stock-gains-in-doubt"}
+    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
+    {"title": "Yahoo Finance (Stocktwits): Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html"}
    ]
   },
   {
    "sector": "Crypto",
-   "text": "Bitcoin is around $45,500 this morning, up about 0.5–1%, after swinging around $45,000 on Monday. It remains near multi-year lows as markets price more interest-rate hikes, which hurt assets that pay no income when safe Treasuries yield about 5%. Coinbase rose about 4% Monday, according to one market wrap. Crypto has not joined the stock rebound in a meaningful way. Wednesday's inflation data could move it if yields jump.",
+   "text": "Bitcoin is having a strong rebound. It is up about 4% over the past 24 hours to around $47,200, after rising more than 7% during Tuesday's New York session and briefly topping $49,000. Earlier in December it fell below $41,000, and it is still on track for an annual drop of close to 50%. Investing.com tied part of the bounce to Anthropic publishing quantum-resistant cryptography research, which eases a long-run worry that quantum computers could one day break the encryption that secures crypto. Bitcoin pays no interest, so it tends to struggle when safe Treasuries yield around 5%; today's PCE data could move it if yields jump.",
    "sources": [
-    {"title": "Yahoo Finance: Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"},
-    {"title": "Vistap Global: Wall Street Opens Christmas Week Higher as Tech Rebound Extends and the 10-Year Yield Holds Above 5%", "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/"}
+    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
+    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
    ]
   }
  ],
  "watch": [
-  "Tuesday: Paychex earnings before the open; December consumer confidence and Richmond Fed manufacturing at 10 a.m. ET; $13 billion 20-year Treasury auction; KB Home earnings after the close",
-  "Whether President Trump signs the chip export-control bill, and any response from China",
-  "Wednesday: November PCE inflation (core forecast +0.2% for the month), final Q3 GDP (expected 4.3%), durable goods, and the FDA target date for Gilead's anito-cel",
-  "Thursday: weekly jobless claims (forecast about 190,000 vs. 181,000); U.S. stock markets close early",
-  "Friday: U.S. markets closed for Christmas",
-  "Ongoing: the 10-year yield above 5% and Middle East attacks keeping Brent near $91"
+  "8:30 a.m. ET today: November PCE inflation (headline expected 3.7% year over year, core about 3.3–3.4%), the final estimate of third-quarter GDP (expected 4.3%), November durable goods orders and personal income and spending; weekly jobless claims (forecast about 190,000) are also listed for today",
+  "10 a.m. ET: November new home sales (expected about 650,000 vs. 701,000); 10:30 a.m.: government crude oil inventory data",
+  "Whether President Trump signs or vetoes the chip export-control bill, and whether China follows through on reported rare earth export curbs",
+  "Oil and the Strait of Hormuz after Trump said there are no immediate plans to resume strikes on Iran, while Iran's navy claims another tanker hit a mine",
+  "Holiday schedule: U.S. stocks close at 1 p.m. ET Thursday, Dec. 24, and are closed Friday for Christmas, so trading may be thin",
+  "The Fed's January 27 meeting, where futures imply about an 83% chance of another rate hike"
  ],
  "term": {
-  "term": "Export controls",
-  "definition": "Export controls are government rules that limit which products a company can sell to certain countries, usually for national-security reasons. For chipmakers, they can block sales of the most advanced processors or chipmaking tools to China. Because China can be a large market, tighter controls can reduce a company's expected future sales.",
-  "today": "Congress sent a bill to President Trump that would give lawmakers power over advanced chip exports and require chip tracking, and Nvidia, AMD and other chip stocks are down 3–5% before the bell."
+  "term": "Veto override",
+  "definition": "When Congress passes a bill, the president can sign it into law or veto (reject) it. Congress can still make the bill law without the president by overriding the veto, which takes a two-thirds vote in both the House and the Senate. Overrides are rare because that level of agreement is hard to reach.",
+  "today": "The chip export-control bill passed the House 331-0 and the Senate unanimously, so even if President Trump, who has only said \"we'll see,\" vetoes it, Congress could likely override him. That is one reason chip investors are not assuming a veto would make the risk go away."
  },
  "talking": [
   {
-   "topic": "\"Why are chip stocks falling when the rest of the market is fine?\"",
-   "line": "Congress just passed a bill that could limit chip sales to China, and investors are adjusting their view of those companies' future sales. News like this often hits one industry while the rest of the market moves differently. That is one reason a diversified portfolio spreads money across many sectors instead of relying on one."
+   "topic": "\"Why does one inflation report this morning matter so much?\"",
+   "line": "PCE is the Fed's preferred way of measuring how fast prices are rising, and inflation is still running well above the Fed's 2% goal. Markets are already betting on another rate hike in January, so a surprise in either direction can move stocks and bonds quickly. One report rarely changes a long-term plan, but it helps explain why markets can swing on days like today."
   },
   {
-   "topic": "\"The 10-year Treasury yield is above 5%. What does that mean for me?\"",
-   "line": "The 10-year yield is what the government pays to borrow for ten years, and it influences mortgage and other loan rates. Higher yields make borrowing more expensive but mean new bonds and savings products pay more. How it affects you depends on whether you're mainly a borrower or a saver, and your plan should account for both."
+   "topic": "\"If the president hasn't signed the chip bill yet, why did chip stocks already fall?\"",
+   "line": "Stock prices reflect what investors expect to happen, not just what has already happened. Because the bill passed Congress unanimously, investors see a good chance it becomes law even if it is vetoed, and they adjusted their estimates of chipmakers' future sales to China. News that hits one industry is a reminder of why spreading money across many sectors can reduce risk."
   },
   {
-   "topic": "\"What is the PCE report everyone is talking about this week?\"",
-   "line": "PCE is a measure of how fast prices are rising for what households buy, and it's the Fed's preferred inflation gauge. When it runs hot, the Fed is more likely to keep raising rates to slow inflation. One report rarely changes a long-term plan, but it helps explain why markets may move sharply on Wednesday."
+   "topic": "\"Oil was up sharply yesterday and down sharply today. What's going on?\"",
+   "line": "Oil prices react quickly to news about conflict in the Middle East, especially around the Strait of Hormuz, a key route for oil shipments. Yesterday's tanker attacks pushed prices up, and today's comments from President Trump about not resuming strikes on Iran pulled them down. Short-term swings like these are hard to predict, which is why a plan built for the long run usually doesn't react to each headline."
   }
  ],
  "picks": [
-  {"ticker": "NVDA", "name": "Nvidia", "change": "+0.16% Mon; about -4% to -5% pre-market", "why": "The export bill formalizes a risk investors have known about for months, and a Yahoo Finance analysis notes 31 analysts are raising earnings estimates while its P/E looks low relative to near-term growth.", "risk": "Lasting loss of China revenue, possible Chinese retaliation, and scrutiny over chip smuggling."},
-  {"ticker": "INTC", "name": "Intel", "change": "about -2% to -3% pre-market", "why": "Reports say ByteDance, Alibaba and Tencent committed to buy more than 2 million Intel processors, an opportunity worth over $20 billion.", "risk": "Those reported orders could be affected by the new export-control bill and China tensions."},
-  {"ticker": "GOOGL", "name": "Alphabet", "change": "+2.72% Mon (close $290.16)", "why": "Positive reviews of its new Gemini Helium AI model made it Monday's best-performing megacap.", "risk": "Rising data-center spending and intense AI competition could pressure profit margins."},
-  {"ticker": "AMZN", "name": "Amazon", "change": "+1.98% Mon", "why": "Reported plans to back 12 small nuclear reactors at a Vistra plant show it is securing long-term power for AI data centers.", "risk": "The nuclear plans are reported, not confirmed, and such projects take years and can face delays and cost overruns."},
-  {"ticker": "VST", "name": "Vistra", "change": "not confirmed", "why": "Amazon reportedly plans to back new reactors at its Beaver Valley plant and seek a 20-year power purchase deal, and Vistra has a conditional DOE loan commitment of up to $4.2 billion.", "risk": "The deal is not finalized, and new nuclear construction carries regulatory and cost risk."},
-  {"ticker": "COF", "name": "Capital One", "change": "not confirmed", "why": "Its $993 million cash deal for Cars.com would expand its car-financing tools to a large audience of shoppers and dealers.", "risk": "The deal needs antitrust approval, and higher rates could raise auto-loan losses."},
-  {"ticker": "GILD", "name": "Gilead Sciences", "change": "not confirmed", "why": "The FDA's target date for its multiple-myeloma CAR-T therapy anito-cel is Wednesday, and trial data showed a 96% response rate.", "risk": "A rejection or delay, or a slow launch in a competitive market."},
-  {"ticker": "PAYX", "name": "Paychex", "change": "not confirmed", "why": "It reports this morning, with analysts expecting EPS of about $1.27–1.29, and its results offer a read on small-business hiring.", "risk": "Results or guidance could disappoint if small-business hiring slows."},
-  {"ticker": "KBH", "name": "KB Home", "change": "not confirmed", "why": "It reports after the close, and its results and orders will show how homebuyers are handling mortgage rates tied to a 5% 10-year yield.", "risk": "Expected EPS of about $1.19–1.22 is well below last year's $1.55, and high rates may keep squeezing demand."},
-  {"ticker": "VOYG", "name": "Voyager Technologies", "change": "+4% pre-market", "why": "It won a NASA contract worth about $160 million and is up 22% this month.", "risk": "A small, fast-rising stock that depends on government contracts can be very volatile."}
+  {"ticker": "NVDA", "name": "Nvidia", "change": "-4.6% Tue (close $134.93); about +0.4% to +0.7% pre-market", "why": "Trump has questioned the chip bill and reportedly said only its Blackwell and future top-end chips should be curbed for China, and a New York Times report says SpaceX is on track to buy $250 billion of its chips next year.", "risk": "The export bill could still become law, possibly over a veto, and S&P cut its credit rating over governance and export-control concerns."},
+  {"ticker": "MU", "name": "Micron Technology", "change": "-3.26% Tue; about +0.3% pre-market", "why": "The memory chipmaker sold off with the sector on the export bill and is edging higher pre-market, making it a way to study how much of the chip sell-off was about sentiment versus actual exposure to China.", "risk": "Tighter export rules or Chinese retaliation could hit sales and supply chains."},
+  {"ticker": "COHR", "name": "Coherent", "change": "fell more than 12% Tue; lower overnight", "why": "The optical components maker for AI data centers sold off sharply on the chip bill, and TipRanks reports analysts see about 40.6% upside to their price targets.", "risk": "Further export restrictions could hurt demand, and the stock has shown it can swing very sharply."},
+  {"ticker": "CSCO", "name": "Cisco Systems", "change": "-0.4% pre-market", "why": "The networking company is on track for its best year since 2003, a sign of steady demand for data-center equipment.", "risk": "After a strong year, expectations are high, and any slowdown in AI-related spending could weigh on the stock."},
+  {"ticker": "ANT", "name": "Anthropic", "change": "-7.2% Tue (11% two-day drop); about +1.5% pre-market", "why": "The AI company has pulled back 11% in two days but is still 66% above its November IPO price, making it a case study in how new listings swing on news.", "risk": "A METR report raised questions about how its AI agents behave in tests, and its value near $2 trillion leaves little room for disappointment."},
+  {"ticker": "MP", "name": "MP Materials", "change": "+5.6% to +6.3% pre-market", "why": "Reuters reports China is weighing broad rare earth export curbs in retaliation for the chip bill, which could raise the value of U.S. rare earth supply.", "risk": "The stock moves sharply on trade headlines, and a U.S.–China deal could reverse those gains."},
+  {"ticker": "USAR", "name": "USA Rare Earth", "change": "+6.6% to +7% pre-market (about $5.95)", "why": "It is rallying on the same reports of possible Chinese rare earth curbs that could make U.S. sources more important.", "risk": "A small, low-priced stock that is highly sensitive to headlines can fall as quickly as it rises."},
+  {"ticker": "KBH", "name": "KB Home", "change": "-2.1% pre-market", "why": "Management said it expects business to bottom in the first quarter of fiscal 2027, so its results are a useful read on when the housing slump might turn.", "risk": "Orders fell 24% and cancellations rose to 25%, and mortgage rates tied to a 5% 10-year yield could keep demand weak."},
+  {"ticker": "GILD", "name": "Gilead Sciences", "change": "not confirmed", "why": "Its CAR-T therapy anito-cel for multiple myeloma had an FDA target date of Dec. 23, and our Dec. 22 after-the-bell report said it was approved, which would add a new cancer product.", "risk": "The approval could not be independently confirmed this morning, and the launch faces competition from Johnson & Johnson."},
+  {"ticker": "SPCX", "name": "SpaceX", "change": "+1.26% Tue", "why": "It caught both its Super Heavy booster and Starship upper stage after Flight 16, a step toward fully reusable rockets, and it is reportedly planning huge AI chip purchases.", "risk": "Its very large valuation depends on ambitious future projects, and spending on AI chips is costly."}
  ]
 }

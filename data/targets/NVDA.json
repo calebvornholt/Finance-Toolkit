@@ -1,11 +1,12 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-23",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
- "asOf": "Dec 18, 2026 close, Yahoo Finance",
- "price": 141.22,
+ "exchange": "NASDAQ",
+ "asOf": "Dec 22, 2026 close (4:00 PM ET), Yahoo Finance: $134.93, -$6.51 (-4.60%); after-hours $134.98 (+0.04%). Pre-market Dec 23 price not confirmed.",
+ "price": 134.93,
  "sentiment": "Mixed",
- "oneLine": "Most analysts still rate Nvidia a Buy, but many have slashed price targets in December over governance, legal, China-export and AI-financing worries, even as the stock bounced about 14% in the last two sessions of the week.",
+ "oneLine": "Most analysts still rate Nvidia a Buy, but S&P's Dec 22 credit-rating cut to AA-, a new AI chip export-control bill passed by Congress, and a run of December price-target cuts keep the view mixed; the stock fell 4.6% to $134.93 on Dec 22.",
  "targets": {
   "low": null,
   "mean": 239.11,
@@ -22,27 +23,27 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Ratings remain positive. LSEG data cited by Yahoo Finance on Dec 15 showed 52 of 64 analysts at Buy or Strong Buy, 10 at Hold and 2 at Sell, with a median price target of $230, about 63% above the $141.22 close on Dec 18. Yahoo Finance's average one-year target was $239.11 in early December. The business itself is still growing fast: trailing-12-month revenue was about $362 billion with a profit margin above 60%.",
-  "Targets, however, keep coming down. In December Bank of America cut its target to $180 from $280, StoneX to $200 from $270, Citi to $190 from $240, UBS to $170 from $220 and Rosenblatt to $250 from $300. Reasons include CEO Jensen Huang's resignation and reinstatement, a 'material weakness' in internal controls (a flaw in how the company checks its own accounting) disclosed in a delayed 10-Q, SEC and DOJ probes, tighter China export rules, and worries that AI customers are struggling to finance their spending. On Dec 18 a board letter to Sen. Cory Booker raised fresh questions about when the board decided to bring Huang back.",
-  "Late in the week the news improved. The stock jumped 11.75% on Dec 17 after Commerce Secretary Howard Lutnick said Huang should not face charges and Bloomberg reported Anthropic was seeking about $17 billion to buy Nvidia chips, then added 2.5% on Dec 18 despite Micron's disappointing forecast. Overall the view is mixed: strong demand and bullish ratings versus governance, legal and policy uncertainty and falling targets."
+  "Ratings remain positive. LSEG data cited by Yahoo Finance on Dec 15 showed 52 of 64 analysts at Buy or Strong Buy, 10 at Hold and 2 at Sell, with a median price target of $230, about 70% above the $134.93 close on Dec 22. Yahoo Finance's average one-year target was $239.11 in early December (these counts and targets were not re-confirmed this morning). The business itself is still growing fast: trailing-12-month revenue was about $362 billion with a profit margin above 60%.",
+  "The risks grew on Dec 22. S&P Global Ratings cut Nvidia's long-term credit rating to AA- from AA with a negative outlook (meaning another cut is possible), citing governance and internal-control concerns and saying potential export-control violations and ongoing investigations pose downside risk, even though the business fundamentals remain strong. The same day the House unanimously passed AI chip export-control legislation already passed by the Senate, sending it to President Trump; it aims to curb foreign access to advanced US AI chips after hearings on chips allegedly diverted to China. Nvidia fell 4.6%, and AMD, Intel and Micron also dropped. Earlier in December, Bank of America, StoneX, Citi, UBS, Argus and Rosenblatt all cut their targets.",
+  "Before that, the stock had bounced: it rose 11.75% on Dec 17 after Commerce Secretary Howard Lutnick said CEO Jensen Huang should not face charges and Bloomberg reported Anthropic was seeking about $17 billion to buy Nvidia chips, then gained on Dec 18 and Dec 21 (four straight up days). Overall the view is mixed: strong demand and bullish ratings versus governance, legal and export-policy uncertainty and falling targets."
  ],
  "bull": {
   "thesis": "AI demand is still strong and the stock trades at a low multiple of earnings after a roughly 42% fall from its high.",
   "points": [
    "Trailing-12-month revenue was $361.8 billion with a 62.5% profit margin, and quarterly revenue grew 103% year over year (Yahoo Finance key statistics).",
-   "At $141.22 the stock trades at about 15 times trailing earnings per share of $9.31 and roughly 9 times forward (expected next-year) earnings.",
+   "At $134.93 the stock trades at about 14.5 times trailing earnings per share of $9.31 and roughly 8.5 times forward (expected next-year) earnings.",
+   "S&P itself said Nvidia's business and financial fundamentals remain strong, and AA- is still a very high credit rating.",
    "Bloomberg, cited by Yahoo Finance, reported Anthropic is seeking about $17 billion to buy Nvidia chips, a sign that big AI customers are still buying.",
-   "The LSEG median target of $230 implies about 63% upside from the Dec 18 close, and 52 of 64 analysts still rate it Buy or Strong Buy.",
-   "Commerce Secretary Lutnick told the Senate he did not think Huang should be indicted, which analyst Dan Ives called a win for Huang and Nvidia."
+   "The LSEG median target of $230 implies about 70% upside from the Dec 22 close, and 52 of 64 analysts rated it Buy or Strong Buy as of Dec 15."
   ]
  },
  "bear": {
-  "thesis": "Governance, legal, export-policy and customer-financing risks are pushing analysts to cut estimates and targets.",
+  "thesis": "Governance, legal and export-policy risks, now reflected in a credit-rating cut and new legislation, are pushing analysts to cut estimates and targets.",
   "points": [
+   "On Dec 22 S&P cut Nvidia's credit rating to AA- from AA with a negative outlook, citing governance, internal controls, potential export-control violations and ongoing investigations.",
+   "Congress passed AI chip export-control legislation (the House vote on Dec 22 was unanimous) that aims to curb foreign access to advanced US AI chips; the bill went to President Trump.",
    "The delayed 10-Q disclosed a material weakness in internal controls plus SEC and DOJ probes, and a Dec 18 board letter contradicted the chairman's earlier statement about Huang's return.",
-   "Bank of America cut its target to $180 from $280, UBS to $170 from $220 and Argus to $175 from $220 in December.",
-   "StoneX estimates that renting rather than selling Vera Rubin systems abroad could shift about $31 billion a year of upfront sales into multi-year rentals, and argues financing, not demand, is now the main limit on AI projects.",
-   "Citi cut its 2028 EPS forecast about 10% and now values the stock at 12 times projected 2027 earnings, down from 15 times, citing expected tighter controls on AI chip shipments through Southeast Asia.",
+   "Bank of America cut its target to $180 from $280, UBS to $170 from $220 and Argus to $175 from $220 in December; Citi now values the stock at 12 times projected 2027 earnings, down from 15 times.",
    "The stock hit a 52-week low of $118.25 on Dec 16, and its beta of 2.25 means it has historically moved more than twice as much as the market."
   ]
  },
@@ -129,13 +130,21 @@
   }
  ],
  "catalysts": [
+  "Whether President Trump signs the AI chip export-control bill, and how the Commerce Department implements it alongside chip location-verification rules and Nvidia's proposed overseas chip-rental model.",
+  "S&P's negative outlook: any further rating action, and progress on the SEC and DOJ probes and fixing the internal-controls weakness.",
   "Fourth-quarter fiscal 2027 earnings, listed by Yahoo Finance for Feb 24, 2027.",
-  "Progress on the SEC and DOJ probes, fixing the internal-controls weakness, and further questions from Congress about the board's decision to reinstate Jensen Huang.",
-  "Commerce Department rules on chip location-verification and China export controls, and final terms of Nvidia's proposed overseas chip-rental model.",
-  "Confirmation of large AI customer orders, such as Anthropic's reported $17 billion chip purchase, and signs of whether AI customers can keep financing their spending.",
-  "Further analyst target changes as estimates are reset."
+  "Confirmation of large AI customer orders, such as Anthropic's reported $17 billion chip purchase, and whether AI customers can keep financing their spending.",
+  "Further analyst target changes as estimates are reset after the rating cut and export bill."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: Nvidia stock sinks as S&P cuts chip giant's credit rating (Dec 22 close, export bill)",
+   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+  },
+  {
+   "title": "Yahoo Finance (StockTwits): Dow, S&P 500 futures climb overnight (NVDA +0.16% on Dec 21)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html"
+  },
   {
    "title": "Yahoo Finance: Letter raises questions about when Nvidia board decided to bring back Jensen Huang (Dec 18 close)",
    "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"

@@ -1,8 +1,8 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Price: Dec 21, 2026 close (Yahoo Finance); pre-market Dec 22 at 7:44 a.m. ET $726.22 (+0.52%). Mean, low and high targets: Yahoo Finance quote page, Dec 21, 2026. Analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
+ "asOf": "Price: Mon Dec 21, 2026 close (Yahoo Finance); Dec 22 close and Dec 23 pre-market not confirmed from Yahoo Finance or WSJ. Mean, low and high targets: Yahoo Finance quote page, Dec 21, 2026. Analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
  "price": 722.49,
  "sentiment": "Bullish",
  "oneLine": "Almost all analysts rate Meta a Buy, with an average target about 16% above the Dec 21 close, and RBC on Dec 21 joined JPMorgan in naming Meta a top 2027 idea, though negative free cash flow from AI spending remains the key worry.",
@@ -24,7 +24,7 @@
  "why": [
   "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and Yahoo's average 12-month price target of $841.31 (range $685 to $1,050) is about 16% above the Dec 21 close of $722.49. A price target is an analyst's estimate of where the stock could trade in a year.",
   "Recent news has helped, and the stock has climbed from $633.47 at the end of November to $722.49 on Dec 21 (up about 14% this month). On Dec 21 RBC named Meta a 2027 'Best Idea', citing growing use of the Muse AI agent, a week after JPMorgan named it a top 2027 pick with a $775 target; Stifel also restarted coverage at Buy with a $765 target. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
-  "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months."
+  "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months. On Dec 22, Congress sent a bill restricting AI chip sales to China to President Trump and chip stocks such as Nvidia (-4.6%) and AMD (-5.8%) fell; the Yahoo Finance coverage did not name Meta, which buys AI chips rather than sells them, so the bill's direct effect on Meta looks limited."
  ],
  "bull": {
   "thesis": "Meta's ad business keeps growing fast and its AI products could add new revenue once spending peaks.",
@@ -93,9 +93,14 @@
   "Meta's 2027 spending budget (capex and expenses), expected with Q4 results, which will show how long free cash flow stays negative.",
   "Early revenue from the Muse AI agent, including its new paid plans in India, and cheaper AI models such as Muse Ember 1.1.",
   "Payments and any further developments from the state attorneys general settlement and other legal cases.",
-  "Analyst estimate changes as firms update 2027 forecasts after the January report."
+  "Analyst estimate changes as firms update 2027 forecasts after the January report.",
+  "Whether President Trump signs or vetoes the China AI chip-export bill passed by Congress (he told the WSJ 'We'll see'), and its effect on AI chip supply and prices."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+  },
   {
    "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, 1y target low/mean/high)",
    "url": "https://finance.yahoo.com/quote/meta"
