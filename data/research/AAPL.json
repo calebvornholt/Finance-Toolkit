@@ -1,23 +1,23 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "description": "Apple designs and sells the iPhone, Mac computers, iPads and wearables such as Apple Watch and AirPods. The iPhone is the biggest money-maker, while a fast-growing services business (App Store fees, AppleCare, iCloud, Apple Pay, advertising and subscriptions like Apple Music and Apple TV) earns much higher profit margins than hardware.",
- "asOf": "Dec 21, 2026 close (Monday, 4:00 p.m. ET), Yahoo Finance historical prices. Yahoo had not posted a final Dec 22 close when checked: its last Dec 22 reading, taken at about 3:43 p.m. ET while the market was still open, was $342.23.",
- "price": 342.01,
- "change": 1.26,
- "marketCap": 4969,
+ "asOf": "Dec 23, 2026 close (Wednesday, 4:00 p.m. ET), Yahoo Finance quote page; Yahoo showed a pre-market reading of $343.44 (+0.29%) at 7:44 a.m. ET before today's half-day session (market closes 1 p.m. ET Dec 24). Market cap, P/E, EPS, 52-week range and mean target from the same page; beta, dividend yield, shares outstanding and FY2026 financials kept from earlier Yahoo Finance pages.",
+ "price": 342.43,
+ "change": 0.26,
+ "marketCap": 4976,
  "sharesOut": 14.53,
  "beta": 1.07,
  "dividendYield": 0.32,
  "week52High": 360.83,
  "week52Low": 243.42,
- "pe": 37.05,
+ "pe": 38.13,
  "forwardPe": null,
- "eps": 9.23,
+ "eps": 8.98,
  "financials": {
   "period": "FY2026 (fiscal year ended Sep 2026)",
   "revenue": 478.834,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 342.01
+    "close": 342.43
    }
   ],
   "yearly": [
@@ -115,11 +115,25 @@
    },
    {
     "y": 2026,
-    "close": 342.01
+    "close": 342.43
    }
   ]
  },
  "news": [
+  {
+   "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A 'Toll Collector' On The 'AI Highway', Sees 17% Upside",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html",
+   "summary": "Stocktwits reports Yorkville Ives kept an Outperform rating and $400 target, while noting investor Michael Burry says he is short Apple because he thinks it is too expensive and memory costs could hurt profits."
+  },
+  {
+   "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
+   "summary": "GuruFocus says Yorkville Ives expects about 10 million foldable iPhone Duo sales over the next few quarters and 20-25 million in 2027, and thinks AI could add about $75 per share of value through services."
+  },
   {
    "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
    "source": "Yahoo Finance",
@@ -140,28 +154,14 @@
    "date": "2026-12-22",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
    "summary": "The Nasdaq fell 1.1% and the S&P 500 0.4% on Dec 22 after the House passed the Export Controls Modernization Act 331-0, which aims to keep advanced AI chips such as Nvidia's from reaching China; Nvidia fell 4.6%."
-  },
-  {
-   "title": "Markets News, Dec. 21, 2026: Major Indexes Rise to Extend Winning Streak to Four Days",
-   "source": "Yahoo Finance",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-rise-133402899.html",
-   "summary": "Apple rose about 1% early on Monday as the major indexes went for a fourth straight gain; it closed at $342.01, up 1.26%."
-  },
-  {
-   "title": "Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html",
-   "summary": "Apple rose 2.75% to $337.76 on Friday on about 130 million shares, nearly triple normal volume, as investors weighed how its $8.5 billion Micron memory deal could affect costs and margins."
   }
  ],
  "peers": [
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "marketCap": 3408,
-   "pe": 23.95,
+   "marketCap": 3418,
+   "pe": 24.02,
    "evEbitda": null,
    "ps": null,
    "grossMargin": 67.66,
@@ -200,6 +200,22 @@
  ],
  "sources": [
   {
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 23 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html"
+  },
+  {
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
+   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+  },
+  {
    "title": "Yahoo Finance: Apple (AAPL) historical prices",
    "url": "https://finance.yahoo.com/quote/AAPL/history/?p=AAPL"
   },
@@ -224,10 +240,6 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html"
   },
   {
-   "title": "Yahoo Finance: Markets News, Dec. 21, 2026",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-rise-133402899.html"
-  },
-  {
    "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
   },
@@ -246,10 +258,6 @@
   {
    "title": "Yahoo Finance: Apple (AAPL) company profile",
    "url": "https://finance.yahoo.com/quote/AAPL/profile/?p=AAPL"
-  },
-  {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/msft"
   },
   {
    "title": "Yahoo Finance: Alphabet (GOOGL) key statistics",

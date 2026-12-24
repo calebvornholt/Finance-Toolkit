@@ -1,21 +1,21 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 22, 2026 close (Tuesday, 4:00 p.m. ET), Yahoo Finance; pre-market Dec 23 at 7:44 a.m. ET was $459.17 (+0.06%)",
- "price": 458.91,
- "change": 0.03,
- "marketCap": 3408,
+ "asOf": "Dec 23, 2026 close (Wednesday, 4:00 p.m. ET), Yahoo Finance quote page; Yahoo showed a pre-market reading of $464.30 (+0.89%) at 7:44 a.m. ET before today's half-day session (market closes 1 p.m. ET Dec 24). Shares outstanding and FY2026 financials kept from earlier Yahoo Finance pages.",
+ "price": 460.21,
+ "change": 0.28,
+ "marketCap": 3418,
  "sharesOut": 7.43,
  "beta": 1.06,
  "dividendYield": 0.89,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 23.95,
+ "pe": 24.02,
  "forwardPe": null,
  "eps": 19.16,
  "financials": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 458.91
+    "close": 460.21
    }
   ],
   "yearly": [
@@ -115,11 +115,18 @@
    },
    {
     "y": 2026,
-    "close": 458.91
+    "close": 460.21
    }
   ]
  },
  "news": [
+  {
+   "title": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html",
+   "summary": "Barchart notes Microsoft had only two up weeks in the prior ten, a pattern seen about 10 times since 2022 that usually came before gains, and suggests the stock could reach about $490-$500 by mid-January (an options trade idea, with a small historical sample)."
+  },
   {
    "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",
    "source": "Yahoo Finance",
@@ -147,21 +154,14 @@
    "date": "2026-12-21",
    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html",
    "summary": "CEO Satya Nadella warned that AI-driven cyberattacks are raising security costs for businesses, which the article frames as tying Microsoft's AI spending to its security business."
-  },
-  {
-   "title": "Morgan Stanley Sees 54% Upside for Microsoft Stock in 2027",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-54-upside-115840595.html",
-   "summary": "Morgan Stanley rates Microsoft Overweight with a $650 target and named it its top large-cap software pick for 2027, citing demand for Azure, Copilot and security products."
   }
  ],
  "peers": [
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "marketCap": 4969,
-   "pe": 37.05,
+   "marketCap": 4976,
+   "pe": 38.13,
    "evEbitda": null,
    "ps": 10.38,
    "grossMargin": 48.79,
@@ -200,8 +200,16 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/msft"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
+   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
+   "url": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 23 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
   },
   {
    "title": "Yahoo Finance (Benzinga): Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",

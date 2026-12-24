@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-24",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
  "exchange": "NYSE",
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
- "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance analyst insights page. The Mon Dec 21 close and Dec 22 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning, so price, change and market cap are as of Dec 18.",
+ "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance. The Dec 21-23 closes and the Dec 24 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning (Yahoo quote pages returned only old cached copies), so price, change, market cap, P/E and the 2026 history entries are as of Dec 18. A Yahoo Finance (Zacks) article on Dec 23 shows JPM down 4.6% year to date. Financials are trailing 12 months to Sep 30, 2026.",
  "price": 304.23,
  "change": 1.11,
  "marketCap": 809.3,
@@ -121,6 +121,13 @@
  },
  "news": [
   {
+   "title": "JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html",
+   "summary": "Zacks notes JPM trades at 11.94 times forward earnings versus 11.26 for the industry, with management guiding to about $107 billion of 2027 net interest income (excluding Markets) but higher 2027 expenses of $116-117 billion; Zacks rates it #3 (Hold)."
+  },
+  {
    "title": "JPMorgan sets July target for post-quantum encryption work - report",
    "source": "Yahoo Finance",
    "date": "2026-12-21",
@@ -142,18 +149,11 @@
    "summary": "JPMorgan sits about 19.7% below its August high, but its Q3 net interest income rose 13% to $27.0 billion and its loan-loss reserves give it more room than peers to absorb further Fed hikes."
   },
   {
-   "title": "JPMorgan Chase (JPM) Adds Paul Ryan To Board Risk Committee",
+   "title": "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
    "source": "Yahoo Finance",
-   "date": "2026-12-17",
-   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html",
-   "summary": "Former House Speaker Paul Ryan joined JPMorgan's board as an independent director and member of its Risk Committee, adding regulatory and policy experience."
-  },
-  {
-   "title": "Bank Stocks End Record 12-Day Slide, but the Bear Market Remains",
-   "source": "Yahoo Finance",
-   "date": "2026-12-16",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html",
-   "summary": "Bank stocks snapped a record 12-day losing streak, but a flat yield curve (only 0.20 percentage points between 2-year and 10-year Treasury yields) and cyber incidents keep pressure on lenders."
+   "date": "2026-12-18",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html",
+   "summary": "JPMorgan will report Q4 and full-year 2026 results around 7:00 a.m. ET on Thursday, Jan 14, 2027, with a conference call at 8:30 a.m. ET."
   }
  ],
  "peers": [
@@ -189,6 +189,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"
+  },
+  {
+   "title": "Yahoo Finance: JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call (Dec 18, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html"
+  },
   {
    "title": "Yahoo Finance: JPM analyst insights (Dec 18, 2026 close $304.23, price targets)",
    "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"

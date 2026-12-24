@@ -1,22 +1,22 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Alphabet is Google's parent company. Most of its money comes from Google Services, mainly ads shown in Search, YouTube and partner sites, plus subscriptions and devices; Google Cloud rents computing power, data tools and AI models to businesses; and 'Other Bets' holds early-stage projects such as Waymo self-driving cars.",
- "asOf": "Mon Dec 21, 2026 close (GOOGL Class A, $290.16, +2.72%), per Yahoo Finance (Motley Fool) recap. The Tue Dec 22 close and Wed Dec 23 pre-market price could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies), so this is the latest confirmed price. Market cap, P/E and forward P/E are based on this price.",
- "price": 290.16,
- "change": 2.72,
- "marketCap": 3549.0,
+ "asOf": "Tue Dec 22, 2026 close of GOOGL Class A ($289.92), per Yahoo Finance (24/7 Wall St., Dec 23). The Wed Dec 23 close could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies); early on Dec 23 the stock traded at $289.48 (-0.15%, 9:55 a.m. ET). The -0.08% change is computed from the Dec 21 close of $290.16. Market cap, P/E and forward P/E are scaled from Yahoo figures to this price. Financials are as of Q3 2026 (latest reported).",
+ "price": 289.92,
+ "change": -0.08,
+ "marketCap": 3546.1,
  "sharesOut": 12.23,
  "beta": 1.2,
  "dividendYield": 0.33,
  "week52High": 408.61,
- "week52Low": null,
- "pe": 15.15,
- "forwardPe": 18.93,
+ "week52Low": 259.0,
+ "pe": 15.14,
+ "forwardPe": 18.91,
  "eps": 19.15,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; cash and debt as of Jun 30, 2026 (latest Yahoo balance-sheet figures found)",
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 394.39,
+  "targetMean": 391.76,
   "rating": "Strong Buy"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 290.16
+    "close": 289.92
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 290.16
+    "close": 289.92
    }
   ]
  },
  "news": [
   {
-   "title": "Trump signals skepticism on chip export bill in WSJ interview",
-   "source": "Yahoo Finance (Investing.com)",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-   "summary": "Congress passed a bill limiting AI chip sales to China (House vote 331-0 on Dec 21), and chip stocks fell on Dec 22 (Nvidia -4.6%, AMD -5.8%); Trump told the WSJ the bill could push stocks down sharply. The article does not mention Alphabet, but the bill matters for the AI hardware market Google competes in."
+   "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
+   "source": "Yahoo Finance (Proactive)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html",
+   "summary": "Yorkville Ives kept its Outperform rating and $400 target, pointing to Google Cloud revenue up 103% to $30.7 billion and a $561 billion backlog (signed contracts not yet billed), and said Q4 should be the low point."
   },
   {
-   "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model",
-   "source": "Yahoo Finance (The Motley Fool)",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html",
-   "summary": "GOOGL closed at $290.16, up 2.72%, on volume about 7% above average, after reviewers rated the new Gemini Helium model about as smart as Anthropic's Claude Opus 5.5 at roughly a third of the cost per task."
+   "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html",
+   "summary": "GOOGL closed at $289.92 on Dec 22, down 7.4% for 2026 from $313.00, and needs about an 8% gain to finish the year higher."
   },
   {
-   "title": "Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
+   "title": "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally",
    "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html",
-   "summary": "GOOGL was up 3.84% to $293.34 early Monday; the piece notes Google's AI models now process nearly 32 billion tokens a minute, but Q3 free cash flow was negative $9.07 billion."
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html",
+   "summary": "After a 10.5% four-day rally from the Dec 15 low of $262.57, GOOGL traded at $289.48 early on Dec 23, still 27.9% below its May 13 record close."
   },
   {
-   "title": "Alphabet jumps as Google's Gemini Helium wins praise for lower costs",
-   "source": "Yahoo Finance (Investing.com)",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html",
-   "summary": "Shares rose about 13% from Wednesday's low; B. Riley called the cheaper-model strategy 'an astute move,' while Monness Crespi Hardt (Neutral) warned that Alphabet's capex spending is unsustainable."
-  },
-  {
-   "title": "Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",
+   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
    "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html",
-   "summary": "Google launched Gemini Helium, which it says cuts coding-task costs 20% to 30% and answers up to twice as fast as Gemini 4 Hydrogen, as AI companies compete more on price."
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
+   "summary": "Google, Meta and Tesla rose an average of 9.5% over five days versus 6.6% for the S&P 500, and investor Dan Niles said many hedge funds are underinvested going into year-end."
+  },
+  {
+   "title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-22",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html",
+   "summary": "The cheaper Gemini Helium AI model drove a four-day rally to $290.16 on Dec 21; the average analyst target is $391.76, about 35% higher."
   }
  ],
  "peers": [
@@ -200,28 +200,32 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+   "title": "Yahoo Finance (24/7 Wall St.): Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 (Dec 22 close)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html"
   },
   {
-   "title": "Yahoo Finance live: Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Dec 22, 2026)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+   "title": "Yahoo Finance (GuruFocus): Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html"
   },
   {
-   "title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model (Dec 21 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-21-222015166.html"
+   "title": "Yahoo Finance (Proactive): Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target (Dec 24)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html"
   },
   {
-   "title": "Yahoo Finance (GuruFocus): Google's Cheaper Gemini Helium Lifts Alphabet Stock as Cloud Backlog Hits $561 Billion",
-   "url": "https://finance.yahoo.com/technology/ai/articles/googles-cheaper-gemini-helium-lifts-160122311.html"
+   "title": "Yahoo Finance (24/7 Wall St.): Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium (mean target $391.76)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html"
   },
   {
-   "title": "Yahoo Finance (Investing.com): Alphabet jumps as Google's Gemini Helium wins praise for lower costs",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-jumps-google-gemini-helium-143154785.html"
+   "title": "Yahoo Finance: Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html"
   },
   {
-   "title": "Yahoo Finance: Google rolls out a faster, cheaper Gemini model as the AI race shifts to price",
-   "url": "https://finance.yahoo.com/technology/article/google-rolls-out-a-faster-cheaper-gemini-model-as-the-ai-race-shifts-to-price-160000046.html"
+   "title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 23: Dow Tops 50,000, Nasdaq Surges",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-221938421.html"
+  },
+  {
+   "title": "Yahoo Finance: GOOGL historical prices (month-end closes; Dec 16, 2026 intraday low $259.00)",
+   "url": "https://finance.yahoo.com/quote/GOOGL/history/"
   },
   {
    "title": "Yahoo Finance: GOOGL key statistics (Dec 16, 2026 close)",
@@ -248,24 +252,8 @@
    "url": "https://finance.yahoo.com/quote/GOOGL/cash-flow/"
   },
   {
-   "title": "Yahoo Finance: GOOGL historical prices (through Dec 14, 2026)",
-   "url": "https://au.finance.yahoo.com/quote/GOOGL/history/"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL analyst insights (price targets, Nov 3, 2026)",
-   "url": "https://finance.yahoo.com/quote/GOOGL/analyst-insights/"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): How Is Alphabet's Stock Performance Compared to Other Mega-Caps?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-performance-compared-other-083004977.html"
-  },
-  {
    "title": "Yahoo Finance (Verdict): Google owner Alphabet reports 25% revenue growth in Q3 2026",
    "url": "https://finance.yahoo.com/news/google-owner-alphabet-reports-25-222600571.html"
-  },
-  {
-   "title": "Yahoo Finance (Proactive): Alphabet could turn Gemini into a shopping engine, Bank of America says",
-   "url": "https://ca.finance.yahoo.com/news/alphabet-could-turn-gemini-shopping-172500485.html"
   },
   {
    "title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)",
@@ -278,10 +266,6 @@
   {
    "title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)",
    "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL quote (snapshot with data as of Dec 3, 2026: 1y target estimate $394.39)",
-   "url": "https://finance.yahoo.com/quote/Googl"
   }
  ]
 }

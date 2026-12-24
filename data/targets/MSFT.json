@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "asOf": "Dec 22, 2026 close, Yahoo Finance (pre-market Dec 23: $459.17 at 7:44 a.m. ET); mean target from Yahoo Finance quote page Dec 22; low and high targets as shown on Yahoo Finance Dec 21; rating split from a Dec 22 Benzinga article on Yahoo Finance",
- "price": 458.91,
+ "asOf": "Dec 23, 2026 close, Yahoo Finance (pre-market Dec 24: $464.30 at 7:44 a.m. ET); low, mean and high targets from the Yahoo Finance quote page as of the Dec 23 close; rating split from a Dec 22 Benzinga article on Yahoo Finance",
+ "price": 460.21,
  "sentiment": "Bullish",
- "oneLine": "All 58 analysts covering Microsoft rate it Buy or Hold, none Sell, and the average target of about $635 is roughly 38% above Tuesday's $458.91 close; the stock has rebounded since mid-December but is still about 18% below its high on worries about AI spending.",
+ "oneLine": "All 58 analysts covering Microsoft rate it Buy or Hold, none Sell, and the average target of about $635 is roughly 38% above Wednesday's $460.21 close; the stock has rebounded since mid-December but is still about 18% below its high on worries about AI spending.",
  "targets": {
   "low": 440,
   "mean": 635.32,
@@ -22,9 +22,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 38% above Tuesday's close of $458.91, and even the lowest target ($440) is only slightly below the price.",
+  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 38% above Wednesday's close of $460.21, and even the lowest target ($440) is only about 4% below the price.",
   "Big firms backed the stock as it fell. JPMorgan added it to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Citi trimmed its target to $650 from $680 on Dec 18 but kept a Buy rating. The stock trades at about 21.5 times forward earnings (price divided by expected next-year earnings), below its historical average, which bulls see as a discount.",
-  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026), which shrank free cash flow, and investors fear much AI revenue depends on a few AI labs. The stock rebounded about 7% last week, rose 1.46% on Monday, Dec 21, and held flat (+0.03%) on Tuesday even as the Nasdaq fell 1.1% when Congress passed a bill tightening AI chip exports. It is still down about 5% for 2026."
+  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026), which shrank free cash flow, and investors fear much AI revenue depends on a few AI labs. The stock rebounded about 7% the week of Dec 14, rose 1.46% on Dec 21, held flat on Dec 22 even as the Nasdaq fell 1.1%, and added 0.28% to $460.21 on Dec 23. It is still down about 5% for 2026 (it ended 2025 at $483.62)."
  ],
  "bull": {
   "thesis": "Booming Azure cloud and AI demand, backed by a huge contracted backlog, should drive strong earnings growth.",
@@ -53,7 +53,7 @@
    "action": "Lowered target",
    "rating": "Buy",
    "target": "$650 (from $680)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cut-microsoft-target-near-131514731.html"
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-target-near-131514731.html"
   },
   {
    "date": "2026-12-18",
@@ -89,8 +89,12 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote",
-   "url": "https://finance.yahoo.com/quote/msft"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
+   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
+   "url": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html"
   },
   {
    "title": "Yahoo Finance (Benzinga): Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",

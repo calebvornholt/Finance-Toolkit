@@ -1,25 +1,25 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Technology",
  "industry": "Semiconductors",
  "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
- "asOf": "Dec 22, 2026 close (4:00 PM ET), Yahoo Finance: $134.93, -$6.51 (-4.60%); after-hours $134.98 (+0.04%). Pre-market Dec 23 price not confirmed.",
- "price": 134.93,
- "change": -4.6,
- "marketCap": 3258.6,
+ "asOf": "Dec 23, 2026 close (4:00 PM ET), Yahoo Finance: $140.81, +$5.88 (+4.36%); overnight trading early Dec 24 was $140.24 (-0.40%). Today (Dec 24) is a half day; pre-market price not confirmed.",
+ "price": 140.81,
+ "change": 4.36,
+ "marketCap": 3400.6,
  "sharesOut": 24.15,
- "beta": 2.25,
- "dividendYield": 0.74,
+ "beta": 2.32,
+ "dividendYield": 0.71,
  "week52High": 243.37,
  "week52Low": 118.25,
- "pe": 14.49,
- "forwardPe": 8.52,
- "eps": 9.31,
+ "pe": 15.86,
+ "forwardPe": 8.89,
+ "eps": 8.88,
  "financials": {
-  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap = Dec 22 close x 24.15B shares; P/E = Dec 22 close / TTM EPS $9.31; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 22 price; dividend yield = $1.00 forward annual dividend / Dec 22 close.",
+  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap = Dec 23 close x 24.15B shares; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote page (EPS was shown as $9.31 earlier); P/E = Dec 23 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 23 price; dividend yield = $1.00 / Dec 23 close.",
   "revenue": 361.81,
   "revenuePrior": null,
   "grossProfit": 271.07,
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 239.11,
+  "targetMean": 231.21,
   "rating": "Strong Buy"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 134.93
+    "close": 140.81
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 134.93
+    "close": 140.81
    }
   ]
  },
  "news": [
   {
-   "title": "Nvidia stock sinks as S&P cuts chip giant's credit rating",
+   "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+   "source": "Yahoo Finance (Motley Fool)",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
+   "summary": "Nvidia closed up 4.36% at $140.81 on reports that SpaceX plans a $250 billion chip order for 2027, and Tigress Financial kept its Strong Buy while cutting its target to $360 from $425."
+  },
+  {
+   "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
+   "summary": "Citing a New York Times report, the article says Nvidia could make around $250 billion in sales from SpaceX alone next year, making SpaceX its largest customer, though Musk has also explored AMD, Groq and Cerebras chips."
+  },
+  {
+   "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-questions-chip-bill-nvidias-202144363.html",
+   "summary": "Trump has a 10-day window to sign or veto the chip export bill; Nvidia's fourth-quarter revenue guidance of $130 billion (plus or minus 3%) already assumes no China data-center sales."
+  },
+  {
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
    "source": "Yahoo Finance",
    "date": "2026-12-22",
-   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html",
-   "summary": "S&P cut Nvidia's long-term credit rating to AA- from AA with a negative outlook over governance, internal-control and export-probe concerns, the House unanimously passed an AI chip export-control bill headed to President Trump, and the stock closed down 4.6% at $134.93."
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
+   "summary": "Trump told the WSJ the Export Controls Modernization Act 'could drive these stocks down very substantially' and would only say 'We'll see' on whether he will sign it."
   },
   {
-   "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally",
-   "source": "Yahoo Finance (StockTwits)",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html",
-   "summary": "Nvidia closed up 0.16% on Monday, Dec 21, its fourth straight daily gain, during a broad tech rally."
-  },
-  {
-   "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
-   "summary": "A board letter to Sen. Cory Booker says directors talked with Trump administration officials from Nov. 12 about Huang's return, which conflicts with the chairman's Nov. 17 statement that there was no plan to bring him back; shares still closed up 2.5% at $141.22."
-  },
-  {
-   "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html",
-   "summary": "Before Friday's open Nvidia slipped about 1.5% to $135.74 after Micron's $68 billion revenue forecast fell short of the $70 billion-plus some analysts hoped for, though the stock recovered during the day."
-  },
-  {
-   "title": "Nvidia shares jump nearly 12% as Lutnick says CEO Jensen Huang should not face charges",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-shares-jump-nearly-12-113444483.html",
-   "summary": "Commerce Secretary Howard Lutnick told senators he did not think Huang should be indicted, and Bloomberg reported Anthropic is seeking about $17 billion to buy Nvidia chips, helping the stock rise 11.75% on Dec 17."
+   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 - Gene Munster Sees Revenue Growth Beating 75%",
+   "source": "Yahoo Finance (Benzinga)",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-mag-9s-best-041433005.html",
+   "summary": "Deepwater's Gene Munster expects Nvidia's 2027 revenue growth to top 75%, above Wall Street's roughly 60% 'whisper number'; the stock is down about 24% this year."
   }
  ],
  "peers": [
@@ -200,28 +200,44 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Nvidia stock sinks as S&P cuts chip giant's credit rating (Dec 22 close $134.93, -4.60%)",
-   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
+   "title": "Yahoo Finance: Stock market today, Wednesday Dec 23 (NVDA close $140.81, +4.36%; overnight quote)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
   },
   {
-   "title": "Yahoo Finance (StockTwits): Dow, S&P 500 futures climb overnight (Dec 21 moves)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-033942171.html"
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+  },
+  {
+   "title": "Yahoo Finance: NVDA quote (Dec 23 snapshot: EPS, P/E, beta, dividend, 52-week range, 1y target $231.21)",
+   "url": "https://sg.finance.yahoo.com/quote/NVDA"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-questions-chip-bill-nvidias-202144363.html"
+  },
+  {
+   "title": "Yahoo Finance: Trump signals skepticism on chip export bill in WSJ interview",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+  },
+  {
+   "title": "Yahoo Finance (Benzinga): Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-mag-9s-best-041433005.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia stock sinks as S&P cuts chip giant's credit rating (Dec 22 close $134.93, -4.60%)",
+   "url": "https://sg.finance.yahoo.com/news/nvidia-stock-extends-losses-as-sp-cuts-chip-giants-credit-rating-175130150.html"
   },
   {
    "title": "Yahoo Finance: NVDA historical prices (month-end closes)",
    "url": "https://finance.yahoo.com/quote/NVDA/history"
   },
   {
-   "title": "Yahoo Finance: Letter raises questions about Huang's return (Dec 18 close $141.22, +2.50%)",
-   "url": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html"
-  },
-  {
    "title": "Yahoo Finance: Nvidia Stock Hits a New Low (52-week low $118.25)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-hits-low-where-124753466.html"
-  },
-  {
-   "title": "Yahoo Finance: Nvidia Stock Erases Its Comeback Rally (LSEG analyst counts, median target)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-erases-comeback-rally-180543873.html"
   },
   {
    "title": "Yahoo Finance: NVDA key statistics (Nov 20, 2026 snapshot; TTM to Oct 25, 2026)",

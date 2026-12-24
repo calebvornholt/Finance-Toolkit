@@ -1,11 +1,11 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Price: Mon Dec 21, 2026 close (Yahoo Finance); Dec 22 close and Dec 23 pre-market not confirmed from Yahoo Finance or WSJ. Mean, low and high targets: Yahoo Finance quote page, Dec 21, 2026. Analyst count and ratings: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
- "price": 722.49,
+ "asOf": "Price: Tue Dec 22, 2026 close ($732.04, Yahoo Finance / TIKR); the Dec 23 close was not confirmed from Yahoo Finance or WSJ. Mean, low and high targets: Yahoo Finance quote page, Dec 18-21, 2026 (mean also confirmed at about $841 across 63 analysts on Dec 23). Rating counts: Yahoo Finance (24/7 Wall St.), Dec 1, 2026.",
+ "price": 732.04,
  "sentiment": "Bullish",
- "oneLine": "Almost all analysts rate Meta a Buy, with an average target about 16% above the Dec 21 close, and RBC on Dec 21 joined JPMorgan in naming Meta a top 2027 idea, though negative free cash flow from AI spending remains the key worry.",
+ "oneLine": "Almost all analysts rate Meta a Buy, with an average target about 15% above the Dec 22 close, and the stock has rallied 11% in a week, though KeyBanc's target cut over rising Muse costs, negative free cash flow from AI spending and new WhatsApp competition reviews are the key worries.",
  "targets": {
   "low": 685.0,
   "mean": 841.31,
@@ -22,9 +22,9 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and Yahoo's average 12-month price target of $841.31 (range $685 to $1,050) is about 16% above the Dec 21 close of $722.49. A price target is an analyst's estimate of where the stock could trade in a year.",
-  "Recent news has helped, and the stock has climbed from $633.47 at the end of November to $722.49 on Dec 21 (up about 14% this month). On Dec 21 RBC named Meta a 2027 'Best Idea', citing growing use of the Muse AI agent, a week after JPMorgan named it a top 2027 pick with a $775 target; Stifel also restarted coverage at Buy with a $765 target. Q3 revenue grew 26% to $64.6 billion, and excluding a one-time $9.89 billion legal charge, operating margin was 35.4%.",
-  "The main concern is cash. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its operating cash flow, so free cash flow was negative $2.1 billion, and consensus figures cited by Yahoo show negative free cash flow in 2027. Several firms, including JPMorgan and Morgan Stanley, also cut their targets in recent months. On Dec 22, Congress sent a bill restricting AI chip sales to China to President Trump and chip stocks such as Nvidia (-4.6%) and AMD (-5.8%) fell; the Yahoo Finance coverage did not name Meta, which buys AI chips rather than sells them, so the bill's direct effect on Meta looks limited."
+  "Analyst support is strong: a Dec 1 Yahoo Finance article counted 10 Strong Buy, 46 Buy, 6 Hold and 1 Sell rating among 63 analysts, and the average 12-month price target of $841.31 (range $685 to $1,050) is about 15% above the Dec 22 close of $732.04. A price target is an analyst's estimate of where the stock could trade in a year.",
+  "Momentum is strong: the stock closed at $732.04 on Dec 22, up 11% in five sessions and about 16% above the end-of-November close of $633.47, and is only about 6% below its 52-week high of $779.82. RBC named Meta a 2027 'Best Idea' on Dec 21 and Citi called it a top pick with a $905 target on Dec 8. Q3 revenue grew 26% to $64.6 billion.",
+  "The main concern is cash and the cost of AI. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its $32.8 billion of operating cash, and analysts expect free cash flow of about -$49.3 billion in 2027. On Dec 22 KeyBanc cut its target to $880 from $905, estimating that the cost of serving Muse users rose about seven-fold, and Wells Fargo cut its target to $900 from $995 on Dec 14. Regulators in India, the UK and Brazil are also examining whether Meta unfairly shut rival AI assistants out of WhatsApp."
  ],
  "bull": {
   "thesis": "Meta's ad business keeps growing fast and its AI products could add new revenue once spending peaks.",
@@ -32,7 +32,7 @@
    "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
    "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
    "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
-   "The trailing P/E (price divided by the last 12 months of earnings per share) is about 24.7 at the Dec 21 close (Yahoo), and Yahoo's average target of $841.31 implies roughly 16% upside.",
+   "The trailing P/E (price divided by the last 12 months of earnings per share) is about 25 at the Dec 22 close, the forward P/E was about 22 at the Dec 21 close versus a 5-year average of 21 (TIKR), and the average target of $841.31 implies roughly 15% upside.",
    "The Muse AI agent passed 10 million U.S. and Canadian signups and has just launched in India, WhatsApp's biggest market, with paid plans of about $17 and $98 a month; RBC cites Muse adoption in naming Meta a 2027 Best Idea."
   ]
  },
@@ -43,10 +43,18 @@
    "Q3 free cash flow was negative $2.12 billion versus positive $10.63 billion a year earlier, and Meta did no buybacks in the quarter.",
    "Total debt including leases rose to $114.84 billion from $51.06 billion a year earlier.",
    "A $9.89 billion legal charge tied to a settlement with 52 state attorneys general cut Q3 operating margin to 20%, and payments could total up to about $18.59 billion.",
-   "Reality Labs is still expected to lose $18-19 billion in 2026."
+   "KeyBanc estimates Muse's cost to serve rose about seven-fold and cut its 2028 EPS estimate by 12%, while India's competition regulator is reviewing a complaint that Meta blocked rival AI assistants on WhatsApp, its biggest market with over 500 million users."
   ]
  },
  "moves": [
+  {
+   "date": "2026-12-22",
+   "firm": "KeyBanc",
+   "action": "Lowered target",
+   "rating": "Overweight",
+   "target": "$880 (from $905)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
+  },
   {
    "date": "2026-12-21",
    "firm": "RBC Capital Markets",
@@ -56,12 +64,28 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
   },
   {
+   "date": "2026-12-14",
+   "firm": "Wells Fargo",
+   "action": "Lowered target",
+   "rating": null,
+   "target": "$900 (from $995)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
+  },
+  {
    "date": "2026-12-11",
    "firm": "JPMorgan",
    "action": "Reiterated; named a top 2027 internet pick",
    "rating": "Overweight",
    "target": "$775 (unchanged)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
+  },
+  {
+   "date": "2026-12-08",
+   "firm": "Citi",
+   "action": "Named a top pick",
+   "rating": null,
+   "target": "$905",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"
   },
   {
    "date": "2026-12-07",
@@ -90,16 +114,31 @@
  ],
  "catalysts": [
   "Meta's Q4 2026 earnings, estimated by Yahoo Finance for Jan 27, 2027, including results against the $73-76 billion revenue guidance.",
-  "Meta's 2027 spending budget (capex and expenses), expected with Q4 results, which will show how long free cash flow stays negative.",
-  "Early revenue from the Muse AI agent, including its new paid plans in India, and cheaper AI models such as Muse Ember 1.1.",
-  "Payments and any further developments from the state attorneys general settlement and other legal cases.",
-  "Analyst estimate changes as firms update 2027 forecasts after the January report.",
-  "Whether President Trump signs or vetoes the China AI chip-export bill passed by Congress (he told the WSJ 'We'll see'), and its effect on AI chip supply and prices."
+  "Meta's 2027 capex and expense budget, expected with Q4 results, which will show how long free cash flow stays negative.",
+  "Muse AI agent revenue and serving costs, plus Meta's plan to use Muse chats for ad targeting starting no earlier than March 31, 2027.",
+  "Decisions by India's Competition Commission, the UK regulator and Brazil on rival AI assistants' access to WhatsApp.",
+  "Legal cases including the Santa Clara County scam-ads lawsuit and payments under the state attorneys general settlement."
  ],
  "sources": [
   {
-   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+   "title": "Yahoo Finance (TIKR): Meta Just Gained 11% in a Week as AI Stocks Bounced (Dec 22 close)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-just-gained-11-week-132600490.html"
+  },
+  {
+   "title": "Yahoo Finance: Meta Is Near Its High. KeyBanc Sees Another 20% (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Meta Faces a Competition Review Over WhatsApp AI Access (Dec 23)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html"
+  },
+  {
+   "title": "Yahoo Finance (The Motley Fool): Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet (Dec 22)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): Meta Platforms (META) Is Drawing Fresh Attention (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-drawing-fresh-150942178.html"
   },
   {
    "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, 1y target low/mean/high)",
@@ -124,14 +163,6 @@
   {
    "title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Will Give Employees Monthly AI Token Budgets Starting in January",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-employees-monthly-ai-token-183235260.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): Meta Launched Muse Ember 1.1, Its Most Token-Efficient Model Yet. It Won't Settle Meta's Spending Debate on Its Own.",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-launched-muse-ember-1-222449169.html"
   },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",

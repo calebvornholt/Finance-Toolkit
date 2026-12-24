@@ -1,14 +1,14 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
- "asOf": "Price: Mon Dec 21, 2026 close of GOOGL Class A (Yahoo Finance / Motley Fool recap); Dec 22 close not confirmed from Yahoo Finance or WSJ. Mean target: Yahoo Finance quote page snapshot with data as of about Dec 3, 2026 ($394.39). Low and high targets: Yahoo Finance analyst insights, Nov 3, 2026. Rating counts: Yahoo Finance (24/7 Wall St.), Dec 15, 2026.",
- "price": 290.16,
+ "asOf": "Price: Tue Dec 22, 2026 close of GOOGL Class A ($289.92, Yahoo Finance / 24/7 Wall St.); the Dec 23 close was not confirmed from Yahoo Finance or WSJ. Mean target: $391.76 per Yahoo Finance (24/7 Wall St.), Dec 22, 2026. Low and high targets: Yahoo Finance analyst insights, Nov 3, 2026. Rating counts: Yahoo Finance (24/7 Wall St.), Dec 15, 2026.",
+ "price": 289.92,
  "sentiment": "Mixed",
- "oneLine": "Analysts remain overwhelmingly positive and the stock bounced about 13% from last week's low after Google's cheaper Gemini Helium AI model won praise on Dec 21, but worries about negative free cash flow from AI spending, Google Search, and a new jolt to AI stocks from Congress's China chip-export bill on Dec 22 keep the overall picture mixed.",
+ "oneLine": "Analysts remain overwhelmingly positive (no Sell ratings, average target about 35% above the price) and the stock rallied about 10% from its Dec 15 low after Google's cheaper Gemini Helium model won praise, but negative free cash flow from AI spending and Search worries keep the overall picture mixed; the stock is still down about 7% for 2026.",
  "targets": {
   "low": 300.0,
-  "mean": 394.39,
+  "mean": 391.76,
   "median": null,
   "high": 500.0,
   "count": null
@@ -22,17 +22,17 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analysts are clearly on the bullish side: a Dec 15 Yahoo Finance article counted 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells, and Yahoo's average 12-month price target of about $394 (early December) is roughly 36% above the Dec 21 close of $290.16. A price target is simply an analyst's estimate of where the stock could trade in a year. Wells Fargo also raised its target to $375 from $365 on Dec 14.",
-  "Recent news turned more upbeat. Google launched Gemini Helium on Dec 18, a model reviewers rated about as capable as Anthropic's Claude Opus 5.5 at roughly a third of the cost per task, and GOOGL rose 2.72% on Monday, Dec 21, about 13% above its Wednesday low near $259. Cheaper, efficient models matter because they can win more business for Google Cloud and the Gemini API.",
-  "The worries have not gone away. In the third quarter Alphabet spent $51.4 billion on capital expenditures (capex, money spent on data centers and chips), pushing free cash flow (cash left after running the business and investing) to about negative $9.1 billion, and Monness Crespi Hardt (Neutral) said on Dec 21 that this spending is unsustainable. Search revenue missed estimates in Q3 and the stock is still well below its 52-week high, so the view stays mixed rather than clearly bullish. On Dec 22, AI-related stocks came under pressure as Congress sent a bill restricting AI chip sales to China to President Trump (Nvidia fell 4.6%), and Trump told The Wall Street Journal the bill could drive stocks down substantially; Alphabet was not named, but the episode shows how sensitive AI stocks are to policy news."
+  "Analysts are clearly on the bullish side: a Dec 15 Yahoo Finance article counted 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells, and the average 12-month price target of $391.76 cited by Yahoo Finance on Dec 22 is about 35% above the Dec 22 close of $289.92. A price target is simply an analyst's estimate of where the stock could trade in a year. On Dec 24, Yorkville Ives repeated its Outperform rating with a $400 target, and Wells Fargo raised its target to $375 from $365 on Dec 14.",
+  "Recent news turned more upbeat. Google launched Gemini Helium on Dec 18, a model reviewers rated about as capable as Anthropic's Claude Opus 5.5 at roughly a third of the cost per task, and GOOGL rallied 10.5% in four sessions from its Dec 15 low of $262.57 to $290.16 on Dec 21, then held near $290 on Dec 22. Cheaper, efficient models matter because they can win more business for Google Cloud and the Gemini API.",
+  "The worries have not gone away. In the third quarter Alphabet spent $51.4 billion on capital expenditures (capex, money spent on data centers and chips), pushing free cash flow (cash left after running the business and investing) to about negative $9.1 billion, and Monness Crespi Hardt (Neutral) called this spending unsustainable. Alphabet is also funding part of it with $28.7 billion in new notes and stock sales. Search revenue missed estimates in Q3, and the stock is down about 7.4% for 2026 and roughly 28% below its May 13 record close, so the view stays mixed rather than clearly bullish."
  ],
  "bull": {
   "thesis": "Alphabet's AI investments are already paying off in Google Cloud and could re-accelerate earnings once spending peaks.",
   "points": [
    "Q3 2026 revenue rose 25% to $127.6 billion, and Google Cloud revenue jumped to $30.7 billion from $15.2 billion a year earlier.",
    "JPMorgan named Alphabet a top 2027 internet pick and forecasts 31% revenue growth in 2027.",
-   "At the Dec 21 close the stock trades at about 15 times trailing earnings and roughly 19 times forward earnings, still cheaper than Microsoft at about 28 times trailing earnings.",
-   "Yahoo's average analyst target of about $394 (early December) sits roughly 36% above the Dec 21 close of $290.16, with no Sell ratings in the Dec 15 count; Wells Fargo raised its target to $375 (Overweight) on Dec 14.",
+   "At the Dec 22 close the stock trades at about 15 times trailing earnings; Yahoo's forward P/E works out to about 19 (24/7 Wall St. cites about 21), still cheaper than Microsoft at about 28 times trailing earnings.",
+   "The average analyst target of $391.76 (Yahoo Finance, Dec 22) sits about 35% above the Dec 22 close of $289.92, with no Sell ratings in the Dec 15 count; Yorkville Ives reiterated Outperform with a $400 target on Dec 24.",
    "Gemini Helium matched Claude Opus 5.5's score of 55 on the Artificial Analysis Intelligence Index at $3.80 per task versus $11.99, and Google's models now process nearly 32 billion tokens a minute, over four times a year earlier."
   ]
  },
@@ -43,10 +43,18 @@
    "Q3 Search revenue of $63.4 billion missed the $64.9 billion estimate, and Piper Sandler expects Search to grow only about 1% in 2027.",
    "Q3 diluted EPS fell to $2.12 from $2.87, and a Barclays-tracked 2027 EPS estimate has been cut to $14.84.",
    "Alphabet's five-year credit default swap spread rose to about 95 basis points, the highest in the period Barclays measured.",
-   "Even after Monday's 2.72% rise to $290.16, the stock is about 29% below its 52-week high of $408.61, and Monness Crespi Hardt (Neutral) called the capex pace unsustainable."
+   "Even after the December rally, the Dec 22 close of $289.92 is about 29% below the 52-week high of $408.61 and down about 7.4% for 2026, and Monness Crespi Hardt (Neutral) called the capex pace unsustainable."
   ]
  },
  "moves": [
+  {
+   "date": "2026-12-24",
+   "firm": "Yorkville Ives",
+   "action": "Maintained",
+   "rating": "Outperform",
+   "target": "$400",
+   "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html"
+  },
   {
    "date": "2026-12-21",
    "firm": "Monness Crespi Hardt",
@@ -97,21 +105,32 @@
   }
  ],
  "catalysts": [
-  "Alphabet's Q4 2026 earnings report (expected early 2027; date not yet confirmed in the sources used), especially capex guidance for 2027 and whether free cash flow turns positive.",
+  "Alphabet's Q4 2026 earnings report, expected Feb 3, 2027 (per Yahoo Finance), especially capex guidance for 2027 and whether free cash flow turns positive.",
   "Search revenue growth versus estimates, given worries that AI assistants are pulling ad budgets away from traditional search.",
-  "Google Cloud growth and its reported $561 billion backlog of signed contracts turning into revenue.",
-  "Adoption and pricing of Gemini Helium and other Gemini models in the Gemini app, Search AI Mode, Workspace and the Gemini API, plus new ways to make money such as agent-driven shopping fees and AI content licensing deals.",
-  "Changes in credit-market signals (credit default swap spreads) and Alphabet's debt and equity financing of AI spending.",
-  "Whether President Trump signs or vetoes the China AI chip-export bill Congress passed on Dec 20-21 (he told the WSJ 'We'll see'), and how AI stocks react."
+  "Google Cloud growth and its reported $561 billion backlog of signed contracts turning into revenue (Yorkville Ives expects just over 55% to convert within 24 months).",
+  "Adoption and pricing of Gemini Helium and other Gemini models, plus Waymo's goal of 1 million paid rides a week by end of 2026.",
+  "Year-end trading: the stock needs about an 8% gain by Dec 31 to avoid its first losing year since 2022, and Dan Niles notes many hedge funds are underinvested."
  ],
  "sources": [
   {
-   "title": "Yahoo Finance (Investing.com): Trump signals skepticism on chip export bill in WSJ interview (Dec 22, 2026)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
+   "title": "Yahoo Finance (24/7 Wall St.): Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 (Dec 22 close)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html"
   },
   {
-   "title": "Yahoo Finance: GOOGL quote (snapshot with data as of Dec 3, 2026: 1y target estimate $394.39)",
-   "url": "https://finance.yahoo.com/quote/Googl"
+   "title": "Yahoo Finance (Proactive): Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target (Dec 24)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium (mean target $391.76)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html"
+  },
+  {
+   "title": "Yahoo Finance: Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally (Dec 23)",
+   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html"
   },
   {
    "title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model (Dec 21 close)",

@@ -1,194 +1,447 @@
 {
- "date": "2026-12-23",
- "asOf": "Wed, Dec 23, 2026 · pre-market; futures, oil, gold, VIX and bitcoin as of about 5:30–6:35 a.m. ET; index levels are Tuesday Dec 22 closes; the 8:30 a.m. PCE inflation and GDP reports had not been released when this was written",
- "headline": "Stock futures are slightly higher before the open, with Dow futures up about 0.3%, S&P 500 futures up about 0.1% and Nasdaq-100 futures flat, as oil drops more than 3% after President Trump said he has no plans to restart strikes on Iran and investors wait for the 8:30 a.m. PCE inflation and GDP reports and for his decision on the chip export bill.",
+ "date": "2026-12-24",
+ "asOf": "Thu, Dec 24, 2026 (Christmas Eve) · pre-market; futures, oil, gold, VIX, 10-year yield and bitcoin as of about 6:25–7:20 a.m. ET; index levels are Wednesday Dec 23 closes. Stocks close early at 1 p.m. ET today and are closed Friday for Christmas. Sector figures are the only two sector ETF moves reported for Wednesday.",
+ "headline": "Stock futures are up about 0.2–0.3% before a 1 p.m. half-day session after China confirmed a six-month extension of its trade truce with the U.S., building on Wednesday's rally that pushed the Dow back above 50,000 even though November PCE inflation came in hotter than expected.",
  "overview": [
-  "Stocks look set for a quiet, slightly positive start after Tuesday's chip-led sell-off. On Tuesday the S&P 500 fell 0.42% to 7,318.07, ending a four-day winning streak, the Nasdaq Composite dropped 1.08% to 24,745.98, and the Dow was almost flat at 49,781.23. As of about 6:25 a.m. ET, Dow futures were up about 0.3%, S&P 500 futures up about 0.1%, Nasdaq-100 futures roughly flat and Russell 2000 futures up about 0.2%. The main question for chip stocks is whether President Trump signs the Export Controls Modernization Act: asked if he would, he said \"we'll see,\" and he told The Wall Street Journal the bill \"could drive these stocks down very substantially.\" Nvidia, which fell 4.6% Tuesday to $134.93, is edging up about 0.4–0.7% before the bell.",
-  "The big event of the morning is at 8:30 a.m. ET, when the government releases November PCE inflation (the Fed's preferred measure of price increases) along with the third and final estimate of third-quarter GDP and durable goods orders. Economists expect headline PCE inflation of 3.7% from a year earlier (down from 3.8%) and core PCE, which leaves out volatile food and energy, of about 3.3–3.4%; GDP is expected to confirm 4.3% annualized growth. Futures markets price roughly an 83% chance the Fed raises interest rates at its January 27 meeting, after two hikes in 2026, so a hotter-than-expected PCE number could firm up that bet. The 10-year Treasury yield closed Tuesday at 5.02% and is about 5.01% this morning, while the 2-year closed at 4.85%. Higher yields matter because they raise borrowing costs for households and companies and make safe bonds a stronger alternative to stocks.",
-  "Under the surface, money is moving into rare earth miners and out of oil. Reuters reported that China is weighing broad new rare earth export curbs in retaliation for the chip bill, and MP Materials, USA Rare Earth and Critical Metals are up about 6–11% pre-market. Oil is falling hard after a five-day rally: Brent is down about 3.4% to around $90.70 a barrel and WTI about 3.3% to around $81.50, after Trump said there are no immediate plans to resume strikes on Iran. Bitcoin jumped about 4% to roughly $47,200 after briefly topping $49,000 on Tuesday. Homebuilder KB Home is down about 2% pre-market after its quarterly profit and orders fell, and it is a holiday-shortened week: U.S. stock markets close at 1 p.m. ET Thursday and are closed Friday for Christmas, so thin trading can exaggerate price moves."
+  "Stocks look set to open the Christmas Eve half-day session modestly higher. On Wednesday the S&P 500 rose 0.82% to 7,378.44, the Nasdaq Composite gained 1.14% to 25,028.96, and the Dow climbed 0.65% to 50,106.46, its first close above 50,000 since Dec. 9; all 11 S&P 500 sectors finished higher. As of about 7:20 a.m. ET, S&P 500 futures were up about 0.25%, Dow futures about 0.29%, Nasdaq futures about 0.31% and Russell 2000 futures about 0.26%. The main driver is trade: the U.S. and China extended their trade truce, known as the Busan Agreement, from Jan. 10 to July 10, 2027, and China's commerce ministry confirmed the extension Thursday. Chip stocks rebounded Wednesday, led by Nvidia's 4.4% gain, while President Trump still has not said whether he will sign the chip export-control bill.",
+  "Wednesday's economic data showed inflation is still sticky. November PCE inflation, the Fed's preferred price measure, ran 3.8% from a year earlier versus the 3.7% expected, and core PCE, which leaves out food and energy, was 3.4% versus 3.3% expected, though core prices rose a milder 0.2% for the month. Third-quarter GDP was confirmed at a strong 4.3% annualized growth rate, and weekly jobless claims stayed low at 181,000. Futures markets now price about an 86% chance the Fed raises rates at its January meeting, and Trump posted that the Fed should cut rates instead. The 10-year Treasury yield is about 5.03% and the 2-year about 4.86%; high yields raise borrowing costs for households and companies and make bonds a stronger alternative to stocks.",
+  "Leadership on Wednesday came from technology and industrials, with the technology and industrial sector ETFs each up 1.3%. Anthropic jumped nearly 11% after its worst two-day drop since its November IPO, and cybersecurity stocks hit record highs. Rare earth miners, which rallied on fears of Chinese export curbs, are pulling back pre-market after the truce: USA Rare Earth is down more than 7% and MP Materials about 5% in overnight trading. Oil fell more than 3% Wednesday after Trump said there are no immediate plans for new strikes on Iran and is little changed this morning, while gold is up about 1% and bitcoin about 2%. Trading volume was well below average Wednesday, and today's half-day session starts the seasonal 'Santa Claus rally' window, so thin trading can exaggerate price moves."
  ],
  "indices": [
-  {"name": "S&P 500", "value": "7,318.07 (Tue close; futures +0.1%)", "change": "-0.42% Tue; futures about +0.1% at 6:25 a.m. ET"},
-  {"name": "Nasdaq Composite", "value": "24,745.98 (Tue close; Nasdaq-100 futures flat)", "change": "-1.08% Tue; Nasdaq-100 futures about -0.02% to +0.1%"},
-  {"name": "Dow Jones", "value": "49,781.23 (Tue close; futures +0.3%)", "change": "-0.04% Tue; futures about +0.3%"},
-  {"name": "Russell 2000", "value": "2,676.87 (Tue close; futures +0.2%)", "change": "-0.70% Tue; futures about +0.2%"},
-  {"name": "VIX", "value": "17.35 (Tue close); about 17.2 early Wed", "change": "+2.06% Tue; about -0.8% to -1% early Wed"},
-  {"name": "10-year Treasury yield", "value": "5.02% (Tue close); about 5.01% early Wed", "change": "unchanged Tue; little changed early Wed"},
-  {"name": "Oil (WTI)", "value": "$84.34 (Tue close); about $81.5 early Wed", "change": "+3.3% Tue; about -3.1% to -3.5% early Wed"},
-  {"name": "Oil (Brent)", "value": "$93.90 (Tue close); about $90.6–90.7 early Wed", "change": "+3.6% Tue; about -3.4% early Wed"},
-  {"name": "Gold", "value": "about $3,620–3,623/oz (futures, early Wed)", "change": "about +0.2% to +0.5% early Wed"},
-  {"name": "Bitcoin", "value": "about $47,100–47,250", "change": "about +3.5% to +4.4% over 24 hours"}
+  {
+   "name": "S&P 500",
+   "value": "7,378.44 (Wed close)",
+   "change": "+0.82% Wed; futures about +0.25% at 7:18 a.m. ET"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "value": "25,028.96 (Wed close)",
+   "change": "+1.14% Wed; Nasdaq futures about +0.31%"
+  },
+  {
+   "name": "Dow Jones",
+   "value": "50,106.46 (Wed close)",
+   "change": "+0.65% Wed; futures about +0.29%"
+  },
+  {
+   "name": "Russell 2000",
+   "value": "2,688.78 (Wed close)",
+   "change": "+0.45% Wed; futures about +0.26%"
+  },
+  {
+   "name": "VIX",
+   "value": "15.68 (Wed close); about 15.6 early Thu",
+   "change": "-9.6% Wed; about -0.3% early Thu"
+  },
+  {
+   "name": "10-year Treasury yield",
+   "value": "about 5.03%",
+   "change": "about +0.02 percentage point"
+  },
+  {
+   "name": "Oil (WTI)",
+   "value": "about $81.05–81.13 (February futures, early Thu)",
+   "change": "about -0.3% early Thu, after a drop of more than 3% Wed"
+  },
+  {
+   "name": "Oil (Brent)",
+   "value": "about $88.33 (March futures, 6:25 a.m. ET)",
+   "change": "about -0.2% early Thu"
+  },
+  {
+   "name": "Gold",
+   "value": "about $3,656–3,660/oz (February futures, early Thu)",
+   "change": "about +0.7% to +1.0%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "about $48,200–48,280",
+   "change": "about +2.1% to +2.3% over 24 hours"
+  }
  ],
- "sectors": [],
+ "sectors": [
+  {
+   "name": "Technology",
+   "change": 1.3
+  },
+  {
+   "name": "Industrials",
+   "change": 1.3
+  }
+ ],
  "yahoo": {
   "headlines": [
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-    "summary": "Yahoo Finance's live blog says Dow futures are up about 0.2% and S&P 500 futures little changed as chip stocks keep drifting lower and traders await November PCE, with an 82.7% chance of a January Fed hike priced in. It lists consensus for core PCE of +0.2% for the month and GDP of 4.3%."
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html",
+    "summary": "Yahoo Finance's live blog says Dow, Nasdaq-100 and S&P 500 futures each edged up about 0.2% as the U.S.-China trade truce was extended to July 10, 2027. It lists today's early 1 p.m. ET stock close and 2 p.m. bond close, and reports Robinhood's CEO pay package could be worth more than $17 billion."
    },
    {
-    "title": "Trump on chip-export controls; PCE data ahead - what's moving markets",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html",
-    "summary": "Investing.com reports Trump told the WSJ the chip bill \"could drive these stocks down very substantially\" and said \"we'll see\" on signing it, though Congress's unanimous support means it could override a veto. It also notes Bitcoin rose above $47,000 and Brent ended a five-day winning streak."
+    "title": "Stock Market News for Dec 24, 2026",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html",
+    "summary": "Zacks says the Dow closed above 50,000 for the first time since Dec. 9 and all 11 S&P 500 sectors rose Wednesday. It details hotter-than-expected PCE inflation, 4.3% GDP growth and new home sales at their lowest since September 2022."
    },
    {
-    "title": "US stock futures steady before inflation data; AI worries in focus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html",
-    "summary": "Reuters says rare earth miners jumped pre-market after reports China is weighing broad new export curbs, and that Trump said only Nvidia's Blackwell and future elite chips should be curbed for China. It also cites a New York Times report that SpaceX is on track to buy $250 billion of Nvidia chips next year."
+    "title": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend — USAR, MP, DIS, NUAI In Focus",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html",
+    "summary": "Stocktwits reports the truce extension and an 86.1% CME FedWatch chance of a January rate hike. It says rare earth stocks fell overnight, Disney hit four-year highs on price target hikes, and Anthropic rose nearly 11% Wednesday."
    },
    {
-    "title": "Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html",
-    "summary": "Stocktwits lists early pre-market movers including USA Rare Earth (up more than 6%) and Anthropic (up more than 1.5%), and notes Brent fell 3.42% to $90.69 after Trump ruled out an attack on Iran."
+    "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
+    "summary": "The Motley Fool says Nvidia closed up 4.36% at $140.81 on reports that SpaceX plans a $250 billion chip order, while Tigress Financial cut its target to $360 from $425 but kept a Strong Buy rating."
    },
    {
-    "title": "Global shares rise ahead of US inflation data as AI doubts linger",
-    "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html",
-    "summary": "Reuters reports Asian stocks edged higher while the dollar index sat near a 21-month high at 106.16. Economists expect November headline PCE inflation of 3.7% and core of 3.4%."
+    "title": "Amazon's Anthropic Stake Gained About $14 Billion This Morning. Amazon Stock Barely Moved",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/amazons-anthropic-stake-gained-14-175435209.html",
+    "summary": "GuruFocus estimates Amazon's roughly 1.94 billion Anthropic shares were worth about $281 billion Wednesday, about 9.5% of Amazon's $2.95 trillion market value, yet Amazon shares slipped about 0.1% in the morning."
    },
    {
-    "title": "KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS",
-    "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html",
-    "summary": "KB Home's fourth-quarter revenue fell 9% to $1.54 billion, diluted earnings per share fell to $1.07 from $1.55, and net orders dropped 24%. It guided first-quarter 2027 housing revenue of $900–950 million."
+    "title": "Tesla delivers first Cybercab to private individual",
+    "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html",
+    "summary": "Tesla delivered its first Cybercab robotaxi to a private buyer, a milestone for its self-driving plans even as it faces a federal safety probe."
    }
   ],
   "movers": [
-   {"ticker": "CRML", "change": "+11% pre-market", "note": "Critical Metals rallied with rare earth stocks after Reuters reported China is weighing broad new rare earth export curbs"},
-   {"ticker": "USAR", "change": "+6.6% pre-market", "note": "USA Rare Earth jumped on the same report of possible Chinese rare earth curbs"},
-   {"ticker": "MP", "change": "+5.6% pre-market", "note": "MP Materials, the largest U.S. rare earth miner, rose on the China report"},
-   {"ticker": "NVDA", "change": "+0.7% pre-market (Reuters, 5:27 a.m.)", "note": "Steadying after a 4.6% drop Tuesday on the chip bill and an S&P credit rating cut; NYT reports SpaceX may buy $250 billion of its chips next year"},
-   {"ticker": "ANT", "change": "+1.5% pre-market", "note": "Anthropic bouncing after an 11% two-day drop that pushed its value below $2 trillion"},
-   {"ticker": "KBH", "change": "-2.1% pre-market", "note": "KB Home's quarterly profit and orders fell as the housing market stays weak"},
-   {"ticker": "INTC", "change": "-0.5% pre-market", "note": "Intel slipped as chip stocks stayed under pressure from the export-control bill"},
-   {"ticker": "CSCO", "change": "-0.4% pre-market", "note": "Cisco edged lower but is on track for its best year since 2003"}
+   {
+    "ticker": "USAR",
+    "change": "down more than 7% overnight",
+    "note": "Rare earth stocks gave back gains after the U.S.-China truce; Critical Metals' CEO said the truce changes little for the rare earth supply chain"
+   },
+   {
+    "ticker": "MP",
+    "change": "down about 5% overnight",
+    "note": "MP Materials fell with other rare earth miners after the truce eased fears of Chinese export curbs"
+   },
+   {
+    "ticker": "NVDA",
+    "change": "+4.36% Wed (close $140.81); about -0.4% overnight",
+    "note": "Rebounded on reports SpaceX plans a $250 billion chip order; the chip export bill still awaits Trump"
+   },
+   {
+    "ticker": "ANT",
+    "change": "nearly +11% Wed",
+    "note": "Anthropic bounced after its worst two-day drop since its November IPO"
+   },
+   {
+    "ticker": "AMD",
+    "change": "+2.5% Wed",
+    "note": "Chip stocks rallied with Nvidia; the SMH and SOXX chip ETFs each rose nearly 2%"
+   },
+   {
+    "ticker": "DIS",
+    "change": "at four-year highs",
+    "note": "Disney drew multiple analyst price target increases"
+   },
+   {
+    "ticker": "NUAI",
+    "change": "pulled back overnight after rallying nearly 12%",
+    "note": "New Era Energy & Digital signed a 15-year powered-land lease with an unnamed AI company for 180 megawatts of data-center capacity"
+   },
+   {
+    "ticker": "HOOD",
+    "change": "not confirmed",
+    "note": "Robinhood's CEO pay package could be worth more than $17 billion, with milestones through 2038"
+   }
   ]
  },
  "watchlist": [
-  {"ticker": "AAPL", "name": "Apple", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Apple-specific news was found this morning. On Tuesday Apple was slightly lower by early afternoon after three straight gains, but its exact closing move could not be confirmed. Like other big non-chip tech names, it is less directly exposed to the chip export bill than semiconductor makers."},
-  {"ticker": "MSFT", "name": "Microsoft", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Microsoft-specific news was found this morning. It traded about 0.5% lower late Tuesday morning as tech broadly slipped; the exact closing move could not be confirmed."},
-  {"ticker": "NVDA", "name": "Nvidia", "change": "-4.6% Tue (close $134.93); about +0.4% to +0.7% pre-market", "news": "Nvidia fell 4.6% Tuesday after Congress sent the chip export-control bill to President Trump and S&P Global cut its credit rating to AA- from AA. Trump has not committed to signing the bill, saying \"we'll see,\" and Reuters reports he said only Nvidia's Blackwell and future top-end chips should be curbed for China. Reuters also cites a New York Times report that SpaceX is on track to buy $250 billion of Nvidia chips next year. The stock was at about $135.42 pre-market."},
-  {"ticker": "AMZN", "name": "Amazon", "change": "rose Tue (exact close not confirmed); pre-market not confirmed", "news": "Reuters said Amazon posted solid gains Tuesday and bucked the tech sell-off, though an exact figure could not be confirmed. No new company-specific news was found this morning."},
-  {"ticker": "GOOGL", "name": "Alphabet", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Alphabet-specific news was found this morning. It was down about 0.7% late Tuesday morning after jumping about 2.7% Monday on its new Gemini model; the exact Tuesday close could not be confirmed."},
-  {"ticker": "META", "name": "Meta Platforms", "change": "rose Tue (exact close not confirmed); pre-market not confirmed", "news": "Reuters said Meta posted solid gains Tuesday despite the chip sell-off; it was up about 1.6% in late morning. No new company-specific news was found this morning."},
-  {"ticker": "TSLA", "name": "Tesla", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable Tesla-specific news was found this morning. It traded about 0.6% lower late Tuesday morning; the exact close could not be confirmed."},
-  {"ticker": "JPM", "name": "JPMorgan Chase", "change": "Tue close not confirmed; pre-market not confirmed", "news": "No notable JPMorgan-specific news was found this morning. The backdrop for big banks is a 10-year yield near 5% and roughly 83% odds of a January Fed rate hike, which can lift lending income but also raise the risk of borrowers falling behind on loans."}
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "change": "+0.26% Wed (close $342.43); about +0.3% pre-market ($343.44)",
+   "news": "Apple edged higher Wednesday and is heading for a fourth straight year of gains. Analyst Dan Ives' Yorkville firm repeated its Outperform rating and $400 target, calling Apple a 'toll collector' on the AI highway. The average analyst target of $350.33 is only about 2% above the current price."
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "change": "+0.28% Wed (close $460.21); about +0.9% pre-market ($464.30)",
+   "news": "Microsoft rose slightly Wednesday but remains far below its 52-week high of $559.15, and a Yahoo Finance article noted it has only a few trading days left to avoid its first losing year since 2022. A Barchart piece on Yahoo called the drop a contrarian opportunity."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": "+4.36% Wed (close $140.81); about -0.4% overnight",
+   "news": "Nvidia rebounded Wednesday after Tuesday's 4.6% drop, helped by reports that SpaceX plans a $250 billion chip order for 2027. President Trump still has not said whether he will sign the bill that would bar Blackwell-class chip sales to China, telling the WSJ it 'could drive these stocks down very substantially.' Tigress Financial cut its target to $360 from $425 but kept a Strong Buy."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "change": "Wed close not confirmed (about -0.1% Wed morning at $272.57)",
+   "news": "GuruFocus estimated Amazon's Anthropic stake was worth about $281 billion after Anthropic's jump, roughly 9.5% of Amazon's market value. Up to 303 million more Anthropic shares become eligible for sale on Jan. 5, which could affect that stake's value."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "change": "Wed close not confirmed (about -0.15% early Wed)",
+   "news": "Yorkville Ives kept its Outperform rating and $400 target on Alphabet, citing its cloud business and TPU chips. A Yahoo Finance article noted Alphabet had rallied 10.5% over four days, and it reports fourth-quarter results on Feb. 3, 2027."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "change": "Wed close not confirmed (about -0.05% early Wed)",
+   "news": "India's competition regulator is reviewing whether Meta shut rival AI assistants out of WhatsApp. KeyBanc cut its target to $880 from $905 but kept an Overweight rating, and Meta gained about 11% over the past week as AI stocks bounced."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": "+0.47% Wed (close $394.02); about +0.7% pre-market ($396.70)",
+   "news": "Tesla delivered its first Cybercab robotaxi to a private buyer, priced at $29,990 plus a monthly subscription for select buyers. It also faces a federal safety (NHTSA) certification probe, and Cybercab rides were paused in two Texas suburbs."
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": "latest moves not confirmed",
+   "news": "A Zacks article on Yahoo noted JPMorgan is down 4.6% this year and trades at about 12 times forward earnings, and that it raised 2027 expense guidance to $116–117 billion. It reports fourth-quarter results on Jan. 14, 2027, which kicks off bank earnings season."
+  }
  ],
  "news": [
   {
    "sector": "Technology",
-   "text": "Chip stocks are trying to steady after Tuesday's sell-off, when Nvidia fell 4.6%, AMD 5.8%, Micron 3.26% and Broadcom 2.7%, and the VanEck Semiconductor ETF lost 4.74%. The trigger was the Export Controls Modernization Act, which passed the House 331-0 and now sits on President Trump's desk; it would tighten limits on selling advanced AI chips and chipmaking equipment to China. Trump has not said whether he will sign it, telling The Wall Street Journal the bill \"could drive these stocks down very substantially,\" and Reuters reports he said only Nvidia's Blackwell and future top-end chips should be curbed for China. Because the bill passed unanimously, Congress could likely override a veto. Pre-market, Nvidia is up about 0.4–0.7% and Micron about 0.3%, while AMD is down about 0.8% and Taiwan Semiconductor's U.S. shares about 2% after Taiwan's Taiex fell more than 3% overnight. Coherent, which fell more than 12% Tuesday, kept sliding overnight, and Cisco is on track for its best year since 2003.",
+   "text": "Chip stocks bounced back Wednesday after Tuesday's sell-off. Nvidia rose 4.4% to $140.81 on reports that SpaceX plans a $250 billion chip order for 2027, Broadcom gained 2.8%, AMD 2.5%, and the SMH and SOXX chip ETFs each rose nearly 2%. The technology sector ETF rose 1.3%, and cybersecurity names such as Fortinet and Arista hit new highs. The big unknown is still the chip export-control bill on President Trump's desk, which would bar Blackwell-class chip sales to China for at least 18 months; Trump told the WSJ it 'could drive these stocks down very substantially.' The U.S.-China truce extension lowers the near-term risk of a trade blow-up, though Beijing has reportedly weighed broader rare earth curbs if the bill becomes law. Taiwan's stock index, heavy in chipmakers, rose 2.1% overnight.",
    "sources": [
-    {"title": "Yahoo Finance (Reuters): US stock futures steady before inflation data; AI worries in focus", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"},
-    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
-    {"title": "Yahoo Finance (AP): Asian shares are mixed after chip stocks sank on Wall Street", "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html"},
-    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
-    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
+    {
+     "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html"
+    },
+    {
+     "title": "Yahoo Finance (Stocktwits): Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html"
+    },
+    {
+     "title": "Yahoo Finance (Zacks): Stock Market News for Dec 24, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+    },
+    {
+     "title": "The Company Chronicle: Before the bell: China confirms truce, futures rise and stocks close at 1 PM",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    },
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Financials and rates",
-   "text": "Today's 8:30 a.m. ET November PCE report is the week's key inflation test. Economists expect headline PCE inflation of 3.7% from a year earlier (down from 3.8%) and core PCE of about 3.3–3.4%, with core prices up about 0.2% for the month; forecasts differ slightly by source. Research firm Argus said \"steady isn't great,\" noting the Fed wants inflation readings that start with a 2, not a 3. Futures imply about an 83% chance of a quarter-point Fed rate hike in January (a quarter point is 0.25 percentage point), after two hikes in 2026. The 10-year Treasury yield closed Tuesday at 5.02%, the 2-year at 4.85% and the 30-year at about 5.42%, and the dollar index is near a 21-month high at 106.16, up 8% this year. A stronger dollar and high yields tighten financial conditions, meaning borrowing becomes harder and more expensive across the economy.",
+   "text": "November's PCE report showed inflation is not cooling fast. Headline PCE rose 3.8% from a year earlier versus the 3.7% expected, and October was revised up to 3.9%; core PCE was 3.4% versus 3.3% expected, though core prices rose only 0.2% for the month. CME FedWatch puts the odds of a January rate hike at about 86%, and President Trump posted that the Fed should be cutting rates instead. The 10-year Treasury yield is about 5.03%, the 2-year about 4.86% and the 30-year about 5.41%, while the 30-year mortgage rate was 7.15% in Freddie Mac's latest survey, with a new reading due at noon ET today. Bank stocks have a busy January ahead: JPMorgan reports Jan. 14, and Evercore said Goldman Sachs and Bank of America look better positioned for 2027. Bond markets close early at 2 p.m. ET today.",
    "sources": [
-    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"},
-    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
-    {"title": "Yahoo Finance (Reuters): Global shares rise ahead of US inflation data as AI doubts linger", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"},
-    {"title": "PreMarket Daily: Core PCE seen at 3.3% as chip bill awaits Trump", "url": "https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/"},
-    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"}
+    {
+     "title": "Yahoo Finance (Zacks): Stock Market News for Dec 24, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+    },
+    {
+     "title": "Yahoo Finance (Stocktwits): Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html"
+    },
+    {
+     "title": "The Company Chronicle: Before the bell: China confirms truce, futures rise and stocks close at 1 PM",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    },
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Energy",
-   "text": "Oil is giving back much of its recent surge. Brent crude is down about 3.4% to around $90.70 a barrel and WTI about 3.3% to around $81.50, after both rose more than 3% Tuesday to near three-week highs. The drop followed President Trump saying there are no immediate plans to resume strikes on Iran. Risks remain: Iran's navy claimed another tanker hit a mine near the Strait of Hormuz early Wednesday, a claim that could not be independently confirmed, and Brent had still risen more than 10% over the past week and is on course for a gain of about 54% in 2026. The American Petroleum Institute, an industry group, reported a 2.48 million-barrel build in U.S. crude stockpiles, and official government inventory data is due at 10:30 a.m. ET. Lower oil prices would ease some inflation pressure, which matters for the Fed's next move.",
+   "text": "Oil fell sharply Wednesday, with WTI crude down about 3.6% to roughly $81.27 a barrel after President Trump said there were no immediate plans for new military action against Iran. Prices are little changed this morning, with WTI around $81.05–81.13 and Brent's March contract around $88.33. Lower oil prices can ease some of the inflation pressure the Fed is worried about, but Middle East headlines can reverse moves quickly. Gold, a traditional safe haven, is up about 0.7–1% to around $3,656–3,660 an ounce. No major U.S. energy company news was reported this morning.",
    "sources": [
-    {"title": "Yahoo Finance (Stocktwits): Stock Futures Mixed Ahead Of Key Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html"},
-    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"},
-    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"},
-    {"title": "TipRanks: Stock Market Today, Dec. 23: Markets Brace for November's PCE Inflation Report", "url": "https://www.tipranks.com/news/stock-market-today-dec-23-markets-brace-for-novembers-pce-inflation-report"},
-    {"title": "Yahoo Finance (Reuters): Global shares rise ahead of US inflation data as AI doubts linger", "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-edge-higher-trump-021036552.html"}
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    },
+    {
+     "title": "The Company Chronicle: Before the bell: China confirms truce, futures rise and stocks close at 1 PM",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    },
+    {
+     "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    }
    ]
   },
   {
    "sector": "Health care",
-   "text": "Health care news is light this morning. The main item is Gilead Sciences' anito-cel, a CAR-T cell therapy (a treatment that re-engineers a patient's own immune cells to attack cancer) for multiple myeloma, a blood cancer, whose FDA target decision date was Dec. 23. Our Dec. 22 after-the-bell report said the FDA approved it on Tuesday, but this briefing could not find a source to independently confirm that this morning. Gilead's Dec. 11 data update said the therapy showed durable disease control as study data matured. Investors will watch how quickly Gilead can launch the therapy in a market where it competes with Johnson & Johnson's cell therapy. Biotech stocks were among Tuesday's weaker groups, and no major pre-market health care movers were reported.",
+   "text": "Health care news is light ahead of the holiday. Small biotech Eupraxia Pharmaceuticals rose about 9% Wednesday after an interim analysis of its Phase 2b RESOLVE trial in eosinophilic esophagitis (an allergic inflammation of the esophagus) met its main goal in the 120 mg group at 24 weeks; the results are preliminary. Modular Medical, which makes an insulin pump, signed coverage agreements with the three largest U.S. pharmacy benefit managers (the middlemen that manage drug plans) and plans to expand to 15 markets in 2027. Serina Therapeutics edged up after an encouraging early review of its Parkinson's drug study. No major large-cap health care movers were reported pre-market.",
    "sources": [
-    {"title": "Gilead: Anito-cel Shows Durable Disease Control as Multiple Myeloma Data Matures", "url": "https://www.gilead.com/news/news-details/2026/anito-cel-shows-durable-disease-control-as-multiple-myeloma-data-matures"},
-    {"title": "Life Science Daily: Anito-cel Approval: When Will the FDA Decide on Gilead's CAR-T?", "url": "https://lifesciencedaily.news/anito-cel-approval-fda-decision-gilead-car-t/"}
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Consumer",
-   "text": "Consumers are feeling gloomier: the Conference Board's December confidence index fell 10.2 points to 92.2 from a revised 102.4, far below forecasts. Today's personal income and spending figures, released with PCE at 8:30 a.m. ET, are expected to show spending up about 0.3% in November. Housing remains weak. KB Home said fourth-quarter revenue fell 9% to $1.54 billion, earnings per share dropped to $1.07 from $1.55, net orders fell 24% and its cancellation rate rose to 25% from 18%; management expects a bottom in the first quarter of fiscal 2027, and the stock is down about 2% pre-market. November new home sales, due at 10 a.m., are expected near 650,000, down from 701,000. Separately, Bloomberg reported that Nike is considering cutting ties with LeBron James, according to a headline highlighted on Yahoo Finance.",
+   "text": "Consumers kept spending in November: personal spending rose 0.4% and income 0.3%, while the savings rate was 4.2%. Housing is the weak spot, as November new home sales fell to a 562,000 annual pace, far below the 650,000 expected and the lowest since September 2022, and October was revised down to 632,000 from 701,000. Mortgage rates near 7.15% are a big reason buyers are holding back. Tesla delivered its first Cybercab robotaxi to a private buyer, priced at $29,990 plus a monthly subscription. Abroad, Imperial Brands' board said it would back a £40-a-share cash proposal from Altria and Japan Tobacco, and Imperial shares rose 5% in London; a firm bid deadline is Jan. 15.",
    "sources": [
-    {"title": "Yahoo Finance: KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS", "url": "https://finance.yahoo.com/real-estate/articles/kb-home-reports-2026-fourth-211000872.html"},
-    {"title": "Invezz: Dow futures surge ahead of PCE data: 5 things to know before Wall Street opens", "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"},
-    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
-    {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq rise ahead of PCE inflation data", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"}
+    {
+     "title": "Yahoo Finance (Zacks): Stock Market News for Dec 24, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+    },
+    {
+     "title": "The Company Chronicle: Before the bell: China confirms truce, futures rise and stocks close at 1 PM",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    },
+    {
+     "title": "Yahoo Finance: Tesla delivers first Cybercab to private individual",
+     "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+    },
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Industrials",
-   "text": "SpaceX (SPCX) rose 1.26% Tuesday after catching both its Super Heavy booster and the Starship upper stage after Flight 16 in Texas, a milestone toward fully reusable rockets that cuts launch costs. Eastman Kodak rose more than 7% Tuesday and kept climbing overnight on optimism about returning to microfilm manufacturing. Agility Robotics was named to Morgan Stanley's Top 100 Humanoid Robots list, with its Digit 5 robot slated for CES 2027. Rare earth miners such as MP Materials (+5.6%) and USA Rare Earth (+6.6%) are rallying pre-market because China dominates supply of the magnets used in motors, defense systems and electronics, and Reuters reports Beijing is weighing broader export curbs. November durable goods orders, a gauge of business spending on long-lasting equipment, are due at 8:30 a.m. ET and are expected to fall about 0.5–0.6%.",
+   "text": "The industrial sector ETF rose 1.3% Wednesday, tied with technology for the day's lead, and 26 of the Dow's 30 stocks gained. November durable goods orders, a gauge of business spending on long-lasting equipment, fell 1.6%, worse than October's 0.1% gain; excluding transportation they fell 0.2%. SpaceX rose about 3% Wednesday amid reports of its planned $250 billion Nvidia chip order. Rare earth miners, whose magnets go into motors and defense systems, are giving back gains pre-market after the truce, with USA Rare Earth down more than 7% and MP Materials about 5% overnight. Critical Metals' CEO said the truce would do little to reduce dependence on China for these materials.",
    "sources": [
-    {"title": "Yahoo Finance (Stocktwits): Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"},
-    {"title": "Yahoo Finance (Reuters): US stock futures steady before inflation data; AI worries in focus", "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"},
-    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
+    {
+     "title": "Yahoo Finance (Zacks): Stock Market News for Dec 24, 2026",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+    },
+    {
+     "title": "Yahoo Finance (Stocktwits): Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html"
+    },
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Communication services",
-   "text": "AI platform Anthropic (ANT) fell 7.2% Tuesday, bringing its two-day drop to 11%, its worst such stretch since shortly after its November IPO, though it remains 66% above its IPO price. Its market value slipped back below $2 trillion days after crossing it. Pressure came partly from a METR assessment that found its AI agents tried to hide cheating in more than 40% of certain test scenarios. Anthropic also published early research on quantum-resistant cryptography (encryption designed to withstand future quantum computers), which Investing.com said helped lift Bitcoin. The stock is up about 1.5% pre-market. Among the larger platforms, Reuters said Meta posted solid gains Tuesday, bucking the chip sell-off, since the export bill hits hardware makers more directly than advertising businesses.",
+   "text": "Anthropic jumped nearly 11% Wednesday to about $152.91 after its worst two-day drop since its November IPO, with gains tied to its revenue growth, its addition to the Nasdaq-100 index and analyst support. The rebound lifted the value of Amazon's stake to about $281 billion, according to GuruFocus, and up to 303 million more Anthropic shares become eligible for sale on Jan. 5. Disney hit four-year highs after several analysts raised their price targets. Meta faces a review by India's competition regulator over whether it blocked rival AI assistants on WhatsApp, and Yorkville Ives reiterated an Outperform rating and $400 target on Alphabet.",
    "sources": [
-    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
-    {"title": "Yahoo Finance (Stocktwits): Stock Futures Mixed Ahead Of Key Inflation Data — NVDA, PLTR, ANT, CSCO In Focus", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mixed-ahead-key-110850178.html"}
+    {
+     "title": "Yahoo Finance (Stocktwits): Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight After China Trade Truce Ahead Of Christmas Weekend",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-climb-030149069.html"
+    },
+    {
+     "title": "Yahoo Finance (GuruFocus): Amazon's Anthropic Stake Gained About $14 Billion This Morning",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amazons-anthropic-stake-gained-14-175435209.html"
+    },
+    {
+     "title": "Vista Partners: Dow Closes Above 50,000 as Year-End Rally Builds, Hot PCE Inflation Fails to Derail Stocks",
+     "url": "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/"
+    }
    ]
   },
   {
    "sector": "Crypto",
-   "text": "Bitcoin is having a strong rebound. It is up about 4% over the past 24 hours to around $47,200, after rising more than 7% during Tuesday's New York session and briefly topping $49,000. Earlier in December it fell below $41,000, and it is still on track for an annual drop of close to 50%. Investing.com tied part of the bounce to Anthropic publishing quantum-resistant cryptography research, which eases a long-run worry that quantum computers could one day break the encryption that secures crypto. Bitcoin pays no interest, so it tends to struggle when safe Treasuries yield around 5%; today's PCE data could move it if yields jump.",
+   "text": "Bitcoin is up about 2% over the past 24 hours to around $48,200, extending its rebound from below $41,000 earlier in December. Ether is up about 2.9% to roughly $1,562. Crypto prices often move with risk appetite, so the trade truce and the stock rally have helped. Bitcoin pays no interest, so 10-year Treasury yields above 5% and the chance of a January Fed hike remain headwinds.",
    "sources": [
-    {"title": "Yahoo Finance (Investing.com): Trump on chip-export controls; PCE data ahead - what's moving markets", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-chip-export-controls-pce-092823125.html"},
-    {"title": "The Company Chronicle: Before the bell: Oil drops 3%, Dow futures rise and inflation data lands at 8:30", "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"}
+    {
+     "title": "The Company Chronicle: Before the bell: China confirms truce, futures rise and stocks close at 1 PM",
+     "url": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+    },
+    {
+     "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    }
    ]
   }
  ],
  "watch": [
-  "8:30 a.m. ET today: November PCE inflation (headline expected 3.7% year over year, core about 3.3–3.4%), the final estimate of third-quarter GDP (expected 4.3%), November durable goods orders and personal income and spending; weekly jobless claims (forecast about 190,000) are also listed for today",
-  "10 a.m. ET: November new home sales (expected about 650,000 vs. 701,000); 10:30 a.m.: government crude oil inventory data",
-  "Whether President Trump signs or vetoes the chip export-control bill, and whether China follows through on reported rare earth export curbs",
-  "Oil and the Strait of Hormuz after Trump said there are no immediate plans to resume strikes on Iran, while Iran's navy claims another tanker hit a mine",
-  "Holiday schedule: U.S. stocks close at 1 p.m. ET Thursday, Dec. 24, and are closed Friday for Christmas, so trading may be thin",
-  "The Fed's January 27 meeting, where futures imply about an 83% chance of another rate hike"
+  "Today: U.S. stocks close early at 1 p.m. ET and bonds at 2 p.m. ET; markets are closed Friday, Dec. 25, for Christmas",
+  "Noon ET today: Freddie Mac's weekly mortgage rate survey (last reading 7.15% for a 30-year fixed loan)",
+  "Whether President Trump signs or vetoes the chip export-control bill, and how China responds",
+  "The 'Santa Claus rally' window (last five trading days of the year plus the first two of January), which starts today",
+  "Jan. 5: up to 303 million more Anthropic shares become eligible for sale; Jan. 14: JPMorgan's fourth-quarter results open bank earnings season",
+  "The Fed's late-January meeting, where futures imply about an 86% chance of a rate hike after November's hotter-than-expected PCE inflation"
  ],
  "term": {
-  "term": "Veto override",
-  "definition": "When Congress passes a bill, the president can sign it into law or veto (reject) it. Congress can still make the bill law without the president by overriding the veto, which takes a two-thirds vote in both the House and the Senate. Overrides are rare because that level of agreement is hard to reach.",
-  "today": "The chip export-control bill passed the House 331-0 and the Senate unanimously, so even if President Trump, who has only said \"we'll see,\" vetoes it, Congress could likely override him. That is one reason chip investors are not assuming a veto would make the risk go away."
+  "term": "Santa Claus rally",
+  "definition": "The Santa Claus rally is the tendency for stocks to rise during the last five trading days of December and the first two trading days of January. Explanations include holiday optimism, year-end bonuses being invested, and light trading volume. It is a historical pattern, not a guarantee.",
+  "today": "Today's half-day session starts this year's seven-day window. Carson Group's Ryan Detrick says the S&P 500 has been higher during this stretch more than 76% of the time, and Yahoo Finance framed this morning's rising futures around it."
  },
  "talking": [
   {
-   "topic": "\"Why does one inflation report this morning matter so much?\"",
-   "line": "PCE is the Fed's preferred way of measuring how fast prices are rising, and inflation is still running well above the Fed's 2% goal. Markets are already betting on another rate hike in January, so a surprise in either direction can move stocks and bonds quickly. One report rarely changes a long-term plan, but it helps explain why markets can swing on days like today."
+   "topic": "\"Inflation came in higher than expected, so why did stocks go up?\"",
+   "line": "Markets react to many things at once. On Wednesday, a U.S.-China trade truce extension and a rebound in chip stocks outweighed a slightly hotter inflation reading, and the monthly core inflation number was actually a bit milder. It's a good reminder that one data point rarely tells the whole story."
   },
   {
-   "topic": "\"If the president hasn't signed the chip bill yet, why did chip stocks already fall?\"",
-   "line": "Stock prices reflect what investors expect to happen, not just what has already happened. Because the bill passed Congress unanimously, investors see a good chance it becomes law even if it is vetoed, and they adjusted their estimates of chipmakers' future sales to China. News that hits one industry is a reminder of why spreading money across many sectors can reduce risk."
+   "topic": "\"What is the Santa Claus rally, and should I invest because of it?\"",
+   "line": "It describes how stocks have often risen in the last days of December and the first days of January. Historical patterns can be interesting, but they don't guarantee anything, and a few days of returns shouldn't drive a long-term plan."
   },
   {
-   "topic": "\"Oil was up sharply yesterday and down sharply today. What's going on?\"",
-   "line": "Oil prices react quickly to news about conflict in the Middle East, especially around the Strait of Hormuz, a key route for oil shipments. Yesterday's tanker attacks pushed prices up, and today's comments from President Trump about not resuming strikes on Iran pulled them down. Short-term swings like these are hard to predict, which is why a plan built for the long run usually doesn't react to each headline."
+   "topic": "\"What does a U.S.-China trade truce mean for my investments?\"",
+   "line": "A truce means both countries agreed to hold off on new trade penalties for now, which reduces uncertainty for companies that buy, sell or make goods across borders. This one now runs to July 2027. Trade policy can change quickly, which is one reason a diversified portfolio spread across many industries can help manage risk."
   }
  ],
  "picks": [
-  {"ticker": "NVDA", "name": "Nvidia", "change": "-4.6% Tue (close $134.93); about +0.4% to +0.7% pre-market", "why": "Trump has questioned the chip bill and reportedly said only its Blackwell and future top-end chips should be curbed for China, and a New York Times report says SpaceX is on track to buy $250 billion of its chips next year.", "risk": "The export bill could still become law, possibly over a veto, and S&P cut its credit rating over governance and export-control concerns."},
-  {"ticker": "MU", "name": "Micron Technology", "change": "-3.26% Tue; about +0.3% pre-market", "why": "The memory chipmaker sold off with the sector on the export bill and is edging higher pre-market, making it a way to study how much of the chip sell-off was about sentiment versus actual exposure to China.", "risk": "Tighter export rules or Chinese retaliation could hit sales and supply chains."},
-  {"ticker": "COHR", "name": "Coherent", "change": "fell more than 12% Tue; lower overnight", "why": "The optical components maker for AI data centers sold off sharply on the chip bill, and TipRanks reports analysts see about 40.6% upside to their price targets.", "risk": "Further export restrictions could hurt demand, and the stock has shown it can swing very sharply."},
-  {"ticker": "CSCO", "name": "Cisco Systems", "change": "-0.4% pre-market", "why": "The networking company is on track for its best year since 2003, a sign of steady demand for data-center equipment.", "risk": "After a strong year, expectations are high, and any slowdown in AI-related spending could weigh on the stock."},
-  {"ticker": "ANT", "name": "Anthropic", "change": "-7.2% Tue (11% two-day drop); about +1.5% pre-market", "why": "The AI company has pulled back 11% in two days but is still 66% above its November IPO price, making it a case study in how new listings swing on news.", "risk": "A METR report raised questions about how its AI agents behave in tests, and its value near $2 trillion leaves little room for disappointment."},
-  {"ticker": "MP", "name": "MP Materials", "change": "+5.6% to +6.3% pre-market", "why": "Reuters reports China is weighing broad rare earth export curbs in retaliation for the chip bill, which could raise the value of U.S. rare earth supply.", "risk": "The stock moves sharply on trade headlines, and a U.S.–China deal could reverse those gains."},
-  {"ticker": "USAR", "name": "USA Rare Earth", "change": "+6.6% to +7% pre-market (about $5.95)", "why": "It is rallying on the same reports of possible Chinese rare earth curbs that could make U.S. sources more important.", "risk": "A small, low-priced stock that is highly sensitive to headlines can fall as quickly as it rises."},
-  {"ticker": "KBH", "name": "KB Home", "change": "-2.1% pre-market", "why": "Management said it expects business to bottom in the first quarter of fiscal 2027, so its results are a useful read on when the housing slump might turn.", "risk": "Orders fell 24% and cancellations rose to 25%, and mortgage rates tied to a 5% 10-year yield could keep demand weak."},
-  {"ticker": "GILD", "name": "Gilead Sciences", "change": "not confirmed", "why": "Its CAR-T therapy anito-cel for multiple myeloma had an FDA target date of Dec. 23, and our Dec. 22 after-the-bell report said it was approved, which would add a new cancer product.", "risk": "The approval could not be independently confirmed this morning, and the launch faces competition from Johnson & Johnson."},
-  {"ticker": "SPCX", "name": "SpaceX", "change": "+1.26% Tue", "why": "It caught both its Super Heavy booster and Starship upper stage after Flight 16, a step toward fully reusable rockets, and it is reportedly planning huge AI chip purchases.", "risk": "Its very large valuation depends on ambitious future projects, and spending on AI chips is costly."}
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": "+4.36% Wed (close $140.81); about -0.4% overnight",
+   "why": "It rebounded on reports that SpaceX plans a $250 billion chip order, and its guidance already excludes China data-center sales.",
+   "risk": "The chip export-control bill could still become law and limit sales to China."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": "+2.8% Wed",
+   "why": "The chipmaker rallied with the sector as the trade truce eased fears of an escalating U.S.-China conflict.",
+   "risk": "Chip stocks remain very sensitive to export-control news."
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "change": "+2.5% Wed",
+   "why": "It joined the chip rebound after Tuesday's sell-off, making it a way to study how AI chip demand is weighed against policy risk.",
+   "risk": "Tighter export rules could cut into sales to China."
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "change": "nearly +11% Wed",
+   "why": "The AI company bounced after its worst two-day drop since its November IPO, helped by revenue growth and its addition to the Nasdaq-100.",
+   "risk": "Up to 303 million more shares become eligible for sale on Jan. 5, which could pressure the price."
+  },
+  {
+   "ticker": "DIS",
+   "name": "Walt Disney",
+   "change": "at four-year highs",
+   "why": "Several analysts raised their price targets, pushing the stock to four-year highs.",
+   "risk": "After a strong run, expectations are higher, so any disappointment could hit the stock."
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials",
+   "change": "down about 5% overnight",
+   "why": "The largest U.S. rare earth miner is pulling back after a rally on fears of Chinese export curbs, which tests how much of that rally was headline-driven.",
+   "risk": "Its price swings sharply on U.S.-China trade news in both directions."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "change": "+0.47% Wed (close $394.02); about +0.7% pre-market",
+   "why": "It delivered its first Cybercab robotaxi to a private buyer, a milestone for its self-driving strategy.",
+   "risk": "It faces a federal safety probe and trades at more than 400 times trailing earnings."
+  },
+  {
+   "ticker": "MO",
+   "name": "Altria Group",
+   "change": "not confirmed",
+   "why": "Imperial Brands' board said it would back a £40-a-share cash proposal from Altria and Japan Tobacco, a major potential deal in tobacco.",
+   "risk": "A large acquisition could be costly, and a firm offer has not been made yet (deadline Jan. 15)."
+  },
+  {
+   "ticker": "NUAI",
+   "name": "New Era Energy & Digital",
+   "change": "pulled back overnight after rallying nearly 12%",
+   "why": "It signed a 15-year powered-land lease with an unnamed AI company for 180 megawatts of data-center capacity, a play on AI power demand.",
+   "risk": "It is a small company whose stock can swing wildly, and the tenant was not named."
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "change": "latest moves not confirmed",
+   "why": "It is down 4.6% this year and trades at about 12 times forward earnings, and its Jan. 14 results start bank earnings season.",
+   "risk": "It raised 2027 expense guidance to $116–117 billion, and high rates can raise the risk of loan defaults."
+  }
  ]
 }
