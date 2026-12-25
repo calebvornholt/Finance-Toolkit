@@ -1,69 +1,272 @@
 {
- "date": "2026-12-24",
- "asOf": "Thu, Dec 24, 2026 · early close (stocks closed at 1 p.m. ET and bonds at 2 p.m. for Christmas Eve; markets are closed Friday, Dec. 25). Index, VIX and yield closes are confirmed; oil, gold and bitcoin are approximate end-of-session levels; most watchlist closing prices could not be confirmed and are left blank.",
- "headline": "Stocks extended their pre-Christmas rally in a quiet, shortened session, with the S&P 500 up 0.7% to 7,430.93, its highest close since Nov. 13, as the newly extended US-China trade truce lifted megacaps, while chip stocks slipped after reports that President Trump will sign the AI chip export bill.",
+ "date": "2026-12-25",
+ "asOf": "Fri, Dec 25, 2026 · U.S. markets CLOSED for Christmas. This recap covers the most recent session, Thu, Dec 24 (half day: stocks closed 1 p.m. ET, bonds 2 p.m. ET). Index, VIX, yield, oil, gold and watchlist closes are Dec 24 closing levels from Yahoo Finance; bitcoin trades around the clock, so its live price will differ. Next trading day: Mon, Dec 28.",
+ "headline": "Markets are closed for Christmas after stocks rose for a third straight day in Thursday's half-day session, with the S&P 500 up 0.7% to 7,430.93 on the extended US-China trade truce, while President Trump said after the bell that he will sign the AI chip export bill and China vowed 'resolute countermeasures.'",
  "summary": [
-  "US stocks rose for a third straight day in Thursday's half-day Christmas Eve session. The S&P 500 gained 0.71% to 7,430.93, its highest close since Nov. 13, and the Dow Jones Industrial Average added 432.69 points, or 0.86%, to 50,539.15, its best close since Dec. 9. The Nasdaq Composite rose 0.63% to 25,187.15 and the small-company Russell 2000 gained about 0.5% to roughly 2,701. The main driver was the six-month extension of the US-China trade truce, to July 10, 2027, announced late Wednesday, although Beijing had not immediately confirmed it. Trading was very thin, about 10.4 billion shares versus a 20-day average of 18.6 billion, and the S&P 500 notched its best six-session run before Christmas on record per Dow Jones Market Data, up 6.6%, plus a second straight weekly gain.",
-  "There was no major US economic data on Thursday, because the weekly jobless claims report was moved up to Wednesday for the holiday. The 10-year Treasury yield, which moves opposite to bond prices and sets the tone for mortgage and borrowing costs, held near 5.03%, close to its highest level since early December. Futures markets priced roughly an 85% chance that the Federal Reserve raises rates by a quarter point in January, up from about 83% after Wednesday's hot core PCE inflation report. US crude oil (WTI) slipped about 0.9% to around $80.60 a barrel after Wednesday's 3.5% drop on President Trump's comments that there was no immediate plan for new action against Iran. Gold rose about 0.8% to roughly $3,648 an ounce, and bitcoin jumped more than 4% to about $48,800, though it is still down nearly 50% for the year.",
-  "All 11 S&P 500 sectors rose, and advancing stocks outnumbered decliners by almost 4 to 1 on the NYSE. Real estate (+1.2%) and communication services (+1.1%) led, helped by Alphabet and Meta, while consumer discretionary (+0.4%) was the weakest; Microsoft rose about 1.4% and Alphabet about 1.2%. The day's notable shift came late: after NBC News reported around 12:38 p.m. ET that President Trump will sign the bill tightening export curbs on advanced AI chips and chipmaking equipment to China, the Philadelphia Semiconductor Index turned lower and finished down 0.9%, with Micron, AMD, Marvell and Teradyne falling. The same report revived rare-earth miners such as MP Materials and USA Rare Earth, which had been down earlier on the trade truce news but turned higher on worries that China could retaliate by limiting rare-earth exports. Deals also moved individual stocks: XPLR Infrastructure nearly doubled on a buyout offer from an Ares Management fund."
+  "US stocks rose for a third straight day in Thursday's half-day Christmas Eve session. The S&P 500 gained 0.71% to 7,430.93, its highest close since Nov. 13, and the Dow Jones Industrial Average added 432.69 points, or 0.86%, to 50,539.15, its best close since Dec. 9. The Nasdaq Composite rose 0.63% to 25,187.15 and the small-company Russell 2000 gained 0.47% to 2,701.40. The main driver was the six-month extension of the US-China trade truce, to July 10, 2027, announced late Wednesday, although Beijing had not immediately confirmed it. Trading was very thin, about 10.4 billion shares versus a 20-day average of 18.6 billion, and the S&P 500 notched its best six-session run before Christmas on record per Dow Jones Market Data, up 6.6%, plus a second straight weekly gain.",
+  "There was no major US economic data on Thursday, because the weekly jobless claims report was moved up to Wednesday for the holiday. The 10-year Treasury yield, which moves opposite to bond prices and sets the tone for mortgage and borrowing costs, held near 5.03%, close to its highest level since early December. Futures markets priced roughly an 85% chance that the Federal Reserve raises rates by a quarter point in January, up from about 83% after Wednesday's hot core PCE inflation report. US crude oil (WTI) slipped 0.44% to $80.93 a barrel after Wednesday's 3.5% drop on President Trump's comments that there was no immediate plan for new action against Iran. Gold rose 0.78% to $3,646.70 an ounce, and bitcoin jumped about 4% to roughly $48,900, though it is still down nearly 50% for the year.",
+  "All 11 S&P 500 sectors rose, and advancing stocks outnumbered decliners by almost 4 to 1 on the NYSE. Real estate (+1.2%) and communication services (+1.1%) led, helped by Alphabet and Meta, while consumer discretionary (+0.4%) was the weakest; Microsoft rose about 1.4% and Alphabet about 1.2%. The day's notable shift came late: after NBC News reported around 12:38 p.m. ET that President Trump will sign the bill tightening export curbs on advanced AI chips and chipmaking equipment to China, the Philadelphia Semiconductor Index turned lower and finished down 0.9%, with Micron, AMD, Marvell and Teradyne falling. The same report revived rare-earth miners such as MP Materials and USA Rare Earth, which had been down earlier on the trade truce news but turned higher on worries that China could retaliate by limiting rare-earth exports. Deals also moved individual stocks: XPLR Infrastructure nearly doubled on a buyout offer from an Ares Management fund. After the close, Trump confirmed he will not veto the bill, saying 'I'm not going to do a veto' and that 'a lot of the details are up to the president,' and China's foreign ministry said Beijing 'will take resolute countermeasures' if the US goes ahead. Nvidia slipped about 0.7% in after-hours trading on the news. Trump must sign or veto the bill by Jan. 1, and as of Christmas Day it had not yet been signed."
  ],
  "closes": [
-  {"name": "S&P 500", "value": "7,430.93", "change": "+0.71%"},
-  {"name": "Nasdaq Composite", "value": "25,187.15", "change": "+0.63%"},
-  {"name": "Dow Jones", "value": "50,539.15", "change": "+0.86%"},
-  {"name": "Russell 2000", "value": "2,701", "change": "+0.5%"},
-  {"name": "VIX", "value": "14.83", "change": "-5.4%"},
-  {"name": "10-year Treasury yield", "value": "5.03%", "change": "little changed"},
-  {"name": "Oil (WTI)", "value": "$80.60", "change": "-0.9%"},
-  {"name": "Oil (Brent)", "value": null, "change": null},
-  {"name": "Gold", "value": "$3,648", "change": "+0.8%"},
-  {"name": "Bitcoin", "value": "$48,800", "change": "+4%"}
+  {
+   "name": "S&P 500",
+   "value": "7,430.93",
+   "change": "+0.71%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "value": "25,187.15",
+   "change": "+0.63%"
+  },
+  {
+   "name": "Dow Jones",
+   "value": "50,539.15",
+   "change": "+0.86%"
+  },
+  {
+   "name": "Russell 2000",
+   "value": "2,701.40",
+   "change": "+0.47%"
+  },
+  {
+   "name": "VIX",
+   "value": "14.82",
+   "change": "-5.48%"
+  },
+  {
+   "name": "10-year Treasury yield",
+   "value": "5.03%",
+   "change": "unchanged"
+  },
+  {
+   "name": "Oil (WTI)",
+   "value": "$80.93",
+   "change": "-0.44%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,646.70",
+   "change": "+0.78%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "about $48,918 (as of the Dec 24 U.S. close)",
+   "change": "+4.07%"
+  }
  ],
  "sectors": [
-  {"name": "Real Estate", "change": 1.2},
-  {"name": "Communication Services", "change": 1.1},
-  {"name": "Consumer Discretionary", "change": 0.4}
+  {
+   "name": "Real Estate",
+   "change": 1.2
+  },
+  {
+   "name": "Communication Services",
+   "change": 1.1
+  },
+  {
+   "name": "Consumer Discretionary",
+   "change": 0.4
+  }
  ],
  "movers": [
-  {"ticker": "XIFR", "change": "+96.1%", "why": "XPLR Infrastructure nearly doubled after an Ares Management fund agreed to buy all its public units for $11.00 each in cash."},
-  {"ticker": "CMRC", "change": "+28.0%", "why": "Commerce.com agreed to be bought by Haveli Investments for $4.15 a share in cash."},
-  {"ticker": "LIS", "change": "+25.2%", "why": "LIS Technologies won a Nuclear Regulatory Commission exemption letting it file its environmental report early (an exemption, not a license)."},
-  {"ticker": "GNRC", "change": "+6.4%", "why": "Generator maker Generac was the S&P 500's top gainer, linked to expected Department of Energy rulemaking."},
-  {"ticker": "TPR", "change": "+5.8%", "why": "Coach owner Tapestry was among the S&P 500's best performers; no specific catalyst was reported."},
-  {"ticker": "LVS", "change": "+4.0%", "why": "Casino operator Las Vegas Sands, which earns most of its profit in Macao and Singapore, was among the S&P 500's top gainers; no specific catalyst was reported."},
-  {"ticker": "WYFI", "change": "-11.2%", "why": "WhiteFiber filed to sell up to $500 million of securities and cut its annualized cloud revenue outlook."},
-  {"ticker": "GSHD", "change": "-6.7%", "why": "Goosehead Insurance released delayed third-quarter results and corrected its accounts for 2023 through mid-2026."},
-  {"ticker": "TER", "change": "-2.7%", "why": "Chip-testing equipment maker Teradyne was the S&P 500's worst performer as chip stocks slid on reports that the export bill will be signed."},
-  {"ticker": "MRVL", "change": "-2.4%", "why": "Marvell Technology fell with semiconductor stocks after the late-session report on the AI chip export bill."}
+  {
+   "ticker": "XIFR",
+   "change": "+96.1%",
+   "why": "XPLR Infrastructure nearly doubled after an Ares Management fund agreed to buy all its public units for $11.00 each in cash."
+  },
+  {
+   "ticker": "CMRC",
+   "change": "+28.0%",
+   "why": "Commerce.com agreed to be bought by Haveli Investments for $4.15 a share in cash."
+  },
+  {
+   "ticker": "LIS",
+   "change": "+25.2%",
+   "why": "LIS Technologies won a Nuclear Regulatory Commission exemption letting it file its environmental report early (an exemption, not a license)."
+  },
+  {
+   "ticker": "GNRC",
+   "change": "+6.4%",
+   "why": "Generator maker Generac was the S&P 500's top gainer, linked to expected Department of Energy rulemaking."
+  },
+  {
+   "ticker": "TPR",
+   "change": "+5.8%",
+   "why": "Coach owner Tapestry was among the S&P 500's best performers; no specific catalyst was reported."
+  },
+  {
+   "ticker": "LVS",
+   "change": "+4.0%",
+   "why": "Casino operator Las Vegas Sands, which earns most of its profit in Macao and Singapore, was among the S&P 500's top gainers; no specific catalyst was reported."
+  },
+  {
+   "ticker": "WYFI",
+   "change": "-11.2%",
+   "why": "WhiteFiber filed to sell up to $500 million of securities and cut its annualized cloud revenue outlook."
+  },
+  {
+   "ticker": "GSHD",
+   "change": "-6.7%",
+   "why": "Goosehead Insurance released delayed third-quarter results and corrected its accounts for 2023 through mid-2026."
+  },
+  {
+   "ticker": "TER",
+   "change": "-2.7%",
+   "why": "Chip-testing equipment maker Teradyne was the S&P 500's worst performer as chip stocks slid on reports that the export bill will be signed."
+  },
+  {
+   "ticker": "MRVL",
+   "change": "-2.4%",
+   "why": "Marvell Technology fell with semiconductor stocks after the late-session report on the AI chip export bill."
+  }
  ],
- "afterHours": [],
+ "afterHours": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "change": "-0.68%",
+   "text": "After Thursday's 1 p.m. close, President Trump said he will not veto the bill that tightens export controls on advanced AI chips and chipmaking equipment to China, which requires location tracking for the most advanced chips and raises penalties for violations. China's foreign ministry said the law 'severely damages' relations and that China 'will take resolute countermeasures' if the US goes ahead. Nvidia, which had closed up 0.72%, slipped about 0.7% in after-hours trading. No company earnings were released after the bell.",
+   "sources": [
+    {
+     "title": "Yahoo Finance (Reuters): Trump says will not veto US chip export control bill",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-says-not-veto-us-195430946.html"
+    },
+    {
+     "title": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China: What we know",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+    }
+   ]
+  }
+ ],
  "watchlist": [
-  {"ticker": "AAPL", "name": "Apple", "close": null, "change": "+0.95%", "news": "Apple rose with other megacaps on the trade truce extension and helped lead the S&P 500's gains; no company-specific news was reported. It remains the best-performing Magnificent Seven stock of 2026, up about 26% for the year. The closing price could not be confirmed at publication."},
-  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": "+1.4%", "news": "Microsoft was one of the stronger megacaps, rising about 1.4% on the trade truce optimism, with no company-specific news reported. It is still down for 2026 with a few trading days left in the year. The closing price could not be confirmed at publication."},
-  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": "+0.7%", "news": "Nvidia added about 0.7%, giving back part of an earlier gain of more than 1% after NBC News reported that President Trump will sign the bill restricting sales of the most powerful AI chips to China. Earlier this week S&P Global Ratings cut Nvidia's credit rating one notch to AA-. The closing price could not be confirmed at publication."},
-  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": "+0.35%", "news": "Amazon edged up about 0.35% in quiet holiday trading, and no notable Amazon-specific news was reported. The closing price could not be confirmed at publication."},
-  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": "+1.2%", "news": "Alphabet rose about 1.2% and helped make communication services one of the day's best sectors; no company-specific news was reported. The closing price could not be confirmed at publication."},
-  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": "+0.9%", "news": "Meta gained about 0.9% along with the communication services sector, with no notable company-specific news. The closing price could not be confirmed at publication."},
-  {"ticker": "TSLA", "name": "Tesla", "close": "$393.52", "change": "-0.13%", "news": "Tesla was the only Magnificent Seven stock to slip, ending little changed after a strong week that included delivery of its first Cybercab robotaxi to a private owner. No new company news was reported today."},
-  {"ticker": "JPM", "name": "JPMorgan Chase", "close": "$311.50", "change": "+0.81%", "news": "JPMorgan rose with bank stocks, which were lifted by gains in names such as Bank of America (+1.2%); no company-specific news was reported."}
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "close": "$345.67",
+   "change": "+0.95%",
+   "news": "Apple rose with other megacaps on the trade truce extension and was reported as retaking the title of most valuable company; no other company-specific news was reported. It remains the best-performing Magnificent Seven stock of 2026, up about 26% for the year."
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "close": "$466.63",
+   "change": "+1.40%",
+   "news": "Microsoft was one of the stronger megacaps, rising 1.4% on trade truce optimism, with no company-specific news. It is still down for 2026 with a few trading days left in the year."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "close": "$141.83",
+   "change": "+0.72%",
+   "news": "Nvidia closed up 0.72% on very light volume after giving back part of an earlier gain of more than 1% when NBC reported Trump would sign the AI chip export bill. It slipped about 0.7% after hours once Trump confirmed he will not veto it and China promised countermeasures."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "close": "$274.21",
+   "change": "+0.35%",
+   "news": "Amazon edged up 0.35% in quiet holiday trading. A shareholder demand filed in Delaware alleges Jeff Bezos sold stock at prices inflated by Prime sign-up 'dark patterns' (designs that nudge users into choices)."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "close": "$292.91",
+   "change": "+1.21%",
+   "news": "Alphabet rose 1.2% and helped make communication services one of the day's best sectors; no company-specific news was reported."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "close": "$736.89",
+   "change": "+0.91%",
+   "news": "Meta gained 0.9% with communication services. A Dutch court ordered it to halt sales of its smart glasses; Meta plans to appeal."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "close": "$393.52",
+   "change": "-0.13%",
+   "news": "Tesla was the only Magnificent Seven stock to slip, ending little changed after a strong week that included delivery of its first Cybercab robotaxi to a private owner. No new company news was reported today."
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "close": "$311.50",
+   "change": "+0.81%",
+   "news": "JPMorgan rose with bank stocks, which were lifted by gains in names such as Bank of America (+1.2%); no company-specific news was reported."
+  }
  ],
  "tomorrow": [
-  "US stock and bond markets are closed Friday, Dec. 25, for Christmas; the next trading day is Monday, Dec. 28, and holiday volume is likely to stay thin, which can exaggerate index moves.",
-  "Whether President Trump signs the AI chip export bill, and how China responds, including any limits on rare-earth exports, which could move chip and rare-earth stocks.",
+  "US stock and bond markets are closed today, Dec. 25, for Christmas; trading resumes Monday, Dec. 28, and thin holiday volume can exaggerate index moves.",
+  "Trump's signature on the AI chip export bill (due by Jan. 1) and China's promised 'resolute countermeasures,' possibly including limits on rare-earth exports, which could move chip and rare-earth stocks.",
   "Whether Beijing confirms the six-month US-China trade truce extension to July 10, 2027.",
-  "Fed rate-hike expectations, with futures pricing about an 85% chance of a January hike, and the 10-year Treasury yield near 5%; the Fed's weekly H.4.1 balance sheet report moves to Monday.",
+  "Fed rate-hike expectations, with futures pricing about an 85% chance of a quarter-point hike in January, and the 10-year Treasury yield near 5%.",
   "The 'Santa Claus rally' window, the last five trading days of the year and first two of the new year (through Jan. 5), which has historically often been positive for stocks."
  ],
  "sources": [
-  {"title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15", "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"},
-  {"title": "N Globe News: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment", "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"},
-  {"title": "TheStreet Pro: Stock Market Today: December 24, 2026", "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"},
-  {"title": "The Private Banker: US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% to 7,431", "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"},
-  {"title": "Stock Titan: Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"},
-  {"title": "Motley Fool: Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"},
-  {"title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets", "url": "https://kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"},
-  {"title": "Yahoo Finance: JPMorgan Chase & Co. (JPM) quote", "url": "https://finance.yahoo.com/quote/jpm"},
-  {"title": "The Cryptonomist: Tesla stock closes at $393.52", "url": "https://en.cryptonomist.ch/2026/12/24/tesla-stock-closes-39352-bullish-ema/"},
-  {"title": "Money Morning: Mag 7 Weekly: S&P Cuts Nvidia, Tesla Delivers First Cybercab", "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026"}
+  {
+   "title": "GSM Global News: Wall Street Ends Higher in Shortened Christmas Eve Session as Dow Gains 432.69 Points to 50,539.15",
+   "url": "https://gsmglobalnews.com/article/d20261224-mktclose1.html"
+  },
+  {
+   "title": "N Globe News: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment",
+   "url": "https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24"
+  },
+  {
+   "title": "TheStreet Pro: Stock Market Today: December 24, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-24"
+  },
+  {
+   "title": "The Private Banker: US Stocks Close Christmas Eve Higher as S&P 500 Gains 0.7% to 7,431",
+   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
+  },
+  {
+   "title": "Stock Titan: Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-24-2026"
+  },
+  {
+   "title": "Motley Fool: Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
+  },
+  {
+   "title": "Kitco: Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets",
+   "url": "https://kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+  },
+  {
+   "title": "The Cryptonomist: Tesla stock closes at $393.52",
+   "url": "https://en.cryptonomist.ch/2026/12/24/tesla-stock-closes-39352-bullish-ema/"
+  },
+  {
+   "title": "Money Morning: Mag 7 Weekly: S&P Cuts Nvidia, Tesla Delivers First Cybercab",
+   "url": "https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026"
+  },
+  {
+   "title": "Yahoo Finance: Amazon.com, Inc. (AMZN) quote",
+   "url": "https://finance.yahoo.com/quote/Amzn"
+  },
+  {
+   "title": "Yahoo Finance: JPMorgan Chase & Co. (JPM) quote",
+   "url": "https://finance.yahoo.com/quote/jpm"
+  },
+  {
+   "title": "Yahoo Finance: Stock Market Today, Dec. 24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html"
+  },
+  {
+   "title": "Yahoo Finance: 'I'll Sign It': Trump Says US Will 'Guard' Elite Chips, as China Vows 'Resolute Countermeasures'",
+   "url": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Trump says will not veto US chip export control bill",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-says-not-veto-us-195430946.html"
+  },
+  {
+   "title": "ABC News: Trump says he'll sign chip export control bill that Congress passed unanimously",
+   "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+  },
+  {
+   "title": "Al Jazeera: Trump set to sign bill seeking AI chip curbs on China: What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+  }
  ]
 }
