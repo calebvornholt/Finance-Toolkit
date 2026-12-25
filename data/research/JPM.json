@@ -1,21 +1,21 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
  "exchange": "NYSE",
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
- "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance. The Dec 21-23 closes and the Dec 24 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning (Yahoo quote pages returned only old cached copies), so price, change, market cap, P/E and the 2026 history entries are as of Dec 18. A Yahoo Finance (Zacks) article on Dec 23 shows JPM down 4.6% year to date. Financials are trailing 12 months to Sep 30, 2026.",
- "price": 304.23,
- "change": 1.11,
- "marketCap": 809.3,
+ "asOf": "Market closed Fri Dec 25, 2026 (Christmas); this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1:00 PM ET). Yahoo Finance: close $311.50, +$2.51 (+0.81%) from the Dec 23 close of $308.99; after hours $311.93. Market cap, P/E, EPS, beta, dividend yield, 52-week range and price targets re-confirmed on the Yahoo Finance quote page for Dec 24. Not re-confirmed today (kept from earlier updates): forward P/E (11.85), financials (trailing 12 months to Sep 30, 2026) and peer figures (older, see sources). Shares outstanding is market cap divided by price.",
+ "price": 311.5,
+ "change": 0.81,
+ "marketCap": 827.2,
  "sharesOut": 2.66,
- "beta": 1.02,
- "dividendYield": 2.17,
+ "beta": 1.03,
+ "dividendYield": 2.12,
  "week52High": 366.5,
  "week52Low": 279.1,
- "pe": 12.76,
+ "pe": 13.07,
  "forwardPe": 11.85,
  "eps": 23.84,
  "financials": {
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 371.83,
+  "targetMean": 369.96,
   "rating": "Moderate Buy"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 304.23
+    "close": 311.5
    }
   ],
   "yearly": [
@@ -115,7 +115,7 @@
    },
    {
     "y": 2026,
-    "close": 304.23
+    "close": 311.5
    }
   ]
  },
@@ -126,6 +126,13 @@
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html",
    "summary": "Zacks notes JPM trades at 11.94 times forward earnings versus 11.26 for the industry, with management guiding to about $107 billion of 2027 net interest income (excluding Markets) but higher 2027 expenses of $116-117 billion; Zacks rates it #3 (Hold)."
+  },
+  {
+   "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-23",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html",
+   "summary": "Zacks reports JPMorgan is preparing to open its Kinexys blockchain deposit network (over $4 trillion processed since launch) to Japanese banks, starting with one lender; its Payments business earned $16 billion of revenue in the first nine months of 2026, up 13%."
   },
   {
    "title": "JPMorgan sets July target for post-quantum encryption work - report",
@@ -147,13 +154,6 @@
    "date": "2026-12-19",
    "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html",
    "summary": "JPMorgan sits about 19.7% below its August high, but its Q3 net interest income rose 13% to $27.0 billion and its loan-loss reserves give it more room than peers to absorb further Fed hikes."
-  },
-  {
-   "title": "JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call",
-   "source": "Yahoo Finance",
-   "date": "2026-12-18",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html",
-   "summary": "JPMorgan will report Q4 and full-year 2026 results around 7:00 a.m. ET on Thursday, Jan 14, 2027, with a conference call at 8:30 a.m. ET."
   }
  ],
  "peers": [
@@ -189,6 +189,14 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: JPM quote (Dec 24, 2026 close, after hours, market cap, P/E, EPS, beta, dividend, 52-week range, price targets)",
+   "url": "https://finance.yahoo.com/quote/JPM/%20"
+  },
+  {
+   "title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"
+  },
   {
    "title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"

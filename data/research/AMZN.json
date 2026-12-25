@@ -1,25 +1,25 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Dec 22, 2026 close: $272.83 (+1.19%) per Yahoo Finance (Zacks). The Dec 23 close could not be confirmed; at 10:00 a.m. ET on Dec 23 the stock was $272.57 (about -0.1%). Today (Dec 24) is a half day.",
- "price": 272.83,
- "change": 1.19,
- "marketCap": 2949.3,
+ "asOf": "Most recent session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); US markets are closed Fri, Dec 25 for Christmas. The Dec 24 closing price could not be confirmed on Yahoo Finance or WSJ, so the price shown is the Dec 23 close of $273.24 per Yahoo Finance (24/7 Wall St.); change (+0.15%) is versus the Dec 22 close of $272.83. Before the Dec 24 open AMZN traded at $274.78 premarket (+0.56%). Analyst target mean ($327.20) and rating counts re-confirmed in a Dec 24 Yahoo Finance (24/7 Wall St.) article; EPS, beta, 52-week range, forward P/E and target low/high were not re-confirmed today and are carried over.",
+ "price": 273.24,
+ "change": 0.15,
+ "marketCap": 2953.7,
  "sharesOut": 10.81,
  "beta": 1.5,
  "dividendYield": 0,
  "week52High": 287.2,
  "week52Low": 196.0,
- "pe": 22.06,
+ "pe": 22.09,
  "forwardPe": 20.93,
  "eps": 12.37,
  "financials": {
-  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter. Market cap = Dec 22 close x 10.81B shares (Yahoo Finance cited about $2.95T on Dec 23); P/E = Dec 22 close / TTM EPS $12.37; forward P/E of 20.93 is Zacks' figure published on Yahoo Finance on Dec 22. Analyst target mean is Yahoo Finance's mid-December figure, not re-confirmed today.",
+  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter. Market cap = Dec 23 close ($273.24) x 10.81B shares; P/E = Dec 23 close / TTM EPS $12.37; forward P/E of 20.93 is Zacks' figure published on Yahoo Finance on Dec 22 (not re-confirmed). Analyst target mean of $327.20 is from a Dec 24 Yahoo Finance (24/7 Wall St.) article.",
   "revenue": 797.46,
   "revenuePrior": null,
   "grossProfit": 409.68,
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 326.65,
+  "targetMean": 327.2,
   "rating": "Buy"
  },
  "history": {
@@ -85,11 +85,11 @@
    },
    {
     "m": "2026-11",
-    "close": null
+    "close": 258.74
    },
    {
     "m": "2026-12",
-    "close": 272.83
+    "close": 273.24
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 272.83
+    "close": 273.24
    }
   ]
  },
  "news": [
+  {
+   "title": "What Could Amazon's AWS Business Be Worth by 2027?",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-amazon-aws-business-worth-134749399.html",
+   "summary": "AWS revenue grew 39% to $45.98 billion last quarter (a $184 billion annual run rate), and the article puts the average analyst target at $327.20, about 20% above the $273.24 share price."
+  },
+  {
+   "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It's One of the Cheapest Stocks in the Market",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-nearly-18-jim-cramer-144708997.html",
+   "summary": "Cramer called Amazon one of the cheapest stocks at about 21 times this year's earnings estimates, but the article notes Anthropic investment gains inflate those earnings and the trailing P/E on that basis is about 38."
+  },
+  {
+   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shareholder-lawsuit-alleges-jeff-bezos-123708723.html",
+   "summary": "An investor filed a books-and-records demand in Delaware seeking internal documents over Prime cancellation practices; no court has ruled and no claim has been filed yet."
+  },
+  {
+   "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
+   "source": "Yahoo Finance (Simply Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html",
+   "summary": "Shares are up about 20% this year even though net margin slipped to 10.2% from 11.8%, and some investors argue GAAP profit is inflated by about $69.8 billion of mostly Anthropic-related gains."
+  },
   {
    "title": "Amazon's Anthropic Stake Gained About $14 Billion This Morning. Amazon Stock Barely Moved",
    "source": "Yahoo Finance (GuruFocus)",
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazons-anthropic-stake-gained-14-175435209.html",
    "summary": "Amazon's roughly 1.94 billion Anthropic shares were worth about $281 billion, about 9.5% of Amazon's $2.95 trillion market value, yet Amazon stock edged 0.1% lower to $272.57 on Wednesday morning."
-  },
-  {
-   "title": "What's The One Risk Amazon Stock Investors Should Know?",
-   "source": "Yahoo Finance (Trefis)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/whats-one-risk-amazon-stock-132002992.html",
-   "summary": "Trefis says Amazon depends heavily on AWS, which made $17.8 billion of the company's $28.1 billion operating income last quarter, while about $220 billion of 2026 capital spending is mostly for AWS."
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html",
-   "summary": "Citi strategists called 2027 'the year of personal agents' and named Amazon, with Google and Meta, as a possible winner from AI shopping assistants."
-  },
-  {
-   "title": "Amazon (AMZN) Ascends While Market Falls: Some Facts to Note",
-   "source": "Yahoo Finance (Zacks)",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-ascends-while-market-214503479.html",
-   "summary": "Amazon rose 1.19% to $272.83 on Dec 22; Zacks expects next-quarter EPS of $2.47 on revenue of $245.39 billion (up 15%)."
-  },
-  {
-   "title": "Amazon Stock Rises as It Locks In 1,872 MW of Nuclear Power",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-21",
-   "url": "https://ca.finance.yahoo.com/news/amazon-stock-rises-locks-1-192554434.html",
-   "summary": "Amazon shares rose after it secured 1,872 megawatts of nuclear power to run its data centers; the stock closed up 1.98% at $269.62."
   }
  ],
  "peers": [
@@ -199,6 +199,26 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (AMZN Nov 30 close $258.74 and Dec 23 close $273.24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): What Could Amazon's AWS Business Be Worth by 2027? (target mean $327.20, rating counts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-amazon-aws-business-worth-134749399.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock (Dec 24 premarket price)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shareholder-lawsuit-alleges-jeff-bezos-123708723.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It's One of the Cheapest Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-nearly-18-jim-cramer-144708997.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St.): Amazon.com (AMZN) Shares Rose Even As Profit Fell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html"
+  },
   {
    "title": "Yahoo Finance (Zacks): Amazon (AMZN) Ascends While Market Falls (Dec 22 close $272.83, forward P/E)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-ascends-while-market-214503479.html"

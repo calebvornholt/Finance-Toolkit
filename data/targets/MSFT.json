@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
- "asOf": "Dec 23, 2026 close, Yahoo Finance (pre-market Dec 24: $464.30 at 7:44 a.m. ET); low, mean and high targets from the Yahoo Finance quote page as of the Dec 23 close; rating split from a Dec 22 Benzinga article on Yahoo Finance",
- "price": 460.21,
+ "asOf": "Dec 24, 2026 close (half-day session, closed 1 p.m. ET), Yahoo Finance; US markets are closed Dec 25 for Christmas, so this covers the most recent session. Mean target ($635.32) re-confirmed on the Yahoo Finance quote page at the Dec 24 close; low ($440) and high ($870) targets are from the Yahoo Finance quote page as of Dec 23 and the rating split from a Dec 22 Benzinga article on Yahoo Finance (not re-confirmed today).",
+ "price": 466.63,
  "sentiment": "Bullish",
- "oneLine": "All 58 analysts covering Microsoft rate it Buy or Hold, none Sell, and the average target of about $635 is roughly 38% above Wednesday's $460.21 close; the stock has rebounded since mid-December but is still about 18% below its high on worries about AI spending.",
+ "oneLine": "All 58 analysts covering Microsoft rate it Buy or Hold, none Sell, and the average target of about $635 is roughly 36% above Thursday's $466.63 close; the stock rose 1.4% on Christmas Eve but is still about 17% below its high on worries about AI spending.",
  "targets": {
   "low": 440,
   "mean": 635.32,
@@ -22,9 +22,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 38% above Wednesday's close of $460.21, and even the lowest target ($440) is only about 4% below the price.",
+  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 36% above Thursday's close of $466.63, and even the lowest target ($440) is only about 6% below the price.",
   "Big firms backed the stock as it fell. JPMorgan added it to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Citi trimmed its target to $650 from $680 on Dec 18 but kept a Buy rating. The stock trades at about 21.5 times forward earnings (price divided by expected next-year earnings), below its historical average, which bulls see as a discount.",
-  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026), which shrank free cash flow, and investors fear much AI revenue depends on a few AI labs. The stock rebounded about 7% the week of Dec 14, rose 1.46% on Dec 21, held flat on Dec 22 even as the Nasdaq fell 1.1%, and added 0.28% to $460.21 on Dec 23. It is still down about 5% for 2026 (it ended 2025 at $483.62)."
+  "The worry is cost and timing, not demand. Microsoft is spending heavily on AI data centers (about $116 billion of capital expenditures, or capex, in fiscal 2026, and about $170 billion expected for calendar 2026), which shrank free cash flow, and investors fear much AI revenue depends on a few AI labs. The stock rebounded about 7% the week of Dec 14, rose 0.28% on Dec 23 and 1.40% to $466.63 in Thursday's half-day Christmas Eve session, beating the S&P 500's 0.71% gain. It is still down about 6% over the past month (per Zacks) and about 3.5% for 2026 (it ended 2025 at $483.62)."
  ],
  "bull": {
   "thesis": "Booming Azure cloud and AI demand, backed by a huge contracted backlog, should drive strong earnings growth.",
@@ -43,7 +43,7 @@
    "Quarterly free cash flow was $18.6 billion against $45.2 billion of capex in fiscal Q1 2027, and calendar-year capex is running near $170 billion.",
    "Cloud gross margin is expected to fall to roughly 65%.",
    "Citi cut its Microsoft 365 cloud growth estimate to 17.4% from 19% after the Nov. 12-13 Outlook outage, and sees Azure growth possibly slowing toward 38% once a revenue-share cap with an AI lab is hit.",
-   "The shares are about 18% below their 52-week high of $559.15 and down about 5% in 2026; Benzinga's bear case values the stock at $400-$480 in 2028 at about 17 times earnings, and a Simply Wall St community estimate puts fair value near $420."
+   "The shares are about 17% below their 52-week high of $559.15 and down about 3.5% in 2026; Benzinga's bear case values the stock at $400-$480 in 2028 at about 17 times earnings, and a Motley Fool writer said on Dec 24 he would wait for $425 or less before buying."
   ]
  },
  "moves": [
@@ -89,8 +89,24 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
-   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/msft"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 24: Anthropic Stock Hits Record High",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html"
+  },
+  {
+   "title": "Yahoo Finance (Zacks): Why Microsoft (MSFT) Outpaced the Stock Market Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Microsoft Has More Demand Than It Can Supply",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-more-demand-supply-163528576.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-alphabet-heres-buy-152402898.html"
   },
   {
    "title": "Yahoo Finance (Barchart): A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",

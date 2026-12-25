@@ -1,14 +1,14 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
- "asOf": "Latest confirmed price: Dec 18, 2026 close (4:00 PM ET), $304.23 (+1.11%), Yahoo Finance. The Dec 21-23 closes and the Dec 24 pre-market price could not be retrieved from Yahoo Finance or WSJ this morning (Yahoo quote pages returned only old cached copies), so price, change, market cap, P/E and the 2026 history entries are as of Dec 18. A Yahoo Finance (Zacks) article on Dec 23 shows JPM down 4.6% year to date. Financials are trailing 12 months to Sep 30, 2026. Price targets from the Yahoo Finance analyst insights page as of Dec 18-22 (13 analysts); they could not be refreshed today.",
- "price": 304.23,
+ "asOf": "Market closed Fri Dec 25, 2026 (Christmas); this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1:00 PM ET). Yahoo Finance: close $311.50, +$2.51 (+0.81%) from $308.99. Average target ($369.96) and high ($425) re-confirmed on the Yahoo Finance quote page for Dec 24; the $312 low is from that page's target chart (the page text was not fully consistent on the low). The analyst count (13) is from Dec 18-22 and was not re-confirmed. Rating counts and median were not shown. No new analyst moves were found for Dec 22-24.",
+ "price": 311.5,
  "sentiment": "Mixed",
- "oneLine": "Analysts still lean positive, with an average target of $371.83 (about 22% above the price) and even the lowest target ($312) above it, but the stock sits nearly 20% below its August high as rate hikes, rising costs and slower buybacks weigh on banks.",
+ "oneLine": "Analysts still lean positive, with an average target of $369.96 (about 19% above the Dec 24 close of $311.50) and the lowest target ($312) roughly at the price, but the stock is still about 15% below its 52-week high of $366.50 as rate hikes, rising costs and slower buybacks weigh on banks.",
  "targets": {
   "low": 312.0,
-  "mean": 371.83,
+  "mean": 369.96,
   "median": null,
   "high": 425.0,
   "count": 13
@@ -22,8 +22,8 @@
  },
  "consensus": "Moderate Buy",
  "why": [
-  "Analysts remain broadly positive. Yahoo Finance shows an average price target of $371.83 from 13 analysts, with a range from $312 to $425, so even the lowest target is above Friday's close of $304.23. Of the ten firms shown, seven rate the stock Buy, Overweight or Outperform and three (Morgan Stanley, Jefferies, Citigroup) have neutral 'hold'-type ratings; none says Sell. A Barchart survey published on Yahoo Finance on Nov 3, 2026 counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts for a 'Moderate Buy' consensus. Exact current rating counts were not shown, so those fields are left blank.",
-  "The stock itself has been weak. JPM fell about 19% from its August high to about $294 on Dec 14, close to a bear market (a 20% drop), and a Yahoo Finance article on Dec 19 put it 19.7% below that high. Bank stocks fell for a record 12 straight days, hurt by the Fed's Dec 9 rate hike to 4.00%-4.25%, a very flat yield curve that squeezes lending margins, and cyberattack worries. JPM has bounced since, rising 1.11% on Friday to $304.23. Jefferies cut earnings forecasts for big banks and Wells Fargo trimmed its JPM price target to $385 (still Overweight).",
+  "Analysts remain broadly positive. Yahoo Finance shows an average price target of $369.96 (13 analysts as of Dec 18-22), with a range from $312 to $425, so even the lowest target is about level with the Dec 24 close of $311.50. Of the ten firms shown, seven rate the stock Buy, Overweight or Outperform and three (Morgan Stanley, Jefferies, Citigroup) have neutral 'hold'-type ratings; none says Sell. A Barchart survey published on Yahoo Finance on Nov 3, 2026 counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts for a 'Moderate Buy' consensus. Exact current rating counts were not shown, so those fields are left blank.",
+  "The stock itself has been weak. JPM fell about 19% from its August high to about $294 on Dec 14, close to a bear market (a 20% drop), and a Yahoo Finance article on Dec 19 put it 19.7% below that high. Bank stocks fell for a record 12 straight days, hurt by the Fed's Dec 9 rate hike to 4.00%-4.25%, a very flat yield curve that squeezes lending margins, and cyberattack worries. JPM has bounced since: it closed at $304.23 on Dec 18 and at $311.50 (+0.81%) in the Christmas Eve half-day session on Dec 24, though it is still down about 3% for the year. Jefferies cut earnings forecasts for big banks and Wells Fargo trimmed its JPM price target to $385 (still Overweight).",
   "Company-specific concerns add to the caution: expenses grew 12% in Q3 while revenue grew 8%, net share buybacks fell to $664 million, and the CET1 capital ratio (a key measure of a bank's loss-absorbing cushion) dropped to 13.9%. On the other hand, JPMorgan still earns about a 20% return on tangible equity and trades near 12 times forward earnings, which is why many analysts see the selloff as overdone. The result is a mixed picture rather than a clear bullish or bearish one. Recent news is mostly about risk management rather than earnings: JPMorgan added former House Speaker Paul Ryan to its board Risk Committee (Dec 17), and a Dec 21 report says the bank aims to roll out post-quantum encryption in selected areas by July 1, 2027, a sign it is taking cyber risk seriously after incidents elsewhere in the sector. Zacks, in a Dec 23 note on Yahoo Finance, rates JPM #3 (Hold): it trades at 11.94 times forward earnings, a premium to the industry (11.26) and to Bank of America (9.04) and Citigroup (8.48), and 2027 consensus EPS growth is only about 3.4%."
  ],
  "bull": {
@@ -33,7 +33,7 @@
    "The stock trades near 12 times forward earnings, and 2027 consensus EPS of about $25.67 is roughly 7% above 2026.",
    "Management raised 2026 net interest income guidance to about $106.2 billion and gave a preliminary 2027 central case of about $107 billion excluding Markets.",
    "Jamie Dimon estimates excess capital of 'probably $30 billion or something' that can be returned or invested. Its $32 billion loan-loss reserve is a large cushion against bad loans if the economy weakens.",
-   "Equities trading revenue rose 49% in Q3 and wealth clients added $51 billion of long-term net inflows; the dividend is $1.65 a quarter (about 2.2% yield)."
+   "Equities trading revenue rose 49% in Q3 and wealth clients added $51 billion of long-term net inflows; the dividend is $1.65 a quarter (about 2.1% yield at the Dec 24 price)."
   ]
  },
  "bear": {
@@ -77,9 +77,18 @@
   "Updated 2027 guidance for net interest income, expenses and buybacks.",
   "The CFO handover from Jeremy Barnum to Bregje de Best after Q1 2027 reporting.",
   "The Fed's rate path after the Dec 9 hike and projections for two more hikes in 2027; JPMorgan's larger loan-loss cushion (1.75% of loans) is seen as giving it more room than peers.",
-  "Credit quality trends, especially card charge-offs (2.91% in Q3), and any cybersecurity incidents in the banking sector; JPMorgan's push to adopt post-quantum encryption by July 1, 2027."
+  "Credit quality trends, especially card charge-offs (2.91% in Q3), and any cybersecurity incidents in the banking sector; JPMorgan's push to adopt post-quantum encryption by July 1, 2027.",
+  "Progress on opening the Kinexys blockchain payments network to Japanese banks and any sign it lifts payments revenue."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: JPM quote (Dec 24, 2026 close, after hours, market cap, P/E, EPS, beta, dividend, 52-week range, price targets)",
+   "url": "https://finance.yahoo.com/quote/JPM/%20"
+  },
+  {
+   "title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"
+  },
   {
    "title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"

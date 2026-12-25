@@ -1,22 +1,22 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Alphabet is Google's parent company. Most of its money comes from Google Services, mainly ads shown in Search, YouTube and partner sites, plus subscriptions and devices; Google Cloud rents computing power, data tools and AI models to businesses; and 'Other Bets' holds early-stage projects such as Waymo self-driving cars.",
- "asOf": "Tue Dec 22, 2026 close of GOOGL Class A ($289.92), per Yahoo Finance (24/7 Wall St., Dec 23). The Wed Dec 23 close could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies); early on Dec 23 the stock traded at $289.48 (-0.15%, 9:55 a.m. ET). The -0.08% change is computed from the Dec 21 close of $290.16. Market cap, P/E and forward P/E are scaled from Yahoo figures to this price. Financials are as of Q3 2026 (latest reported).",
- "price": 289.92,
- "change": -0.08,
- "marketCap": 3546.1,
+ "asOf": "US markets are closed Fri Dec 25 for Christmas; this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1 p.m. ET). Price $292.91 (+1.21%) is the Dec 24 close per Zacks on Yahoo Finance (published 1:45 p.m. PT Dec 24; its same-day index moves, S&P 500 +0.71%, Dow +0.86%, Nasdaq +0.63%, match the Dec 24 session). A TIKR article on Yahoo Finance gave a different 'Dec 24 close' of $289.20, which looks like an older price and was not used. Market cap, P/E and forward P/E are scaled from earlier Yahoo figures to this price. Not re-confirmed today (carried from earlier Yahoo pages): EPS, beta, dividend yield, 52-week range, shares outstanding, financials (Q3 2026, latest reported) and peer figures.",
+ "price": 292.91,
+ "change": 1.21,
+ "marketCap": 3582.7,
  "sharesOut": 12.23,
  "beta": 1.2,
  "dividendYield": 0.33,
  "week52High": 408.61,
  "week52Low": 259.0,
- "pe": 15.14,
- "forwardPe": 18.91,
+ "pe": 15.3,
+ "forwardPe": 19.11,
  "eps": 19.15,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; cash and debt as of Jun 30, 2026 (latest Yahoo balance-sheet figures found)",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 289.92
+    "close": 292.91
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 289.92
+    "close": 292.91
    }
   ]
  },
  "news": [
   {
-   "title": "Yorkville Ives maintains 'outperform' rating on Alphabet with $400 target as cloud and TPUs drive growth",
-   "source": "Yahoo Finance (Proactive)",
+   "title": "Google Stock Always Bounced Back After a Red Year. Can It in 2027?",
+   "source": "Yahoo Finance (Barchart)",
    "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-maintains-outperform-rating-103000073.html",
-   "summary": "Yorkville Ives kept its Outperform rating and $400 target, pointing to Google Cloud revenue up 103% to $30.7 billion and a $561 billion backlog (signed contracts not yet billed), and said Q4 should be the low point."
+   "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html",
+   "summary": "Alphabet is down about 6% in 2026 with four trading sessions left, which would be a rare losing year; the average analyst target of about $392 is roughly a third above Thursday's close, and Q4 results are expected in early February."
+  },
+  {
+   "title": "Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build",
+   "source": "Yahoo Finance (TIKR)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html",
+   "summary": "Alphabet bought back no stock in the first nine months of 2026 (versus $39.81 billion a year earlier) while its long-term debt rose to $125.1 billion from $46.5 billion to fund AI data centers; a buyback is when a company buys its own shares, which usually supports the stock price."
+  },
+  {
+   "title": "Alphabet (GOOGL) Outpaces Stock Market Gains: What You Should Know",
+   "source": "Yahoo Finance (Zacks)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html",
+   "summary": "GOOGL closed the Christmas Eve half-day session at $292.91, up 1.21% versus a 0.71% gain for the S&P 500; Zacks expects Q4 EPS of $3.11, up 10.3% from a year earlier, on revenue of $124.92 billion."
+  },
+  {
+   "title": "Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html",
+   "summary": "Yorkville's Dan Ives kept an Outperform rating and $400 target, citing a $561 billion cloud backlog, growing outside demand for Google's TPU AI chips and Google Cloud revenue up 103% to $30.7 billion."
   },
   {
    "title": "Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022",
    "source": "Yahoo Finance (24/7 Wall St.)",
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html",
-   "summary": "GOOGL closed at $289.92 on Dec 22, down 7.4% for 2026 from $313.00, and needs about an 8% gain to finish the year higher."
-  },
-  {
-   "title": "Alphabet Stock Is Back Near GF Value After a 10.5% Four-Day Rally",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-back-near-gf-175802089.html",
-   "summary": "After a 10.5% four-day rally from the Dec 15 low of $262.57, GOOGL traded at $289.48 early on Dec 23, still 27.9% below its May 13 record close."
-  },
-  {
-   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
-   "summary": "Google, Meta and Tesla rose an average of 9.5% over five days versus 6.6% for the S&P 500, and investor Dan Niles said many hedge funds are underinvested going into year-end."
-  },
-  {
-   "title": "Wall Street Is Piling Into Alphabet Stock: Up 10.5% in 4 Days on Gemini Helium",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-piling-alphabet-stock-140716787.html",
-   "summary": "The cheaper Gemini Helium AI model drove a four-day rally to $290.16 on Dec 21; the average analyst target is $391.76, about 35% higher."
+   "summary": "GOOGL closed at $289.92 on Dec 22, down 7.4% for 2026 from $313.00, and needed about an 8% gain to finish the year higher."
   }
  ],
  "peers": [
@@ -199,6 +199,22 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Zacks): Alphabet (GOOGL) Outpaces Stock Market Gains (Dec 24 close $292.91, +1.21%)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Google Stock Always Bounced Back After a Red Year. Can It in 2027? (Dec 24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI (Dec 24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off (Dec 24)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html"
+  },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 (Dec 22 close)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html"

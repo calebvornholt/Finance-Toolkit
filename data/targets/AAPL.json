@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "AAPL",
  "name": "Apple Inc.",
- "asOf": "Dec 23, 2026 close, Yahoo Finance (pre-market Dec 24: $343.44 at 7:44 a.m. ET); $350.33 mean target confirmed on Yahoo Finance Dec 23; low/high targets and rating counts as last reported on Yahoo Finance Dec 18, 2026 (not re-confirmed today)",
- "price": 342.43,
+ "asOf": "Dec 24, 2026 close (half-day session, closed 1 p.m. ET), Yahoo Finance; US markets are closed Dec 25 for Christmas, so this covers the most recent session. Low ($250), mean ($350.33) and high ($425) targets re-confirmed on Yahoo Finance's analyst page at the Dec 24 close; analyst count and rating counts are as last reported on Yahoo Finance Dec 18, 2026 (not re-confirmed today).",
+ "price": 345.67,
  "sentiment": "Mixed",
- "oneLine": "Most analysts rate Apple a Buy and it is heading for a fourth straight yearly gain, but the average target of $350.33 is only about 2% above the latest $342.43 close and the stock trades near 38 times earnings, leaving little room for error.",
+ "oneLine": "Most analysts rate Apple a Buy and the stock is up about 27% in 2026, but after Thursday's 0.95% rise to $345.67 it sits only about 1% below the $350.33 average target and trades near 38 times earnings, leaving little room for error.",
  "targets": {
   "low": 250,
   "mean": 350.33,
@@ -23,8 +23,8 @@
  "consensus": "Buy",
  "why": [
   "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 20% or more in 2026, ahead of Nvidia (-33.5%) and Microsoft (-10.7%) through Dec 18, according to Trefis. Citi raised its target to $400 on Dec 14, and 24/7 Wall St. set its own $396.12 target in a Dec 22 piece.",
-  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 2% above Monday's $342.01 close. Targets run from $250 to $425, which shows real disagreement. Trefis says Apple trades at 36 times trailing earnings versus 23 for Microsoft, and suggests waiting until it trades nearer 28-30 times forward earnings.",
-  "The stock has bounced since its Dec 16 low: up 2.75% on Dec 18 on its Micron memory deal, 1.26% on Dec 21, and a small 0.26% gain to $342.43 on Dec 23 as the Nasdaq rose about 1.1%. On Dec 23 Yorkville Ives repeated its Outperform rating and $400 target, calling Apple a 'toll collector' on the consumer AI highway, while investor Michael Burry said he is short the stock on valuation and memory-cost worries. The main debate remains valuation versus memory-cost pressure on margins."
+  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 1% above Thursday's $345.67 close. Targets run from $250 to $425, which shows real disagreement. Trefis says Apple trades at 36 times trailing earnings versus 23 for Microsoft, and suggests waiting until it trades nearer 28-30 times forward earnings. A Dec 24 TipRanks piece on Yahoo Finance counts 15 Buys, 7 Holds and 6 Sells over the past three months, with a lower $344.29 average target.",
+  "The stock has bounced since its Dec 16 low: up 2.75% on Dec 18 on its Micron memory deal, 1.26% on Dec 21, 0.26% on Dec 23 and 0.95% to $345.67 in Thursday's half-day Christmas Eve session, about 4% below its 52-week high of $360.83. Yorkville Ives repeated its Outperform rating and $400 target, calling Apple a 'toll collector' on the consumer AI highway, while investor Michael Burry said he is short the stock on valuation and memory-cost worries. On Dec 24 a Simply Wall St article on Yahoo Finance said Apple had reclaimed the title of world's most valuable company. The main debate remains valuation versus memory-cost pressure on margins."
  ],
  "bull": {
   "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
@@ -81,8 +81,24 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 23 close)",
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)",
    "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) analyst price targets (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html"
+  },
+  {
+   "title": "Yahoo Finance (TipRanks): Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway'",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html"
   },
   {
    "title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains",
@@ -115,10 +131,6 @@
   {
    "title": "Yahoo Finance: Apple (AAPL) quote",
    "url": "https://finance.yahoo.com/quote/AAPl"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) analyst price targets",
-   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
   },
   {
    "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",

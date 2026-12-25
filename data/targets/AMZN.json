@@ -1,30 +1,31 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
- "asOf": "Dec 22, 2026 close: $272.83 (+1.19%) per Yahoo Finance (Zacks). The Dec 23 close could not be confirmed; at 10:00 a.m. ET on Dec 23 the stock was $272.57 (about -0.1%). Today (Dec 24) is a half day.",
- "price": 272.83,
+ "exchange": "NASDAQ",
+ "asOf": "Most recent session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); US markets are closed Fri, Dec 25 for Christmas. The Dec 24 closing price could not be confirmed on Yahoo Finance or WSJ, so the price shown is the Dec 23 close of $273.24 per Yahoo Finance (24/7 Wall St.); change (+0.15%) is versus the Dec 22 close of $272.83. Before the Dec 24 open AMZN traded at $274.78 premarket (+0.56%). Analyst target mean ($327.20) and rating counts re-confirmed in a Dec 24 Yahoo Finance (24/7 Wall St.) article; EPS, beta, 52-week range, forward P/E and target low/high were not re-confirmed today and are carried over.",
+ "price": 273.24,
  "sentiment": "Bullish",
- "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, and the stock closed at $272.83 on Dec 22, near its 52-week high, though heavy AI spending has pushed free cash flow negative.",
+ "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, with an average target of $327.20 about 20% above the $273.24 Dec 23 close, though heavy AI spending has pushed free cash flow negative and part of recent profit comes from Anthropic paper gains.",
  "targets": {
   "low": 230.0,
-  "mean": 326.65,
+  "mean": 327.2,
   "median": null,
   "high": 405.0,
   "count": null
  },
  "ratings": {
-  "strongBuy": 16,
-  "buy": 43,
-  "hold": 2,
+  "strongBuy": 14,
+  "buy": 45,
+  "hold": 3,
   "sell": 0,
   "strongSell": 0
  },
  "consensus": "Buy",
  "why": [
-  "Analyst support is close to unanimous. A count published on Yahoo Finance in early December showed 59 of 61 analysts rating Amazon a Buy or Strong Buy and none rating it a Sell. Yahoo Finance's average price target was $326.65 in mid-December (not re-confirmed today), about 20% above the $272.83 close on Dec 22.",
+  "Analyst support is close to unanimous. A count published on Yahoo Finance on Dec 24 showed 14 Strong Buy, 45 Buy and 3 Hold ratings and no Sells, with an average one-year price target of $327.20, about 20% above the $273.24 close on Dec 23. (The Dec 24 closing price could not be confirmed; before the open on Dec 24 the stock traded at $274.78.) Amazon is up roughly 18% to 20% in 2026, making it one of the best-performing 'Magnificent Seven' stocks this year.",
   "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick. On Dec 21 the stock rose 1.98% after Amazon signed a 20-year deal for 1,872 megawatts of nuclear power from Vistra, which helps secure the electricity its AI data centers need, and it added another 1.19% on Dec 22.",
-  "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; TD Cowen estimates Amazon could burn $152 billion over two years. Part of recent profit also comes from paper gains on its Anthropic stake, which Yahoo Finance valued at about $281 billion on Dec 23 (about 9.5% of Amazon's market value); in the first half of 2026 those markups added $62.8 billion of pre-tax income, and they can reverse. New delivery rules in New York City are a smaller, local risk. Overall the view is bullish, with spending discipline as the key question."
+  "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; TD Cowen estimates Amazon could burn $152 billion over two years. Part of recent profit also comes from paper gains on its Anthropic stake, which Yahoo Finance valued at about $281 billion on Dec 23 (about 9.5% of Amazon's market value); in the first half of 2026 those markups added $62.8 billion of pre-tax income, and they can reverse. New delivery rules in New York City and a Dec 22 shareholder demand in Delaware over Prime cancellation 'dark patterns' are smaller risks. Overall the view is bullish, with spending discipline as the key question."
  ],
  "bull": {
   "thesis": "AWS growth is speeding up and should lift Amazon's overall profits as AI demand grows.",
@@ -32,7 +33,7 @@
    "AWS revenue grew 39.3% to $46.0 billion in the third quarter, and AWS produced about 63% of Amazon's operating income while making up under a quarter of sales.",
    "UBS cited a $578 billion AWS backlog (signed contracts not yet billed) and management's outlook for AWS growth above 40% in 2027 and 2028.",
    "North America operating income rose to $8.7 billion from $4.8 billion, helped by advertising, which Wells Fargo expects to keep supporting retail margins.",
-   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $272.83 the stock trades at about 22 times trailing earnings and about 21 times forward earnings (Zacks).",
+   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $273.24 the stock trades at about 22 times trailing earnings and about 21 times forward earnings (Zacks); Jim Cramer called it 'probably one of the cheapest stocks in the entire market' on Dec 22.",
    "December target increases: Wells Fargo to $360 from $326, TD Cowen to $360 from $340, and Rosenblatt reiterated $360.",
    "Power supply: a 20-year, 1,872 MW nuclear deal with Vistra (announced Dec 21) helps lock in the electricity AWS needs to grow AI capacity."
   ]
@@ -44,7 +45,8 @@
    "Total debt (including leases) was $304.8 billion versus $114.2 billion of cash, according to Yahoo Finance key statistics.",
    "Stifel noted the risk that AI demand cools after the current spending wave ends.",
    "AWS growth of 39% was below the 'as high as 42%' some investors hoped for, and several firms trimmed targets after the October earnings (Citizens to $275 from $315, Baird to $300 from $310).",
-   "Recent profits include paper gains on Amazon's Anthropic stake (Amazon and Google's holdings are worth about $575 billion combined), which could reverse; New York City's Delivery Protection Act could also add up to $5 per order in the city, by Amazon's estimate."
+   "Recent profits include paper gains on Amazon's Anthropic stake (Amazon and Google's holdings are worth about $575 billion combined), which could reverse; New York City's Delivery Protection Act could also add up to $5 per order in the city, by Amazon's estimate.",
+   "Legal overhang: on Dec 22 an investor filed a books-and-records demand in Delaware alleging Jeff Bezos sold nearly $37 billion of stock at prices inflated by Prime cancellation 'dark patterns'; no claim has been filed and no court has ruled."
   ]
  },
  "moves": [
@@ -134,9 +136,30 @@
   "Amazon's 2027 capital spending plans and whether free cash flow turns positive.",
   "Evidence that AWS growth accelerates into the low-40% range in 2027, as TD Cowen, BofA and Stifel expect.",
   "Anthropic's share price: up to 303 million more Anthropic shares become eligible for sale on Jan 5, and the stake's value moves Amazon's reported profit.",
-  "New York City's Delivery Protection Act: the mayor's signature and any legal challenge by Amazon."
+  "New York City's Delivery Protection Act: the mayor's signature and any legal challenge by Amazon.",
+  "The Delaware shareholder demand over Prime 'dark patterns' and the pending Arizona attorney general lawsuit."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (AMZN Nov 30 close $258.74 and Dec 23 close $273.24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): What Could Amazon's AWS Business Be Worth by 2027? (target mean $327.20, rating counts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-amazon-aws-business-worth-134749399.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock (Dec 24 premarket price)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/shareholder-lawsuit-alleges-jeff-bezos-123708723.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It's One of the Cheapest Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-nearly-18-jim-cramer-144708997.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St.): Amazon.com (AMZN) Shares Rose Even As Profit Fell",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html"
+  },
   {
    "title": "Yahoo Finance (Zacks): Amazon (AMZN) Ascends While Market Falls (Dec 22 close)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-amzn-ascends-while-market-214503479.html"

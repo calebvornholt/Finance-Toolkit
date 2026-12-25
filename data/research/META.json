@@ -1,21 +1,21 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Tue Dec 22, 2026 close ($732.04), per Yahoo Finance (TIKR, Dec 23). The Wed Dec 23 close could not be confirmed from Yahoo Finance or WSJ (Yahoo quote pages returned only older cached copies); early on Dec 23 the stock traded at $731.70 (-0.05%, 9:55 a.m. ET). The +1.32% change is computed from the Dec 21 close of $722.49. Market cap and P/E are scaled from Yahoo figures to this price. Financials are as of Q3 2026 (latest reported).",
- "price": 732.04,
- "change": 1.32,
- "marketCap": 1871,
+ "asOf": "US markets are closed Fri Dec 25 for Christmas; this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1 p.m. ET). Price $736.89 is the Dec 24 close per TIKR on Yahoo Finance (Dec 24). The +0.91% change is computed from the Dec 23 close of $730.22 (Investing.com and Insider Monkey on Yahoo Finance). Market cap and P/E are scaled from earlier Yahoo figures to this price. Not re-confirmed today (carried from earlier Yahoo pages): EPS, beta, dividend yield, 52-week range, shares outstanding, financials (Q3 2026, latest reported) and peer figures.",
+ "price": 736.89,
+ "change": 0.91,
+ "marketCap": 1883.4,
  "sharesOut": 2.48,
  "beta": 1.26,
  "dividendYield": 0.3,
  "week52High": 779.82,
  "week52Low": 520.26,
- "pe": 24.98,
+ "pe": 25.14,
  "forwardPe": null,
  "eps": 29.31,
  "financials": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 732.04
+    "close": 736.89
    }
   ],
   "yearly": [
@@ -115,17 +115,38 @@
    },
    {
     "y": 2026,
-    "close": 732.04
+    "close": 736.89
    }
   ]
  },
  "news": [
   {
-   "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html",
-   "summary": "The Competition Commission of India is reviewing a complaint that Meta blocked rival AI assistants on WhatsApp while launching its own Muse agent; UK and Brazilian regulators have taken similar steps. This is an allegation, not a finding."
+   "title": "Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build",
+   "source": "Yahoo Finance (TIKR)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html",
+   "summary": "Meta bought back no stock in the first nine months of 2026 (versus $26.2 billion a year earlier) and its long-term debt rose to $80.9 billion from $58.7 billion as it funds AI data centers; META closed at $736.89 on Dec 24."
+  },
+  {
+   "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
+   "source": "Yahoo Finance (Insider Monkey)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html",
+   "summary": "Parnassus Investments named Meta a standout contributor to its growth fund in Q3, citing the Muse AI agent's 5 million downloads in about three weeks; META closed at $730.22 on Dec 23, up 19.7% over the past month."
+  },
+  {
+   "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees 'Little To No Impact' On Meta, Apple",
+   "source": "Yahoo Finance (Stocktwits)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html",
+   "summary": "An Amsterdam court ordered Meta to stop selling smart glasses in the Netherlands and not to use Dutch residents' recordings to train AI, citing EU privacy law (GDPR); Meta plans to appeal and faces fines of up to €10 million if it does not comply."
+  },
+  {
+   "title": "Meta's 10-Year Run Has Been Massive. Can AI Keep It Going?",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-10-run-massive-ai-130515694.html",
+   "summary": "Meta stock is up about 523% over 10 years and about 12% in 2026; 24/7 Wall St. sets its own $868.55 target, while noting Q3 capex of $34.9 billion and free cash flow of -$2.12 billion."
   },
   {
    "title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
@@ -133,27 +154,6 @@
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html",
    "summary": "KeyBanc kept its Overweight rating but cut its target to $880 from $905 after estimating Muse's cost to serve rose about seven-fold; the 63-analyst mean target is about $841."
-  },
-  {
-   "title": "Meta Just Gained 11% in a Week as AI Stocks Bounced: Take Profits, or Buy More?",
-   "source": "Yahoo Finance (TIKR)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-just-gained-11-week-132600490.html",
-   "summary": "META closed at $732.04 on Dec 22, up 11% in five sessions and 31% since Nov 20, but analysts expect free cash flow of about -$49.3 billion in 2027."
-  },
-  {
-   "title": "Google, Meta, and Tesla are market leaders again, and Dan Niles says investors may have to chase the rally",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html",
-   "summary": "Google, Meta and Tesla rose an average of 9.5% over five days versus 6.6% for the S&P 500, and Dan Niles said many hedge funds are underinvested."
-  },
-  {
-   "title": "Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet. Should You Buy Now or Wait?",
-   "source": "Yahoo Finance (The Motley Fool)",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html",
-   "summary": "The stock rose 14% in December through Dec 21 as Citi, Scotiabank and Stifel turned more positive, while regulators in India, the UK and the EU scrutinize WhatsApp AI access."
   }
  ],
  "peers": [
@@ -199,6 +199,30 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter (Dec 24 close $736.89)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
+  },
+  {
+   "title": "Yahoo Finance (Investing.com): META near-term technical setup (Dec 23 close $730.22)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-term-technical-setup-123555478.html"
+  },
+  {
+   "title": "Yahoo Finance (Insider Monkey): Investor Sentiment Lifted Meta Platforms (META) Shares (Dec 23 close, $1.87T market cap)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Meta Ordered To Halt Smart Glasses Sales In Netherlands (Dec 24)",
+   "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Worrying News For Meta Stock Fans (Dec 24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Meta's 10-Year Run Has Been Massive. Can AI Keep It Going? (Dec 24)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-10-run-massive-ai-130515694.html"
+  },
   {
    "title": "Yahoo Finance (TIKR): Meta Just Gained 11% in a Week as AI Stocks Bounced (Dec 22 close)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-just-gained-11-week-132600490.html"

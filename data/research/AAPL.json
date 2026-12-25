@@ -1,21 +1,21 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "description": "Apple designs and sells the iPhone, Mac computers, iPads and wearables such as Apple Watch and AirPods. The iPhone is the biggest money-maker, while a fast-growing services business (App Store fees, AppleCare, iCloud, Apple Pay, advertising and subscriptions like Apple Music and Apple TV) earns much higher profit margins than hardware.",
- "asOf": "Dec 23, 2026 close (Wednesday, 4:00 p.m. ET), Yahoo Finance quote page; Yahoo showed a pre-market reading of $343.44 (+0.29%) at 7:44 a.m. ET before today's half-day session (market closes 1 p.m. ET Dec 24). Market cap, P/E, EPS, 52-week range and mean target from the same page; beta, dividend yield, shares outstanding and FY2026 financials kept from earlier Yahoo Finance pages.",
- "price": 342.43,
- "change": 0.26,
- "marketCap": 4976,
+ "asOf": "Dec 24, 2026 close (Thursday half-day session, closed 1:00 p.m. ET), Yahoo Finance quote page; US markets are closed Friday, Dec 25, for Christmas, so this is the most recent session (next trading day Monday, Dec 28). Price, change, market cap, P/E, EPS, 52-week range and mean target re-confirmed on Yahoo Finance for the Dec 24 close. Not re-confirmed today and kept from earlier Yahoo Finance pages: beta, dividend yield, shares outstanding, FY2026 financials and peer data (except Microsoft's market cap and P/E, updated to its Dec 24 close).",
+ "price": 345.67,
+ "change": 0.95,
+ "marketCap": 5023,
  "sharesOut": 14.53,
  "beta": 1.07,
  "dividendYield": 0.32,
  "week52High": 360.83,
  "week52Low": 243.42,
- "pe": 38.13,
+ "pe": 38.49,
  "forwardPe": null,
  "eps": 8.98,
  "financials": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 342.43
+    "close": 345.67
    }
   ],
   "yearly": [
@@ -115,11 +115,32 @@
    },
    {
     "y": 2026,
-    "close": 342.43
+    "close": 345.67
    }
   ]
  },
  "news": [
+  {
+   "title": "What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html",
+   "summary": "A Simply Wall St piece (written with AI assistance) says Apple has taken back the title of world's most valuable company, crediting steady hardware and services demand and cautious AI spending, while listing memory costs and slower services growth as risks."
+  },
+  {
+   "title": "Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway,' Sees 17% Upside Ahead",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html",
+   "summary": "TipRanks reports Yorkville Ives kept its Outperform rating and $400 target, expecting AI to lift services revenue by at least 15% over the next few years, while calling memory prices 'the biggest swing factor' for gross margin."
+  },
+  {
+   "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html",
+   "summary": "Yahoo Finance's Brian Sozzi notes Apple has been the world's most valuable company in 13 of the past 15 years and has been cautious on AI spending, but flags 2027 risks such as a fading iPhone upgrade cycle, rising memory costs and slowing services growth."
+  },
   {
    "title": "AAPL Stock Heads For 4th Year Of Gains: Yorkville Ives Calls Apple A 'Toll Collector' On The 'AI Highway', Sees 17% Upside",
    "source": "Yahoo Finance",
@@ -133,35 +154,14 @@
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html",
    "summary": "GuruFocus says Yorkville Ives expects about 10 million foldable iPhone Duo sales over the next few quarters and 20-25 million in 2027, and thinks AI could add about $75 per share of value through services."
-  },
-  {
-   "title": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html",
-   "summary": "Trefis says Apple returned about 20% this year through Dec 18, compared with -33.5% for Nvidia and -10.7% for Microsoft, but at 36 times trailing earnings it suggests waiting for a lower valuation as memory costs pressure margins."
-  },
-  {
-   "title": "Apple Has Left Nvidia Behind in 2026. Is the AI King Losing Its Crown?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-left-nvidia-behind-2026-173355082.html",
-   "summary": "24/7 Wall St. notes Apple trades at about 38 times trailing earnings, puts its own target at $396.12 against a $350.33 analyst consensus, and flags memory costs as the main risk."
-  },
-  {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
-   "summary": "The Nasdaq fell 1.1% and the S&P 500 0.4% on Dec 22 after the House passed the Export Controls Modernization Act 331-0, which aims to keep advanced AI chips such as Nvidia's from reaching China; Nvidia fell 4.6%."
   }
  ],
  "peers": [
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "marketCap": 3418,
-   "pe": 24.02,
+   "marketCap": 3465,
+   "pe": 24.35,
    "evEbitda": null,
    "ps": null,
    "grossMargin": 67.66,
@@ -200,8 +200,24 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 23 close)",
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)",
    "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) analyst price targets (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): What Does Apple (AAPL) Regaining The Top Spot Mean For Its $6 Trillion Path?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/does-apple-aapl-regaining-top-211023150.html"
+  },
+  {
+   "title": "Yahoo Finance (TipRanks): Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway'",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html"
+  },
+  {
+   "title": "Yahoo Finance: Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
+   "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html"
   },
   {
    "title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains",
@@ -212,8 +228,8 @@
    "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html"
   },
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
-   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/msft"
   },
   {
    "title": "Yahoo Finance: Apple (AAPL) historical prices",

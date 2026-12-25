@@ -1,25 +1,25 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Technology",
  "industry": "Semiconductors",
  "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
- "asOf": "Dec 23, 2026 close (4:00 PM ET), Yahoo Finance: $140.81, +$5.88 (+4.36%); overnight trading early Dec 24 was $140.24 (-0.40%). Today (Dec 24) is a half day; pre-market price not confirmed.",
- "price": 140.81,
- "change": 4.36,
- "marketCap": 3400.6,
+ "asOf": "Thu, Dec 24, 2026 close (half-day session, ended 1:00 PM ET); US markets are closed Fri, Dec 25 for Christmas, so this is the most recent session. Close $141.83, +0.72%, per Yahoo Finance (Benzinga, Motley Fool and 24/7 Wall St. articles); after-hours $140.86 (-0.68%). Market value about $3.403 trillion per Yahoo Finance (24/7 Wall St.). P/E, forward P/E and dividend yield recalculated at the Dec 24 close. EPS ($8.88), beta, dividend, analyst target mean ($231.21) and rating counts were not re-confirmed today and are carried over from the Dec 23 Yahoo Finance snapshot; the 52-week range was re-confirmed in a Dec 24 Yahoo Finance (Motley Fool) article.",
+ "price": 141.83,
+ "change": 0.72,
+ "marketCap": 3403.0,
  "sharesOut": 24.15,
  "beta": 2.32,
  "dividendYield": 0.71,
  "week52High": 243.37,
  "week52Low": 118.25,
- "pe": 15.86,
- "forwardPe": 8.89,
+ "pe": 15.97,
+ "forwardPe": 8.95,
  "eps": 8.88,
  "financials": {
-  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap = Dec 23 close x 24.15B shares; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote page (EPS was shown as $9.31 earlier); P/E = Dec 23 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 23 price; dividend yield = $1.00 / Dec 23 close.",
+  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Market cap is the ~$3.403T reported by Yahoo Finance (24/7 Wall St.) at the Dec 24 close; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote snapshot (not re-confirmed); P/E = Dec 24 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 24 price; dividend yield = $1.00 / Dec 24 close.",
   "revenue": 361.81,
   "revenuePrior": null,
   "grossProfit": 271.07,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 140.81
+    "close": 141.83
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 140.81
+    "close": 141.83
    }
   ]
  },
  "news": [
+  {
+   "title": "“I’m Going to Sign It”: Trump Folds on the China Chip Bill He Said Was Crashing Chip Stocks",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-25",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html",
+   "summary": "After warning the bill could sink chip stocks, Trump said on Dec 24 he will sign the Export Controls Modernization Act, which bars Blackwell-class sales to countries of concern; Nvidia closed up 0.72% at $141.83, still down about 24% for 2026."
+  },
+  {
+   "title": "'I'll Sign It': Trump Says US Will 'Guard' Elite Chips, as China Vows 'Resolute Countermeasures' Against Export Control Bill",
+   "source": "Yahoo Finance (Benzinga)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html",
+   "summary": "Trump said he will sign the chip export bill but that 'a lot of the details are up to the president,' China's embassy threatened countermeasures, and Nvidia slipped 0.68% to $140.86 after hours."
+  },
+  {
+   "title": "S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+   "source": "Yahoo Finance (Investing.com)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html",
+   "summary": "Chip-equipment makers such as Applied Materials, ASML and Lam Research fell more than 1% after the NBC News report, while Nvidia still closed about 0.7% higher."
+  },
+  {
+   "title": "Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion AI Chip Spending Spree",
+   "source": "Yahoo Finance (Motley Fool)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html",
+   "summary": "Nvidia rose 0.72% to $141.83 on light volume (116.5 million shares, about 48% below average), about 20% above its December low of $118.25 and 42% below its 52-week high."
+  },
   {
    "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
    "source": "Yahoo Finance (Motley Fool)",
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-23-231010383.html",
    "summary": "Nvidia closed up 4.36% at $140.81 on reports that SpaceX plans a $250 billion chip order for 2027, and Tigress Financial kept its Strong Buy while cutting its target to $360 from $425."
-  },
-  {
-   "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html",
-   "summary": "Citing a New York Times report, the article says Nvidia could make around $250 billion in sales from SpaceX alone next year, making SpaceX its largest customer, though Musk has also explored AMD, Groq and Cerebras chips."
-  },
-  {
-   "title": "Trump Questions the Chip Bill, but Nvidia's $130 Billion Forecast Already Excludes China",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-questions-chip-bill-nvidias-202144363.html",
-   "summary": "Trump has a 10-day window to sign or veto the chip export bill; Nvidia's fourth-quarter revenue guidance of $130 billion (plus or minus 3%) already assumes no China data-center sales."
-  },
-  {
-   "title": "Trump signals skepticism on chip export bill in WSJ interview",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html",
-   "summary": "Trump told the WSJ the Export Controls Modernization Act 'could drive these stocks down very substantially' and would only say 'We'll see' on whether he will sign it."
-  },
-  {
-   "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 - Gene Munster Sees Revenue Growth Beating 75%",
-   "source": "Yahoo Finance (Benzinga)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-could-mag-9s-best-041433005.html",
-   "summary": "Deepwater's Gene Munster expects Nvidia's 2027 revenue growth to top 75%, above Wall Street's roughly 60% 'whisper number'; the stock is down about 24% this year."
   }
  ],
  "peers": [
@@ -199,6 +199,26 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 24: Nvidia Stock Climbs (Dec 24 close $141.83, +0.72%; 52-week range)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): “I’m Going to Sign It”: Trump Folds on the China Chip Bill (Dec 24 close, $3.403T market value)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/m-going-sign-trump-folds-121715542.html"
+  },
+  {
+   "title": "Yahoo Finance (Benzinga): 'I'll Sign It': Trump Says US Will 'Guard' Elite Chips (Dec 24 close and after-hours price)",
+   "url": "https://finance.yahoo.com/technology/articles/ll-sign-trump-says-us-014903080.html"
+  },
+  {
+   "title": "Yahoo Finance (Investing.com): S&P 500, chip stocks slip as Trump says he will sign chip export bill",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-chip-stocks-slip-183513972.html"
+  },
+  {
+   "title": "Yahoo Finance: Stock market today, Thursday Dec 24 (index closes, chip bill)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+  },
   {
    "title": "Yahoo Finance: Stock market today, Wednesday Dec 23 (NVDA close $140.81, +4.36%; overnight quote)",
    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"

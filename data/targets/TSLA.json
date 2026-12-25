@@ -1,11 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
- "asOf": "Wed Dec 23, 2026 close (4:00 PM ET), Yahoo Finance: $394.02, +$1.86 (+0.47%) from the Dec 22 close of $392.16; pre-market Dec 24 about $396.70 (+0.68%) at 7:40 AM ET. Price targets (low $128.11, average $407.37, high $600) from the Yahoo Finance quote page on Dec 24, 2026; analyst count and rating counts were not shown.",
- "price": 394.02,
+ "asOf": "Market closed Fri Dec 25, 2026 (Christmas); this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1:00 PM ET). Yahoo Finance: close $393.52, -$0.50 (-0.13%) from $394.02. Price targets (low $128.11, average $407.37, high $600) re-confirmed on the Yahoo Finance quote page for Dec 24; analyst count, median and rating counts were not shown, so they are left blank. No new analyst moves were found for Dec 22-24.",
+ "price": 393.52,
  "sentiment": "Mixed",
- "oneLine": "Tesla edged up 0.47% to $394.02 on Dec 23 as it delivered its first Cybercab to a private buyer, but the average analyst target ($407.37) is only about 3% above the price, targets range from $128 to $600, and the stock trades at about 183 times forward earnings.",
+ "oneLine": "Tesla slipped 0.13% to $393.52 in the shortened Dec 24 session after delivering its first Cybercab to a private buyer, but the average analyst target ($407.37) is only about 3.5% above the price, targets range from $128 to $600, and the stock trades at about 432 times trailing earnings.",
  "targets": {
   "low": 128.11,
   "mean": 407.37,
@@ -22,9 +22,9 @@
  },
  "consensus": "Moderate Buy",
  "why": [
-  "Wall Street is still divided on Tesla. Koyfin data cited on Yahoo Finance in late October counted 19 Buy-or-better ratings, 22 Holds and 2 Sells among 43 analysts, and Barchart gives a 'Moderate Buy' consensus. Yahoo Finance now shows an average 12-month price target of $407.37, only about 3.4% above the Dec 23 close of $394.02, with an extremely wide range from $128.11 to $600. That spread shows how differently analysts value the robotaxi and robot bets. Current rating counts and the median target were not available, so they are left blank.",
-  "The news flow has been mostly about autonomy. On Dec 23 Tesla delivered its first Cybercab, a two-seat robotaxi with no steering wheel or pedals, to a private buyer in Texas for $29,990 plus a $299 monthly subscription, and the stock rose 0.47%. This follows a 13% gain in the week to Dec 18 on an EU vote backing Tesla's supervised driver-assist software and FSD launches in South America, plus Seaport Global's target raise to $483. Tesla has pointed to customer-owned cars joining its Robotaxi fleet around Q2 2027.",
-  "The worries have not gone away. The stock trades at about 433 times trailing earnings and about 183 times forward earnings (versus a five-year average near 109), so a lot of future robotaxi success is already in the price. NHTSA is probing how Tesla certified the Cybercab as meeting federal safety standards without a steering wheel, brake pedal or mirrors, and Cybercab rides in two Texas suburbs have been paused since a Dec 15 crash with no restart date. Earlier in December Baird downgraded to Neutral ($375) and Stifel cut its target to $426. With real progress on autonomy but a stretched valuation, the overall picture is mixed."
+  "Wall Street is still divided on Tesla. Koyfin data cited on Yahoo Finance in late October counted 19 Buy-or-better ratings, 22 Holds and 2 Sells among 43 analysts, and Barchart gives a 'Moderate Buy' consensus. Yahoo Finance shows an average 12-month price target of $407.37, only about 3.5% above the Dec 24 close of $393.52, with an extremely wide range from $128.11 to $600. That spread shows how differently analysts value the robotaxi and robot bets. Current rating counts and the median target were not available, so they are left blank.",
+  "The news flow has been mostly about autonomy. On Dec 23 Tesla delivered its first Cybercab, a two-seat robotaxi with no steering wheel or pedals, to a private buyer in Texas for $29,990 plus a $299 monthly subscription; the stock rose 0.47% that day and then slipped 0.13% in the Christmas Eve half-day session. This follows a 13% gain in the week to Dec 18 on an EU vote backing Tesla's supervised driver-assist software and FSD launches in South America, plus Seaport Global's target raise to $483. The next test is Q4 deliveries in early January: a Motley Fool piece on Yahoo Finance (Dec 24) says the roughly 479,600 consensus would leave 2026 just short of the 2023 record, while Goldman Sachs expects 510,000 and Piper Sandler cut its estimate to about 482,500 on weaker China demand.",
+  "The worries have not gone away. The stock trades at about 432 times trailing earnings and about 183 times forward earnings (versus a five-year average near 109), so a lot of future robotaxi success is already in the price. NHTSA is probing how Tesla certified the Cybercab as meeting federal safety standards without a steering wheel, brake pedal or mirrors, and Cybercab rides in two Texas suburbs have been paused since a Dec 15 crash with no restart date. Earlier in December Baird downgraded to Neutral ($375) and Stifel cut its target to $426. With real progress on autonomy but a stretched valuation, the overall picture is mixed."
  ],
  "bull": {
   "thesis": "Software and energy could turn Tesla from a car maker with thin margins into a higher-margin technology company.",
@@ -39,11 +39,11 @@
  "bear": {
   "thesis": "Tesla's price assumes big future profits from unproven businesses while its current car business is shrinking in profitability.",
   "points": [
-   "The stock trades at about 433 times trailing earnings (EPS $0.91) and about 183 times forward earnings, versus a five-year average near 109 times forward earnings.",
+   "The stock trades at about 432 times trailing earnings (EPS $0.91) and about 183 times forward earnings, versus a five-year average near 109 times forward earnings.",
    "Analysts' normalized EPS estimates of about $2.15 for 2027 and $3.23 for 2028 are barely above 2023's $3.12, so profits are not expected to catch up with the price quickly.",
    "Q3 2026 revenue was flat at $28.05 billion and net income fell to $787 million from $1.37 billion; trailing free cash flow is only about $3.3 billion (down from about $6.8 billion a year earlier, per Trefis) after roughly $15.4 billion of capex.",
    "NHTSA is investigating Tesla's self-certification of the Cybercab (about 1,000 vehicles), and Cybercab rides in Round Rock and Pflugerville, Texas have been paused since a Dec 15 crash with no restart date.",
-   "The average analyst target ($407.37) is only about 3.4% above the price, and Baird (Neutral, $375) and Stifel (cut to $426) trimmed their views earlier in December."
+   "The average analyst target ($407.37) is only about 3.5% above the Dec 24 close of $393.52, and Baird (Neutral, $375) and Stifel (cut to $426) trimmed their views earlier in December."
   ]
  },
  "moves": [
@@ -97,8 +97,16 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: TSLA quote (Dec 23, 2026 close, pre-market Dec 24, market cap, 52-week range, P/E, beta, analyst price targets)",
+   "title": "Yahoo Finance: TSLA quote (Dec 24, 2026 close, after hours, market cap, 52-week range, P/E, EPS, beta, analyst price targets)",
    "url": "https://au.finance.yahoo.com/quote/tsla"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4 (Dec 24, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Tesla Stock Struggles to Reclaim $400 as Legal Risks and Delivery Fears Mount (Dec 23, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-struggles-reclaim-400-165109363.html"
   },
   {
    "title": "Yahoo Finance: Tesla delivers first Cybercab to private individual (Dec 23, 2026)",

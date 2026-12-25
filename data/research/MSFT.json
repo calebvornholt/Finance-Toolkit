@@ -1,22 +1,22 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 23, 2026 close (Wednesday, 4:00 p.m. ET), Yahoo Finance quote page; Yahoo showed a pre-market reading of $464.30 (+0.89%) at 7:44 a.m. ET before today's half-day session (market closes 1 p.m. ET Dec 24). Shares outstanding and FY2026 financials kept from earlier Yahoo Finance pages.",
- "price": 460.21,
- "change": 0.28,
- "marketCap": 3418,
+ "asOf": "Dec 24, 2026 close (Thursday half-day session, closed 1:00 p.m. ET), Yahoo Finance quote page; US markets are closed Friday, Dec 25, for Christmas, so this is the most recent session (next trading day Monday, Dec 28). Price, change, market cap, P/E, EPS, 52-week range, beta, dividend yield and mean target re-confirmed on Yahoo Finance for the Dec 24 close; forward P/E of 23.11 from a Dec 24 Zacks article on Yahoo Finance. Not re-confirmed today and kept from earlier Yahoo Finance pages: shares outstanding, FY2026 financials, analyst rating split and peer data (except Apple's market cap and P/E, updated to its Dec 24 close).",
+ "price": 466.63,
+ "change": 1.4,
+ "marketCap": 3465,
  "sharesOut": 7.43,
  "beta": 1.06,
- "dividendYield": 0.89,
+ "dividendYield": 0.84,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 24.02,
- "forwardPe": null,
+ "pe": 24.35,
+ "forwardPe": 23.11,
  "eps": 19.16,
  "financials": {
   "period": "FY2026 (fiscal year ended Jun 2026)",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 460.21
+    "close": 466.63
    }
   ],
   "yearly": [
@@ -115,53 +115,53 @@
    },
    {
     "y": 2026,
-    "close": 460.21
+    "close": 466.63
    }
   ]
  },
  "news": [
+  {
+   "title": "Stock Market Today, Dec. 24: Anthropic Stock Hits Record High, Putting Its $2 Trillion Valuation in Focus",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html",
+   "summary": "The Motley Fool's wrap of the half-day session says the S&P 500 rose about 0.7% and the Nasdaq 0.63%, while Microsoft gained 1.40% to $466.63 and newly listed Anthropic hit a record close above a $2 trillion market value."
+  },
+  {
+   "title": "Why Microsoft (MSFT) Outpaced the Stock Market Today",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html",
+   "summary": "Zacks notes Microsoft's 1.4% gain beat the S&P 500's 0.71%, though the stock is down 6.07% over the past month; analysts expect December-quarter EPS of $4.86, up 17.39% from a year earlier, and it trades at 23.11 times forward earnings."
+  },
+  {
+   "title": "Microsoft Has More Demand Than It Can Supply",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-more-demand-supply-163528576.html",
+   "summary": "Trefis says Microsoft's $677 billion backlog of signed contracts (up 73%) and 48% Azure growth show strong demand, but about $170 billion of 2026 capital spending cut free cash flow to $60 billion over the year to September from $78 billion."
+  },
+  {
+   "title": "I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+   "source": "Yahoo Finance",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-alphabet-heres-buy-152402898.html",
+   "summary": "A Motley Fool writer says he likes Microsoft at about 23 times fiscal 2027 earnings but would wait to buy at $425 or less, citing heavy AI capital spending of $42.5 billion last quarter."
+  },
   {
    "title": "A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
    "source": "Yahoo Finance",
    "date": "2026-12-23",
    "url": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html",
    "summary": "Barchart notes Microsoft had only two up weeks in the prior ten, a pattern seen about 10 times since 2022 that usually came before gains, and suggests the stock could reach about $490-$500 by mid-January (an options trade idea, with a small historical sample)."
-  },
-  {
-   "title": "Microsoft Stock Price Prediction: Could MSFT Reach $700 by 2028?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-price-prediction-could-141506875.html",
-   "summary": "Benzinga notes analysts' average target is about $636 with 14 Strong Buy, 41 Buy and 3 Hold ratings, and lays out 2028 scenarios from $400-$480 (bear) to $700-$800 (bull)."
-  },
-  {
-   "title": "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
-   "summary": "The Nasdaq fell 1.1% and the S&P 500 0.4% on Dec 22 after the House passed a chip-export bill 331-0 and Nvidia fell 4.6%; Microsoft finished nearly flat, up 0.03% at $458.91."
-  },
-  {
-   "title": "Microsoft Investors Lost 10% in a Month. One Analyst Predicts a 57% Surge From Here",
-   "source": "Yahoo Finance",
-   "date": "2026-12-22",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-investors-lost-10-month-120703057.html",
-   "summary": "24/7 Wall St. notes Microsoft closed Monday at $458.76 after a 7% rebound last week; Tigress Financial's $710 target is the highest active call, versus a $634.14 consensus."
-  },
-  {
-   "title": "How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
-   "source": "Yahoo Finance",
-   "date": "2026-12-21",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-microsoft-msft-ai-020910685.html",
-   "summary": "CEO Satya Nadella warned that AI-driven cyberattacks are raising security costs for businesses, which the article frames as tying Microsoft's AI spending to its security business."
   }
  ],
  "peers": [
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "marketCap": 4976,
-   "pe": 38.13,
+   "marketCap": 5023,
+   "pe": 38.49,
    "evEbitda": null,
    "ps": 10.38,
    "grossMargin": 48.79,
@@ -200,15 +200,31 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 23 close)",
-   "url": "https://finance.yahoo.com/quote/MSFT?webview=1"
+   "title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/msft"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 24: Anthropic Stock Hits Record High",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-220842538.html"
+  },
+  {
+   "title": "Yahoo Finance (Zacks): Why Microsoft (MSFT) Outpaced the Stock Market Today",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-msft-outpaced-stock-214503598.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Microsoft Has More Demand Than It Can Supply",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-more-demand-supply-163528576.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): I Own Nvidia and Alphabet. Here's What It Would Take for Me to Buy Microsoft Stock in 2027.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/own-nvidia-alphabet-heres-buy-152402898.html"
   },
   {
    "title": "Yahoo Finance (Barchart): A Rare Beatdown for Microsoft Stock Presents a Huge Contrarian Opportunity",
    "url": "https://finance.yahoo.com/markets/options/articles/rare-beatdown-microsoft-stock-presents-142959280.html"
   },
   {
-   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 23 close)",
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)",
    "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
   },
   {
