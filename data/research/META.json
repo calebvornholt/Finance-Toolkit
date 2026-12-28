@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "US markets are closed Fri Dec 25 for Christmas; this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1 p.m. ET). Price $736.89 is the Dec 24 close per TIKR on Yahoo Finance (Dec 24). The +0.91% change is computed from the Dec 23 close of $730.22 (Investing.com and Insider Monkey on Yahoo Finance). Market cap and P/E are scaled from earlier Yahoo figures to this price. Not re-confirmed today (carried from earlier Yahoo pages): EPS, beta, dividend yield, 52-week range, shares outstanding, financials (Q3 2026, latest reported) and peer figures.",
+ "asOf": "Written Mon Dec 28, 2026, about 7:45 a.m. ET, before the open. US markets were closed Fri Dec 25 for Christmas, so the latest completed session is still Thu Dec 24 (half day, closed 1 p.m. ET). Price $736.89 (+0.91%) is the Dec 24 close, confirmed today by 24/7 Wall St. on Yahoo Finance (Dec 25), which also gives a market value of about $1.88 trillion, a trailing P/E of about 25 and a forward P/E of about 23. No META pre-market quote for Dec 28 was found (the Yahoo quote page could not be opened, and Yahoo's Dec 28 live blog does not mention Meta); that blog reports Nasdaq-100 futures down about 1% early Monday. Refreshed today: price, change, market cap (re-confirmed), P/E (re-confirmed), forward P/E (new), news. Carried over from the Dec 25 file (earlier Yahoo pages, not re-confirmed today): EPS, beta, dividend yield, 52-week range, shares outstanding, financials (Q3 2026, latest reported; TTM revenue, net income and FCF match the Dec 25 24/7 Wall St. figures), monthly/yearly history and peer figures.",
  "price": 736.89,
  "change": 0.91,
  "marketCap": 1883.4,
@@ -16,7 +16,7 @@
  "week52High": 779.82,
  "week52Low": 520.26,
  "pe": 25.14,
- "forwardPe": null,
+ "forwardPe": 23,
  "eps": 29.31,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
@@ -39,269 +39,94 @@
  },
  "history": {
   "monthly": [
-   {
-    "m": "2025-12",
-    "close": 660.09
-   },
-   {
-    "m": "2026-01",
-    "close": 716.5
-   },
-   {
-    "m": "2026-02",
-    "close": 648.18
-   },
-   {
-    "m": "2026-03",
-    "close": 572.13
-   },
-   {
-    "m": "2026-04",
-    "close": 611.91
-   },
-   {
-    "m": "2026-05",
-    "close": 632.51
-   },
-   {
-    "m": "2026-06",
-    "close": 563.29
-   },
-   {
-    "m": "2026-07",
-    "close": 556.71
-   },
-   {
-    "m": "2026-08",
-    "close": 572.34
-   },
-   {
-    "m": "2026-09",
-    "close": 725.18
-   },
-   {
-    "m": "2026-10",
-    "close": 614.99
-   },
-   {
-    "m": "2026-11",
-    "close": 633.47
-   },
-   {
-    "m": "2026-12",
-    "close": 736.89
-   }
+   {"m": "2025-12", "close": 660.09},
+   {"m": "2026-01", "close": 716.5},
+   {"m": "2026-02", "close": 648.18},
+   {"m": "2026-03", "close": 572.13},
+   {"m": "2026-04", "close": 611.91},
+   {"m": "2026-05", "close": 632.51},
+   {"m": "2026-06", "close": 563.29},
+   {"m": "2026-07", "close": 556.71},
+   {"m": "2026-08", "close": 572.34},
+   {"m": "2026-09", "close": 725.18},
+   {"m": "2026-10", "close": 614.99},
+   {"m": "2026-11", "close": 633.47},
+   {"m": "2026-12", "close": 736.89}
   ],
   "yearly": [
-   {
-    "y": 2021,
-    "close": null
-   },
-   {
-    "y": 2022,
-    "close": null
-   },
-   {
-    "y": 2023,
-    "close": null
-   },
-   {
-    "y": 2024,
-    "close": null
-   },
-   {
-    "y": 2025,
-    "close": 660.09
-   },
-   {
-    "y": 2026,
-    "close": 736.89
-   }
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 660.09},
+   {"y": 2026, "close": 736.89}
   ]
  },
  "news": [
+  {
+   "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+   "source": "Yahoo Finance (Stocktwits)",
+   "date": "2026-12-27",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
+   "summary": "META rose 3.4% in the holiday-shortened week of Dec 21-24 even as a Dutch court ordered it to halt smart-glasses sales in the Netherlands, with possible fines of €100,000 a day from Jan 18, 2027; retail sentiment on Stocktwits stayed 'bearish'."
+  },
+  {
+   "title": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy?",
+   "source": "Yahoo Finance (The Motley Fool)",
+   "date": "2026-12-26",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html",
+   "summary": "Meta is up 23% in a month to about $737 yet trades at a P/E of 24.7, below its 10-year average of 25.6, and its Muse AI agent reached 5.2 million daily users at the end of November, up from 3.5 million at the start of the month."
+  },
+  {
+   "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-25",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html",
+   "summary": "Meta closed Christmas Eve at $736.89, up 0.91%, for a market value of about $1.88 trillion, about 25 times trailing and 23 times forward earnings; the stock is up 11.6% in 2026 and results are likely on Jan 27, 2027."
+  },
+  {
+   "title": "Meta Stock Is Having Its Best December Since 2013",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-24",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html",
+   "summary": "Meta was up 15.3% for December through Dec 23 and would beat its 2013 December gain of about 16.2% if it closes above roughly $736.41 on Dec 31; the Dec 24 close of $736.89 is just above that level."
+  },
   {
    "title": "Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI. Shareholders Now Fund the Build",
    "source": "Yahoo Finance (TIKR)",
    "date": "2026-12-24",
    "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html",
-   "summary": "Meta bought back no stock in the first nine months of 2026 (versus $26.2 billion a year earlier) and its long-term debt rose to $80.9 billion from $58.7 billion as it funds AI data centers; META closed at $736.89 on Dec 24."
-  },
-  {
-   "title": "Investor Sentiment Lifted Meta Platforms (META) Shares Following Rapid Adoption of Muse AI Agent",
-   "source": "Yahoo Finance (Insider Monkey)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html",
-   "summary": "Parnassus Investments named Meta a standout contributor to its growth fund in Q3, citing the Muse AI agent's 5 million downloads in about three weeks; META closed at $730.22 on Dec 23, up 19.7% over the past month."
-  },
-  {
-   "title": "Meta Ordered To Halt Smart Glasses Sales In Netherlands — Gene Munster Sees 'Little To No Impact' On Meta, Apple",
-   "source": "Yahoo Finance (Stocktwits)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html",
-   "summary": "An Amsterdam court ordered Meta to stop selling smart glasses in the Netherlands and not to use Dutch residents' recordings to train AI, citing EU privacy law (GDPR); Meta plans to appeal and faces fines of up to €10 million if it does not comply."
-  },
-  {
-   "title": "Meta's 10-Year Run Has Been Massive. Can AI Keep It Going?",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-10-run-massive-ai-130515694.html",
-   "summary": "Meta stock is up about 523% over 10 years and about 12% in 2026; 24/7 Wall St. sets its own $868.55 target, while noting Q3 capex of $34.9 billion and free cash flow of -$2.12 billion."
-  },
-  {
-   "title": "Meta Is Near Its High. KeyBanc Sees Another 20%",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html",
-   "summary": "KeyBanc kept its Overweight rating but cut its target to $880 from $905 after estimating Muse's cost to serve rose about seven-fold; the 63-analyst mean target is about $841."
+   "summary": "Meta bought back no stock in the first nine months of 2026 (versus $26.2 billion a year earlier) and its long-term debt rose to $80.9 billion from $58.7 billion as it funds AI data centers; a buyback is when a company buys its own shares, which usually supports the stock price."
   }
  ],
  "peers": [
-  {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "marketCap": 3250,
-   "pe": 13.92,
-   "evEbitda": 10.04,
-   "ps": 6.96,
-   "grossMargin": 60.9,
-   "netMargin": 49.9
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "marketCap": 3720,
-   "pe": 27.74,
-   "evEbitda": 17.72,
-   "ps": 11.18,
-   "grossMargin": 67.9,
-   "netMargin": 40.31
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "marketCap": 2810,
-   "pe": 20.97,
-   "evEbitda": 11.7,
-   "ps": 3.54,
-   "grossMargin": null,
-   "netMargin": null
-  },
-  {
-   "ticker": "PINS",
-   "name": "Pinterest",
-   "marketCap": 10.45,
-   "pe": 54.26,
-   "evEbitda": 32.46,
-   "ps": 2.6,
-   "grossMargin": 79.4,
-   "netMargin": 5.46
-  }
+  {"ticker": "GOOGL", "name": "Alphabet", "marketCap": 3250, "pe": 13.92, "evEbitda": 10.04, "ps": 6.96, "grossMargin": 60.9, "netMargin": 49.9},
+  {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3720, "pe": 27.74, "evEbitda": 17.72, "ps": 11.18, "grossMargin": 67.9, "netMargin": 40.31},
+  {"ticker": "AMZN", "name": "Amazon", "marketCap": 2810, "pe": 20.97, "evEbitda": 11.7, "ps": 3.54, "grossMargin": null, "netMargin": null},
+  {"ticker": "PINS", "name": "Pinterest", "marketCap": 10.45, "pe": 54.26, "evEbitda": 32.46, "ps": 2.6, "grossMargin": 79.4, "netMargin": 5.46}
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter (Dec 24 close $736.89)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): META near-term technical setup (Dec 23 close $730.22)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-term-technical-setup-123555478.html"
-  },
-  {
-   "title": "Yahoo Finance (Insider Monkey): Investor Sentiment Lifted Meta Platforms (META) Shares (Dec 23 close, $1.87T market cap)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): Meta Ordered To Halt Smart Glasses Sales In Netherlands (Dec 24)",
-   "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Worrying News For Meta Stock Fans (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta's 10-Year Run Has Been Massive. Can AI Keep It Going? (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-10-run-massive-ai-130515694.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Meta Just Gained 11% in a Week as AI Stocks Bounced (Dec 22 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-just-gained-11-week-132600490.html"
-  },
-  {
-   "title": "Yahoo Finance: Meta Is Near Its High. KeyBanc Sees Another 20% (Dec 23)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Meta Faces a Competition Review Over WhatsApp AI Access (Dec 23)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html"
-  },
-  {
-   "title": "Yahoo Finance: Google, Meta, and Tesla are market leaders again (Dec 23)",
-   "url": "https://finance.yahoo.com/markets/article/google-meta-and-tesla-are-market-leaders-again-and-dan-niles-says-investors-may-have-to-chase-the-rally-093000177.html"
-  },
-  {
-   "title": "Yahoo Finance (The Motley Fool): Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet (Dec 22)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"
-  },
-  {
-   "title": "Yahoo Finance (Simply Wall St): Meta Platforms (META) Is Drawing Fresh Attention (Dec 23)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-drawing-fresh-150942178.html"
-  },
-  {
-   "title": "Yahoo Finance live: Stock market today: Dow, S&P 500, Nasdaq slip as Nvidia leads chip stocks lower (Dec 22, 2026)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
-  },
-  {
-   "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, market cap, P/E, EPS, beta, dividend, 52-week range, 1y target)",
-   "url": "https://finance.yahoo.com/quote/meta"
-  },
-  {
-   "title": "Yahoo Finance: META key statistics (Dec 16, 2026: forward P/E basis)",
-   "url": "https://sg.finance.yahoo.com/quote/META/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: META quote and profile (Nov 20, 2026 snapshot: beta, 52-week range, dividend)",
-   "url": "https://finance.yahoo.com/quote/META/"
-  },
-  {
-   "title": "Yahoo Finance: META income statement (TTM through Q3 2026)",
-   "url": "https://finance.yahoo.com/quote/META/financials/?fr=sycsrp_catchall%2F"
-  },
-  {
-   "title": "Yahoo Finance: META cash flow (TTM through Q3 2026)",
-   "url": "https://ca.finance.yahoo.com/quote/META/cash-flow/"
-  },
-  {
-   "title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"
-  },
-  {
-   "title": "Yahoo Finance: META historical prices (through Dec 15, 2026)",
-   "url": "https://nz.finance.yahoo.com/quote/META/history/"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
-  },
-  {
-   "title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
-  },
-  {
-   "title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)",
-   "url": "https://uk.finance.yahoo.com/quote/MSFT/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Amazon (AMZN) key statistics (undated snapshot)",
-   "url": "https://au.finance.yahoo.com/quote/AMZN/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)",
-   "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"
-  }
+  {"title": "Yahoo Finance (24/7 Wall St.): Anthropic Is Now Worth More Than Meta With 15% of Its Revenue (Dec 25; Dec 24 close $736.89, +0.91%, $1.88T, P/E 25 trailing / 23 forward)", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html"},
+  {"title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter (Dec 24 close $736.89)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"},
+  {"title": "Yahoo Finance (Stocktwits): SPCX, GOOGL, AMZN, META, INTC: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week (Dec 27)", "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy? (Dec 26)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"},
+  {"title": "Yahoo Finance live: Stock market today, Monday Dec 28: futures slip following US strike on Cuba", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"},
+  {"title": "Yahoo Finance (Investing.com): META near-term technical setup (Dec 23 close $730.22)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-term-technical-setup-123555478.html"},
+  {"title": "Yahoo Finance (Insider Monkey): Investor Sentiment Lifted Meta Platforms (META) Shares (Dec 23 close, $1.87T market cap)", "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html"},
+  {"title": "Yahoo Finance (Stocktwits): Meta Ordered To Halt Smart Glasses Sales In Netherlands (Dec 24)", "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta's 10-Year Run Has Been Massive. Can AI Keep It Going? (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-10-run-massive-ai-130515694.html"},
+  {"title": "Yahoo Finance: Meta Is Near Its High. KeyBanc Sees Another 20% (Dec 23)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"},
+  {"title": "Yahoo Finance (GuruFocus): Meta Faces a Competition Review Over WhatsApp AI Access (Dec 23)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html"},
+  {"title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, market cap, P/E, EPS, beta, dividend, 52-week range, 1y target)", "url": "https://finance.yahoo.com/quote/meta"},
+  {"title": "Yahoo Finance: META key statistics (Dec 14, 2026 snapshot: beta, 52-week range, EPS, cash, debt)", "url": "https://finance.yahoo.com/quote/META/key-statistics/?p=META%2F"},
+  {"title": "Yahoo Finance: META quote and profile (Nov 20, 2026 snapshot: beta, 52-week range, dividend)", "url": "https://finance.yahoo.com/quote/META/"},
+  {"title": "Yahoo Finance: META income statement (TTM through Q3 2026)", "url": "https://finance.yahoo.com/quote/META/financials/?fr=sycsrp_catchall%2F"},
+  {"title": "Yahoo Finance: META cash flow (TTM through Q3 2026)", "url": "https://ca.finance.yahoo.com/quote/META/cash-flow/"},
+  {"title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"},
+  {"title": "Yahoo Finance: META historical prices (through Dec 15, 2026)", "url": "https://nz.finance.yahoo.com/quote/META/history/"},
+  {"title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)", "url": "https://uk.finance.yahoo.com/quote/MSFT/key-statistics/"},
+  {"title": "Yahoo Finance: Amazon (AMZN) key statistics (undated snapshot)", "url": "https://au.finance.yahoo.com/quote/AMZN/key-statistics/"},
+  {"title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)", "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"}
  ]
 }

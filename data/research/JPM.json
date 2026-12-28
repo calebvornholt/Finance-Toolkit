@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
  "exchange": "NYSE",
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
- "asOf": "Market closed Fri Dec 25, 2026 (Christmas); this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1:00 PM ET). Yahoo Finance: close $311.50, +$2.51 (+0.81%) from the Dec 23 close of $308.99; after hours $311.93. Market cap, P/E, EPS, beta, dividend yield, 52-week range and price targets re-confirmed on the Yahoo Finance quote page for Dec 24. Not re-confirmed today (kept from earlier updates): forward P/E (11.85), financials (trailing 12 months to Sep 30, 2026) and peer figures (older, see sources). Shares outstanding is market cap divided by price.",
+ "asOf": "Written Mon Dec 28, 2026, about 7:45 a.m. ET, before the open. The latest completed session is still Thu Dec 24, 2026 (half day; markets were closed Fri Dec 25 for Christmas). Price is the Dec 24 close of $311.50 (+0.81%) as shown on the Yahoo Finance quote page for the Dec 25 file; it could not be re-read today because the fetch tool returned only stale copies of the JPM quote pages or was blocked/rate-limited. No JPM pre-market quote was found; Yahoo Finance's Dec 28 market live blog showed S&P 500 futures down about 0.6% and Dow futures down about 0.3-0.4% after a US strike on Cuba. Carried over from the Dec 25 file (all originally from Yahoo Finance): price, change, market cap, shares outstanding, beta, dividend yield, 52-week range, P/E, forward P/E (11.85), EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026), price history and peer figures. Refreshed today: news (new Dec 25 item on the proposed 10% credit card rate cap). As a bank, JPMorgan has no gross profit, EBITDA, free cash flow or current assets/liabilities on Yahoo Finance, so those are null.",
  "price": 311.5,
  "change": 0.81,
  "marketCap": 827.2,
@@ -19,7 +19,7 @@
  "forwardPe": 11.85,
  "eps": 23.84,
  "financials": {
-  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics; operating income derived from the 42.58% operating margin, equity derived from book value per share $132.30 x 2.66B shares; gross profit, EBITDA, FCF and current assets/liabilities do not apply to a bank)",
+  "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics, carried over; operating income derived from the 42.58% operating margin, equity derived from book value per share $132.30 x 2.66B shares; gross profit, EBITDA, FCF and current assets/liabilities do not apply to a bank and are not shown by Yahoo Finance)",
   "revenue": 190.73,
   "revenuePrior": null,
   "grossProfit": null,
@@ -39,87 +39,37 @@
  },
  "history": {
   "monthly": [
-   {
-    "m": "2025-12",
-    "close": 322.22
-   },
-   {
-    "m": "2026-01",
-    "close": 305.89
-   },
-   {
-    "m": "2026-02",
-    "close": 300.3
-   },
-   {
-    "m": "2026-03",
-    "close": 294.16
-   },
-   {
-    "m": "2026-04",
-    "close": 313.23
-   },
-   {
-    "m": "2026-05",
-    "close": 299.31
-   },
-   {
-    "m": "2026-06",
-    "close": 327.33
-   },
-   {
-    "m": "2026-07",
-    "close": 351.79
-   },
-   {
-    "m": "2026-08",
-    "close": 356.02
-   },
-   {
-    "m": "2026-09",
-    "close": 330.83
-   },
-   {
-    "m": "2026-10",
-    "close": 337.04
-   },
-   {
-    "m": "2026-11",
-    "close": 322.31
-   },
-   {
-    "m": "2026-12",
-    "close": 311.5
-   }
+   {"m": "2025-12", "close": 322.22},
+   {"m": "2026-01", "close": 305.89},
+   {"m": "2026-02", "close": 300.3},
+   {"m": "2026-03", "close": 294.16},
+   {"m": "2026-04", "close": 313.23},
+   {"m": "2026-05", "close": 299.31},
+   {"m": "2026-06", "close": 327.33},
+   {"m": "2026-07", "close": 351.79},
+   {"m": "2026-08", "close": 356.02},
+   {"m": "2026-09", "close": 330.83},
+   {"m": "2026-10", "close": 337.04},
+   {"m": "2026-11", "close": 322.31},
+   {"m": "2026-12", "close": 311.5}
   ],
   "yearly": [
-   {
-    "y": 2021,
-    "close": null
-   },
-   {
-    "y": 2022,
-    "close": null
-   },
-   {
-    "y": 2023,
-    "close": null
-   },
-   {
-    "y": 2024,
-    "close": null
-   },
-   {
-    "y": 2025,
-    "close": 322.22
-   },
-   {
-    "y": 2026,
-    "close": 311.5
-   }
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 322.22},
+   {"y": 2026, "close": 311.5}
   ]
  },
  "news": [
+  {
+   "title": "Jamie Dimon Warns “a Lot of Cards Are Canceled” Under Trump’s 10% Rate Cap. That’s Bad News for JPMorgan",
+   "source": "Yahoo Finance",
+   "date": "2026-12-25",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jamie-dimon-warns-lot-cards-054524508.html",
+   "summary": "TIKR reports Dimon warned a 10% cap on credit card interest rates would lead to many canceled cards and could shrink JPMorgan's card business to about a third of its size; Card Services & Auto brought in $28.2 billion of revenue in 2025, and the stock trades at 2.8 times tangible book value versus a five-year average of 2.4 times."
+  },
   {
    "title": "JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027?",
    "source": "Yahoo Finance",
@@ -147,115 +97,30 @@
    "date": "2026-12-20",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html",
    "summary": "A Motley Fool piece argues JPMorgan's $32 billion loan-loss reserve leaves it well prepared for a weaker economy, though the allowance fell to 1.75% of loans from 1.88% and Q3 net charge-offs were $2.2 billion."
-  },
-  {
-   "title": "The Fed Is \"Playing With Fire\" with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
-   "source": "Yahoo Finance",
-   "date": "2026-12-19",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html",
-   "summary": "JPMorgan sits about 19.7% below its August high, but its Q3 net interest income rose 13% to $27.0 billion and its loan-loss reserves give it more room than peers to absorb further Fed hikes."
   }
  ],
  "peers": [
-  {
-   "ticker": "BAC",
-   "name": "Bank of America",
-   "marketCap": 391.59,
-   "pe": 12.93,
-   "evEbitda": null,
-   "ps": 3.52,
-   "grossMargin": null,
-   "netMargin": 28.06
-  },
-  {
-   "ticker": "WFC",
-   "name": "Wells Fargo",
-   "marketCap": 247.67,
-   "pe": 11.9,
-   "evEbitda": null,
-   "ps": 2.96,
-   "grossMargin": null,
-   "netMargin": 27.64
-  },
-  {
-   "ticker": "C",
-   "name": "Citigroup",
-   "marketCap": 202.33,
-   "pe": 11.73,
-   "evEbitda": null,
-   "ps": 2.28,
-   "grossMargin": null,
-   "netMargin": 23.21
-  }
+  {"ticker": "BAC", "name": "Bank of America", "marketCap": 391.59, "pe": 12.93, "evEbitda": null, "ps": 3.52, "grossMargin": null, "netMargin": 28.06},
+  {"ticker": "WFC", "name": "Wells Fargo", "marketCap": 247.67, "pe": 11.9, "evEbitda": null, "ps": 2.96, "grossMargin": null, "netMargin": 27.64},
+  {"ticker": "C", "name": "Citigroup", "marketCap": 202.33, "pe": 11.73, "evEbitda": null, "ps": 2.28, "grossMargin": null, "netMargin": 23.21}
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance: JPM quote (Dec 24, 2026 close, after hours, market cap, P/E, EPS, beta, dividend, 52-week range, price targets)",
-   "url": "https://finance.yahoo.com/quote/JPM/%20"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"
-  },
-  {
-   "title": "Yahoo Finance: JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call (Dec 18, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html"
-  },
-  {
-   "title": "Yahoo Finance: JPM analyst insights (Dec 18, 2026 close $304.23, price targets)",
-   "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"
-  },
-  {
-   "title": "Yahoo Finance: The Fed Is Playing With Fire with Rate Hikes (Dec 19, 2026)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html"
-  },
-  {
-   "title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)",
-   "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"
-  },
-  {
-   "title": "Yahoo Finance (Simply Wall St): JPMorgan Chase Adds Paul Ryan To Board Risk Committee (Dec 17, 2026)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html"
-  },
-  {
-   "title": "Yahoo Finance: JPM quote summary (beta, dividend, Dec 1, 2026 close and Nov 30 previous close)",
-   "url": "https://nz.finance.yahoo.com/quote/JPM/"
-  },
-  {
-   "title": "Yahoo Finance: JPM key statistics (TTM to Sep 30, 2026)",
-   "url": "https://finance.yahoo.com/quote/JPM/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: JPM historical prices (month-end closes Dec 2025 - Oct 2026)",
-   "url": "https://uk.finance.yahoo.com/quote/JPM/history/"
-  },
-  {
-   "title": "Yahoo Finance: JPM analysis (EPS estimates)",
-   "url": "https://finance.yahoo.com/quote/JPM/analysis/"
-  },
-  {
-   "title": "Yahoo Finance: JPM company profile",
-   "url": "https://finance.yahoo.com/quote/JPM/profile/"
-  },
-  {
-   "title": "Yahoo Finance: BAC key statistics (as of Oct 2026)",
-   "url": "https://finance.yahoo.com/quote/BAC/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: WFC key statistics (as of Oct 19, 2026 close)",
-   "url": "https://finance.yahoo.com/quote/WFC/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Citigroup key statistics (as of Oct 23, 2026 close)",
-   "url": "https://finance.yahoo.com/quote/C/key-statistics/"
-  }
+  {"title": "Yahoo Finance (TIKR): Jamie Dimon Warns a Lot of Cards Are Canceled Under Trump's 10% Rate Cap (Dec 25, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jamie-dimon-warns-lot-cards-054524508.html"},
+  {"title": "Yahoo Finance (TIKR): Trump Backs a 10% Card Rate Cap With Democrats. That's a Big Risk for JPMorgan and Citigroup (Nov 22, 2026)", "url": "https://finance.yahoo.com/economy/policy/articles/trump-backs-10-card-rate-150523453.html"},
+  {"title": "Yahoo Finance: Stock market today, Monday, Dec 28, 2026 (pre-market futures)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"},
+  {"title": "Yahoo Finance: JPM quote (Dec 24, 2026 close, market cap, P/E, EPS, beta, dividend, 52-week range, price targets; read for the Dec 25 file)", "url": "https://finance.yahoo.com/quote/JPM/%20"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)", "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"},
+  {"title": "Yahoo Finance: JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call (Dec 18, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html"},
+  {"title": "Yahoo Finance: JPM analyst insights (Dec 18, 2026 close $304.23, price targets)", "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"},
+  {"title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)", "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"},
+  {"title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"},
+  {"title": "Yahoo Finance: JPM key statistics (TTM to Sep 30, 2026)", "url": "https://finance.yahoo.com/quote/JPM/key-statistics/"},
+  {"title": "Yahoo Finance: JPM historical prices (month-end closes Dec 2025 - Oct 2026)", "url": "https://uk.finance.yahoo.com/quote/JPM/history/"},
+  {"title": "Yahoo Finance: JPM analysis (EPS estimates)", "url": "https://finance.yahoo.com/quote/JPM/analysis/"},
+  {"title": "Yahoo Finance: JPM company profile", "url": "https://finance.yahoo.com/quote/JPM/profile/"},
+  {"title": "Yahoo Finance: BAC key statistics (as of Oct 2026)", "url": "https://finance.yahoo.com/quote/BAC/key-statistics/"},
+  {"title": "Yahoo Finance: WFC key statistics (as of Oct 19, 2026 close)", "url": "https://finance.yahoo.com/quote/WFC/key-statistics/"},
+  {"title": "Yahoo Finance: Citigroup key statistics (as of Oct 23, 2026 close)", "url": "https://finance.yahoo.com/quote/C/key-statistics/"}
  ]
 }

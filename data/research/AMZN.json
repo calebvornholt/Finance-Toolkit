@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Most recent session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); US markets are closed Fri, Dec 25 for Christmas. The Dec 24 closing price could not be confirmed on Yahoo Finance or WSJ, so the price shown is the Dec 23 close of $273.24 per Yahoo Finance (24/7 Wall St.); change (+0.15%) is versus the Dec 22 close of $272.83. Before the Dec 24 open AMZN traded at $274.78 premarket (+0.56%). Analyst target mean ($327.20) and rating counts re-confirmed in a Dec 24 Yahoo Finance (24/7 Wall St.) article; EPS, beta, 52-week range, forward P/E and target low/high were not re-confirmed today and are carried over.",
+ "asOf": "Most recent completed session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); markets were closed Fri, Dec 25 for Christmas. An exact Dec 24 closing price for AMZN could not be confirmed on Yahoo Finance or WSJ today (Yahoo's AMZN quote and history pages could not be fetched or showed stale data); a Dec 25 Motley Fool article on Yahoo Finance says the stock closed at 'about $274' on Dec 24. The price shown is therefore the last exact close confirmed, Dec 23's $273.24 (per Yahoo Finance/24/7 Wall St.), and change (+0.15%) is versus the Dec 22 close of $272.83. No AMZN-specific pre-market quote for Mon, Dec 28 was found; for context, Nasdaq 100 futures were down about 1% pre-market on Dec 28 (Reuters on Yahoo Finance) on the China chip-bill news. Carried over from the Dec 25 file and not re-confirmed today: market cap, shares outstanding, EPS, beta, P/E, forward P/E, all financial-statement figures, analyst target mean ($327.20) and rating counts (last seen Dec 24), target low/high, peers, and month-end history. The 52-week range ($196.00-$287.20) was last confirmed in a Dec 7 Yahoo Finance (24/7 Wall St.) article.",
  "price": 273.24,
  "change": 0.15,
  "marketCap": 2953.7,
@@ -121,6 +121,13 @@
  },
  "news": [
   {
+   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
+   "source": "Yahoo Finance (Motley Fool)",
+   "date": "2026-12-25",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html",
+   "summary": "Mastercard data showed U.S. holiday online sales up 13.7% from Nov 1 to Dec 20 (versus 7.4% last year), but the article estimates the extra holiday revenue adds only about $700 million of operating income, just over 2% of Amazon's $31 billion fourth-quarter guidance midpoint."
+  },
+  {
    "title": "What Could Amazon's AWS Business Be Worth by 2027?",
    "source": "Yahoo Finance (24/7 Wall St.)",
    "date": "2026-12-24",
@@ -147,13 +154,6 @@
    "date": "2026-12-24",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html",
    "summary": "Shares are up about 20% this year even though net margin slipped to 10.2% from 11.8%, and some investors argue GAAP profit is inflated by about $69.8 billion of mostly Anthropic-related gains."
-  },
-  {
-   "title": "Amazon's Anthropic Stake Gained About $14 Billion This Morning. Amazon Stock Barely Moved",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazons-anthropic-stake-gained-14-175435209.html",
-   "summary": "Amazon's roughly 1.94 billion Anthropic shares were worth about $281 billion, about 9.5% of Amazon's $2.95 trillion market value, yet Amazon stock edged 0.1% lower to $272.57 on Wednesday morning."
   }
  ],
  "peers": [
@@ -199,6 +199,22 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Motley Fool): Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? (Dec 24 close about $274; holiday sales)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html"
+  },
+  {
+   "title": "Yahoo Finance (StockTwits): AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): US stock futures dip as China chip curbs, strikes on Cuba weigh (Dec 28 futures)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock (52-week range, rating counts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-2028-could-huge-magnificent-133320969.html"
+  },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (AMZN Nov 30 close $258.74 and Dec 23 close $273.24)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"

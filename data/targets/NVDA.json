@@ -1,12 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "NASDAQ",
- "asOf": "Thu, Dec 24, 2026 close (half-day session, ended 1:00 PM ET); US markets are closed Fri, Dec 25 for Christmas, so this is the most recent session. Close $141.83, +0.72%, per Yahoo Finance (Benzinga, Motley Fool and 24/7 Wall St. articles); after-hours $140.86 (-0.68%). Market value about $3.403 trillion per Yahoo Finance (24/7 Wall St.). P/E, forward P/E and dividend yield recalculated at the Dec 24 close. EPS ($8.88), beta, dividend, analyst target mean ($231.21) and rating counts were not re-confirmed today and are carried over from the Dec 23 Yahoo Finance snapshot; the 52-week range was re-confirmed in a Dec 24 Yahoo Finance (Motley Fool) article.",
+ "asOf": "Price is the close of Thu, Dec 24, 2026 (half-day session, ended 1:00 PM ET), the most recent completed session; markets were closed Fri, Dec 25 for Christmas. Close $141.83, +0.72%, re-confirmed on Yahoo Finance's NVDA historical-prices page (day range $139.88-$143.57, volume 116.8 million). Pre-market on Mon, Dec 28: $138.12 at 6:34 AM ET (about -2.6% versus the Dec 24 close) per Yahoo Finance, after President Trump said on Dec 27 he would let the AI chip export bill become law without his signature; Reuters reports on Yahoo Finance put NVDA down 2.6%-2.7% pre-market. Market value (about $3.403 trillion at the Dec 24 close, per Yahoo Finance/24/7 Wall St.), P/E, forward P/E and dividend yield are based on the Dec 24 close and do not reflect the pre-market drop. Carried over from the Dec 25 file because Yahoo Finance's quote and key-statistics pages could not be fetched today: EPS ($8.88), beta, dividend, shares outstanding, 52-week high, all financial-statement figures, analyst target mean ($231.21), peers, and month-end closes before December. The 52-week low ($118.25 on Dec 16) was re-confirmed on the historical-prices page.",
  "price": 141.83,
  "sentiment": "Mixed",
- "oneLine": "Most analysts still rate Nvidia a Buy, and the stock edged up 0.72% to $141.83 in the Dec 24 half-day session, but President Trump's statement that he will sign the AI chip export bill, China's threat of countermeasures, S&P's credit-rating cut and a run of December target cuts keep the view mixed.",
+ "oneLine": "Most analysts still rate Nvidia a Buy with targets far above the $141.83 Dec 24 close, but President Trump's Dec 27 decision to let the AI chip export bill become law, China's threatened countermeasures, S&P's credit-rating cut and a run of December target cuts keep the view mixed; the stock was down about 2.6% pre-market on Dec 28.",
  "targets": {
   "low": null,
   "mean": 231.21,
@@ -23,25 +23,25 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Ratings remain positive. LSEG data cited by Yahoo Finance on Dec 15 showed 52 of 64 analysts at Buy or Strong Buy, 10 at Hold and 2 at Sell, with a median price target of $230. Yahoo Finance's average one-year target was $231.21 as of Dec 23 (not re-confirmed today), about 63% above the $141.83 close on Dec 24. Demand news is still strong: the stock rose 4.36% on Dec 23 and another 0.72% on Dec 24 after reports (citing the New York Times) that SpaceX plans to buy about $250 billion of Nvidia chips in 2027, which neither company has confirmed.",
-  "Policy risk has become more concrete. After telling the WSJ the Export Controls Modernization Act 'could drive these stocks down very substantially,' Trump told NBC News on Dec 24 'I'm going to sign it,' while adding that 'a lot of the details are up to the president.' The bill would bar licenses for restricted chips such as Blackwell to China and other countries of concern, allow covered chips like the H200 only with 15 days' notice to Congress, cap shipments to China at 50% of US volume and require chip tracking. China's embassy warned of 'resolute countermeasures,' and Beijing is reportedly weighing new rare-earth export limits. Nvidia's $130 billion fourth-quarter guidance already excludes China data-center sales, which limits the direct hit; Nvidia still closed higher on Dec 24 even as other chip stocks fell, before slipping 0.68% after hours.",
-  "Governance worries remain. On Dec 22 S&P cut Nvidia's long-term credit rating to AA- from AA with a negative outlook, citing governance, internal controls and export-probe risks. Analysts kept trimming targets in December (Bank of America, UBS, Citi, Argus, Rosenblatt, StoneX, Evercore ISI, Wells Fargo and Tigress Financial). Overall the view is mixed: strong AI demand and bullish ratings versus legal, governance and export-policy uncertainty."
+  "Ratings remain positive. LSEG data cited by Yahoo Finance on Dec 15 showed 52 of 64 analysts at Buy or Strong Buy, 10 at Hold and 2 at Sell, with a median price target of $230. Yahoo Finance's average one-year target was $231.21 as of Dec 23 (not re-confirmed today), and a Dec 27 Motley Fool article on Yahoo Finance put the average of the 44 targets published in the last three months at about $217.36; both are more than 50% above the $141.83 Dec 24 close. At about 8.5 times consensus fiscal 2028 EPS of $16.64, the stock looks cheap if those estimates hold. Demand news is still strong: the stock rose 4.36% on Dec 23 and 0.72% on Dec 24 after reports that SpaceX plans to buy about $250 billion of Nvidia chips in 2027, which neither company has confirmed.",
+  "Policy risk is now close to certain. Congress passed the Export Controls Modernization Act with no opposition. Trump said on Dec 24 he would sign it, then on Dec 27 called it 'unnecessary' and said he would not sign it but would let it become law (a bill becomes law if the president neither signs nor vetoes it within 10 days, not counting Sundays). The bill tightens limits on advanced chips such as Blackwell, requires notice to Congress before certain chips are approved for China, requires chip tracking to stop smuggling and tightens limits on allies' chip-equipment exports to China. China vowed 'resolute countermeasures' and is reportedly weighing rare-earth export limits, which raises doubts about the recently extended US-China trade truce. Nvidia fell about 2.6% pre-market on Dec 28 ($138.12 at 6:34 AM ET), with Micron, Intel and AMD also lower. Nvidia's $130 billion fourth-quarter guidance already excludes China data-center sales, which limits the direct revenue hit.",
+  "Governance worries remain. On Dec 22 S&P cut Nvidia's long-term credit rating to AA- from AA with a negative outlook, citing governance, internal controls and export-probe risks, and New York's attorney general is probing what the board knew about CEO Jensen Huang's dealings with Megaspeed. Analysts kept trimming targets in December (Bank of America, UBS, Citi, Argus, Rosenblatt, StoneX, Evercore ISI, Wells Fargo and Tigress Financial). Overall the view is mixed: strong AI demand and bullish ratings versus legal, governance and export-policy uncertainty."
  ],
  "bull": {
   "thesis": "AI demand is still strong and the stock trades at a low multiple of earnings after a roughly 42% fall from its high.",
   "points": [
    "Trailing-12-month revenue was $361.8 billion, and third-quarter revenue was $115.8 billion, up 103% from a year earlier, with $107.6 billion from data centers.",
    "A reported $250 billion SpaceX chip order for 2027 (per a New York Times report cited by Yahoo Finance) would be a huge new source of demand; Gene Munster expects 2027 revenue growth above 75%.",
-   "At $141.83 the stock trades at about 16 times Yahoo's trailing EPS of $8.88 and about 9 times forward earnings, after falling roughly 42% from its 52-week high of $243.37.",
+   "At $141.83 (Dec 24 close) the stock trades at about 16 times Yahoo's trailing EPS of $8.88 and about 8.5 times consensus fiscal 2028 EPS of $16.64, after falling roughly 42% from its 52-week high of $243.37.",
    "Fourth-quarter guidance of $130 billion already assumes no China data-center sales, so the export bill may hurt less than feared.",
-   "Yahoo Finance's average target of $231.21 and the LSEG median of $230 both imply more than 60% upside; Tigress Financial still rates it Strong Buy with a $360 target."
+   "Yahoo Finance's average target of $231.21, the LSEG median of $230 and the roughly $217 average of recent targets all imply more than 50% upside; Tigress Financial still rates it Strong Buy with a $360 target."
   ]
  },
  "bear": {
   "thesis": "Governance, legal and export-policy risks, now reflected in a credit-rating cut and new legislation, are pushing analysts to cut estimates and targets.",
   "points": [
    "On Dec 22 S&P cut Nvidia's credit rating to AA- from AA with a negative outlook, citing governance, internal controls, potential export-control violations and ongoing investigations.",
-   "Trump said on Dec 24 he will sign the Export Controls Modernization Act, which blocks Blackwell-class sales to China and other countries of concern; China has threatened 'resolute countermeasures' and may limit rare-earth exports, and Trump himself had warned the bill could send chip stocks 'down very substantially.'",
+   "Trump said on Dec 27 he will let the Export Controls Modernization Act become law without his signature; it blocks Blackwell-class sales to China and tightens chip-tracking and chip-equipment rules. China has threatened 'resolute countermeasures' and may limit rare-earth exports, and Nvidia fell about 2.6% pre-market on Dec 28.",
    "The delayed 10-Q disclosed a material weakness in internal controls plus SEC and DOJ probes, and a Dec 18 board letter contradicted the chairman's earlier statement about Huang's return.",
    "December target cuts include Bank of America to $180 from $280, UBS to $170 from $220, Wells Fargo to $200 from $250, Evercore ISI to $151 from $184, Argus to $175 from $220 and Tigress Financial to $360 from $425.",
    "The stock is down about 24% in 2026 and has a beta of 2.32, meaning it has historically moved more than twice as much as the market; SpaceX has also explored rival chips from AMD, Groq and Cerebras."
@@ -154,13 +154,45 @@
   }
  ],
  "catalysts": [
-  "When President Trump actually signs the Export Controls Modernization Act (he said on Dec 24 he will), how much discretion he keeps over chip licenses, and whether China follows through on threatened countermeasures such as rare-earth export limits.",
+  "The chip export bill becoming law without Trump's signature (10 days after he receives it, not counting Sundays), how the new rules are applied, and whether China follows through on threatened countermeasures such as rare-earth export limits or by ending the trade truce.",
   "Confirmation of the reported $250 billion SpaceX chip order and other big AI customer deals such as Anthropic's.",
   "S&P's negative outlook: any further rating action, and progress on the SEC and DOJ probes and fixing the internal-controls weakness.",
   "Fourth-quarter fiscal 2027 earnings, estimated by Yahoo Finance for Feb 24, 2027, against the $130 billion revenue guidance.",
   "Further analyst target changes as estimates are reset."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: NVDA historical prices (Dec 24 close $141.83; Dec 28 pre-market $138.12)",
+   "url": "https://finance.yahoo.com/quote/NVDA/history/"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Chip shares fall as strict new U.S. chip export curbs loom (Dec 28 pre-market)",
+   "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): US stock futures dip as China chip curbs, strikes on Cuba weigh (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Trump won't sign China AI chip bill but will let it become law (Dec 27)",
+   "url": "https://ca.finance.yahoo.com/news/trump-wont-sign-china-ai-230140585.html"
+  },
+  {
+   "title": "Yahoo Finance (StockTwits): Trump Says China Chip Bill Is 'Bad And Dangerous' But Will Let It Pass (Dec 27)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027 (average target $217.36, fiscal 2028 EPS $16.64)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-says-nvidia-worth-143101455.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Wall Street Keeps Cutting Nvidia's Price Target (Bank of America and Wells Fargo cuts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-keeps-cutting-nvidias-144802821.html"
+  },
+  {
+   "title": "Yahoo Finance (CBS News): NY attorney general probing Nvidia over Jensen Huang, Megaspeed",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/ny-attorney-general-probing-nvidia-181649844.html"
+  },
   {
    "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 24: Nvidia Stock Climbs (Dec 24 close $141.83, +0.72%; 52-week range)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-24-222447302.html"

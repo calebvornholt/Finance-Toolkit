@@ -1,11 +1,12 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
- "asOf": "Market closed Fri Dec 25, 2026 (Christmas); this covers the most recent session, Thu Dec 24, 2026 (half day, closed 1:00 PM ET). Yahoo Finance: close $311.50, +$2.51 (+0.81%) from $308.99. Average target ($369.96) and high ($425) re-confirmed on the Yahoo Finance quote page for Dec 24; the $312 low is from that page's target chart (the page text was not fully consistent on the low). The analyst count (13) is from Dec 18-22 and was not re-confirmed. Rating counts and median were not shown. No new analyst moves were found for Dec 22-24.",
+ "exchange": "NYSE",
+ "asOf": "Written Mon Dec 28, 2026, about 7:45 a.m. ET, before the open. Latest completed session is Thu Dec 24, 2026 (half day; markets closed Fri Dec 25). Price is the Dec 24 close of $311.50 (+0.81%) from the Yahoo Finance quote page read for the Dec 25 file; it could not be re-read today (the fetch tool returned only stale copies of the JPM quote pages, and the analyst page was rate-limited). No JPM pre-market quote was found; S&P 500 futures were down about 0.6% early Dec 28. Carried over from the Dec 25 file: price targets (low $312, average $369.96, high $425), analyst count (13, from Dec 18-22), Moderate Buy consensus and the analyst moves list; rating counts and median were not shown. No new analyst moves were found for Dec 24-28. Refreshed today: news on the proposed 10% credit card rate cap (Dec 25) and the related catalyst.",
  "price": 311.5,
  "sentiment": "Mixed",
- "oneLine": "Analysts still lean positive, with an average target of $369.96 (about 19% above the Dec 24 close of $311.50) and the lowest target ($312) roughly at the price, but the stock is still about 15% below its 52-week high of $366.50 as rate hikes, rising costs and slower buybacks weigh on banks.",
+ "oneLine": "Analysts still lean positive, with an average target of $369.96 (about 19% above the Dec 24 close of $311.50), but the stock is about 15% below its 52-week high as rising costs, slower buybacks and a proposed 10% credit card rate cap weigh on the outlook.",
  "targets": {
   "low": 312.0,
   "mean": 369.96,
@@ -22,28 +23,28 @@
  },
  "consensus": "Moderate Buy",
  "why": [
-  "Analysts remain broadly positive. Yahoo Finance shows an average price target of $369.96 (13 analysts as of Dec 18-22), with a range from $312 to $425, so even the lowest target is about level with the Dec 24 close of $311.50. Of the ten firms shown, seven rate the stock Buy, Overweight or Outperform and three (Morgan Stanley, Jefferies, Citigroup) have neutral 'hold'-type ratings; none says Sell. A Barchart survey published on Yahoo Finance on Nov 3, 2026 counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts for a 'Moderate Buy' consensus. Exact current rating counts were not shown, so those fields are left blank.",
-  "The stock itself has been weak. JPM fell about 19% from its August high to about $294 on Dec 14, close to a bear market (a 20% drop), and a Yahoo Finance article on Dec 19 put it 19.7% below that high. Bank stocks fell for a record 12 straight days, hurt by the Fed's Dec 9 rate hike to 4.00%-4.25%, a very flat yield curve that squeezes lending margins, and cyberattack worries. JPM has bounced since: it closed at $304.23 on Dec 18 and at $311.50 (+0.81%) in the Christmas Eve half-day session on Dec 24, though it is still down about 3% for the year. Jefferies cut earnings forecasts for big banks and Wells Fargo trimmed its JPM price target to $385 (still Overweight).",
-  "Company-specific concerns add to the caution: expenses grew 12% in Q3 while revenue grew 8%, net share buybacks fell to $664 million, and the CET1 capital ratio (a key measure of a bank's loss-absorbing cushion) dropped to 13.9%. On the other hand, JPMorgan still earns about a 20% return on tangible equity and trades near 12 times forward earnings, which is why many analysts see the selloff as overdone. The result is a mixed picture rather than a clear bullish or bearish one. Recent news is mostly about risk management rather than earnings: JPMorgan added former House Speaker Paul Ryan to its board Risk Committee (Dec 17), and a Dec 21 report says the bank aims to roll out post-quantum encryption in selected areas by July 1, 2027, a sign it is taking cyber risk seriously after incidents elsewhere in the sector. Zacks, in a Dec 23 note on Yahoo Finance, rates JPM #3 (Hold): it trades at 11.94 times forward earnings, a premium to the industry (11.26) and to Bank of America (9.04) and Citigroup (8.48), and 2027 consensus EPS growth is only about 3.4%."
+  "Analysts remain broadly positive. Yahoo Finance showed an average price target of $369.96 (13 analysts as of Dec 18-22), with a range from $312 to $425, so even the lowest target is about level with the Dec 24 close of $311.50. Of the ten firms shown on Yahoo Finance's analyst page, seven rate the stock Buy, Overweight or Outperform and three (Morgan Stanley, Jefferies, Citigroup) have neutral 'hold'-type ratings; none says Sell. A Barchart survey on Yahoo Finance (Nov 3) counted 12 Strong Buy, 3 Moderate Buy and 12 Hold ratings among 27 analysts for a 'Moderate Buy' consensus. Exact current rating counts were not shown, so those fields are left blank.",
+  "The stock itself has been weak. JPM fell about 19% from its August high to about $294 in mid-December, close to a bear market (a 20% drop), as bank stocks fell for a record 12 straight days after the Fed's Dec 9 rate hike and a very flat yield curve squeezed lending margins. It has bounced since, closing at $311.50 (+0.81%) in the Christmas Eve half-day session, but is still down about 3% for the year. Zacks (Dec 23) rates JPM #3 (Hold): it trades at 11.94 times forward earnings, a premium to the industry (11.26), and 2027 consensus EPS growth is only about 3-4%.",
+  "A new policy risk got attention over the holiday. In a Dec 25 TIKR piece on Yahoo Finance, Jamie Dimon warned that a 10% cap on credit card interest rates, which President Trump said in November he would back and which a Democratic-controlled Congress could take up from January, would lead to 'a lot of cards' being canceled and could shrink JPMorgan's card business to about a third of its size. Card Services & Auto brought in $28.2 billion of revenue in 2025. On the other hand, JPMorgan still earns about a 20% return on tangible equity and has a $32 billion loan-loss cushion, which is why many analysts see the selloff as overdone. The result is a mixed picture."
  ],
  "bull": {
   "thesis": "A best-in-class bank with high returns is trading at a below-average valuation after a sector-wide selloff.",
   "points": [
    "Q3 2026 return on tangible common equity was about 20%, above management's 17% target.",
-   "The stock trades near 12 times forward earnings, and 2027 consensus EPS of about $25.67 is roughly 7% above 2026.",
-   "Management raised 2026 net interest income guidance to about $106.2 billion and gave a preliminary 2027 central case of about $107 billion excluding Markets.",
-   "Jamie Dimon estimates excess capital of 'probably $30 billion or something' that can be returned or invested. Its $32 billion loan-loss reserve is a large cushion against bad loans if the economy weakens.",
-   "Equities trading revenue rose 49% in Q3 and wealth clients added $51 billion of long-term net inflows; the dividend is $1.65 a quarter (about 2.1% yield at the Dec 24 price)."
+   "The stock trades near 12 times forward earnings (11.94 per Zacks, Dec 23), and 2027 consensus EPS of about $25.85 is a little above 2026.",
+   "Management guided to about $107 billion of 2027 net interest income excluding Markets, and its $32 billion loan-loss reserve is a large cushion if the economy weakens.",
+   "Its Payments business earned $16 billion of revenue in the first nine months of 2026 (up 13%), and it is opening its Kinexys blockchain network, which has processed over $4 trillion, to Japanese banks.",
+   "The dividend is $1.65 a quarter (about 2.1% yield at the Dec 24 price), and every analyst target shown is at or above the current price."
   ]
  },
  "bear": {
-  "thesis": "Record profits may be peaking as costs, credit risk and a flat yield curve squeeze future earnings.",
+  "thesis": "Record profits may be peaking as costs, credit risk, politics and a flat yield curve squeeze future earnings.",
   "points": [
-   "Q3 2026 noninterest expense rose 12% to $27.3 billion while managed revenue rose 8%, and Zacks (Dec 23) reports management now expects 2027 operating expenses of $116-117 billion, above its earlier figure of about $114 billion.",
-   "Net buybacks fell to $664 million in Q3 from a typical pace near $7 billion, and the CET1 ratio fell to 13.9% from about 15.7%.",
-   "Q3 EPS of $5.75 (adjusted) missed the $5.94 estimate.",
-   "The 2-year/10-year Treasury spread is only about 0.20 percentage points, and the Fed projects two more rate hikes in 2027, which could raise funding costs and credit losses.",
-   "Card charge-offs could exceed the bank's roughly 3.2% guidance, and cyber incidents at other banks have hit sentiment across the sector."
+   "Dimon warned (Dec 25) that a 10% credit card rate cap could shrink the card business to about a third of its size; card loans were about $252.7 billion at Sep 30, 2026.",
+   "Q3 2026 noninterest expense rose 12% to $27.3 billion while revenue rose 8%, and management now expects 2027 operating expenses of $116-117 billion.",
+   "Net buybacks fell to $664 million in Q3 from a typical pace near $7 billion, and the CET1 capital ratio fell to 13.9% from about 15.7%.",
+   "The stock trades at 2.8 times tangible book value, above its five-year average of 2.4 times, so it is not cheap versus its own history (TIKR, Dec 25).",
+   "The Fed projects two more rate hikes in 2027, which could raise funding costs and credit losses while the yield curve stays flat."
   ]
  },
  "moves": [
@@ -73,73 +74,29 @@
   }
  ],
  "catalysts": [
-  "Q4 2026 earnings on Thursday, Jan 14, 2027 (results around 7:00 a.m. ET, call at 8:30 a.m. ET; consensus EPS about $5.91 on revenue of about $50.9 billion).",
-  "Updated 2027 guidance for net interest income, expenses and buybacks.",
-  "The CFO handover from Jeremy Barnum to Bregje de Best after Q1 2027 reporting.",
-  "The Fed's rate path after the Dec 9 hike and projections for two more hikes in 2027; JPMorgan's larger loan-loss cushion (1.75% of loans) is seen as giving it more room than peers.",
-  "Credit quality trends, especially card charge-offs (2.91% in Q3), and any cybersecurity incidents in the banking sector; JPMorgan's push to adopt post-quantum encryption by July 1, 2027.",
-  "Progress on opening the Kinexys blockchain payments network to Japanese banks and any sign it lifts payments revenue."
+  "Q4 2026 earnings on Thursday, Jan 14, 2027 (results around 7:00 a.m. ET, call at 8:30 a.m. ET; consensus EPS about $5.91 on revenue of about $50.9 billion), with updated 2027 guidance for net interest income, expenses and buybacks.",
+  "Whether the new Democratic-controlled Congress moves on a 10% credit card rate cap after January; Dimon says it would sharply shrink the card business.",
+  "The Fed's rate path after the Dec 9 hike, including this week's release of the December meeting minutes and projections for two more hikes in 2027.",
+  "Credit quality trends, especially card charge-offs (2.91% in Q3), and cyber risk; JPMorgan aims to start using post-quantum encryption by July 1, 2027.",
+  "The CFO handover from Jeremy Barnum to Bregje de Best after Q1 2027 reporting."
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance: JPM quote (Dec 24, 2026 close, after hours, market cap, P/E, EPS, beta, dividend, 52-week range, price targets)",
-   "url": "https://finance.yahoo.com/quote/JPM/%20"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"
-  },
-  {
-   "title": "Yahoo Finance: JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call (Dec 18, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html"
-  },
-  {
-   "title": "Yahoo Finance: JPM analyst insights (price targets, analyst ratings, Dec 18 close)",
-   "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"
-  },
-  {
-   "title": "Yahoo Finance: The Fed Is Playing With Fire with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
-   "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html"
-  },
-  {
-   "title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)",
-   "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"
-  },
-  {
-   "title": "Yahoo Finance (Simply Wall St): JPMorgan Chase Adds Paul Ryan To Board Risk Committee (Dec 17, 2026)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-chase-jpm-adds-paul-042421546.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): Is Wall Street Bullish or Bearish on JPMorgan Chase Stock?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-bearish-jpmorgan-190359593.html"
-  },
-  {
-   "title": "Yahoo Finance: JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html"
-  },
-  {
-   "title": "Yahoo Finance: Bank Stocks End Record 12-Day Slide, but the Bear Market Remains",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html"
-  },
-  {
-   "title": "Yahoo Finance: JPMorgan Stock Has Stalled While the Bank Keeps Winning",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-stalled-while-bank-153421919.html"
-  },
-  {
-   "title": "Yahoo Finance: Dimon Says JPMorgan Can Deploy Capital at Very Attractive Returns",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): JPMorgan Chase & Co. (JPM) Falls More Steeply Than Broader Market",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-co-jpm-falls-214503042.html"
-  }
+  {"title": "Yahoo Finance (TIKR): Jamie Dimon Warns a Lot of Cards Are Canceled Under Trump's 10% Rate Cap (Dec 25, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jamie-dimon-warns-lot-cards-054524508.html"},
+  {"title": "Yahoo Finance (TIKR): Trump Backs a 10% Card Rate Cap With Democrats. That's a Big Risk for JPMorgan and Citigroup (Nov 22, 2026)", "url": "https://finance.yahoo.com/economy/policy/articles/trump-backs-10-card-rate-150523453.html"},
+  {"title": "Yahoo Finance (Zacks): Trump Revives Push for Card Rate Cap: What It Means for C, JPM & COF (Nov 23, 2026; card loans $252.7B)", "url": "https://finance.yahoo.com/markets/stocks/articles/trump-revives-push-card-rate-140900997.html"},
+  {"title": "Yahoo Finance: Stock market today, Monday, Dec 28, 2026 (pre-market futures, FOMC minutes)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"},
+  {"title": "Yahoo Finance: JPM quote (Dec 24, 2026 close and price targets; read for the Dec 25 file)", "url": "https://finance.yahoo.com/quote/JPM/%20"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027? (Dec 23, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise? (Dec 23, 2026)", "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html"},
+  {"title": "Yahoo Finance (Zacks): JPMorgan Targets 2027 Growth Amid Rising Expenses (Dec 10, 2026; 2027 EPS estimate $25.85)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-targets-2027-growth-amid-134800387.html"},
+  {"title": "Yahoo Finance: JPMorganChase to Host Fourth-Quarter and Full-Year 2026 Earnings Call (Dec 18, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorganchase-host-fourth-quarter-full-214200882.html"},
+  {"title": "Yahoo Finance: JPM analyst insights (price targets, analyst ratings, Dec 18 close)", "url": "https://nz.finance.yahoo.com/quote/JPM/analyst-insights/"},
+  {"title": "Yahoo Finance: The Fed Is Playing With Fire with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames", "url": "https://finance.yahoo.com/economy/policy/articles/fed-playing-fire-rate-hikes-132035283.html"},
+  {"title": "Yahoo Finance (Reuters): JPMorgan sets July target for post-quantum encryption work (Dec 21, 2026)", "url": "https://finance.yahoo.com/news/jpmorgan-sets-july-target-post-123814135.html"},
+  {"title": "Yahoo Finance (Motley Fool): JPMorgan Chase's $32 Billion Cushion Against Bad Loans (Dec 20, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-32-billion-cushion-032002070.html"},
+  {"title": "Yahoo Finance (Barchart): Is Wall Street Bullish or Bearish on JPMorgan Chase Stock?", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bullish-bearish-jpmorgan-190359593.html"},
+  {"title": "Yahoo Finance: JPMorgan Stock Nears a Bear Market After Plunging 19% From Its August High", "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-nears-bear-market-234003628.html"},
+  {"title": "Yahoo Finance: Bank Stocks End Record 12-Day Slide, but the Bear Market Remains", "url": "https://finance.yahoo.com/markets/stocks/articles/bank-stocks-end-record-12-003000553.html"},
+  {"title": "Yahoo Finance: Dimon Says JPMorgan Can Deploy Capital at Very Attractive Returns", "url": "https://finance.yahoo.com/markets/stocks/articles/dimon-says-jpmorgan-deploy-capital-135436801.html"}
  ]
 }
