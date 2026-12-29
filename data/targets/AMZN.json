@@ -1,12 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "NASDAQ",
- "asOf": "Most recent completed session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); markets were closed Fri, Dec 25 for Christmas. An exact Dec 24 closing price for AMZN could not be confirmed on Yahoo Finance or WSJ today (Yahoo's AMZN quote and history pages could not be fetched or showed stale data); a Dec 25 Motley Fool article on Yahoo Finance says the stock closed at 'about $274' on Dec 24. The price shown is therefore the last exact close confirmed, Dec 23's $273.24 (per Yahoo Finance/24/7 Wall St.), and change (+0.15%) is versus the Dec 22 close of $272.83. No AMZN-specific pre-market quote for Mon, Dec 28 was found; for context, Nasdaq 100 futures were down about 1% pre-market on Dec 28 (Reuters on Yahoo Finance) on the China chip-bill news. Carried over from the Dec 25 file and not re-confirmed today: market cap, shares outstanding, EPS, beta, P/E, forward P/E, all financial-statement figures, analyst target mean ($327.20) and rating counts (last seen Dec 24), target low/high, peers, and month-end history. The 52-week range ($196.00-$287.20) was last confirmed in a Dec 7 Yahoo Finance (24/7 Wall St.) article.",
+ "asOf": "Last session was Mon, Dec 28, 2026 (full day; S&P 500 -0.16%). The Dec 28 AMZN close could NOT be confirmed today: Yahoo Finance quote, history and analyst pages were blocked or showed only old cached data, and no WSJ page with the price was found. The price shown is still the last exact close confirmed on Yahoo Finance, Wed Dec 23's $273.24, and change (+0.15%) is versus the Dec 22 close of $272.83; a Dec 25 Motley Fool article on Yahoo says the stock ended Dec 24 at about $274. No pre-market quote for Tue Dec 29 was found. A Dec 28 Barchart article on Yahoo says the stock is up more than 20% in 2026. Carried over from earlier files and not re-confirmed today: market cap, shares, EPS, beta, P/E, forward P/E, 52-week range ($196.00-$287.20), all financial figures, analyst targets and rating counts (last seen Dec 24), peers and monthly history.",
  "price": 273.24,
  "sentiment": "Bullish",
- "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, with an average target of $327.20 about 20% above the $273.24 Dec 23 close (Dec 24 close was about $274), and strong online holiday sales help, though heavy AI spending has pushed free cash flow negative and part of recent profit comes from Anthropic paper gains.",
+ "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, with an average target of about $327-$330, roughly 20% above the last confirmed close of $273.24 (Dec 23), though heavy AI spending has pushed free cash flow negative, part of recent profit comes from Anthropic paper gains, and AI shopping agents are a new question for its ad business.",
  "targets": {
   "low": 230.0,
   "mean": 327.2,
@@ -23,9 +23,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analyst support is close to unanimous. A count published on Yahoo Finance on Dec 24 showed 14 Strong Buy, 45 Buy and 3 Hold ratings and no Sells, with an average one-year price target of $327.20, about 20% above the $273.24 close on Dec 23. (An exact Dec 24 close could not be confirmed; a Motley Fool article on Yahoo Finance says the stock ended Dec 24 at about $274.) Amazon is up roughly 18% to 20% in 2026, making it one of the best-performing 'Magnificent Seven' stocks this year. Holiday data is supportive: Mastercard reported U.S. online sales up 13.7% from Nov 1 to Dec 20, versus 7.4% growth a year earlier, though one estimate puts the extra profit for Amazon at only about $700 million.",
+  "Analyst support is close to unanimous. A count published on Yahoo Finance on Dec 24 showed 14 Strong Buy, 45 Buy and 3 Hold ratings and no Sells, with an average one-year target of $327.20; a Dec 28 Barchart article on Yahoo puts the consensus at Strong Buy with a mean target of about $330, implying over 20% upside. The last close we could confirm is $273.24 on Dec 23 (the Dec 24 close was about $274 and the Dec 28 close could not be confirmed from Yahoo or WSJ today). Amazon is up more than 20% in 2026, one of the best 'Magnificent Seven' stocks this year. Holiday data is supportive: Mastercard reported U.S. online sales up 13.7% from Nov 1 to Dec 20, versus 7.4% a year earlier, though one estimate puts the extra profit for Amazon at only about $700 million.",
   "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick. On Dec 21 the stock rose 1.98% after Amazon signed a 20-year deal for 1,872 megawatts of nuclear power from Vistra, which helps secure the electricity its AI data centers need, and it added another 1.19% on Dec 22.",
-  "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; TD Cowen estimates Amazon could burn $152 billion over two years. Part of recent profit also comes from paper gains on its Anthropic stake, which Yahoo Finance valued at about $281 billion on Dec 23 (about 9.5% of Amazon's market value); in the first half of 2026 those markups added $62.8 billion of pre-tax income, and they can reverse. New delivery rules in New York City and a Dec 22 shareholder demand in Delaware over Prime cancellation 'dark patterns' are smaller risks. Overall the view is bullish, with spending discipline as the key question."
+  "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; TD Cowen estimates Amazon could burn $152 billion over two years. Part of recent profit also comes from paper gains on its Anthropic stake, which Yahoo Finance valued at about $281 billion on Dec 23 (about 9.5% of Amazon's market value); in the first half of 2026 those markups added $62.8 billion of pre-tax income, and they can reverse. New delivery rules in New York City and a Dec 22 shareholder demand in Delaware over Prime cancellation 'dark patterns' are smaller risks. A newer question, raised in Dec 28 Yahoo Finance coverage, is that Amazon is reportedly negotiating with Meta and OpenAI over letting their AI shopping agents use its store; agents that shop for people could bypass the sponsored listings that drive Amazon's advertising income. Overall the view is still bullish, with spending discipline as the key question."
  ],
  "bull": {
   "thesis": "AWS growth is speeding up and should lift Amazon's overall profits as AI demand grows.",
@@ -47,7 +47,8 @@
    "Stifel noted the risk that AI demand cools after the current spending wave ends.",
    "AWS growth of 39% was below the 'as high as 42%' some investors hoped for, and several firms trimmed targets after the October earnings (Citizens to $275 from $315, Baird to $300 from $310).",
    "Recent profits include paper gains on Amazon's Anthropic stake (Amazon and Google's holdings are worth about $575 billion combined), which could reverse; New York City's Delivery Protection Act could also add up to $5 per order in the city, by Amazon's estimate.",
-   "Legal overhang: on Dec 22 an investor filed a books-and-records demand in Delaware alleging Jeff Bezos sold nearly $37 billion of stock at prices inflated by Prime cancellation 'dark patterns'; no claim has been filed and no court has ruled."
+   "Legal overhang: on Dec 22 an investor filed a books-and-records demand in Delaware alleging Jeff Bezos sold nearly $37 billion of stock at prices inflated by Prime cancellation 'dark patterns'; no claim has been filed and no court has ruled.",
+   "AI shopping agents: Amazon is reportedly negotiating with Meta and OpenAI over fees and data terms for outside AI agents to shop its store (Yahoo Finance, Dec 28), which could reduce the value of ads shown to human shoppers."
   ]
  },
  "moves": [
@@ -136,11 +137,21 @@
   "Fourth-quarter 2026 earnings, estimated for Feb 4, 2027 by Yahoo Finance, including holiday-season retail results and AWS growth; Amazon guided to $28.5 billion to $33.5 billion of operating income for the quarter.",
   "Amazon's 2027 capital spending plans and whether free cash flow turns positive.",
   "Evidence that AWS growth accelerates into the low-40% range in 2027, as TD Cowen, BofA and Stifel expect.",
+  "Any deal (or breakdown) in Amazon's reported talks with Meta and OpenAI on letting their AI shopping agents use Amazon's store, and what it means for ad revenue.",
   "Anthropic's share price: up to 303 million more Anthropic shares become eligible for sale on Jan 5, and the stake's value moves Amazon's reported profit.",
   "New York City's Delivery Protection Act: the mayor's signature and any legal challenge by Amazon.",
-  "The Delaware shareholder demand over Prime 'dark patterns' and the pending Arizona attorney general lawsuit."
+  "The Delaware shareholder demand over Prime 'dark patterns' and the pending Arizona attorney general lawsuit.",
+  "Possible early-2027 layoffs: a Dec 28 Barchart article on Yahoo discusses speculation (from an AI model's forecast, not the company) of at least 10,000 job cuts in February 2027."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Simply Wall St): What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace? (Dec 28)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027 (Dec 28; up 20%+ YTD, mean target about $330)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-stock-alert-know-claude-214423061.html"
+  },
   {
    "title": "Yahoo Finance (Motley Fool): Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? (Dec 24 close about $274; holiday sales)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html"

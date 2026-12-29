@@ -1,12 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Most recent completed session was Thu, Dec 24, 2026 (half day, closed 1:00 PM ET); markets were closed Fri, Dec 25 for Christmas. An exact Dec 24 closing price for AMZN could not be confirmed on Yahoo Finance or WSJ today (Yahoo's AMZN quote and history pages could not be fetched or showed stale data); a Dec 25 Motley Fool article on Yahoo Finance says the stock closed at 'about $274' on Dec 24. The price shown is therefore the last exact close confirmed, Dec 23's $273.24 (per Yahoo Finance/24/7 Wall St.), and change (+0.15%) is versus the Dec 22 close of $272.83. No AMZN-specific pre-market quote for Mon, Dec 28 was found; for context, Nasdaq 100 futures were down about 1% pre-market on Dec 28 (Reuters on Yahoo Finance) on the China chip-bill news. Carried over from the Dec 25 file and not re-confirmed today: market cap, shares outstanding, EPS, beta, P/E, forward P/E, all financial-statement figures, analyst target mean ($327.20) and rating counts (last seen Dec 24), target low/high, peers, and month-end history. The 52-week range ($196.00-$287.20) was last confirmed in a Dec 7 Yahoo Finance (24/7 Wall St.) article.",
+ "asOf": "Last session was Mon, Dec 28, 2026 (full day; S&P 500 -0.16%). The Dec 28 AMZN close could NOT be confirmed today: Yahoo Finance quote, history and analyst pages were blocked or showed only old cached data, and no WSJ page with the price was found. The price shown is still the last exact close confirmed on Yahoo Finance, Wed Dec 23's $273.24, and change (+0.15%) is versus the Dec 22 close of $272.83; a Dec 25 Motley Fool article on Yahoo says the stock ended Dec 24 at about $274. No pre-market quote for Tue Dec 29 was found. A Dec 28 Barchart article on Yahoo says the stock is up more than 20% in 2026. Carried over from earlier files and not re-confirmed today: market cap, shares, EPS, beta, P/E, forward P/E, 52-week range ($196.00-$287.20), all financial figures, analyst targets and rating counts (last seen Dec 24), peers and monthly history.",
  "price": 273.24,
  "change": 0.15,
  "marketCap": 2953.7,
@@ -121,6 +121,20 @@
  },
  "news": [
   {
+   "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
+   "source": "Yahoo Finance (Simply Wall St)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
+   "summary": "Amazon is reportedly negotiating with Meta and OpenAI over fees and data terms for letting their AI shopping agents use its store, which could affect Amazon's advertising income."
+  },
+  {
+   "title": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
+   "source": "Yahoo Finance (Barchart)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-stock-alert-know-claude-214423061.html",
+   "summary": "An AI model's forecast that Amazon could cut at least 10,000 jobs in February 2027 is speculative; the article says the stock is up more than 20% this year, rated Strong Buy on average with a mean target of about $330."
+  },
+  {
    "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
    "source": "Yahoo Finance (Motley Fool)",
    "date": "2026-12-25",
@@ -135,25 +149,11 @@
    "summary": "AWS revenue grew 39% to $45.98 billion last quarter (a $184 billion annual run rate), and the article puts the average analyst target at $327.20, about 20% above the $273.24 share price."
   },
   {
-   "title": "Amazon Is Up Nearly 18% This Year and Jim Cramer Still Thinks It's One of the Cheapest Stocks in the Market",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-nearly-18-jim-cramer-144708997.html",
-   "summary": "Cramer called Amazon one of the cheapest stocks at about 21 times this year's earnings estimates, but the article notes Anthropic investment gains inflate those earnings and the trailing P/E on that basis is about 38."
-  },
-  {
    "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
    "source": "Yahoo Finance (24/7 Wall St.)",
    "date": "2026-12-24",
    "url": "https://finance.yahoo.com/markets/stocks/articles/shareholder-lawsuit-alleges-jeff-bezos-123708723.html",
    "summary": "An investor filed a books-and-records demand in Delaware seeking internal documents over Prime cancellation practices; no court has ruled and no claim has been filed yet."
-  },
-  {
-   "title": "Amazon.com (AMZN) Shares Rose Even As Profit Fell",
-   "source": "Yahoo Finance (Simply Wall St.)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-shares-rose-130816359.html",
-   "summary": "Shares are up about 20% this year even though net margin slipped to 10.2% from 11.8%, and some investors argue GAAP profit is inflated by about $69.8 billion of mostly Anthropic-related gains."
   }
  ],
  "peers": [
@@ -200,16 +200,20 @@
  ],
  "sources": [
   {
+   "title": "Yahoo Finance (Simply Wall St): What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace? (Dec 28)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027 (Dec 28; up 20%+ YTD, mean target about $330)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-stock-alert-know-claude-214423061.html"
+  },
+  {
    "title": "Yahoo Finance (Motley Fool): Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022? (Dec 24 close about $274; holiday sales)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html"
   },
   {
    "title": "Yahoo Finance (StockTwits): AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html"
-  },
-  {
-   "title": "Yahoo Finance (Reuters): US stock futures dip as China chip curbs, strikes on Cuba weigh (Dec 28 futures)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html"
   },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Prediction: 2028 Could Be a Huge Year for This Magnificent 7 Stock (52-week range, rating counts)",

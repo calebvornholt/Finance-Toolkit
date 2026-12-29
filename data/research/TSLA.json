@@ -1,22 +1,22 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
  "exchange": "NasdaqGS",
  "sector": "Consumer Cyclical",
  "industry": "Auto Manufacturers",
  "description": "Tesla designs, builds and sells electric cars and SUVs, and earns extra automotive revenue from regulatory credits, service, insurance, Supercharging, financing and its paid Full Self-Driving (FSD) software. Its second business, Energy Generation and Storage, sells and leases solar systems and batteries such as Powerwall for homes and Megapack for utilities. Investors also value the company on future bets such as robotaxis and the Optimus humanoid robot, which do not yet produce meaningful profit.",
- "asOf": "Written Mon Dec 28, 2026, about 7:45 a.m. ET, before the open. The latest completed session is still Thu Dec 24, 2026 (half day; markets were closed Fri Dec 25 for Christmas). Price is the Dec 24 close of $393.52 (-0.13%), re-confirmed today in Yahoo Finance articles dated Dec 25 and Dec 27; market cap kept at the Yahoo Finance Dec 24 figure of $1,555B, consistent with the 'roughly $1.56 trillion' in a Dec 27 Yahoo Finance/TIKR article; forward P/E refreshed to about 184x from a Dec 25 Yahoo Finance/24/7 Wall St. article. No exact pre-market quote was found: a Dec 27 Yahoo Finance/Stocktwits article said TSLA was about 1% lower in overnight trading, and Yahoo Finance's Dec 28 market live blog showed Nasdaq-100 futures down about 1.1% after a US strike on Cuba. The Yahoo Finance quote, statistics and analyst pages could not be re-read today (the fetch tool returned stale copies or was blocked/rate-limited), so these fields are carried over from the Dec 25 file, which took them from Yahoo Finance: daily change, shares outstanding, beta, 52-week range, trailing P/E, EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026) and peer figures (older, see sources).",
- "price": 393.52,
- "change": -0.13,
- "marketCap": 1555.0,
+ "asOf": "Written Tue Dec 29, 2026, about 7:45 a.m. ET, before the open. Price is the Mon Dec 28, 2026 close of $385.83 (Trefis on Yahoo Finance, Dec 29); the -1.95% change is from a Motley Fool market recap on Yahoo Finance (Dec 28) and matches the move from the Dec 24 close of $393.52. No TSLA pre-market quote was found; overnight, Nasdaq-100 futures were about +0.06% (Stocktwits on Yahoo Finance, 9:30 p.m. ET Dec 28). Market cap (about $1,524B), trailing P/E (about 424x) and forward P/E (about 180x) are recalculated from the new price using carried-over shares, EPS and the Dec 25 forward P/E, not read directly. The Yahoo Finance quote, history, statistics and analyst pages could not be re-read today (the fetch tool returned stale copies or was blocked), so shares outstanding, beta, 52-week range, EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026) and peer figures are carried over from earlier files.",
+ "price": 385.83,
+ "change": -1.95,
+ "marketCap": 1524.0,
  "sharesOut": 3.95,
  "beta": 1.71,
  "dividendYield": 0,
  "week52High": 489.09,
  "week52Low": 297.38,
- "pe": 432.44,
- "forwardPe": 184.0,
+ "pe": 424.0,
+ "forwardPe": 180.4,
  "eps": 0.91,
  "financials": {
   "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics, carried over; operating income derived from the 3.03% operating margin, FCF = operating cash flow $18.71B minus capex $15.41B, equity derived from the 18.3% debt-to-equity ratio)",
@@ -39,87 +39,247 @@
  },
  "history": {
   "monthly": [
-   {"m": "2025-12", "close": 449.72},
-   {"m": "2026-01", "close": 430.41},
-   {"m": "2026-02", "close": 402.51},
-   {"m": "2026-03", "close": 371.75},
-   {"m": "2026-04", "close": 381.63},
-   {"m": "2026-05", "close": 435.79},
-   {"m": "2026-06", "close": 420.6},
-   {"m": "2026-07", "close": 311.21},
-   {"m": "2026-08", "close": 367.95},
-   {"m": "2026-09", "close": 354.81},
-   {"m": "2026-10", "close": 399.81},
-   {"m": "2026-11", "close": 413.73},
-   {"m": "2026-12", "close": 393.52}
+   {
+    "m": "2025-12",
+    "close": 449.72
+   },
+   {
+    "m": "2026-01",
+    "close": 430.41
+   },
+   {
+    "m": "2026-02",
+    "close": 402.51
+   },
+   {
+    "m": "2026-03",
+    "close": 371.75
+   },
+   {
+    "m": "2026-04",
+    "close": 381.63
+   },
+   {
+    "m": "2026-05",
+    "close": 435.79
+   },
+   {
+    "m": "2026-06",
+    "close": 420.6
+   },
+   {
+    "m": "2026-07",
+    "close": 311.21
+   },
+   {
+    "m": "2026-08",
+    "close": 367.95
+   },
+   {
+    "m": "2026-09",
+    "close": 354.81
+   },
+   {
+    "m": "2026-10",
+    "close": 399.81
+   },
+   {
+    "m": "2026-11",
+    "close": 413.73
+   },
+   {
+    "m": "2026-12",
+    "close": 385.83
+   }
   ],
   "yearly": [
-   {"y": 2021, "close": null},
-   {"y": 2022, "close": null},
-   {"y": 2023, "close": null},
-   {"y": 2024, "close": null},
-   {"y": 2025, "close": 449.72},
-   {"y": 2026, "close": 393.52}
+   {
+    "y": 2021,
+    "close": null
+   },
+   {
+    "y": 2022,
+    "close": null
+   },
+   {
+    "y": 2023,
+    "close": null
+   },
+   {
+    "y": 2024,
+    "close": null
+   },
+   {
+    "y": 2025,
+    "close": 449.72
+   },
+   {
+    "y": 2026,
+    "close": 385.83
+   }
   ]
  },
  "news": [
+  {
+   "title": "Tesla Stock On Its 47 Delivery-Report Days: $10,000 Became $10,400",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html",
+   "summary": "Trefis says Tesla closed at $385.83 on Dec 28 and has moved about 4.9% on a typical delivery-report day versus 1.8% on other days, ahead of the Q4 report in early January."
+  },
+  {
+   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "source": "Yahoo Finance",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html",
+   "summary": "A Motley Fool recap says Tesla fell 1.95% as tech stocks sold off after US military action against Cuba and uncertainty over AI chip trade policy; the S&P 500 lost 0.16% and the Nasdaq 0.38%."
+  },
+  {
+   "title": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs Weigh on Tech",
+   "source": "Yahoo Finance",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-nio-fall-5-ev-195740263.html",
+   "summary": "24/7 Wall St. says EV stocks fell broadly before their Q4 delivery reports, with Tesla down about 2% intraday and Visible Alpha consensus at 479,600 Tesla deliveries versus 418,227 a year earlier."
+  },
+  {
+   "title": "Longtime Tesla Bear Whitney Tilson Recommends the Stock After a Cybercab Ride",
+   "source": "Yahoo Finance",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/longtime-tesla-bear-whitney-tilson-173942361.html",
+   "summary": "GuruFocus says Tesla needs about 484,000 Q4 deliveries to beat its 2023 record and puts its own fair-value estimate at $365.26, below the share price."
+  },
   {
    "title": "Musk's SpaceX-Tesla Megamerger Isn't Dead. It's Just Shelved",
    "source": "Yahoo Finance",
    "date": "2026-12-28",
    "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-tesla-megamerger-isn-113000367.html",
    "summary": "Forbes says merger talks that would have created a company worth about $3.5 trillion ended with the Dec 7 announcement; Tesla stock rose 37% from Aug 1 to Dec 3 largely on merger hopes and has since fallen 14%, and analysts say a deal could come back if the shares fall further or robotaxi and robot projects make progress."
-  },
-  {
-   "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
-   "source": "Yahoo Finance",
-   "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sold-first-cybercab-29-172031266.html",
-   "summary": "TIKR says Wall Street expects about 477,000 Q4 deliveries (up 14% from 418,227 a year earlier) in a report due around Jan 2, with the stock at $393.52 on Dec 24 and the company worth about $1.56 trillion."
-  },
-  {
-   "title": "Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride, Calls It 'This Decade's iPhone'",
-   "source": "Yahoo Finance",
-   "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-bear-whitney-tilson-turns-033611081.html",
-   "summary": "Longtime Tesla skeptic Whitney Tilson recommended the stock in his Stansberry newsletter after riding a Cybercab in Dallas; the shares are down 12.5% this year and were about 1% lower in overnight trading."
-  },
-  {
-   "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
-   "source": "Yahoo Finance",
-   "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-started-3-years-221301451.html",
-   "summary": "A Motley Fool writer notes Tesla fell 17% in Q1 2026 and is down about 12% for the year at $393.52, says it trades at about 229 times adjusted earnings, and expects the stock to fall to about $350 by the end of 2027."
-  },
-  {
-   "title": "GM Is About to Beat Tesla Stock Two Years in a Row for the First Time Since Its 2010 IPO",
-   "source": "Yahoo Finance",
-   "date": "2026-12-25",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html",
-   "summary": "24/7 Wall St. says GM is up 12.7% this year through Dec 24 while Tesla is down 12.5% at $393.52, and GM trades at about 7 times forward earnings versus about 184 for Tesla."
   }
  ],
  "peers": [
-  {"ticker": "GM", "name": "General Motors", "marketCap": 64.46, "pe": 16.61, "evEbitda": 9.16, "ps": 0.37, "grossMargin": 11.44, "netMargin": 2.12},
-  {"ticker": "F", "name": "Ford Motor", "marketCap": 47.56, "pe": null, "evEbitda": 67.8, "ps": 0.26, "grossMargin": null, "netMargin": null},
-  {"ticker": "RIVN", "name": "Rivian Automotive", "marketCap": 20.52, "pe": null, "evEbitda": null, "ps": 2.69, "grossMargin": 9.17, "netMargin": -45.88}
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "marketCap": 64.46,
+   "pe": 16.61,
+   "evEbitda": 9.16,
+   "ps": 0.37,
+   "grossMargin": 11.44,
+   "netMargin": 2.12
+  },
+  {
+   "ticker": "F",
+   "name": "Ford Motor",
+   "marketCap": 47.56,
+   "pe": null,
+   "evEbitda": 67.8,
+   "ps": 0.26,
+   "grossMargin": null,
+   "netMargin": null
+  },
+  {
+   "ticker": "RIVN",
+   "name": "Rivian Automotive",
+   "marketCap": 20.52,
+   "pe": null,
+   "evEbitda": null,
+   "ps": 2.69,
+   "grossMargin": 9.17,
+   "netMargin": -45.88
+  }
  ],
  "sources": [
-  {"title": "Yahoo Finance (Forbes): Musk's SpaceX-Tesla Megamerger Isn't Dead. It's Just Shelved (Dec 28, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-tesla-megamerger-isn-113000367.html"},
-  {"title": "Yahoo Finance: Stock market today, Monday, Dec 28, 2026 (pre-market futures)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"},
-  {"title": "Yahoo Finance (TIKR): Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000 (Dec 27, 2026; Dec 24 close, market cap)", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sold-first-cybercab-29-172031266.html"},
-  {"title": "Yahoo Finance (Stocktwits): Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride (Dec 27, 2026; overnight trading)", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-bear-whitney-tilson-turns-033611081.html"},
-  {"title": "Yahoo Finance (Motley Fool): Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop (Dec 27, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-started-3-years-221301451.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): GM Is About to Beat Tesla Stock Two Years in a Row (Dec 25, 2026; forward P/E about 184)", "url": "https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html"},
-  {"title": "Yahoo Finance (Motley Fool): Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4 (Dec 24, 2026)", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html"},
-  {"title": "Yahoo Finance: TSLA quote (Dec 24, 2026 close, market cap, 52-week range, P/E, EPS, beta, analyst price targets; read for the Dec 25 file)", "url": "https://au.finance.yahoo.com/quote/tsla"},
-  {"title": "Yahoo Finance: TSLA key statistics (TTM to Sep 30, 2026)", "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/?.tsrc=applewf"},
-  {"title": "Yahoo Finance: TSLA cash flow (TTM capex)", "url": "https://finance.yahoo.com/quote/TSLA/cash-flow/"},
-  {"title": "Yahoo Finance: TSLA historical prices (daily closes Oct 2025 - Oct 2026)", "url": "https://finance.yahoo.com/quote/TSLA/history/"},
-  {"title": "Yahoo Finance: TSLA historical prices (daily closes Oct-Dec 2026)", "url": "https://nz.finance.yahoo.com/quote/TSLA/history/"},
-  {"title": "Yahoo Finance: TSLA company profile", "url": "https://finance.yahoo.com/quote/TSLA/profile/"},
-  {"title": "Yahoo Finance: GM key statistics (as of Oct 26, 2026 close)", "url": "https://finance.yahoo.com/quote/GM/key-statistics/"},
-  {"title": "Yahoo Finance: Ford key statistics (as of Nov 13, 2026 close)", "url": "https://nz.finance.yahoo.com/quote/F/key-statistics/"},
-  {"title": "Yahoo Finance: Rivian key statistics (as of Nov 4, 2026 close)", "url": "https://finance.yahoo.com/quote/RIVN/key-statistics/"}
+  {
+   "title": "Yahoo Finance (Trefis): Tesla Stock On Its 47 Delivery-Report Days (Dec 29, 2026; Dec 28 close $385.83)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 28 (Tesla -1.95%, index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks (Dec 28, 2026 evening)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-slip-025935233.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Q4 Delivery Reports (Dec 28, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-nio-fall-5-ev-195740263.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): 'Believe the Exponential,' Says Elon Musk as Longtime Bear Whitney Tilson Turns Bullish on Tesla (Dec 28, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/believe-exponential-says-elon-musk-155719770.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Longtime Tesla Bear Whitney Tilson Recommends the Stock After a Cybercab Ride (Dec 28, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/longtime-tesla-bear-whitney-tilson-173942361.html"
+  },
+  {
+   "title": "Yahoo Finance (Insider Monkey): Tesla (TSLA) Sentiment Weakens on Pricing Pressure and Chinese EV Rivalry (Dec 28, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-sentiment-weakens-pricing-193003989.html"
+  },
+  {
+   "title": "Yahoo Finance (Forbes): Musk's SpaceX-Tesla Megamerger Isn't Dead. It's Just Shelved (Dec 28, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-tesla-megamerger-isn-113000367.html"
+  },
+  {
+   "title": "Yahoo Finance: Stock market today, Monday, Dec 28, 2026 (pre-market futures)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000 (Dec 27, 2026; Dec 24 close, market cap)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-sold-first-cybercab-29-172031266.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Tesla Bear Whitney Tilson Turns Bullish After Cybercab Ride (Dec 27, 2026; overnight trading)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-bear-whitney-tilson-turns-033611081.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop (Dec 27, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-started-3-years-221301451.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): GM Is About to Beat Tesla Stock Two Years in a Row (Dec 25, 2026; forward P/E about 184)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/gm-beat-tesla-stock-two-164246793.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4 (Dec 24, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-expects-tesla-deliver-030501512.html"
+  },
+  {
+   "title": "Yahoo Finance: TSLA quote (Dec 24, 2026 close, market cap, 52-week range, P/E, EPS, beta, analyst price targets; read for the Dec 25 file)",
+   "url": "https://au.finance.yahoo.com/quote/tsla"
+  },
+  {
+   "title": "Yahoo Finance: TSLA key statistics (TTM to Sep 30, 2026)",
+   "url": "https://finance.yahoo.com/quote/TSLA/key-statistics/?.tsrc=applewf"
+  },
+  {
+   "title": "Yahoo Finance: TSLA cash flow (TTM capex)",
+   "url": "https://finance.yahoo.com/quote/TSLA/cash-flow/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA historical prices (daily closes Oct 2025 - Oct 2026)",
+   "url": "https://finance.yahoo.com/quote/TSLA/history/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA historical prices (daily closes Oct-Dec 2026)",
+   "url": "https://nz.finance.yahoo.com/quote/TSLA/history/"
+  },
+  {
+   "title": "Yahoo Finance: TSLA company profile",
+   "url": "https://finance.yahoo.com/quote/TSLA/profile/"
+  },
+  {
+   "title": "Yahoo Finance: GM key statistics (as of Oct 26, 2026 close)",
+   "url": "https://finance.yahoo.com/quote/GM/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Ford key statistics (as of Nov 13, 2026 close)",
+   "url": "https://nz.finance.yahoo.com/quote/F/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: Rivian key statistics (as of Nov 4, 2026 close)",
+   "url": "https://finance.yahoo.com/quote/RIVN/key-statistics/"
+  }
  ]
 }

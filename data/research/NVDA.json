@@ -1,25 +1,25 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Technology",
  "industry": "Semiconductors",
  "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
- "asOf": "Price is the close of Thu, Dec 24, 2026 (half-day session, ended 1:00 PM ET), the most recent completed session; markets were closed Fri, Dec 25 for Christmas. Close $141.83, +0.72%, re-confirmed on Yahoo Finance's NVDA historical-prices page (day range $139.88-$143.57, volume 116.8 million). Pre-market on Mon, Dec 28: $138.12 at 6:34 AM ET (about -2.6% versus the Dec 24 close) per Yahoo Finance, after President Trump said on Dec 27 he would let the AI chip export bill become law without his signature; Reuters reports on Yahoo Finance put NVDA down 2.6%-2.7% pre-market. Market value (about $3.403 trillion at the Dec 24 close, per Yahoo Finance/24/7 Wall St.), P/E, forward P/E and dividend yield are based on the Dec 24 close and do not reflect the pre-market drop. Carried over from the Dec 25 file because Yahoo Finance's quote and key-statistics pages could not be fetched today: EPS ($8.88), beta, dividend, shares outstanding, 52-week high, all financial-statement figures, analyst target mean ($231.21), peers, and month-end closes before December. The 52-week low ($118.25 on Dec 16) was re-confirmed on the historical-prices page.",
- "price": 141.83,
- "change": 0.72,
- "marketCap": 3403.0,
+ "asOf": "Price is the close of Mon, Dec 28, 2026 (full session): $139.51, per a Dec 29 Motley Fool article on Yahoo Finance; the -1.64% change is calculated against the Dec 24 close of $141.83. Yahoo Finance's quote and historical-prices pages could not be fetched today, so the close was not checked on them, and no pre-market quote for Tue, Dec 29 was found. Market cap is estimated by scaling Yahoo's ~$3.403T value at the Dec 24 close to the Dec 28 price. P/E, forward P/E and dividend yield are recalculated at $139.51. Carried over from earlier files and not re-confirmed today: EPS ($8.88), beta, dividend, shares outstanding, the 52-week high and low, all financial-statement figures, Yahoo's analyst target mean ($231.21), peers, and month-end closes before December.",
+ "price": 139.51,
+ "change": -1.64,
+ "marketCap": 3347.3,
  "sharesOut": 24.15,
  "beta": 2.32,
- "dividendYield": 0.71,
+ "dividendYield": 0.72,
  "week52High": 243.37,
  "week52Low": 118.25,
- "pe": 15.97,
- "forwardPe": 8.95,
+ "pe": 15.71,
+ "forwardPe": 8.81,
  "eps": 8.88,
  "financials": {
-  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Financial figures carried over unchanged from the Dec 25 file (not re-fetched Dec 28). Market cap is the ~$3.403T reported by Yahoo Finance (24/7 Wall St.) at the Dec 24 close; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote snapshot (not re-confirmed); P/E = Dec 24 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 24 price; dividend yield = $1.00 / Dec 24 close.",
+  "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Financial figures carried over unchanged from the Dec 25 file (not re-fetched Dec 29). Market cap = Yahoo's ~$3.403T at the Dec 24 close scaled to the Dec 28 close; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote snapshot (not re-confirmed); P/E = Dec 28 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 28 price; dividend yield = $1.00 / Dec 28 close.",
   "revenue": 361.81,
   "revenuePrior": null,
   "grossProfit": 271.07,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 141.83
+    "close": 139.51
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 141.83
+    "close": 139.51
    }
   ]
  },
  "news": [
   {
-   "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-   "source": "Yahoo Finance (Reuters)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html",
-   "summary": "Nvidia fell 2.6% in pre-market trading Monday, along with Micron (-3.3%), Intel (-2.7%) and AMD (-2.6%), after Trump said he would let the bill limiting China's access to advanced AI chips become law without his signature."
-  },
-  {
-   "title": "US stock futures dip as China chip curbs, strikes on Cuba weigh",
-   "source": "Yahoo Finance (Reuters)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-china-120107192.html",
-   "summary": "Nasdaq 100 futures were down about 1% and Nvidia 2.7% pre-market as the chip bill cast doubt on the recently extended US-China trade truce and China reportedly weighed rare-earth export limits in response."
-  },
-  {
-   "title": "Trump won't sign China AI chip bill but will let it become law",
-   "source": "Yahoo Finance (Reuters)",
-   "date": "2026-12-27",
-   "url": "https://ca.finance.yahoo.com/news/trump-wont-sign-china-ai-230140585.html",
-   "summary": "Reversing his Dec 24 pledge to sign it, Trump called the export-control bill 'unnecessary' but said he would let it become law; a bill becomes law if the president neither signs nor vetoes it within 10 days (excluding Sundays)."
-  },
-  {
-   "title": "Trump Says China Chip Bill Is 'Bad And Dangerous' But Will Let It Pass",
-   "source": "Yahoo Finance (StockTwits)",
-   "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
-   "summary": "The Export Controls Modernization Act tightens limits on chips such as Nvidia's Blackwell and requires notice to Congress before certain chips are approved for China; NVDA fell more than 1% in extended trading late Sunday."
-  },
-  {
-   "title": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here's Why That Prediction Could Be Too Low.",
+   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
    "source": "Yahoo Finance (Motley Fool)",
-   "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-says-nvidia-worth-143101455.html",
-   "summary": "The 44 analysts who published targets in the last three months average about $217.36, roughly 54% above recent prices, and the stock trades near 8.5 times consensus fiscal 2028 EPS of $16.64."
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html",
+   "summary": "Nvidia closed at $139.51 on Dec 28, down about 25% in 2026, and CEO Jensen Huang will reportedly host an event for media and analysts at CES on Jan 5."
+  },
+  {
+   "title": "Dear Nvidia Stock Fans, Mark Your Calendars for January 1",
+   "source": "Yahoo Finance (Barchart)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nvidia-stock-fans-mark-191656347.html",
+   "summary": "The Export Controls Modernization Act, which bars Blackwell sales to China, takes effect Jan 1; consensus is still Strong Buy with a mean target near $228, while Seaport Research sees $100 as a possible floor."
+  },
+  {
+   "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+   "source": "Yahoo Finance",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
+   "summary": "Nvidia fell nearly 2% at Monday's open after Trump said he would let the export bill, which also restricts chipmaking-equipment exports and gives Congress more say over China chip sales, become law without his signature."
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+   "source": "Yahoo Finance",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
+   "summary": "The S&P 500 closed down 0.16% at 7,418.97 and the Nasdaq fell 0.4%; Nvidia lost about $75 billion of market value at the open before chip stocks pared losses in the afternoon."
+  },
+  {
+   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here's Why",
+   "source": "Yahoo Finance (TipRanks)",
+   "date": "2026-12-28",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html",
+   "summary": "Besides the export law and the Cuba strike, reports that OpenAI missed its fourth-quarter revenue targets raised doubts about AI spending; TipRanks' average Nvidia target is $217.36."
   }
  ],
  "peers": [
@@ -200,8 +200,32 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance: NVDA historical prices (Dec 24 close $141.83; Dec 28 pre-market $138.12; 52-week low $118.25)",
-   "url": "https://finance.yahoo.com/quote/NVDA/history/"
+   "title": "Yahoo Finance (Motley Fool): Should You Buy Nvidia Stock Before Jan. 5? (Dec 28 close $139.51; CES event Jan 5)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html"
+  },
+  {
+   "title": "Yahoo Finance: Stock market today, Monday Dec 28 (index closes, Nvidia at the open)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+  },
+  {
+   "title": "Yahoo Finance: Chip stocks fall as Trump lets AI chip export limits on China become law (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Dear Nvidia Stock Fans, Mark Your Calendars for January 1 (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nvidia-stock-fans-mark-191656347.html"
+  },
+  {
+   "title": "Yahoo Finance (TipRanks): Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html"
+  },
+  {
+   "title": "Yahoo Finance: Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): US Strike On Cuba Weighs On Stocks — NVDA, SMCI, MSFT, SKHY In Focus (Dec 28)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-strike-cuba-weighs-stocks-111929441.html"
   },
   {
    "title": "Yahoo Finance (Reuters): Chip shares fall as strict new U.S. chip export curbs loom (Dec 28 pre-market)",
@@ -310,6 +334,10 @@
   {
    "title": "Yahoo Finance: QCOM key statistics (Oct 2026 snapshot)",
    "url": "https://finance.yahoo.com/quote/QCOM/key-statistics/"
+  },
+  {
+   "title": "Yahoo Finance: NVDA historical prices (month-end closes; Dec 24 close $141.83; 52-week low $118.25; not re-fetched Dec 29)",
+   "url": "https://finance.yahoo.com/quote/NVDA/history/"
   }
  ]
 }

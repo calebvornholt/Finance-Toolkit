@@ -1,12 +1,12 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NASDAQ",
- "asOf": "Dec 24, 2026 close (half-day session, closed 1 p.m. ET), re-confirmed on Yahoo Finance's AAPL historical-prices page; markets were closed Dec 25 for Christmas and Monday, Dec 28, has not opened yet (written about 7:45 a.m. ET). No pre-market quote was found on Yahoo Finance (Dec 24 after-hours: $345.53); a Dec 28 Stocktwits article said Apple rose about 0.3% overnight. Target figures are carried over: low ($250), mean ($350.33) and high ($425) from Yahoo Finance's analyst page at the Dec 24 close, and analyst/rating counts as last reported on Yahoo Finance on Dec 18 (Yahoo's analyst-forecast page could not be re-read today). No new broker rating changes were found for Dec 24-28.",
- "price": 345.67,
+ "asOf": "Dec 28, 2026 close ($344.06, about -0.5%), per a Dec 28 Stocktwits article on Yahoo Finance; written about 7:40 a.m. ET Dec 29 before the open, with no pre-market quote found. Yahoo's analyst page could not be re-read today, so the target range (low $250, mean $350.33, high $425) and the 44-analyst rating split are carried over from yesterday's file. One new analyst item found: Monness Crespi Hardt's Buy rating and $360 target, cited Dec 28.",
+ "price": 344.06,
  "sentiment": "Mixed",
- "oneLine": "Most analysts rate Apple a Buy and the stock is up about 27% in 2026, the best of the big tech names, but at $345.67 it sits only about 1% below the $350.33 average target and trades near 36-38 times earnings, and weekend commentary increasingly flags valuation as the main risk for 2027.",
+ "oneLine": "Most analysts rate Apple a Buy and it is up about 27% in 2026, the best of the big tech names, but at $344.06 it sits only about 2% below the $350.33 average target and trades near 36-38 times earnings, so valuation is the main worry for 2027.",
  "targets": {
   "low": 250,
   "mean": 350.33,
@@ -23,16 +23,16 @@
  },
  "consensus": "Buy",
  "why": [
-  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 27% in 2026, the best of the 'Magnificent Seven' big tech stocks, according to Dec 27-28 TIKR and Stocktwits articles on Yahoo Finance. Citi raised its target to $400 on Dec 14, and Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, calling Apple a 'toll collector' on the consumer AI highway.",
-  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 1% above the $345.67 close. Targets run from $250 to $425, which shows real disagreement. Over the weekend, a Dec 28 Motley Fool article named Apple the one Magnificent Seven stock to avoid because it trades at 38 times earnings while analysts expect only about 10% revenue growth in fiscal 2027, and Rockland Trust's Douglas Butler said he is underweight Apple (holds less than its index weight) on valuation.",
-  "The stock bounced from its Dec 16 close of $326.57: up 2.75% on Dec 18 on its Micron memory deal, then to $345.67 after a 0.95% gain in the Dec 24 half-day session, about 4% below its 52-week high of $360.83. A Dec 27 TIKR piece says the January report must show the memory-cost squeeze is peaking, with gross margin (the share of sales left after production costs) inside the 45%-46% guidance. The core debate remains a premium valuation versus memory-cost pressure on margins."
+  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 27% in 2026, the best of the 'Magnificent Seven' big tech stocks. Citi raised its target to $400 on Dec 14, Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, and on Dec 28 Stocktwits reported that Monness Crespi Hardt's Brian White rates Apple Buy with a $360 target, betting on big Siri AI upgrades in 2027.",
+  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 2% above the $344.06 close. Targets run from $250 to $425, which shows real disagreement. Recent commentary on Yahoo Finance keeps flagging valuation: a Motley Fool writer named Apple the one Magnificent Seven stock to avoid, Rockland Trust's Douglas Butler is underweight (holds less than its index weight), and Mizuho's Jordan Klein expects Amazon and Meta to beat Apple in the first half of 2027.",
+  "Apple slipped about 0.5% on Monday, Dec 28, to $344.06 as the S&P 500 fell 0.16% after US strikes on Cuba, with chip stocks leading the decline. A Dec 28 Simply Wall St piece notes lawmakers warn tighter chip-export limits on China could raise tension over Taiwan, where Apple's key chips are made. The stock is about 5% below its 52-week high of $360.83, and the core debate remains a premium valuation versus memory-cost pressure on margins ahead of the late-January earnings report."
  ],
  "bull": {
   "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
   "points": [
    "Fiscal Q4 (September quarter) revenue rose 11.7% to $114.48 billion and EPS of $2.10 beat the $1.98 estimate.",
    "Services, Apple's high-margin business, hit a record $31.57 billion in the quarter with about a 76% gross margin.",
-   "Citi forecasts iPhone shipments rising from about 242 million in 2026 to 257 million in 2027 and 276 million in 2028, and raised its target to $400; Bernstein calls Apple best placed among hardware makers to benefit from falling memory prices.",
+   "Citi forecasts iPhone shipments rising from about 242 million in 2026 to 257 million in 2027 and 276 million in 2028 and raised its target to $400; Monness Crespi Hardt (Buy, $360) expects major Siri AI improvements in 2027 across more than 2.5 billion active Apple devices.",
    "Bloomberg (via a Dec 18 Stocktwits article on Yahoo Finance) says 2027 could be Apple's busiest launch year, with new iPhones, Macs, iPads, an iPhone Duo 2 and possibly smart glasses unveiled at WWDC in June 2027.",
    "Apple produced about $136 billion of free cash flow (cash from operations minus capital spending) in fiscal 2026 while spending only about $9 billion on capital projects, far less than AI-heavy rivals."
   ]
@@ -44,10 +44,18 @@
    "Analysts expect only about 10% revenue growth in fiscal 2027 and 8% in fiscal 2028, per the Dec 28 Motley Fool piece, modest for a stock at that multiple.",
    "Apple guided December-quarter gross margin to 45%-46%, below the prior quarter's 47.9%, because of rising memory prices.",
    "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch.",
-   "MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit, a risk if that arrangement changes, and investor Michael Burry says he is short the stock."
+   "US-China chip tension is a supply risk: lawmakers warn export curbs could provoke a Chinese move against Taiwan, where Apple's chips are made, and MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit."
   ]
  },
  "moves": [
+  {
+   "date": "2026-12-28",
+   "firm": "Monness Crespi Hardt",
+   "action": "Reiterated",
+   "rating": "Buy",
+   "target": "$360",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-track-top-gainer-231606532.html"
+  },
   {
    "date": "2026-12-23",
    "firm": "Yorkville Ives",
@@ -78,23 +86,89 @@
   "Whether the December-quarter gross margin lands within the 45%-46% guidance as memory costs rise",
   "Holiday-quarter iPhone demand against 7%-10% revenue growth guidance, and services growth against 8%-9% guidance",
   "Early-2027 product launches and progress on Siri and AI features",
-  "Any change to Google's search payments to Apple"
+  "Any change to Google's search payments to Apple",
+  "US-China chip-export tensions and any effect on Taiwanese chip supply"
  ],
  "sources": [
-  {"title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 24 close)", "url": "https://finance.yahoo.com/quote/AAPL/history/"},
-  {"title": "Yahoo Finance (Stocktwits): Apple Beats Nvidia In AI's Biggest Year — Dan Niles Says AI Stocks Could Hit A 'Rough' Patch In Q1 2027", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html"},
-  {"title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)", "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"},
-  {"title": "Yahoo Finance (TIKR): Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-27-5-2026-january-165108973.html"},
-  {"title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027", "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"},
-  {"title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)", "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"},
-  {"title": "Yahoo Finance: Apple (AAPL) analyst price targets (Dec 24 close)", "url": "https://finance.yahoo.com/quote/AAPL/analysts"},
-  {"title": "Yahoo Finance (TipRanks): Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway'", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html"},
-  {"title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains", "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Apple Stock Is Up 5 Months Straight. Time to Take Profits?", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-5-months-straight-174228878.html"},
-  {"title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next", "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"},
-  {"title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"},
-  {"title": "Yahoo Finance: Apple stock could be in serious trouble in 2027 as these risks loom", "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"},
-  {"title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook", "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html"}
+  {
+   "title": "Yahoo Finance (Stocktwits): AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026 (Dec 28 close)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-track-top-gainer-231606532.html"
+  },
+  {
+   "title": "Yahoo Finance (Simply Wall St): Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
+   "url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html"
+  },
+  {
+   "title": "Yahoo Finance (TipRanks): Apple Stock (AAPL): A Premium Business Worth a Premium Price",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-led-magnificent-seven-2026-150344313.html"
+  },
+  {
+   "title": "Yahoo Finance: Markets News, Dec. 28, 2026: Major Indexes Fall After U.S. Launches Strikes Against Cuba",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 24 close and earlier)",
+   "url": "https://finance.yahoo.com/quote/AAPL/history/"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Apple Beats Nvidia In AI's Biggest Year — Dan Niles Says AI Stocks Could Hit A 'Rough' Patch In Q1 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-27-5-2026-january-165108973.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
+  },
+  {
+   "title": "Yahoo Finance: Apple (AAPL) analyst price targets (Dec 24 close)",
+   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
+  },
+  {
+   "title": "Yahoo Finance (TipRanks): Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway'",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Is Up 5 Months Straight. Time to Take Profits?",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-5-months-straight-174228878.html"
+  },
+  {
+   "title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
+  },
+  {
+   "title": "Yahoo Finance: Apple stock could be in serious trouble in 2027 as these risks loom",
+   "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html"
+  }
  ]
 }
