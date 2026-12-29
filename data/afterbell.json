@@ -1,209 +1,68 @@
 {
- "date": "2026-12-28",
- "asOf": "Mon, Dec 28, 2026 · market close. Index, VIX, yield, oil, gold and bitcoin levels are from Yahoo Finance's closing market data (about 4:20 p.m. ET) and match a separate after-close snapshot. Sector figures and closing prices for the watchlist stocks could not be confirmed from a reliable after-close source, so they are left blank; moves described for those stocks are intraday unless stated.",
- "headline": "Stocks slipped modestly in thin holiday trading, with the S&P 500 down 0.16% to 7,418.97, as a US military strike on Cuba and President Trump's reversal on the AI chip export bill weighed on chipmakers and big tech, snapping a three-day winning streak.",
+ "date": "2026-12-29",
+ "asOf": "Tue, Dec 29, 2026 · market close. S&P 500, Nasdaq and Dow levels are Reuters' preliminary closing figures; Russell 2000, VIX, sectors, gold and bitcoin are from TheStreet's 4:38 p.m. ET close update; the 10-year yield and Nvidia/Alphabet moves are from the AP closing report; oil is the WTI settlement. Closing prices for the watchlist stocks could not be confirmed from a reliable after-close source, so they are left blank; any moves described for those stocks are marked as intraday.",
+ "headline": "Stocks fell for a second straight day, with the S&P 500 down 0.34% to 7,393.56 and the Nasdaq off 0.61%, as chipmakers led by Micron slid, Alphabet dropped after disclosing a hack of its Gemini AI code, and the 10-year Treasury yield climbed back above 5%.",
  "summary": [
-  "US stocks ended slightly lower on Monday, the first session of the last trading week of 2026, breaking a three-day winning streak. The S&P 500 fell 0.16% to 7,418.97, the Dow Jones Industrial Average slipped 0.11% to 50,481.92, the Nasdaq Composite dropped 0.38% to 25,090.63 and the small-company Russell 2000 lost 0.34% to 2,692.19. Two weekend developments set the tone: President Trump said the US struck military targets in Havana, Cuba, early Monday to eliminate what he called Cuba's 'offensive drone and missile program,' and on Sunday he said he will not sign the Export Controls Modernization Act of 2026 but will let it become law without his signature, reversing his Christmas Eve pledge to sign it. Losses were deeper in the morning, when the S&P 500 was down about 0.4% and the Nasdaq about 0.7% around midday, but stocks pared their declines into the close. Volume stayed light, as is typical in the week between Christmas and New Year's, which can make moves look bigger or smaller than they would in normal trading.",
-  "The 10-year Treasury yield, which moves opposite to bond prices and influences mortgage and borrowing costs, edged up to about 5.04%, staying near its highest level in weeks. There was no major US economic data on Monday; investors are looking ahead to Wednesday's release of the minutes (the detailed record) of the Federal Reserve's December meeting, at which the Fed raised its target rate by a quarter point to a range of 4% to 4.25%. US crude oil (WTI) fell 0.91% to $80.19 a barrel even with the Cuba strike, and Brent, the global benchmark, traded near $88. Gold dropped 1.06% to $3,608.10 an ounce, and bitcoin fell 1.84% to about $48,715, dragging crypto-linked stocks lower. The VIX, Wall Street's 'fear gauge' that measures expected stock swings, rose 4.1% to 15.43, still a calm level by historical standards.",
-  "Semiconductors and AI-linked tech were the main laggards. Nvidia lost about $75 billion in market value at the open, and Micron, AMD, Intel and Sandisk fell more than 2% early as Trump's comments revived worries about chipmakers' sales to China; Micron was also hurt after the Defense Department removed Chinese memory maker CXMT from its list of Chinese military companies. Rare-earth miners rallied on expectations that China could retaliate by limiting exports of critical minerals, with USA Rare Earth closing up 13.1%. At midday, communication services (-1.1%), technology (-0.7%) and consumer discretionary (-0.7%) were the weakest sectors while energy (+0.4%) and consumer staples (+0.3%) led, and discount retailers such as Dollar Tree and Dollar General were among the S&P 500's best performers. Airline stocks including American, Delta, United and JetBlue fell more than 2% early after the FAA barred US airlines from Cuban airspace until 2 p.m. ET, and Royal Caribbean dropped nearly 4% at the open. Moderna closed down 6.4%, a pullback after a gain of roughly 700% this year, and hardware makers such as Dell and Super Micro also lagged."
+  "US stocks ended lower on Tuesday for a second straight session, dimming hopes for a 'Santa Claus rally' (the tendency for stocks to rise in the last days of the year). According to Reuters' preliminary figures, the S&P 500 fell 0.34% to 7,393.56, the Nasdaq Composite dropped 0.61% to 24,936.23 and the Dow Jones Industrial Average slipped just 0.05% to 50,456.72; the small-company Russell 2000 lost about 0.2%. Technology was the main drag: chip stocks sold off, with Micron the worst performer in the S&P 500, and Alphabet fell after Google said a hacker copied code from two of its Gemini AI models over Christmas. Investors are also still weighing the new AI-chip export law, which President Trump said he will let take effect without his signature, and the fallout from Monday's US strikes on Cuba, which cut diplomatic ties with Washington but has not retaliated militarily. Trading volume stayed thin, as is typical in the week between Christmas and New Year's.",
+  "Rising bond yields added pressure. The 10-year Treasury yield, which moves opposite to bond prices and feeds into mortgage and business borrowing costs, rose to about 5.06% from 5.03% (AP) after touching 5.105% during the day, its highest since Dec. 4 (Reuters). A $44 billion auction of seven-year Treasury notes drew weaker demand than the previous one, at $2.30 of bids for every $1 offered versus $2.43 (TipRanks), a sign investors want higher yields to lend to the government for longer. Markets expect more Fed rate hikes, and investors will get the minutes (the detailed record) of the Fed's December meeting on Wednesday. US crude oil (WTI) settled down 1.20% at $78.93 a barrel even after fresh attacks on shipping near the Strait of Hormuz, gold fell about 1.4% to roughly $3,554 an ounce, and the VIX 'fear gauge' edged up to 15.56.",
+  "Energy was the clear leader, with the S&P 500 energy sector up about 1.3% on gains in refiners despite lower oil prices. Communication services (home to Alphabet) fell about 1.2%, real estate lost 0.8% and technology 0.7%, and about 58% of S&P 500 stocks closed lower. Moderna jumped about 7% after an appeals court reversed a ruling in a COVID-vaccine patent case, and IonQ rallied after S&P said it will join the S&P MidCap 400 index on Jan. 4, which typically brings buying from index funds. Cybersecurity stocks such as Okta and Fortinet rose during the day as investors bet the Google breach will boost demand for security software, and rare-earth miners surged on fears China could limit exports in response to the chip law. The market was down as much as about 0.46% in the afternoon before trimming losses slightly into the close."
  ],
  "closes": [
-  {
-   "name": "S&P 500",
-   "value": "7,418.97",
-   "change": "-0.16%"
-  },
-  {
-   "name": "Nasdaq Composite",
-   "value": "25,090.63",
-   "change": "-0.38%"
-  },
-  {
-   "name": "Dow Jones",
-   "value": "50,481.92",
-   "change": "-0.11%"
-  },
-  {
-   "name": "Russell 2000",
-   "value": "2,692.19",
-   "change": "-0.34%"
-  },
-  {
-   "name": "VIX",
-   "value": "15.43",
-   "change": "+4.12%"
-  },
-  {
-   "name": "10-year Treasury yield",
-   "value": "5.04%",
-   "change": "+0.01 pt"
-  },
-  {
-   "name": "Oil (WTI)",
-   "value": "$80.19",
-   "change": "-0.91%"
-  },
-  {
-   "name": "Gold",
-   "value": "$3,608.10",
-   "change": "-1.06%"
-  },
-  {
-   "name": "Bitcoin",
-   "value": "about $48,715 (as of the US close)",
-   "change": "-1.84%"
-  }
+  {"name": "S&P 500", "value": "7,393.56", "change": "-0.34%"},
+  {"name": "Nasdaq Composite", "value": "24,936.23", "change": "-0.61%"},
+  {"name": "Dow Jones", "value": "50,456.72", "change": "-0.05%"},
+  {"name": "Russell 2000", "value": null, "change": "-0.2%"},
+  {"name": "VIX", "value": "15.56", "change": "+0.8%"},
+  {"name": "10-year Treasury yield", "value": "5.06%", "change": "+0.03 pts (from 5.03%)"},
+  {"name": "Oil (WTI)", "value": "$78.93", "change": "-1.20%"},
+  {"name": "Gold", "value": "about $3,554", "change": "-1.4%"},
+  {"name": "Bitcoin", "value": "about $48,200 (CME futures, 4 p.m. ET)", "change": "+1.3% (futures)"}
  ],
- "sectors": [],
+ "sectors": [
+  {"name": "Energy", "change": 1.3},
+  {"name": "Technology", "change": -0.7},
+  {"name": "Real Estate", "change": -0.8},
+  {"name": "Communication Services", "change": -1.2}
+ ],
  "movers": [
-  {
-   "ticker": "NLST",
-   "change": "+17.0%",
-   "why": "Memory-module maker Netlist was among the day's biggest gainers among US stocks worth over $2 billion; no specific catalyst was reported."
-  },
-  {
-   "ticker": "USAR",
-   "change": "+13.1%",
-   "why": "USA Rare Earth jumped as rare-earth miners rallied on expectations that China could retaliate against the US chip export law by limiting critical-mineral exports."
-  },
-  {
-   "ticker": "BOOT",
-   "change": "+5.6%",
-   "why": "Boot Barn was among the day's top gainers; no specific catalyst was reported."
-  },
-  {
-   "ticker": "CIFR",
-   "change": "+5.7%",
-   "why": "Cipher Mining rose despite bitcoin's drop; no specific catalyst was reported."
-  },
-  {
-   "ticker": "MRNA",
-   "change": "-6.4%",
-   "why": "Moderna fell sharply, a pullback after a gain of roughly 700% so far in 2026; no specific news was reported."
-  },
-  {
-   "ticker": "DAVE",
-   "change": "-6.6%",
-   "why": "Fintech Dave fell after StoneX analyst Mark Palmer cut his price target to $380 from $475, while keeping a Buy rating."
-  },
-  {
-   "ticker": "BILI",
-   "change": "-8.1%",
-   "why": "Chinese video platform Bilibili was among the day's biggest decliners; no specific catalyst was reported."
-  },
-  {
-   "ticker": "MU",
-   "change": "about -3% (intraday)",
-   "why": "Micron fell on China chip-export worries and after the Defense Department removed rival Chinese memory maker CXMT from its list of Chinese military companies; closing figure not confirmed."
-  },
-  {
-   "ticker": "RCL",
-   "change": "nearly -4% (at the open)",
-   "why": "Royal Caribbean fell on concerns over the US strike on Cuba, alongside airlines after the FAA closed Cuban airspace to US carriers until 2 p.m. ET; closing figure not confirmed."
-  }
+  {"ticker": "MRNA", "change": "+6.9%", "why": "Led the S&P 500 after a federal appeals court reversed a lower-court ruling in Arbutus Biopharma's patent suit over Moderna's COVID-19 vaccine."},
+  {"ticker": "IONQ", "change": "+8.3% (late afternoon)", "why": "Quantum-computing company will join the S&P MidCap 400 before the open on Jan. 4, replacing Equitable Holdings; volume was about double normal."},
+  {"ticker": "CRML", "change": "+22.2% (at 11 a.m. ET)", "why": "Critical Metals led a rare-earth rally on fears China could restrict rare-earth exports in response to the US AI-chip law."},
+  {"ticker": "OKTA", "change": "+4% (midday)", "why": "Cybersecurity stocks rose after Google disclosed a breach of its Gemini AI code, on bets companies will spend more on security."},
+  {"ticker": "FTNT", "change": "+2.6% (midday)", "why": "Fortinet gained with other cybersecurity names after the Google breach disclosure."},
+  {"ticker": "MU", "change": "-4.5%", "why": "Worst performer in the S&P 500 as chip stocks sold off; tied to growing Chinese memory-chip competition after the Pentagon removed rival CXMT from its list of Chinese military companies."},
+  {"ticker": "RDDT", "change": "-3.9%", "why": "Fell with communication-services stocks; no company-specific reason was reported."},
+  {"ticker": "GOOGL", "change": "-1.6%", "why": "Google said a hacker used an employee credential to copy code from two Gemini 4 AI models in a cloud testing environment on Dec. 24-25; it found no sign of access to customer or training data."},
+  {"ticker": "NVDA", "change": "-1.2%", "why": "Fell with chipmakers ahead of the AI-chip export law taking effect Jan. 1, which bars sales of its advanced chips to China."}
  ],
  "afterHours": [],
  "watchlist": [
-  {
-   "ticker": "AAPL",
-   "name": "Apple",
-   "close": null,
-   "change": null,
-   "news": "No company-specific news was reported. Apple remains the best-performing Magnificent Seven stock of 2026, up about 27% for the year through Dec. 24. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "close": null,
-   "change": null,
-   "news": "No company-specific news was reported; Microsoft was down slightly before the open with other big tech stocks. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "close": null,
-   "change": null,
-   "news": "Nvidia fell about 2% in the morning and lost roughly $75 billion in market value at the open after Trump said he will let the AI chip export bill, which tightens curbs on advanced-chip sales to China, become law without his signature. Chip stocks pared losses later in the day; the closing price could not be confirmed."
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "close": null,
-   "change": null,
-   "news": "Amazon was little changed around midday (about -0.1%). The Financial Times reported that security researchers got Amazon's AI health assistant to disclose internal information; Amazon said it has fixed the issue and that no customer data was breached. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "close": null,
-   "change": null,
-   "news": "Alphabet opened lower and was down about 1.3% at midday, as communication services was among the weakest sectors. It is on track for a losing year. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "close": null,
-   "change": null,
-   "news": "Meta opened lower and was down about 1.1% at midday with other communication services stocks; no company-specific news was reported. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "close": null,
-   "change": null,
-   "news": "Tesla was down about 2.8% at midday, one of the weaker megacaps, with no company-specific news reported. Its closing price could not be confirmed."
-  },
-  {
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "close": null,
-   "change": null,
-   "news": "No company-specific news was reported, and its move was not covered in the day's market wraps. Its closing price could not be confirmed."
-  }
+  {"ticker": "AAPL", "name": "Apple", "close": null, "change": null, "news": "No company-specific news was reported. Apple traded slightly lower during the day (about -0.1% to -0.3% around midday) but remains the best-performing Magnificent Seven stock of 2026. Its closing price could not be confirmed."},
+  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": null, "news": "Microsoft closed lower with other big tech stocks as AI worries and rising yields weighed (Reuters); it was down about 0.5% in late-morning trading. No company-specific news was reported, and the closing price could not be confirmed."},
+  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": "-1.2%", "news": "Nvidia fell about 1.2% and was a drag on the Dow as chip stocks sold off ahead of the AI-chip export law, which takes effect Jan. 1 and bars sales of its most advanced chips to China. The exact closing price could not be confirmed."},
+  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": null, "news": "No company-specific news was reported; Amazon was down about 0.5% in late-morning trading with other large tech stocks. Its closing price could not be confirmed."},
+  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": "-1.6%", "news": "Alphabet fell about 1.6%, the weakest of the Magnificent Seven and the biggest drag on communication services, after Google disclosed in an SEC filing that a hacker copied code from two Gemini 4 AI models. Google said it found no evidence that customer, user or training data was accessed or that the models were tampered with."},
+  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": null, "news": "No company-specific news was reported; Meta was down about 0.5% in late-morning trading as communication-services stocks fell. Its closing price could not be confirmed."},
+  {"ticker": "TSLA", "name": "Tesla", "close": null, "change": null, "news": "No company-specific news was reported; Tesla was roughly flat in late-morning trading ahead of its fourth-quarter delivery report in early January. Its closing price could not be confirmed."},
+  {"ticker": "JPM", "name": "JPMorgan Chase", "close": null, "change": null, "news": "No company-specific news was reported, and its closing price could not be confirmed. Rising long-term yields are a mixed signal for banks: they can widen lending margins but also lower the value of bonds banks hold."}
  ],
  "tomorrow": [
-  "Tuesday, Dec. 29: the Treasury auctions $44 billion of 7-year notes at 1 p.m. ET, the year's last coupon auction; weak demand could push yields, already near 5%, higher.",
-  "Technical watch: the S&P 500's 50-day moving average is expected to cross below its 200-day moving average around Tuesday, a 'death cross' that some traders read as a bearish signal.",
-  "Wednesday, Dec. 30: minutes of the Fed's December meeting, which should explain the quarter-point rate hike to a 4%-4.25% range and hint at whether more hikes are coming.",
-  "The AI chip export bill is expected to become law without Trump's signature around Jan. 2; watch for China's response, including possible limits on rare-earth exports, which could move chip and rare-earth stocks.",
-  "Any further US military action or Cuban response after Monday's strike, which could affect airlines, cruise lines and oil prices."
+  "Wednesday, Dec 30: minutes of the Fed's December meeting, which should show how many more rate hikes officials expect in 2027",
+  "Thursday, Dec 31: weekly jobless claims from the Labor Department; it is also the last trading day of 2026",
+  "Friday, Jan 1: US markets closed for New Year's Day; the AI-chip export law restricting China's access to advanced chips takes effect, so watch for a Chinese response such as rare-earth export limits",
+  "Any Cuban response to the US strikes and further attacks on shipping near the Strait of Hormuz, which could move oil prices",
+  "Whether the 10-year Treasury yield holds above 5%, a level that has pressured high-valued tech stocks"
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-  },
-  {
-   "title": "Yahoo Finance: Stock market today, Monday, Dec. 28 (live coverage)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
-  },
-  {
-   "title": "TheStreet Pro: Stock Market Today: December 28, 2026",
-   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
-  },
-  {
-   "title": "Raspberry Trades: Stock Market Today (Dec 28): Movers and Why They Moved",
-   "url": "https://raspberrytrades.com/stock-market-today"
-  },
-  {
-   "title": "TipRanks: Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump's Chip Bill Reversal",
-   "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
-  },
-  {
-   "title": "ABC News: Trump says he won't sign chip export control bill but will let it become law",
-   "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
-  },
-  {
-   "title": "Benzinga: Amazon Stock Dips: What's Going On?",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64460220/amazon-stock-dips-whats-going-on-2"
-  },
-  {
-   "title": "Business Upturn: US Stocks Edge Down in Quiet Monday Session",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stocks-edge-down-in-quiet-monday-session/"
-  },
-  {
-   "title": "Benzinga: Top strategist says the Magnificent 7 may have 'run its course'",
-   "url": "https://www.benzinga.com/markets/equities/26/12/64447048/every-market-moniker-has-a-half-life-top-strategist-says-the-magnificent-7-may-have-run-its-course-as-nvidia-tesla-alphabet-and-microsoft-slide-and-only-3-stocks-stay-in-the-green"
-  }
+  {"title": "Reuters via The Standard: S&P 500, Nasdaq end lower as AI worries, rising yields stir caution", "url": "https://www.thestandard.com.hk/finance/article/352645/SP-500-Nasdaq-end-lower-as-AI-worries-rising-yields-stir-caution"},
+  {"title": "AP via WPTF: Stocks close lower on Wall Street as another pullback in big tech shares weighs on market", "url": "https://www.wptf.com/2026/12/29/the-closing-bellstocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"},
+  {"title": "TheStreet Pro: Stock Market Today: December 29, 2026", "url": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"},
+  {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"},
+  {"title": "TipRanks: U.S. Stocks Close Lower amid Rising Treasury Yields and Renewed AI Worries", "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries"},
+  {"title": "Finimize: Chip Stocks Drag US Indexes Lower", "url": "https://finimize.com/content/chip-stocks-drag-us-indexes-lower"},
+  {"title": "Finimize: Moderna And IonQ Shares Rise On Separate News", "url": "https://finimize.com/content/moderna-and-ionq-shares-rise-on-separate-news"},
+  {"title": "Stock Titan: Stock Market Today Live, December 29, 2026", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"},
+  {"title": "Longbridge: Alphabet Slips on Gemini Hack, Cyber Stocks Rally", "url": "https://longbridge.com/en/news/309997679"},
+  {"title": "Slickcharts: Magnificent Seven Stocks (intraday quotes)", "url": "https://www.slickcharts.com/magnificent7"}
  ]
 }
