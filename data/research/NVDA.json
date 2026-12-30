@@ -1,23 +1,23 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Technology",
  "industry": "Semiconductors",
  "description": "Nvidia designs the graphics processing units (GPUs), networking gear and software that power AI data centers, gaming PCs and professional workstations. Most of its money now comes from its Compute & Networking segment, which sells data-center 'accelerated computing' systems to cloud companies and AI developers; its Graphics segment sells GeForce gaming chips and RTX workstation chips. It does not run its own factories; it designs the chips and outsources manufacturing.",
- "asOf": "Price is the close of Mon, Dec 28, 2026 (full session): $139.51, per a Dec 29 Motley Fool article on Yahoo Finance; the -1.64% change is calculated against the Dec 24 close of $141.83. Yahoo Finance's quote and historical-prices pages could not be fetched today, so the close was not checked on them, and no pre-market quote for Tue, Dec 29 was found. Market cap is estimated by scaling Yahoo's ~$3.403T value at the Dec 24 close to the Dec 28 price. P/E, forward P/E and dividend yield are recalculated at $139.51. Carried over from earlier files and not re-confirmed today: EPS ($8.88), beta, dividend, shares outstanding, the 52-week high and low, all financial-statement figures, Yahoo's analyst target mean ($231.21), peers, and month-end closes before December.",
- "price": 139.51,
- "change": -1.64,
- "marketCap": 3347.3,
+ "asOf": "Price is the close of Tue, Dec 29, 2026: $140.11, per a Dec 29 evening Benzinga article on Yahoo Finance ('fell over 1% on Tuesday to $140.11'); the -1.23% change is calculated against the Dec 28 close of $141.85, which Yahoo Finance's quote page (previous close) and three Dec 29 articles on Yahoo all show. Correction: yesterday's file used $139.51 for Dec 28, from a single article; that figure was wrong. Pre-market Wed, Dec 30: Nvidia was up about 0.2% (Reuters on Yahoo Finance, 3:15 AM PT); no exact pre-market price was found. Market cap is estimated by scaling Yahoo's intraday $3.358T (at $139.94, Dec 29 3:19 PM ET) to $140.11. EPS ($9.31, TTM) and the 52-week range are from Yahoo's quote page on Dec 29; P/E is recalculated at $140.11. Forward P/E and dividend yield are recalculated at $140.11 from earlier figures. WSJ pages could not be searched today. Carried over and not re-confirmed today: beta, dividend, shares outstanding, all financial-statement figures, peers, and month-end closes before December.",
+ "price": 140.11,
+ "change": -1.23,
+ "marketCap": 3362.1,
  "sharesOut": 24.15,
  "beta": 2.32,
  "dividendYield": 0.72,
  "week52High": 243.37,
  "week52Low": 118.25,
- "pe": 15.71,
- "forwardPe": 8.81,
- "eps": 8.88,
+ "pe": 15.05,
+ "forwardPe": 8.85,
+ "eps": 9.31,
  "financials": {
   "period": "Trailing 12 months to Oct 25, 2026 (Yahoo Finance key statistics). Operating income derived from Yahoo's 66.08% operating margin; equity derived from book value per share ($11.06) x shares outstanding; cash and debt as of the Oct 25, 2026 quarter. Operating cash flow was $158.86B (TTM) but an up-to-date TTM capital expenditure figure could not be confirmed, so fcf is null. Financial figures carried over unchanged from the Dec 25 file (not re-fetched Dec 29). Market cap = Yahoo's ~$3.403T at the Dec 24 close scaled to the Dec 28 close; EPS (TTM) $8.88, beta 2.32 and $1.00 dividend from Yahoo Finance's Dec 23 quote snapshot (not re-confirmed); P/E = Dec 28 close / $8.88; forward P/E rescaled from Yahoo's 7.93 (at $125.53) to the Dec 28 price; dividend yield = $1.00 / Dec 28 close.",
   "revenue": 361.81,
@@ -34,7 +34,7 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 231.21,
+  "targetMean": 233.39,
   "rating": "Strong Buy"
  },
  "history": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 139.51
+    "close": 140.11
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 139.51
+    "close": 140.11
    }
   ]
  },
  "news": [
   {
-   "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-   "source": "Yahoo Finance (Motley Fool)",
+   "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+   "summary": "US stock futures were muted before the Dec 30 open as tech shares steadied after two days of losses; Nvidia was up about 0.2% in pre-market trading."
+  },
+  {
+   "title": "Dan Ives Flags 'Black Cloud' Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell's Path To China",
+   "source": "Yahoo Finance",
    "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html",
-   "summary": "Nvidia closed at $139.51 on Dec 28, down about 25% in 2026, and CEO Jensen Huang will reportedly host an event for media and analysts at CES on Jan 5."
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-flags-black-cloud-042243068.html",
+   "summary": "Wedbush's Dan Ives called the Megaspeed controversy a 'black cloud' over the stock and expects more probes into how Blackwell chips reached China; Nvidia fell over 1% to $140.11, its third straight daily loss, and Sen. Cory Booker wants answers to 17 questions by Jan 3."
   },
   {
-   "title": "Dear Nvidia Stock Fans, Mark Your Calendars for January 1",
-   "source": "Yahoo Finance (Barchart)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nvidia-stock-fans-mark-191656347.html",
-   "summary": "The Export Controls Modernization Act, which bars Blackwell sales to China, takes effect Jan 1; consensus is still Strong Buy with a mean target near $228, while Seaport Research sees $100 as a possible floor."
-  },
-  {
-   "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
+   "title": "'NVIDIA Is Rigorous About Consistent Pricing,' Says Elon Musk, Pushing Back on Talk of a SpaceX Discount",
    "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
-   "summary": "Nvidia fell nearly 2% at Monday's open after Trump said he would let the export bill, which also restricts chipmaking-equipment exports and gives Congress more say over China chip sales, become law without his signature."
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html",
+   "summary": "Elon Musk said SpaceX pays the same price for Nvidia chips as everyone else, denying talk of a special discount on its reported big chip order; interim CEO Colette Kress is running the company during a board investigation."
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+   "title": "'Everyone Has a Tax Loss,' Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year",
    "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "summary": "The S&P 500 closed down 0.16% at 7,418.97 and the Nasdaq fell 0.4%; Nvidia lost about $75 billion of market value at the open before chip stocks pared losses in the afternoon."
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/everyone-tax-loss-says-jim-170229310.html",
+   "summary": "With the stock down about 24% in 2026 despite fast revenue growth, many holders are sitting on losses they can sell before year-end to cut their taxes, which can add selling pressure in late December."
   },
   {
-   "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here's Why",
-   "source": "Yahoo Finance (TipRanks)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/chip-stocks-sandisk-micron-nvidia-195605630.html",
-   "summary": "Besides the export law and the Cuba strike, reports that OpenAI missed its fourth-quarter revenue targets raised doubts about AI spending; TipRanks' average Nvidia target is $217.36."
+   "title": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bargain-stock-market-153303750.html",
+   "summary": "A 24/7 Wall St. piece notes Nvidia closed Dec 28 at $141.85, down 23.65% this year, and cites 50 analysts at Buy or better with a mean target of $233.39."
   }
  ],
  "peers": [
@@ -200,8 +200,36 @@
  ],
  "sources": [
   {
-   "title": "Yahoo Finance (Motley Fool): Should You Buy Nvidia Stock Before Jan. 5? (Dec 28 close $139.51; CES event Jan 5)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html"
+   "title": "Yahoo Finance (Benzinga): Dan Ives Flags 'Black Cloud' Over NVDA Stock Ahead Of CES 2027 (Dec 29 close $140.11)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-flags-black-cloud-042243068.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist (Dec 30 pre-market, Nvidia +0.2%)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+  },
+  {
+   "title": "Yahoo Finance: NVDA quote (Dec 29 snapshot: previous close $141.85, market cap, EPS $9.31, P/E, 52-week range, 1y target $233.39)",
+   "url": "https://finance.yahoo.com/quote/NVDA/"
+  },
+  {
+   "title": "Yahoo Finance: Elon Musk pushes back on SpaceX discount talk (Dec 29; Dec 28 close $141.85)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-rigorous-consistent-pricing-says-195544074.html"
+  },
+  {
+   "title": "Yahoo Finance: 'Everyone Has a Tax Loss,' Says Jim Cramer of NVIDIA (Dec 29; prior close $141.85)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/everyone-tax-loss-says-jim-170229310.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Is NVIDIA the Biggest Bargain in the Stock Market Right Now? (Dec 28 close $141.85, mean target $233.39)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bargain-stock-market-153303750.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
+  {
+   "title": "Yahoo Finance (TheStreet): Nvidia's biggest bull resets his stock price target for 2027 (Dec 25; Baird, Evercore, BofA, Tigress cuts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bull-resets-stock-181700858.html"
   },
   {
    "title": "Yahoo Finance: Stock market today, Monday Dec 28 (index closes, Nvidia at the open)",

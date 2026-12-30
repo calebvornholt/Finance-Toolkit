@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Written Tue Dec 29, 2026, about 7:40 a.m. ET, before the open. Price: Mon Dec 28 close of $729.11 (-1.06%) from the Yahoo Finance quote page; pre-market today $727.28 (-0.25%) at 7:31 a.m. ET. Refreshed today: price, mean target ($840.88, Yahoo quote page 1y target), news, catalysts. Carried over (not re-confirmed today; Yahoo analysts page could not be opened): rating counts and 63-analyst count (24/7 Wall St. on Yahoo, Dec 22), low $685 and high $1,050 targets (Yahoo quote page, Dec 16-21) and the list of analyst moves (no new META rating or target changes dated Dec 28-29 were found).",
- "price": 729.11,
+ "asOf": "Written Wed Dec 30, 2026, before the open. Price: Tue Dec 29 close of $720.93 (-1.12%) from Zacks on Yahoo Finance (24/7 Wall St. on Yahoo gave $722.07, -0.97%); no Dec 30 pre-market quote was found. Refreshed today: price, news, bear points (legal tally), catalysts (Feb 9 congressional hearing). Carried over (not re-confirmed today; Yahoo quote and analysts pages could not be opened): mean target $840.88 (Yahoo quote page, Dec 28-29), rating counts and 63-analyst count (24/7 Wall St. on Yahoo, Dec 22), low $685 and high $1,050 targets and the list of analyst moves. No new META rating or target changes dated Dec 29-30 were found.",
+ "price": 720.93,
  "sentiment": "Bullish",
- "oneLine": "Almost all analysts rate Meta a Buy and the average target of $840.88 is about 15% above the Dec 28 close of $729.11, but the stock slipped 1.06% Monday with other big tech names after a US strike on Cuba and new AI-chip curbs, and worries about negative free cash flow from AI spending, paused buybacks and regulatory fights remain.",
+ "oneLine": "Almost all analysts rate Meta a Buy and the average target of $840.88 is about 17% above the Dec 29 close of $720.93, but the stock has fallen two days in a row with other big tech names, and worries about negative free cash flow from AI spending, a legal bill that could reach $45.8 billion and regulatory fights remain.",
  "targets": {
   "low": 685.0,
   "mean": 840.88,
@@ -22,8 +22,8 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analyst support is strong: a Dec 22 Yahoo Finance (24/7 Wall St.) article counted 10 Strong Buy, 45 Buy, 6 Hold and 1 Sell rating, and Yahoo's average 12-month price target of $840.88 (range $685 to $1,050) is about 15% above the Dec 28 close of $729.11. A price target is an analyst's estimate of where the stock could trade in a year.",
-  "Momentum is still positive despite Monday's dip: the stock fell 1.06% to $729.11 on Dec 28 as Meta, Alphabet and chip stocks opened lower after a US strike on Cuba and a new AI-chip export law (Investopedia on Yahoo), but it is still about 15% above the end-of-November close of $633.47 and up about 10.5% for 2026. To beat its 2013 December gain and post its best December in 13 years it now needs to close above roughly $736.41 on Dec 31, about 1% higher. The trailing P/E (price divided by the last 12 months of earnings per share) is 24.88 on Yahoo, below its 10-year average of 25.6 (The Motley Fool, Dec 26), and TIKR puts it at about 20.5 times estimated 2027 earnings. RBC named Meta a 2027 'Best Idea' on Dec 21, and Q3 revenue grew 26% to $64.6 billion.",
+  "Analyst support is strong: a Dec 22 Yahoo Finance (24/7 Wall St.) article counted 10 Strong Buy, 45 Buy, 6 Hold and 1 Sell rating, and Yahoo's average 12-month price target of $840.88 (range $685 to $1,050) is about 17% above the Dec 29 close of $720.93. A price target is an analyst's estimate of where the stock could trade in a year.",
+  "Momentum has cooled but is still positive for the month: the stock fell 1.06% on Dec 28 and another 1.12% to $720.93 on Dec 29 (Zacks on Yahoo) as tech sold off, with the Nasdaq down 0.6% on Dec 29 on rising Treasury yields and Alphabet's Gemini hack disclosure. Even so, it is about 14% above the end-of-November close of $633.47 and up about 9% for 2026. To beat its 2013 December gain and post its best December in 13 years it would need to close above roughly $736.41 on Dec 31, about 2% higher. The trailing P/E (price divided by the last 12 months of earnings per share) is about 24.6, below its 10-year average of 25.6 (The Motley Fool, Dec 26); Zacks puts the forward P/E at 25.07 and TIKR at about 20.5 times estimated 2027 earnings. RBC named Meta a 2027 'Best Idea' on Dec 21, and Muse averaged 9.2 million daily users so far in December, up from 2.7 million in October (TIKR, Dec 27).",
   "The main concern is cash and the cost of AI. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its $32.8 billion of operating cash, and TIKR (Dec 29) says analysts expect free cash flow to swing from $43.6 billion in 2025 to about -$49.3 billion in 2027 and stay negative (about -$19.8 billion) in 2028; the TIKR author rates the stock a Hold until there is a clearer path back to positive cash flow. On Dec 22 KeyBanc cut its target to $880 from $905 over rising Muse serving costs, and Wells Fargo cut to $900 from $995 on Dec 14. Meta bought back no stock in the first nine months of 2026. Regulators in India, the UK and Brazil are examining whether Meta shut rival AI assistants out of WhatsApp, and a Dutch court ordered Meta to halt smart-glasses sales in the Netherlands (Meta plans to appeal)."
  ],
  "bull": {
@@ -32,8 +32,8 @@
    "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
    "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
    "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
-   "Valuation is not stretched: a trailing P/E of 24.88 at the Dec 28 close (Yahoo), about 20.5 times estimated 2027 earnings (TIKR, Dec 29), versus a 10-year average P/E of 25.6 (The Motley Fool, Dec 26), and the average target of $840.88 implies roughly 15% upside.",
-   "The Muse AI agent reached 5.2 million daily users at the end of November, up from 3.5 million at the start of the month (The Motley Fool, Dec 26), passed 10 million U.S. and Canadian signups, and has launched in India, WhatsApp's biggest market; RBC cites Muse adoption in naming Meta a 2027 Best Idea."
+   "Valuation is not stretched: a trailing P/E of about 24.6 at the Dec 29 close, about 20.5 times estimated 2027 earnings (TIKR, Dec 29), versus a 10-year average P/E of 25.6 (The Motley Fool, Dec 26), and the average target of $840.88 implies roughly 17% upside.",
+   "The Muse AI agent is growing fast: it averaged 9.2 million daily users so far in December, up from 2.7 million in October, and Meta is reportedly in talks to link Muse to Amazon's store, with Zuckerberg planning a fee on the transactions it helps complete (TIKR on Yahoo, Dec 27); RBC cites Muse adoption in naming Meta a 2027 Best Idea."
   ]
  },
  "bear": {
@@ -42,7 +42,7 @@
    "2026 capex guidance is $135-145 billion, nearly double 2025's $72.2 billion.",
    "Q3 free cash flow was negative $2.12 billion versus positive $10.63 billion a year earlier, analysts expect about -$49.3 billion in 2027 and -$19.8 billion in 2028 (TIKR, Dec 29), and Meta did no buybacks in the first nine months of 2026, versus $26.2 billion a year earlier.",
    "Total debt including leases rose to $114.84 billion from $51.06 billion a year earlier.",
-   "A $9.89 billion legal charge tied to a settlement with 52 state attorneys general cut Q3 operating margin to 20%, and payments could total up to about $18.59 billion.",
+   "Legal costs could be far bigger than reserves: GuruFocus (Dec 29) tallies 2026 fines, awards and settlements of up to $45.8 billion, led by a $25 billion New Mexico privacy penalty Meta plans to appeal, versus $19.9 billion set aside; the 52-state attorneys general teen-safety deal alone could cost up to $18.6 billion over 10 years.",
    "KeyBanc estimates Muse's cost to serve rose about seven-fold and cut its 2028 EPS estimate by 12%, India's competition regulator is reviewing a complaint that Meta blocked rival AI assistants on WhatsApp, and a Dutch court ordered a halt to smart-glasses sales in the Netherlands, with fines of €100,000 a day from Jan 18, 2027 if the issue is not resolved (Gene Munster sees little to no impact)."
   ]
  },
@@ -113,13 +113,37 @@
   }
  ],
  "catalysts": [
-  "Year-end trading (Dec 29-31): after Monday's 1.06% drop to $729.11, Meta needs to close above roughly $736.41 on Dec 31 to beat its 2013 December gain (24/7 Wall St., Dec 24); markets are also watching fallout from the US strike on Cuba, the new AI-chip export law, and Fed meeting minutes due this week.",
+  "Year-end trading (Dec 30-31): after falling to $720.93, Meta needs to close above roughly $736.41 on Dec 31 to beat its 2013 December gain (24/7 Wall St., Dec 24); markets are also watching the Fed meeting minutes due Dec 30 and rising Treasury yields.",
   "Meta's Q4 2026 earnings, expected Jan 27, 2027, including results against the $73-76 billion revenue guidance and the 2027 capex and expense budget, which will show how long free cash flow stays negative.",
   "Muse AI agent revenue and serving costs, plus Meta's plan to use Muse chats for ad targeting starting no earlier than March 31, 2027.",
   "Decisions by India's Competition Commission, the UK regulator and Brazil on rival AI assistants' access to WhatsApp, plus Meta's appeal of the Dutch smart-glasses sales ban (fines of €100,000 a day from Jan 18, 2027 if it does not comply).",
-  "Legal cases including the Santa Clara County scam-ads lawsuit and payments under the state attorneys general settlement."
+  "Legal cases, including the appeal of the $25 billion New Mexico privacy penalty and payments under the state attorneys general settlement, plus a Feb 9, 2027 House Energy and Commerce hearing on AI rules where Mark Zuckerberg is due to testify."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Zacks): Meta Platforms (META) Registers a Bigger Fall Than the Market (Dec 29 close $720.93, -1.12%; forward P/E 25.07; estimates)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30; META $722.07, -0.97%)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve (Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Amazon Reportedly Wants a 'Fair Fee' From Meta's and OpenAI's Shopping Agents (Dec 27)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-reportedly-wants-fair-fee-160950910.html"
+  },
+  {
+   "title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29 index moves)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"
+  },
   {
    "title": "Yahoo Finance: META quote (Dec 28, 2026 close $729.11, -1.06%; pre-market Dec 29; 1y target $840.88)",
    "url": "https://finance.yahoo.com/quote/META?webview=1"

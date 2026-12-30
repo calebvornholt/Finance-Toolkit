@@ -1,12 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NASDAQ",
- "asOf": "Dec 24, 2026 close ($466.63), carried over: Yahoo Finance's quote and history pages only showed older cached copies this morning (Tue, Dec 29, about 7:40 a.m. ET), so Monday's Dec 28 close and any pre-market quote could not be confirmed (an Investopedia report on Yahoo Finance said MSFT fell early Monday, no figure given). Targets and rating split are carried over from the Dec 28 file (Yahoo Finance quote page and Dec 22 articles). No new broker rating changes for Dec 28-29 could be confirmed on Yahoo Finance or WSJ.",
- "price": 466.63,
+ "asOf": "$463.73, the price given in a 24/7 Wall St. article on Yahoo Finance before the open on Dec 29 (taken to be the Dec 28 close); written before the open Dec 30, and the Dec 29 close could not be confirmed. Targets and rating split are carried over from the Dec 29 file (Yahoo Finance quote page and Dec 22 articles); the Dec 29 24/7 Wall St. article cites the same $635.32 average, while a Dec 29 Barchart piece cites a mean above $626 and a $440-$750 range from a different data set. New moves: Wells Fargo (Buy, $750), Bernstein ($722) and Goldman Sachs ($700) were cited in the Dec 29 24/7 Wall St. article; the date shown is the article date, as the notes' exact dates were not given.",
+ "price": 463.73,
  "sentiment": "Bullish",
- "oneLine": "Analysts stay strongly positive: none of the 58 covering Microsoft rate it Sell and the average target of about $635 is roughly 36% above the last confirmed close of $466.63, but the stock is down about 3.5% for 2026 as investors weigh heavy AI spending, and Monday's market dip after the U.S. strike on Cuba added near-term caution.",
+ "oneLine": "Analysts stay strongly positive: none of the 58 covering Microsoft rate it Sell, the average target of about $635 is roughly 37% above the recent $463.73 price, and Wells Fargo's Street-high $750 target was highlighted Dec 29, but the stock is down about 3% for 2026 as investors weigh heavy AI spending and slipping cloud margins.",
  "targets": {
   "low": 440,
   "mean": 635.32,
@@ -23,16 +23,16 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 36% above the Dec 24 close of $466.63, and even the lowest target ($440) is only about 6% below the price. JPMorgan added the stock to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Citi trimmed its target to $650 from $680 but kept a Buy rating.",
+  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells, as tallied in Dec 22 articles from 24/7 Wall St. and Benzinga on Yahoo Finance. The average 12-month price target on Yahoo Finance, about $635, is roughly 37% above the recent $463.73 price, and even the lowest target ($440) is only about 5% below it. A Dec 29 24/7 Wall St. article highlights Wells Fargo's Buy rating and Street-high $750 target, with Bernstein at $722 and Goldman Sachs at $700; JPMorgan added the stock to its Analyst Focus List, Morgan Stanley named it its top large-cap software pick for 2027 with a $650 target, and Citi trimmed its target to $650 from $680 but kept a Buy rating.",
   "The worry is cost and timing, not demand. A Dec 27 TIKR article on Yahoo Finance notes revenue grew 19%, Azure 48% and the backlog of signed contracts 73% to $677 billion, yet capital spending (capex, money spent on data centers and equipment) more than doubled and quarterly free cash flow fell 27% to $18.6 billion. A Dec 27 TheStreet piece asks whether companies will keep paying $360 a year per worker for Copilot when daily workplace AI use is still low.",
-  "New risks are piling up around year-end. A Dec 27 Simply Wall St article says a Trump administration memo ordered a 45-day review of white-collar offshoring tied to federal contracts, which could affect Microsoft's eligibility for some government work. On Monday, Dec 28, stocks fell after the U.S. strike on Cuba and as an AI-chip export bill to China became law; Investopedia's coverage on Yahoo Finance said Microsoft also slipped early. A Dec 28 Zacks article notes the shares are down 3.5% for 2026 (better than the software industry's 12.1% drop) and trade at about 25.9 times trailing earnings, and Zacks rates the stock only a Hold. The last confirmed close, $466.63 on Dec 24, is about 17% below the 52-week high."
+  "New risks are piling up around year-end. A Dec 27 Simply Wall St article says a Trump administration memo ordered a 45-day review of white-collar offshoring tied to federal contracts, which could affect Microsoft's eligibility for some government work. The stock slipped to about $463.73 after the Dec 28 market dip following the U.S. strike on Cuba, and the Nasdaq fell another 0.6% on Dec 29 as Micron led a tech sell-off. A Dec 29 Barchart piece notes the shares have bounced about 10% from their Dec 15 low near $422 but says the chart has not yet confirmed a turnaround. The shares are down about 3.3% for 2026 and about 17% below the 52-week high, and Zacks rates the stock only a Hold."
  ],
  "bull": {
   "thesis": "Booming Azure cloud and AI demand, backed by a huge contracted backlog, should drive strong earnings growth.",
   "points": [
    "Fiscal Q1 2027 revenue rose 18.8% to $92.28 billion, beating the $90.75 billion estimate; adjusted EPS was $4.89 vs. $4.72 expected.",
    "Azure revenue grew 48%, and management guided to 49%-50% growth (in constant currency) and total revenue of $96-$97.1 billion for the December quarter.",
-   "Commercial remaining performance obligation (contracted revenue not yet recognized) rose 73% to $677 billion.",
+   "Commercial remaining performance obligation (contracted revenue not yet recognized) rose 73% to $677 billion, which Wells Fargo cites in support of its Street-high $750 target (24/7 Wall St., Dec 29).",
    "Microsoft Cloud revenue rose 30% to $63.9 billion, and daily Copilot users grew nearly 50% from the prior quarter and more than fivefold from a year earlier.",
    "Microsoft keeps returning cash: the quarterly dividend rose 8% to $0.98 a share, $37.7 billion remains on a $60 billion buyback plan, and operating cash flow grew 29% to $58 billion last quarter (Zacks, Dec 28)."
   ]
@@ -48,6 +48,30 @@
   ]
  },
  "moves": [
+  {
+   "date": "2026-12-29",
+   "firm": "Wells Fargo",
+   "action": "Reiterated (Street-high target)",
+   "rating": "Buy",
+   "target": "$750",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"
+  },
+  {
+   "date": "2026-12-29",
+   "firm": "Bernstein",
+   "action": "Reiterated target",
+   "rating": "Not stated",
+   "target": "$722",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"
+  },
+  {
+   "date": "2026-12-29",
+   "firm": "Goldman Sachs",
+   "action": "Reiterated target",
+   "rating": "Not stated",
+   "target": "$700",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"
+  },
   {
    "date": "2026-12-18",
    "firm": "Citi",
@@ -89,6 +113,22 @@
   "Results of the 45-day federal offshoring review, fallout from the new AI-chip export law and the U.S.-Cuba strike on tech stocks, plus news on AI partners such as OpenAI"
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here (price $463.73)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): Why Microsoft Stock Could Be the Top Dow Name to Bet on for a Bounce in 2027",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-stock-could-top-165004382.html"
+  },
+  {
+   "title": "Yahoo Finance (Investopedia): S&P 500 Today: What Investors Need to Know Before the Stock Market Opens (Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-142857506.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
   {
    "title": "Yahoo Finance (Zacks): Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
    "url": "https://finance.yahoo.com/markets/stocks/articles/dividends-buybacks-keep-microsoft-stock-135200129.html"

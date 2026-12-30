@@ -1,123 +1,158 @@
 {
- "date": "2026-12-29",
- "asOf": "Tue, Dec 29, 2026, written about 7:50 a.m. ET, before the open. Futures are the latest pre-market readings found: TradingKey (published about 6:41 a.m. ET) for the index futures, with earlier 5:00-5:30 a.m. readings from Bloomberg (via PreMarket Daily) and TipRanks noted where they differ. The 10-year yield, WTI and gold are Bloomberg early-Tuesday quotes via PreMarket Daily; Brent is from TipRanks at 5:30 a.m. ET. Index levels, VIX and bitcoin are Monday, Dec 28 closing values from Yahoo Finance (via yesterday's after-the-bell data). No sector performance figures could be confirmed for Monday, so the sector list is empty. Yahoo Finance's own live pages for this morning could not be loaded, so Yahoo headlines and movers are the latest Yahoo Finance stories from Dec 28-29.",
- "headline": "Stock futures are edging lower in thin holiday trading as chip stocks stay under pressure from the new AI-export law, the 10-year Treasury yield climbs to about 5.08% and investors look ahead to Wednesday's Fed minutes, while Cuba has so far not retaliated for Monday's U.S. strike.",
+ "date": "2026-12-30",
+ "asOf": "Wed, Dec 30, 2026, written a little after 8 a.m. ET, before the open. Index futures are from Yahoo Finance's live blog (about 7:35 a.m. ET), with Reuters' 5:46 a.m. ET readings (via Yahoo Finance) noted where they differ. Index closes, Russell 2000 and VIX are Tuesday, Dec 29 closing values from Yahoo Finance and Benzinga. The 10-year yield is the Tuesday close (PreMarket Daily) with an early-Wednesday reading; oil is Reuters' late-Tuesday quote (7:49 p.m. ET) via Yahoo Finance; gold and bitcoin are early-Wednesday quotes from Benzinga and Yahoo Finance. Sector figures are Tuesday's S&P 500 sector moves reported by Benzinga; only six sectors were available. Watchlist moves are the latest closes found by the ticker research (some are Dec 28 closes or estimates; see each stock's research page).",
+ "headline": "Futures are steady to slightly higher after two down days, with cybersecurity stocks jumping on Alphabet's Gemini code theft and the Nasdaq-100 leading, as investors wait for this afternoon's Fed minutes with the 10-year Treasury yield holding near 5.07% and traders pricing an 85% chance of a January rate hike.",
  "overview": [
-  "U.S. stock futures are slightly lower this morning: S&P 500 futures are down about 0.15%, Dow futures about 0.19% (roughly 97 points) and Nasdaq-100 futures about 0.34%, according to TradingKey. The picture has shifted overnight, because Bloomberg readings near 5 a.m. ET showed Nasdaq-100 futures up 0.2%, so the direction is not settled. On Monday the S&P 500 fell 0.16% to 7,418.97, the Nasdaq Composite 0.38% to 25,090.63 and the Dow 0.11% to 50,481.92, ending a three-day winning streak, after the U.S. strike on Cuba and President Trump's decision to let the AI-chip export bill become law without his signature. Investors are somewhat relieved that Cuba has not yet retaliated, and Asian markets rose overnight, with Japan's Nikkei up 1.35% and European stocks heading for an eighth straight gain, per TipRanks. Trading volume is expected to stay light in this holiday-shortened week, which ends with markets closed Friday for New Year's Day.",
-  "The main pressure point this morning is the bond market. The 10-year Treasury yield rose to about 5.08% early Tuesday from 5.04% at Monday's close, according to Bloomberg via PreMarket Daily; higher yields make borrowing more expensive and make bonds more competitive with stocks. The Fed raised rates at its Dec 8-9 meeting, and money markets expect at least two more quarter-point hikes in 2027 because core PCE inflation, the Fed's preferred gauge, was 3.4% in November. The minutes of that December meeting come out Wednesday and could show how many officials want more hikes. Today the Treasury auctions $44 billion of 7-year notes at 1 p.m. ET, the year's last coupon auction (a sale of interest-paying government debt), and weak demand could push yields higher still. No major U.S. economic reports are scheduled for today.",
-  "Chipmakers are again leading the declines: Intel, Micron, AMD and SanDisk are each down about 1% pre-market, per TradingKey, as the Export Controls Modernization Act, which bars sales of Nvidia's Blackwell chips to China, takes effect Jan 1. Nvidia closed Monday at $139.51, down 1.64% and roughly 25% lower for 2026, and Tesla fell 1.95% Monday ahead of its fourth-quarter delivery report. Quantum-computing stocks are bucking the trend: IonQ is up nearly 7% pre-market on news it will join the S&P MidCap 400 index, with Rigetti up more than 4% and D-Wave more than 3%. Oil is higher, with WTI up about 1.3% to around $81 and Brent near $91, after reports of attacks on two more tankers in the Strait of Hormuz. Gold is up about 0.7% to roughly $3,619 an ounce, recovering part of Monday's 1% drop, a reminder that 'safe-haven' assets do not always move together."
+  "U.S. stock futures are calm this morning: S&P 500 futures are up about 0.15%, Nasdaq-100 futures about 0.5% and Dow futures roughly flat, according to Yahoo Finance's live blog; Reuters' earlier 5:46 a.m. reading had the S&P flat and the Nasdaq-100 up 0.3%. On Tuesday the S&P 500 fell 0.34% to 7,393.40, the Nasdaq Composite 0.61% to 24,936.33 and the Dow 0.05% to 50,455.94, a second straight loss led by Micron and other chip stocks and by Alphabet after it disclosed a theft of AI model code. That slide also triggered a 'death cross' on the S&P 500, a chart signal where the 50-day moving average dips below the 200-day average (about 7,394 vs. 7,399, per Benzinga). Tech is steadying this morning, and an LPL strategist told Reuters that chips and tech are showing signs of 'capitulation', meaning sellers may be exhausted. Trading volume is expected to stay thin: Thursday is the last trading day of 2026 and markets are closed Friday for New Year's Day.",
+  "The main event is the release of minutes from the Fed's Dec 8-9 meeting at 2 p.m. ET. The Fed raised its target rate to 4.00%-4.25% at that meeting, and traders now see roughly an 84%-85% chance of another quarter-point hike in January and about 0.56 percentage point of hikes in 2027, according to CME FedWatch data cited by Reuters. The 10-year Treasury yield closed Tuesday at 5.07% and was about 5.08% early Wednesday, roughly 0.9 point higher than at the start of the year; higher yields raise borrowing costs and make high-valued growth stocks less attractive. The dollar index is near a 22-month high at about 106.8 and on track for a gain of nearly 9% this year, its best in over a decade, while the euro is heading for its worst year since 2015. Data this morning is light: the Chicago PMI (a survey of Midwest factory and business activity) at 9:45 a.m. ET and government oil inventory figures at 10:30 a.m. ET.",
+  "Leadership is shifting within tech. Cybersecurity stocks are jumping before the bell, with Okta up 4.3%, Zscaler 3.7%, CrowdStrike 3.6%, Palo Alto Networks 3.4% and Fortinet 3.2%, as Google's disclosure that a hacker stole code from two Gemini 4 AI models put AI-driven attacks in focus; Alphabet itself is down about 0.5% pre-market. Broadcom is up about 1.1% after reports that it will lend Oracle nearly $16 billion to buy custom chips being built for OpenAI, a sign of how creative AI financing has become. On Tuesday energy was the best sector (+1.3%) while communication services (-0.84%) and tech (-0.62%) lagged, and Moderna jumped about 6.9% after an appeals court spared it a possible $1.3 billion patent payment. Oil has fallen four sessions in a row, with Brent below $90, as an industry report showed a large U.S. crude stockpile build, and Xerox fell about 7% after a 140% one-month run driven by the 'print it on paper' cybersecurity trade."
  ],
  "indices": [
   {
    "name": "S&P 500",
-   "value": "7,418.97 (Mon close)",
-   "change": "Futures about -0.15% pre-market (Mon close -0.16%)"
+   "value": "7,393.40 (Tue close)",
+   "change": "-0.34% Tue; futures +0.15%"
   },
   {
    "name": "Nasdaq Composite",
-   "value": "25,090.63 (Mon close)",
-   "change": "Nasdaq-100 futures about -0.34% pre-market (Mon close -0.38%)"
+   "value": "24,936.33 (Tue close)",
+   "change": "-0.61% Tue; Nasdaq-100 futures +0.5%"
   },
   {
    "name": "Dow Jones",
-   "value": "50,481.92 (Mon close)",
-   "change": "Futures about -0.19% (-97 points) pre-market (Mon close -0.11%)"
+   "value": "50,455.94 (Tue close)",
+   "change": "-0.05% Tue; futures about flat"
   },
   {
    "name": "Russell 2000",
-   "value": "2,692.19 (Mon close)",
-   "change": "Mon close -0.34%; no pre-market futures figure confirmed"
+   "value": "2,686.33 (Tue close)",
+   "change": "-0.22% Tue; IWM ETF +0.19% pre-market"
   },
   {
    "name": "VIX",
-   "value": "15.43 (Mon close)",
-   "change": "+4.12% Monday"
+   "value": "15.55 (Tue close)",
+   "change": "+0.78%"
   },
   {
    "name": "10-year Treasury yield",
-   "value": "about 5.08%",
-   "change": "up about 4 basis points from 5.04% Monday close"
+   "value": "about 5.08% (early Wed)",
+   "change": "closed Tue at 5.07%, +0.03 pts"
   },
   {
    "name": "Oil (WTI)",
-   "value": "about $80.95-$81.02",
-   "change": "about +1.3%"
+   "value": "$78.68",
+   "change": "-0.3% (late Tue); Brent $88.90, -1.4%"
   },
   {
    "name": "Gold",
-   "value": "about $3,618.64/oz",
-   "change": "+0.7%"
+   "value": "about $3,551/oz",
+   "change": "+0.3%"
   },
   {
    "name": "Bitcoin",
-   "value": "about $48,715 (as of Monday's U.S. close)",
-   "change": "-1.84% Monday; no fresh morning quote confirmed"
+   "value": "about $48,650",
+   "change": "+0.7%"
   }
  ],
- "sectors": [],
+ "sectors": [
+  {
+   "name": "Energy",
+   "change": 1.3
+  },
+  {
+   "name": "Materials",
+   "change": 0.22
+  },
+  {
+   "name": "Health Care",
+   "change": 0.2
+  },
+  {
+   "name": "Technology",
+   "change": -0.62
+  },
+  {
+   "name": "Real Estate",
+   "change": -0.69
+  },
+  {
+   "name": "Communication Services",
+   "change": -0.84
+  }
+ ],
  "yahoo": {
   "headlines": [
    {
-    "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-    "summary": "Yahoo Finance's Monday live blog: the S&P 500 closed down 0.16% at 7,418.97 and the Nasdaq fell 0.4%, with chip stocks paring losses in the afternoon after the worst post-Christmas open on record for the SPY and QQQ funds."
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
+    "summary": "Yahoo Finance's live blog has S&P 500 futures up 0.15% and Nasdaq-100 futures up 0.5% ahead of the Fed's December minutes, after the S&P 500 flashed a 'death cross' on Tuesday."
    },
    {
-    "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
-    "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html",
-    "summary": "The bill also restricts exports of chipmaking equipment and gives Congress more say over chip sales to China; Nvidia fell nearly 2% at Monday's open."
+    "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+    "summary": "Reuters reports futures near flat, cybersecurity stocks up 3%-4% pre-market and Alphabet down 0.5% after the theft of Gemini model code, with traders pricing an 85% chance of a January hike."
    },
    {
-    "title": "Dear Nvidia Stock Fans, Mark Your Calendars for January 1",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nvidia-stock-fans-mark-191656347.html",
-    "summary": "The Export Controls Modernization Act, which bars Blackwell chip sales to China, takes effect Jan 1; analysts' consensus on Nvidia is still Strong Buy, while one firm sees $100 as a possible floor."
+    "title": "Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html",
+    "summary": "Okta, Zscaler, CrowdStrike, Palo Alto and Fortinet rose 3%-4% before the bell; Wells Fargo named CrowdStrike its top 2027 cybersecurity pick, while Mizuho warned valuations are stretched."
    },
    {
-    "title": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-nio-fall-5-ev-195740263.html",
-    "summary": "24/7 Wall St. says EV stocks fell broadly Monday, with Tesla down about 2% and consensus at 479,600 Tesla deliveries for the quarter versus 418,227 a year earlier."
+    "title": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+    "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html",
+    "summary": "The dollar index sits near 106.8 and is set for an annual gain of nearly 9%, its biggest in over a decade, on expectations of more Fed tightening."
    },
    {
-    "title": "Opinion: A Capex Slowdown 'Actually Ironically Benefits the Spenders.' Microsoft and Meta Holders Could Win",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-slowdown-actually-ironically-073657956.html",
-    "summary": "Argues that big AI spenders like Meta, which analysts expect to swing to about -$49.3 billion of free cash flow in 2027, would benefit if AI spending slowed."
+    "title": "Oracle secures $16bn Broadcom loan for OpenAI chips",
+    "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
+    "summary": "Oracle arranged to borrow nearly $16 billion from Broadcom to buy OpenAI's custom 'Jalapeño' chips and lease the capacity back to OpenAI, adding to scrutiny of its $638 billion backlog and heavy spending."
    },
    {
-    "title": "Should You Buy Nvidia Stock Before Jan. 5?",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/buy-nvidia-stock-jan-5-113701448.html",
-    "summary": "Nvidia closed at $139.51 on Dec 28, down about 25% in 2026, and CEO Jensen Huang will reportedly host an event for media and analysts at CES on Jan 5."
+    "title": "Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
+    "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html",
+    "summary": "Brent slipped below $90 and WTI extended a four-session slide of more than 6% after an industry estimate showed U.S. crude inventories rose 8.5 million barrels last week."
    }
   ],
   "movers": [
    {
-    "ticker": "RIVN",
-    "change": "about -5% (Mon)",
-    "note": "EV stocks retreated before Q4 delivery reports (24/7 Wall St. on Yahoo Finance)"
+    "ticker": "OKTA",
+    "change": "+4.3%",
+    "note": "Pre-market; cybersecurity rally after Google's Gemini code theft"
    },
    {
-    "ticker": "NIO",
-    "change": "about -5% (Mon)",
-    "note": "Same EV sell-off ahead of delivery reports"
+    "ticker": "ZS",
+    "change": "+3.7%",
+    "note": "Pre-market; part of the cybersecurity rally"
    },
    {
-    "ticker": "TSLA",
-    "change": "-1.95% (Mon close)",
-    "note": "Tech sell-off; Q4 delivery report due early January"
+    "ticker": "CRWD",
+    "change": "+3.6%",
+    "note": "Pre-market; named Wells Fargo's top 2027 cybersecurity pick"
    },
    {
-    "ticker": "NVDA",
-    "change": "-1.64% (Mon close)",
-    "note": "AI-chip export law takes effect Jan 1"
+    "ticker": "PANW",
+    "change": "+3.4%",
+    "note": "Pre-market; Wedbush and Mizuho see AI threats lifting security budgets"
    },
    {
-    "ticker": "META",
-    "change": "-1.06% (Mon close)",
-    "note": "Big tech fell with chip stocks after the Cuba strike"
+    "ticker": "FTNT",
+    "change": "+3.2%",
+    "note": "Pre-market; cybersecurity rally"
    },
    {
-    "ticker": "AAPL",
-    "change": "about -0.5% (Mon close)",
-    "note": "Lawmakers warn China chip curbs could raise Taiwan risk; still top Magnificent Seven stock of 2026"
+    "ticker": "AVGO",
+    "change": "+1.1%",
+    "note": "Pre-market; reported $16 billion loan to Oracle for OpenAI chips"
+   },
+   {
+    "ticker": "GOOGL",
+    "change": "-0.5%",
+    "note": "Pre-market; hacker stole code from two Gemini 4 AI models"
+   },
+   {
+    "ticker": "MRNA",
+    "change": "+6.9%",
+    "note": "Tuesday; appeals court spared it a possible $1.3 billion patent payment"
    }
   ]
  },
@@ -125,272 +160,287 @@
   {
    "ticker": "AAPL",
    "name": "Apple",
-   "change": "Mon close $344.06 (about -0.5%); no pre-market quote found",
-   "news": "Apple slipped Monday but remains up about 27% in 2026, the best of the 'Magnificent Seven.' Monness Crespi Hardt rates it Buy with a $360 target, expecting big Siri AI upgrades in 2027, while some investors worry about a valuation near 36-38 times earnings. U.S. lawmakers warned that tighter chip-export limits could provoke a Chinese move against Taiwan, a risk for Apple's chip suppliers."
+   "change": "-0.55% (Dec 28 close, $343.76)",
+   "news": "Apple is in focus after the Pentagon removed Chinese memory maker CXMT from its military blacklist, which could give Apple another memory supplier and more bargaining power as memory costs rise. No analyst rating changes were found. A Dec 29 closing price could not be confirmed; Apple traded slightly lower on Tuesday."
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "change": "About -0.6% Monday (Goodreturns); Dec 28 close not confirmed on Yahoo Finance (last confirmed close $466.63 on Dec 24)",
-   "news": "Microsoft fell with other big tech stocks Monday. A Dec 28 Zacks piece notes it raised its dividend 8% to $0.98 a share and has $37.7 billion left in buybacks, but expects December-quarter capital spending above $50 billion. Investors want proof that AI spending pays off when it reports in late January."
+   "change": "-0.62% (latest confirmed close, $463.73)",
+   "news": "A Dec 29 article on Yahoo Finance highlighted Wells Fargo's Street-high $750 target, while Bernstein ($722) and Goldman Sachs ($700) reiterated their targets. The stock is down about 10% over three months as AI spending worries and rising yields weigh on big tech. A Dec 29 close could not be confirmed."
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "change": "Mon close $139.51 (-1.64%); chip peers about -1% pre-market",
-   "news": "The AI-chip export law, which bars Blackwell sales to China, takes effect Jan 1, and Nvidia is down about 25% for 2026. CEO Jensen Huang will reportedly host an event for media and analysts at CES on Jan 5. Analysts' consensus remains Strong Buy, though Baird and Oppenheimer cut their views last week."
+   "change": "-1.23% Tue ($140.11); about +0.2% pre-market",
+   "news": "Nvidia fell with chip stocks Tuesday ahead of the AI-chip export law that takes effect Jan. 1, and Wedbush's Dan Ives warned of a 'black cloud' from probes into how its chips reach China. It is up about 0.2% pre-market as chip stocks steady. Baird recently cut its target to $154 from $200 with a Neutral rating."
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "change": "Dec 28 move not confirmed (last confirmed close $273.24 on Dec 23)",
-   "news": "Amazon is reportedly negotiating with Meta and OpenAI over the fees and data terms for letting their AI shopping agents use its store, which could affect its advertising income. The stock is up more than 20% this year, and U.S. holiday online sales rose 13.7%, the fastest since 2022."
+   "change": "-0.06% (Dec 28 close, $274.04); about flat Tue",
+   "news": "California is seeking up to $12.6 billion in a trial over claims Amazon pushed suppliers to raise prices at rival retailers. Amazon has also passed Verizon and AT&T as the most indebted U.S. company (about $271.9 billion) as it borrows for AI data centers. Mastercard data shows strong online holiday sales (+13.7%), a tailwind for its retail business."
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "change": "About -1.2% Monday (Goodreturns); Dec 28 close not confirmed on Yahoo Finance (last confirmed close $292.91 on Dec 24)",
-   "news": "Alphabet opened lower Monday with other AI stocks and is headed for its first losing year since 2022. A Dec 28 24/7 Wall St. piece counts 11 Strong Buy, 43 Buy and 7 Hold ratings and no Sells, but warns that heavy capital spending turned third-quarter free cash flow negative."
+   "change": "about -1.6% Tue (est. $285.50); about -0.5% pre-market",
+   "news": "Google disclosed in an SEC filing that a hacker used an employee credential on Dec 24-25 to copy code from two Gemini 4 AI models; it says no customer, user or training data was accessed. The stock is down about 0.5% pre-market after Tuesday's drop. CEO Sundar Pichai is set to testify at a Feb 9 House hearing on AI with other tech leaders."
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "change": "Mon close $729.11 (-1.06%); about -0.25% pre-market at 7:31 a.m. ET (Yahoo Finance)",
-   "news": "Meta slipped with big tech Monday but is still on track for its best December since 2013, needing about a 1% gain by Thursday to beat it. A Dec 29 opinion piece notes analysts expect its free cash flow to turn sharply negative in 2027 because of AI spending."
+   "change": "-1.12% Tue ($720.93)",
+   "news": "Meta fell more than the market Tuesday. A Yahoo Finance article tallied about $45.8 billion of potential legal exposure, about 2.3 times its $19.9 billion reserve. Mark Zuckerberg is also expected at the Feb 9 House AI hearing."
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
-   "change": "Mon close $385.83 (-1.95%); no pre-market quote found",
-   "news": "Tesla fell with EV stocks ahead of its fourth-quarter delivery report in early January, where consensus is about 479,600 vehicles versus 418,227 a year ago. Trefis notes the stock has moved about 4.9% on a typical delivery-report day."
+   "change": "about -0.4% Tue (est. $384.29)",
+   "news": "U.S. safety regulator NHTSA widened its probe into Tesla door handles to about 3.7 million vehicles, raising the chance of a recall. Investors are looking ahead to fourth-quarter delivery figures in early January, with Tesla's own compiled consensus near 481,900 vehicles."
   },
   {
    "ticker": "JPM",
    "name": "JPMorgan Chase",
-   "change": "Mon close $311.42 (-0.03%); no pre-market quote found",
-   "news": "No major company news. CEO Jamie Dimon blamed 'our own stupid policies' for unaffordable starter homes in a Fortune interview, and Simply Wall St notes the bank recently sold long-dated bonds. JPMorgan opens bank earnings season with fourth-quarter results on Jan 14."
+   "change": "-0.03% (Dec 28 close, $311.42)",
+   "news": "A Zacks note on Yahoo Finance examined how a proposed 10% cap on credit card interest rates could hurt JPMorgan's net interest income (the gap between what it earns on loans and pays on deposits). No other company-specific news was found, and a Dec 29 close could not be confirmed."
   }
  ],
  "news": [
   {
    "sector": "Technology",
-   "text": "Chip stocks remain the weak spot. The Export Controls Modernization Act, which Trump is letting become law without his signature, takes effect Jan 1; it bars sales of Nvidia's Blackwell chips to China, restricts chipmaking-equipment exports and gives Congress more say over chip sales to China. Intel, Micron, AMD and SanDisk are each down about 1% pre-market, according to TradingKey, after Nvidia fell 1.64% Monday to $139.51. Reports that OpenAI missed its fourth-quarter revenue targets have added to doubts about whether heavy AI spending will pay off. Separately, quantum-computing stocks are rising, led by IonQ, up nearly 7% on news it will join the S&P MidCap 400 index. A headline also says the U.S. dropped Chinese memory maker CXMT from its list of Chinese military companies, which could matter for Micron and SK Hynix.",
+   "text": "Tech is trying to stabilize after two losing sessions, with Nasdaq-100 futures up about 0.3%-0.5%. Tuesday's selling was led by Micron, which fell about 4.5%, as chipmakers weigh the AI-chip export law that takes effect Jan. 1 and limits sales of advanced chips to China. This morning the standout is cybersecurity: Okta, Zscaler, CrowdStrike, Palo Alto Networks and Fortinet are up 3%-4% pre-market after Google said a hacker stole code from two of its Gemini AI models. Broadcom is up about 1.1% on a report that it will lend Oracle nearly $16 billion to buy custom chips being built for OpenAI, a deal that shows how AI hardware is increasingly being financed with debt. Cisco hit an all-time high on Tuesday, rising about 2.1%. Still, the Philadelphia semiconductor index is up 36% this year versus about 8% for the S&P 500, so chips remain the year's leaders despite the recent pullback.",
    "sources": [
     {
-     "title": "Yahoo Finance: Chip stocks fall as Trump lets AI chip export limits on China become law",
-     "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+     "title": "Reuters via Yahoo Finance: Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     },
     {
-     "title": "Yahoo Finance (Motley Fool): Dear Nvidia Stock Fans, Mark Your Calendars for January 1",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dear-nvidia-stock-fans-mark-191656347.html"
+     "title": "Yahoo Finance: Cybersecurity stocks rise premarket as AI-driven attacks escalate",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cybersecurity-stocks-rise-premarket-ai-122451428.html"
     },
     {
-     "title": "TradingKey via HK MoneyClub: US Stock Futures Edge Lower as Quantum Computing Stocks Buck Trend to Rise Pre-Market",
-     "url": "https://www.hkmoneyclub.com/en/2026/12/29/us-stock-futures-edge-lower-as-quantum-computing-stocks-buck-trend-to-rise-pre-market/"
+     "title": "Yahoo Finance: Oracle secures $16bn Broadcom loan for OpenAI chips",
+     "url": "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html"
     },
     {
-     "title": "TipRanks: U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-     "url": "https://www.tipranks.com/news/investors-weigh-cuba-fallout-and-fed-minutes-as-2026-winds-down"
+     "title": "Yahoo Finance: Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
     }
    ]
   },
   {
    "sector": "Financials and rates",
-   "text": "The 10-year Treasury yield rose to about 5.08% early Tuesday from 5.04% at Monday's close, according to Bloomberg via PreMarket Daily, as Treasury prices came under pressure. Money markets expect at least two more Fed rate hikes in 2027 after December's hike, because inflation remains well above the 2% target. The December meeting minutes are due Wednesday. Today's $44 billion 7-year note auction at 1 p.m. ET is a test of investor demand for government debt; a weak auction usually pushes yields up. For banks like JPMorgan, which closed nearly flat Monday at $311.42, higher rates can lift lending income but can also raise the risk of borrowers falling behind. JPMorgan CEO Jamie Dimon also made headlines blaming government policy for unaffordable housing.",
+   "text": "The bond market remains the biggest pressure on stocks: the 10-year Treasury yield closed Tuesday at 5.07% and the 30-year near 5.47%. The Fed raised rates to 4.00%-4.25% on Dec 9, and traders see about an 84%-85% chance of another quarter-point hike in January, up from about 65% a month ago. This afternoon's minutes will show how worried officials are about sticky inflation and how many more hikes they lean toward. The dollar index is near a 22-month high, which makes U.S. exports more expensive and lowers the dollar value of overseas profits for multinationals. For banks, higher long-term rates can widen lending margins but also cut the value of bonds they hold, and a proposed cap on credit-card rates is another risk for card-heavy lenders such as JPMorgan.",
    "sources": [
     {
-     "title": "PreMarket Daily: Premarket, December 29, 2026: Nasdaq futures rise 0.2% as yields hit 5.08%",
-     "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
+     "title": "Reuters via Yahoo Finance: Dollar near 22-month high before Fed minutes",
+     "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-22-month-high-053729001.html"
     },
     {
-     "title": "Yahoo Finance (Fortune): Jamie Dimon blames 'our own stupid policies' for unaffordable housing",
-     "url": "https://finance.yahoo.com/real-estate/articles/jamie-dimon-blames-own-stupid-080200662.html"
+     "title": "PreMarket Daily: Fed minutes due with 10-year yield above 5%",
+     "url": "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
     },
     {
-     "title": "TipRanks: U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-     "url": "https://www.tipranks.com/news/investors-weigh-cuba-fallout-and-fed-minutes-as-2026-winds-down"
+     "title": "Yahoo Finance: Could Credit Card Rate Cap Derail JPMorgan's NII Growth?",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/could-credit-card-rate-cap-103900067.html"
     }
    ]
   },
   {
    "sector": "Energy",
-   "text": "Oil prices are higher this morning. Brent, the international benchmark, is up 0.89% to $90.95 a barrel and U.S. crude (WTI) is up 1.33% to $80.95, according to TipRanks at 5:30 a.m. ET. WTI settled at $79.89 on Monday after falling about 0.9%. The bounce follows reports of attacks on two more oil tankers in the Strait of Hormuz, a narrow waterway that a large share of the world's oil passes through. The U.S. strike on Cuba has had little direct effect on oil supply so far. Higher oil prices can feed into inflation, which is one reason bond yields are also rising.",
+   "text": "Energy was Tuesday's best sector, up about 1.3%, even though crude prices fell. Oil has now dropped four sessions in a row: WTI was about $78.68 and Brent $88.90 late Tuesday, with WTI down more than 6% over the streak. The American Petroleum Institute estimated U.S. crude inventories rose 8.5 million barrels last week, which would be the biggest build since early August if government data at 10:30 a.m. ET confirms it. Middle East risks have not gone away: the U.S. military said it destroyed an Iranian sea drone suspected of laying mines in the Strait of Hormuz, and tankers were struck near Iraq and Oman this week. Brent is still up nearly 50% in 2026 because of the Iran war, but expectations of a global oversupply next year are capping prices.",
    "sources": [
     {
-     "title": "TipRanks: U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-     "url": "https://www.tipranks.com/news/investors-weigh-cuba-fallout-and-fed-minutes-as-2026-winds-down"
+     "title": "Reuters via Yahoo Finance: Oil falls as US stockpile build offsets Hormuz risks, renewed Iran tensions",
+     "url": "https://finance.yahoo.com/energy/articles/oil-falls-us-stockpile-build-012933343.html"
     },
     {
-     "title": "PreMarket Daily: Premarket, December 29, 2026: Nasdaq futures rise 0.2% as yields hit 5.08%",
-     "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
+     "title": "Benzinga: Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed After Flashing Death Cross",
+     "url": "https://www.benzinga.com/markets/equities/26/12/64497806/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-flashing-death-cross-panw-pola-dcgo-in-focus"
     }
    ]
   },
   {
    "sector": "Health care",
-   "text": "No major new health care headlines were found for this morning. The sector remains one of 2026's big comeback stories: according to 24/7 Wall St. on Yahoo Finance, the Health Care Select Sector SPDR fund (XLV) was up 16.1% for the year at the Dec 23 close, slightly ahead of the technology fund (XLK), after trailing it by 43 points in June. Eli Lilly, the fund's biggest holding, was up 23.7%. The article links the shift to expected 22% profit growth for health care in 2027 and to regulatory and export worries weighing on tech. Gilead's agreed $7.8 billion purchase of Arcellx, a cell-therapy maker focused on multiple myeloma, is the sector's most recent big deal. With chip stocks still under pressure, investors will watch whether money keeps rotating into health care into year-end.",
+   "text": "Health care rose about 0.2% on Tuesday, helped by a big move in Moderna. Moderna jumped about 6.9% after the Federal Circuit appeals court ruled it is immune from patent claims over roughly 500 million Spikevax COVID vaccine doses bought by the U.S. Army. The decision reverses a February 2026 ruling and spares Moderna a possible $1.3 billion payment under its July settlement with Arbutus Biopharma, which had already included $950 million paid upfront. Arbutus shares fell about 20.6% on the news. Moderna has been one of the S&P 500's best performers of 2026. Investors are also looking ahead to the J.P. Morgan Healthcare Conference in mid-January, where drugmakers often announce deals and guidance.",
    "sources": [
     {
-     "title": "Yahoo Finance (24/7 Wall St.): Healthcare Stocks Are Beating Tech in 2026 After Trailing by 43 Points in June",
-     "url": "https://finance.yahoo.com/healthcare/articles/healthcare-stocks-beating-tech-2026-183221636.html"
+     "title": "Yahoo Finance: Moderna stock jumps 7% after court ruling spares $1.3B patent payout",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stock-jumps-7-court-172725964.html"
     },
     {
-     "title": "Yahoo Finance (Stocktwits): Gilead's $7.8B Cancer Bet, 3 FDA Deadlines And A New S&P 500 Entrant",
-     "url": "https://finance.yahoo.com/healthcare/articles/gilead-7-8b-cancer-bet-022914135.html"
+     "title": "Yahoo Finance: Stock Market Today, Dec. 29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
     }
    ]
   },
   {
    "sector": "Consumer",
-   "text": "Electric-vehicle stocks fell Monday ahead of fourth-quarter delivery reports: Rivian and Nio dropped about 5% and Tesla 1.95%. Wall Street expects about 479,600 Tesla deliveries for the quarter, up from 418,227 a year earlier, and Tesla has historically moved about 4.9% on delivery-report days. In retail, Amazon is reportedly negotiating with Meta and OpenAI over letting their AI shopping agents buy from its store, a shift that could change how shoppers find products and how Amazon earns advertising money. Holiday spending was strong, with Mastercard SpendingPulse showing U.S. holiday retail sales up 5.7% and online sales up 13.7%.",
+   "text": "Holiday spending data has been solid. Mastercard SpendingPulse said U.S. holiday retail sales rose 5.7% from a year earlier, with online sales up 13.7% versus just 2.9% in stores. Electronics led categories at +18.4%, while apparel rose 3% and jewelry just 1%; restaurant spending grew 6%. The strong online number is a plus for Amazon, Walmart, Costco and Target, which have the biggest e-commerce operations. Mastercard's economists expect inflation-adjusted consumer spending to grow 2.4% in 2027, slower but still positive. The risk for consumer stocks is that higher interest rates raise the cost of credit-card and auto borrowing, and Amazon faces a California trial seeking up to $12.6 billion.",
    "sources": [
     {
-     "title": "Yahoo Finance (24/7 Wall St.): Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-nio-fall-5-ev-195740263.html"
-    },
-    {
-     "title": "Yahoo Finance (Trefis): Tesla Stock On Its 47 Delivery-Report Days",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html"
-    },
-    {
-     "title": "Yahoo Finance (Simply Wall St): What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-     "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"
-    },
-    {
-     "title": "Yahoo Finance (Stocktwits): AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022",
+     "title": "Yahoo Finance: AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022",
      "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-cost-wmt-tgt-focus-173616412.html"
+    },
+    {
+     "title": "Yahoo Finance: Amazon Faces Potential $12.6 Billion Blow in California Trial",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html"
     }
    ]
   },
   {
    "sector": "Industrials",
-   "text": "Defense stocks such as Lockheed Martin, RTX and Northrop Grumman rose about 1% in Monday's pre-market trading after the U.S. strike on Cuba, which used Lockheed-built F-35 jets. No new defense contracts have been announced, and Cuba has not retaliated so far, which reduces the immediate pressure on that trade. Trump has warned that talks with Cuba are 'not finished,' per Yahoo Finance as cited by PreMarket Daily, so further developments could move these stocks again. Rare-earth producers also jumped Monday on reports that China might limit rare-earth exports in retaliation for the U.S. chip law; rare earths are metals used in magnets for motors, weapons and electronics.",
+   "text": "Industrials and utilities outperformed on Tuesday, according to Yahoo Finance, as investors moved toward steadier parts of the market while chips sold off. Earlier this week airlines and cruise lines were hit by the U.S. strikes on Cuba, with Delta down 1.5%, American 2%, and Royal Caribbean and Carnival 3.1% in Monday pre-market trading, on worries about Caribbean travel. So far Cuba has not retaliated militarily, which has eased some of that pressure. Higher rates are a headwind for capital-intensive industrial companies that borrow to fund equipment and projects. Investors will watch today's Chicago PMI, a regional gauge of business activity, for a read on factory demand going into 2027.",
    "sources": [
     {
-     "title": "Yahoo Finance (GuruFocus): Lockheed Martin and RTX Rise After US Strikes on Cuba",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-rtx-rise-us-120551039.html"
+     "title": "Yahoo Finance: Stock Market Today, Dec. 29",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
     },
     {
-     "title": "PreMarket Daily: Premarket, December 29, 2026: Nasdaq futures rise 0.2% as yields hit 5.08%",
-     "url": "https://premarketdaily.com/2026/12/29/treasuries-fall-while-nasdaq-futures-edge-higher-after-u-s-strike-on-cuba/"
+     "title": "Yahoo Finance: Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+    },
+    {
+     "title": "Reuters via Yahoo Finance: Wall St futures subdued as AI jitters persist",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     }
    ]
   },
   {
    "sector": "Communication services",
-   "text": "Alphabet and Meta both fell about 1% Monday as the AI trade weakened. Meta closed at $729.11, down 1.06%, but is still on track for its best December since 2013; an opinion piece on Yahoo Finance argues a slowdown in AI spending would actually help big spenders like Meta, whose free cash flow analysts expect to turn deeply negative in 2027. Alphabet is heading for its first losing year since 2022, yet a Dec 28 24/7 Wall St. count shows 54 Buy or Strong Buy ratings, 7 Holds and no Sells. History shows Magnificent Seven stocks have rebounded after every losing year from 2013 to 2025, though past patterns do not guarantee future results. Meta's pre-market quote was about -0.25% early this morning.",
+   "text": "Communication services was Tuesday's weakest sector, down about 0.84%, dragged by Alphabet and Meta. Alphabet fell about 1.6% after disclosing that a hacker used a stolen employee credential on Dec 24-25 to copy code from two Gemini 4 AI models; Google says no customer, user or training data was accessed and it is working with law enforcement. Meta fell about 1.1%, and a Yahoo Finance analysis put its potential legal exposure at about $45.8 billion, roughly 2.3 times what it has set aside. Sundar Pichai and Mark Zuckerberg are among the tech leaders set to testify together at a House hearing on AI on Feb 9. Alphabet is down about another 0.5% in pre-market trading.",
    "sources": [
     {
-     "title": "Yahoo Finance: Opinion: A Capex Slowdown 'Actually Ironically Benefits the Spenders.'",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-slowdown-actually-ironically-073657956.html"
+     "title": "Yahoo Finance: GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
+     "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html"
     },
     {
-     "title": "Yahoo Finance (24/7 Wall St.): Alphabet Stock Has Plenty of Wall Street Support. But There's a Catch.",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html"
+     "title": "Yahoo Finance: Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
     },
     {
-     "title": "Yahoo Finance: Stock market today (Dec 28 live blog)",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+     "title": "Yahoo Finance: Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
+     "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
+    }
+   ]
+  },
+  {
+   "sector": "Crypto",
+   "text": "Bitcoin is trading around $48,650, up about 0.7% this morning, but it remains deep in a slump. It was down about 17.5% for December as of Christmas Day and is heading for a third straight monthly decline, while ether is near $1,570. Reasons cited include fears that quantum computing could eventually break blockchain security, rising U.S. interest rates, money moving into AI stocks, and worries about a tougher regulatory stance in 2027. Coinbase also disclosed a Christmas Day breach that drained about $86 million of company funds, though it said customer assets were not affected. Rising rates tend to hurt assets like bitcoin that pay no income.",
+   "sources": [
+    {
+     "title": "Reuters via Yahoo Finance: Bitcoin slips as rebound stalls, heads for 17% drop in December",
+     "url": "https://sg.finance.yahoo.com/news/bitcoin-nears-50k-crypto-extends-080318114.html"
+    },
+    {
+     "title": "Yahoo Finance: Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
+    },
+    {
+     "title": "Yahoo Finance live blog, Dec 30",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     }
    ]
   }
  ],
  "watch": [
-  "Today, 1 p.m. ET: the Treasury's $44 billion 7-year note auction, the last coupon auction of 2026; weak demand could push the 10-year yield further above 5%",
-  "Wednesday, Dec 30: minutes of the Fed's Dec 8-9 meeting, which should show how many 2027 rate hikes officials expect",
-  "Jan 1: the AI-chip export law takes effect; watch China's response, including possible rare-earth export limits (U.S. markets are also closed Friday for New Year's Day)",
-  "Any Cuban retaliation or new U.S. action after Monday's strike, and further tanker attacks near the Strait of Hormuz",
-  "Early January: Tesla's Q4 deliveries (consensus about 479,600); Jan 5: Nvidia CEO Jensen Huang's reported CES event; Jan 14: JPMorgan opens bank earnings"
+  "Today, 2 p.m. ET: minutes of the Fed's Dec 8-9 meeting; any sign officials favor more or faster hikes could push yields and the dollar higher",
+  "Today: Chicago PMI at 9:45 a.m. ET and EIA crude inventory data at 10:30 a.m. ET, which will show whether the large stockpile build reported by the industry holds up",
+  "Thursday, Dec 31: weekly jobless claims and the last trading day of 2026; the 'Santa Claus rally' window (last five sessions of the year and first two of the next) is up only about 0.2% so far",
+  "Friday, Jan 1: markets closed; the AI-chip export law restricting China's access to advanced chips takes effect, so watch for any Chinese response such as rare-earth export limits",
+  "Whether the 10-year Treasury yield holds above 5% and whether the S&P 500 'death cross' attracts more selling",
+  "Developments with Iran in the Strait of Hormuz and any Cuban response to the U.S. strikes, which could move oil and travel stocks"
  ],
  "term": {
-  "term": "Treasury auction",
-  "definition": "The U.S. government borrows money by selling Treasury bills, notes and bonds at regular auctions. If investors bid eagerly, the government can borrow at a lower yield; if demand is weak, it must offer a higher yield to attract buyers. Because Treasury yields are the base for mortgage, loan and corporate borrowing rates, a weak auction can lift borrowing costs across the economy.",
-  "today": "With the 10-year yield already about 5.08% this morning, today's $44 billion 7-year note auction at 1 p.m. ET is a test of how much appetite investors still have for U.S. government debt."
+  "term": "Death cross",
+  "definition": "A death cross is a chart pattern that appears when a stock or index's 50-day moving average (its average price over the last 50 trading days) falls below its 200-day moving average. Technical traders read it as a sign that short-term momentum has turned weaker than the longer-term trend. It is a backward-looking signal, and it has often been followed by rebounds as well as further declines.",
+  "today": "After Tuesday's drop, the S&P 500's 50-day average (about 7,394) slipped just below its 200-day average (about 7,399), and the Dow's did the same, per Benzinga, prompting a wave of bearish commentary even as futures are steady this morning."
  },
  "talking": [
   {
-   "topic": "\"Why do people keep talking about the 10-year Treasury yield being above 5%?\"",
-   "line": "The 10-year yield is a benchmark that influences mortgage rates, car loans and what companies pay to borrow. When it rises, borrowing gets more expensive and safer bonds become more attractive compared with stocks. For savers it also means better income from bonds and cash, so its effect depends on whether you are mostly borrowing or mostly saving."
+   "topic": "\"The stock market just flashed a 'death cross.' Should I be worried?\"",
+   "line": "A death cross simply means recent prices have averaged a bit lower than prices over the past several months; it describes what has already happened rather than predicting what comes next. Historically it has been followed by both further declines and quick recoveries. A long-term plan built around your goals and time horizon matters far more than any single chart signal."
   },
   {
-   "topic": "\"Nvidia is down about 25% this year after being the AI star. What happened?\"",
-   "line": "A stock's price reflects expectations, and this year those expectations were hit by new limits on chip sales to China and questions about whether AI spending will pay off. It is a good example of how even leading companies can fall sharply when policy or sentiment changes. That is one reason a diversified portfolio does not rely on any single stock or theme."
+   "topic": "\"Why does it matter that the Fed might raise rates again?\"",
+   "line": "When the Fed raises rates, borrowing for homes, cars and businesses gets more expensive, which can slow the economy and cool inflation. Higher rates also mean savers can earn more on cash and bonds, which can make some stocks look less attractive by comparison. Today's Fed minutes give a window into how officials are thinking, but they don't lock in any decision."
   },
   {
-   "topic": "\"Is the 'Santa Claus rally' something I should plan around?\"",
-   "line": "The Santa Claus rally refers to a historical tendency for stocks to rise in the last few trading days of December and the first two of January. It is a pattern, not a rule, and this year markets have been choppy because of geopolitics and interest rates. Long-term plans are better built on your goals and time horizon than on short seasonal patterns."
+   "topic": "\"Cybersecurity stocks are jumping after the Google hack. Is that a theme I should know about?\"",
+   "line": "Big, public breaches tend to put a spotlight on companies that sell security software, because businesses often respond by increasing security budgets. But stocks can move quickly on headlines and some analysts already warn these shares are expensive. If a theme interests you, it's worth looking at how it fits into a diversified portfolio rather than chasing a single day's move."
   }
  ],
  "picks": [
   {
-   "ticker": "IONQ",
-   "name": "IonQ",
-   "change": "Up nearly 7% pre-market (TradingKey)",
-   "why": "It is set to join the S&P MidCap 400 index, which can bring buying from index funds, and quantum-computing stocks are rising against the market.",
-   "risk": "Quantum-computing stocks are highly speculative and very volatile, and index-inclusion gains can fade."
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "change": "+3.6% pre-market",
+   "why": "Wells Fargo named it its top 2027 cybersecurity pick, and Google's Gemini code theft has put AI-driven attacks and security spending in focus.",
+   "risk": "Mizuho warns that many investors already own the group and valuations are stretched, so any growth slowdown could hit the shares hard."
   },
   {
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "change": "Mon close $139.51 (-1.64%)",
-   "why": "Down about 25% in 2026 but still rated Strong Buy by consensus, with a CEO event at CES on Jan 5 that could bring product news.",
-   "risk": "The export law taking effect Jan 1 bars Blackwell sales to China, and some analysts have cut targets sharply."
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "change": "+3.4% pre-market",
+   "why": "Wedbush and Mizuho see it among the main beneficiaries as AI-powered threats push companies to raise security budgets.",
+   "risk": "The stock is moving on headlines, and the same stretched-valuation concern applies to the whole cybersecurity group."
   },
   {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "change": "Mon close $729.11 (-1.06%)",
-   "why": "On track for its best December since 2013, and some argue an AI-spending slowdown would help its cash flow.",
-   "risk": "Analysts expect free cash flow to turn deeply negative in 2027 because of AI spending."
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "change": "+1.1% pre-market",
+   "why": "It builds custom AI chips for OpenAI and is reportedly lending Oracle nearly $16 billion to buy them, deepening its role in the AI buildout.",
+   "risk": "Financing a customer's purchases ties Broadcom more closely to OpenAI and Oracle, whose heavy spending and cash deficits are under scrutiny."
   },
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "change": "About -1.2% Monday",
-   "why": "Heading for a losing year yet has 54 Buy or Strong Buy ratings and no Sells; Magnificent Seven stocks have historically rebounded after down years.",
-   "risk": "Heavy capital spending turned third-quarter free cash flow negative."
+   "ticker": "CSCO",
+   "name": "Cisco Systems",
+   "change": "+2.1% Tue (all-time high)",
+   "why": "It rose to a record on Tuesday while most chip stocks fell, showing investors rotating toward networking and security names in tech.",
+   "risk": "After a run to record highs, it could pull back if the broader tech selloff resumes or rates keep rising."
   },
   {
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "change": "Mon close $385.83 (-1.95%)",
-   "why": "The Q4 delivery report in early January is a near-term catalyst, with consensus near 479,600 vehicles, up from 418,227 a year ago.",
-   "risk": "The stock trades at a very high multiple of earnings and has moved about 4.9% on typical delivery-report days."
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "change": "about +0.5% pre-market (Yahoo quote)",
+   "why": "Its reported $16 billion chip loan supports its plan to lease AI computing capacity to OpenAI, part of a $638 billion order backlog.",
+   "risk": "Only about $96 billion of that backlog becomes revenue within 12 months, and it ran a $24.4 billion cash deficit last quarter with $90-$95 billion of capital spending planned."
   },
   {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "change": "Last confirmed close $273.24 (Dec 23)",
-   "why": "Strong holiday online sales (+13.7%) and talks with Meta and OpenAI over AI shopping agents put it at the center of AI-driven retail.",
-   "risk": "AI shopping agents could weaken its advertising business, and heavy AI spending weighs on cash flow."
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "change": "-4.5% Tue",
+   "why": "It led Tuesday's chip selloff, and an LPL strategist says chips are showing signs of capitulation, which can make beaten-down leaders worth a fresh look.",
+   "risk": "The AI-chip export law takes effect Jan. 1, and tighter U.S. curbs or a Chinese response could keep pressure on memory makers."
   },
   {
-   "ticker": "JPM",
-   "name": "JPMorgan Chase",
-   "change": "Mon close $311.42 (-0.03%)",
-   "why": "Higher rates can support lending income, and its Jan 14 results open bank earnings season; it trades near 13 times earnings.",
-   "risk": "A proposed 10% cap on credit card interest rates could shrink its card business, according to CEO Jamie Dimon."
+   "ticker": "MRNA",
+   "name": "Moderna",
+   "change": "+6.9% Tue",
+   "why": "An appeals court spared it a possible $1.3 billion patent payment, removing a big legal overhang.",
+   "risk": "The stock has already surged this year, and the patent holders could still seek further court review."
   },
   {
-   "ticker": "LMT",
-   "name": "Lockheed Martin",
-   "change": "About +1% in Monday pre-market",
-   "why": "Its F-35 jets carried out the Cuba strike, and defense stocks rose on rising geopolitical tension.",
-   "risk": "No new contracts have been announced, and the gain may fade as tensions ease."
+   "ticker": "USAR",
+   "name": "USA Rare Earth",
+   "change": "up nearly 10% in Monday pre-market trading (latest move found)",
+   "why": "Investors see it as a possible winner if China restricts rare-earth exports in response to the new U.S. chip law.",
+   "risk": "It is a small, speculative company whose shares swing on geopolitical headlines rather than current earnings."
   },
   {
-   "ticker": "LLY",
-   "name": "Eli Lilly",
-   "change": "Up 23.7% in 2026 through Dec 23",
-   "why": "The largest holding in a health care sector that has overtaken tech this year, with sector profits expected to grow 22% in 2027.",
-   "risk": "Its valuation already reflects high expectations, and drug-pricing politics are a constant risk."
+   "ticker": "COST",
+   "name": "Costco",
+   "change": null,
+   "why": "Mastercard data shows strong holiday spending, with online sales up 13.7%, and Costco was named among the retailers in focus.",
+   "risk": "Costco typically trades at a high valuation, so any slowdown in sales growth could weigh on the shares."
   },
   {
-   "ticker": "GILD",
-   "name": "Gilead Sciences",
-   "change": "No pre-market figure found",
-   "why": "Agreed to buy Arcellx for $7.8 billion to add a multiple myeloma cell therapy, expanding its cancer business.",
-   "risk": "Large acquisitions can fail to deliver the expected sales."
+   "ticker": "DAL",
+   "name": "Delta Air Lines",
+   "change": "-1.5% in Monday pre-market trading (latest move found)",
+   "why": "It sold off on Caribbean travel worries after the U.S. strikes on Cuba, and Cuba has so far not retaliated, while oil prices have fallen four days in a row.",
+   "risk": "Renewed conflict with Cuba or Iran could disrupt travel and send jet fuel prices higher."
   }
  ]
 }

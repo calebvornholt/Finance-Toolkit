@@ -1,21 +1,21 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Alphabet is Google's parent company. Most of its money comes from Google Services, mainly ads shown in Search, YouTube and partner sites, plus subscriptions and devices; Google Cloud rents computing power, data tools and AI models to businesses; and 'Other Bets' holds early-stage projects such as Waymo self-driving cars.",
- "asOf": "Written Tue Dec 29, 2026, about 7:40 a.m. ET, before the open. The latest session was Mon Dec 28 (full day; S&P 500 -0.16% to 7,418.97, Nasdaq -0.38%), but GOOGL's Dec 28 closing price could not be confirmed: the Yahoo history page was blocked and the Yahoo quote pages only showed older cached snapshots. So price $292.91 (+1.21%) is still the Thu Dec 24 close (Yahoo Finance quote page). On Dec 28 Yahoo reported Alphabet opened lower and was down more than 1% in the morning, and 24/7 Wall St. quoted the Class C shares (GOOG) at $285.24 mid-morning; a Dec 29 Investing.com piece implies roughly $290, so expect the Dec 28 close to be somewhat below the price shown. No pre-market quote for Dec 29 was found. Re-confirmed today from the Yahoo quote page (Dec 24 snapshot): market cap $3.601T, P/E 15.30, EPS 19.15, 52-week range $259.00-$408.61, Yahoo 1-year mean target $391.76; trailing free cash flow ($19.7B) confirmed by 24/7 Wall St. (Dec 28); cash updated to $265.1B (Sep 30, TIKR on Yahoo). Carried over from earlier files, not re-confirmed: forward P/E, beta, dividend yield, shares outstanding, other financials, monthly/yearly history and peer figures.",
- "price": 292.91,
- "change": 1.21,
- "marketCap": 3601.0,
+ "asOf": "Written Wed Dec 30, 2026, before the open. The latest session was Tue Dec 29 (S&P 500 -0.34% to 7,393.40, Nasdaq -0.61% to 24,936.33). GOOGL's exact Dec 29 close could not be read: the Yahoo quote and history pages only showed old cached snapshots and the Zacks recap page was rate-limited. Yahoo-syndicated Kiplinger and Investing.com reports say Alphabet fell 1.6% on Dec 29. The price $285.50 is therefore an ESTIMATE, worked out from GuruFocus's $287.73 (-0.84%) quote at 10:27 a.m. ET (implying a Dec 28 close of about $290.17) less 1.6%; treat it as accurate to within roughly 20 cents. Reuters (Dec 30, 5:46 a.m. ET) said Alphabet was down about 0.5% pre-market, with no price given. Market cap ($3.51T) and trailing P/E (14.91) were recomputed from this price using yesterday's Yahoo figures (market cap $3.601T at $292.91, EPS $19.15). Carried over from earlier files, not re-confirmed: EPS, forward P/E, beta, dividend yield, shares outstanding, 52-week range, the Yahoo mean target ($391.76; Barchart cited about $394 on Dec 29), financials, earlier monthly/yearly history and peer figures.",
+ "price": 285.5,
+ "change": -1.6,
+ "marketCap": 3509.9,
  "sharesOut": 12.23,
  "beta": 1.2,
  "dividendYield": 0.33,
  "week52High": 408.61,
  "week52Low": 259.0,
- "pe": 15.3,
+ "pe": 14.91,
  "forwardPe": 19.11,
  "eps": 19.15,
  "financials": {
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 292.91
+    "close": 285.5
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 292.91
+    "close": 285.5
    }
   ]
  },
  "news": [
   {
-   "title": "3 long-term tech stocks to buy and hold through AI uncertainty",
-   "source": "Yahoo Finance (Investing.com)",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html",
-   "summary": "Calls Alphabet the 'cheapest quality' pick at about 15.1 times earnings with a 20.9% return on invested capital, estimating fair value at $334.70, but flags flat free cash flow (about $73 billion in 2024 and 2025) and falling AI prices as risks."
-  },
-  {
-   "title": "Alphabet Stock Has Plenty of Wall Street Support. But There's a Catch.",
+   "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
    "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html",
-   "summary": "Counts 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells and sets its own $373.29 target, but warns that Q3 capex of $51.36 billion turned quarterly free cash flow to -$9.07 billion."
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html",
+   "summary": "Rep. Frank Pallone named Alphabet CEO Sundar Pichai among five tech leaders who agreed to testify at a Feb. 9, 2027 House Energy and Commerce hearing on setting 'rules of the road' for AI."
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "summary": "Yahoo's live blog said Alphabet opened lower Monday along with AMD, Intel, Oracle and Meta in the worst post-Christmas open on record for the SPY and QQQ funds."
+   "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+   "source": "Yahoo Finance (Reuters)",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+   "summary": "Alphabet shares were down about 0.5% in pre-market trading Wednesday after two straight sessions of tech losses, while Nasdaq 100 futures were up 0.3% ahead of the Fed meeting minutes."
   },
   {
-   "title": "Alphabet Is Down 10% in 2026. Is It a Buy for 2027?",
-   "source": "Yahoo Finance (The Motley Fool)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-down-10-2026-buy-103502908.html",
-   "summary": "Notes the 2027 EPS estimate is $15.47, so at a market-average 20 times earnings the stock would be about $309, and argues a return to its roughly $400 high would need about 26 times earnings."
+   "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
+   "source": "Yahoo Finance (Barchart)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html",
+   "summary": "A hacker used an employee credential over Christmas to steal code from the 'Gemini 4 Hydrogen' and 'Gemini 4 Carbon' models; it is unknown whether model weights were taken, and Barchart notes the stock is nearly 30% below its 2026 high with a mean analyst target of about $394."
   },
   {
-   "title": "Alphabet Stock Is Headed for a Losing Year. History Says What Happens to \"Magnificent Seven\" Stocks After One.",
-   "source": "Yahoo Finance (The Motley Fool)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html",
-   "summary": "From 2013 to 2025 every one of the Magnificent Seven's 15 losing years was followed by a gain, with a median rebound of 58%."
+   "title": "Google Says Attacker Copied Code From Two Gemini 4 Models",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html",
+   "summary": "Alphabet's securities filing says an attacker reached a cloud testing environment on Dec 24-25, found no sign that customer, user or training data was accessed or that models were altered, and did not estimate the cost; shares were down 0.84% at $287.73 mid-morning."
+  },
+  {
+   "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
+   "source": "Yahoo Finance (Kiplinger)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html",
+   "summary": "Alphabet slumped 1.6% on Dec 29 after disclosing the Gemini code theft, as the S&P 500 fell about 0.3% and the Nasdaq 0.6% on rising Treasury yields."
   }
  ],
  "peers": [
@@ -199,6 +199,34 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (GuruFocus): Google Says Attacker Copied Code From Two Gemini 4 Models (Dec 29; GOOGL $287.73, -0.84%, at 10:27 a.m. ET)",
+   "url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html"
+  },
+  {
+   "title": "Yahoo Finance (Barchart): GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models (Dec 29; mean target about $394)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html"
+  },
+  {
+   "title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29; Alphabet -1.6%)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
+  },
+  {
+   "title": "Yahoo Finance (Investing.com): U.S. stock futures muted after Wall St ends lower; Fed mins awaited (Dec 29; GOOGL -1.6%)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist; Fed minutes on tap (Dec 30; Alphabet -0.5% pre-market)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
+  },
   {
    "title": "Yahoo Finance: GOOGL quote (Dec 24, 2026 close snapshot: price, market cap, P/E, 52-week range, 1y target $391.76)",
    "url": "https://finance.yahoo.com/quote/GOOGL/?p=GOOGL"

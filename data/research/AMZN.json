@@ -1,22 +1,22 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Last session was Mon, Dec 28, 2026 (full day; S&P 500 -0.16%). The Dec 28 AMZN close could NOT be confirmed today: Yahoo Finance quote, history and analyst pages were blocked or showed only old cached data, and no WSJ page with the price was found. The price shown is still the last exact close confirmed on Yahoo Finance, Wed Dec 23's $273.24, and change (+0.15%) is versus the Dec 22 close of $272.83; a Dec 25 Motley Fool article on Yahoo says the stock ended Dec 24 at about $274. No pre-market quote for Tue Dec 29 was found. A Dec 28 Barchart article on Yahoo says the stock is up more than 20% in 2026. Carried over from earlier files and not re-confirmed today: market cap, shares, EPS, beta, P/E, forward P/E, 52-week range ($196.00-$287.20), all financial figures, analyst targets and rating counts (last seen Dec 24), peers and monthly history.",
- "price": 273.24,
- "change": 0.15,
- "marketCap": 2953.7,
+ "asOf": "Price is the close of Mon, Dec 28, 2026: $274.04, per two Dec 29 articles on Yahoo Finance (TipRanks and Insider Monkey); the -0.06% change is versus the Dec 24 close of $274.21 (TipRanks on Yahoo). The exact Tue, Dec 29 close could NOT be confirmed: a Dec 29 evening article on Yahoo says Amazon 'ended Tuesday nearly flat', and a 24/7 Wall St. article says it traded at $272.74 (-0.48%) on Tuesday morning. No Dec 30 pre-market price was found; Yahoo Finance quote pages were blocked or showed old cached data, and WSJ could not be searched today. Market cap ($2.96 trillion at the Dec 28 close) is from the Insider Monkey article on Yahoo. P/E and forward P/E are recalculated at $274.04 from earlier EPS figures. Carried over and not re-confirmed today: shares, EPS, beta, 52-week range ($196.00-$287.20), all financial figures, analyst target mean and rating counts (last seen Dec 24), peers and monthly closes before December.",
+ "price": 274.04,
+ "change": -0.06,
+ "marketCap": 2960.0,
  "sharesOut": 10.81,
  "beta": 1.5,
  "dividendYield": 0,
  "week52High": 287.2,
  "week52Low": 196.0,
- "pe": 22.09,
- "forwardPe": 20.93,
+ "pe": 22.15,
+ "forwardPe": 20.99,
  "eps": 12.37,
  "financials": {
   "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics and cash flow). Operating income derived from Yahoo's 13.90% operating margin; fcf = operating cash flow $168.3B minus capital expenditure $215.19B; equity derived from book value per share ($56.76) x shares outstanding; cash and debt as of the Sep 30, 2026 quarter. Market cap = Dec 23 close ($273.24) x 10.81B shares; P/E = Dec 23 close / TTM EPS $12.37; forward P/E of 20.93 is Zacks' figure published on Yahoo Finance on Dec 22 (not re-confirmed). Analyst target mean of $327.20 is from a Dec 24 Yahoo Finance (24/7 Wall St.) article.",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 273.24
+    "close": 274.04
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 273.24
+    "close": 274.04
    }
   ]
  },
  "news": [
   {
-   "title": "What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace?",
-   "source": "Yahoo Finance (Simply Wall St)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html",
-   "summary": "Amazon is reportedly negotiating with Meta and OpenAI over fees and data terms for letting their AI shopping agents use its store, which could affect Amazon's advertising income."
+   "title": "Amazon Faces Potential $12.6 Billion Blow in California Trial",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html",
+   "summary": "California alleges Amazon pressured suppliers to raise prices at rival retailers such as Walmart and Target, and is seeking triple damages that could reach $12.6 billion."
   },
   {
-   "title": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
-   "source": "Yahoo Finance (Barchart)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-stock-alert-know-claude-214423061.html",
-   "summary": "An AI model's forecast that Amazon could cut at least 10,000 jobs in February 2027 is speculative; the article says the stock is up more than 20% this year, rated Strong Buy on average with a mean target of about $330."
+   "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-predicted-amazon-breakout-111733921.html",
+   "summary": "Amazon closed Dec 28 at $274.04, up 5.63% from $259.43 on Dec 17 after Cramer called it 'due for a breakout'; AWS growth supports the case, while negative free cash flow from heavy capital spending is the main risk."
   },
   {
-   "title": "Should You Buy Amazon Stock After U.S. Retailers' Fastest Holiday Sales Growth Since 2022?",
-   "source": "Yahoo Finance (Motley Fool)",
-   "date": "2026-12-25",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/buy-amazon-stock-u-retailers-201101770.html",
-   "summary": "Mastercard data showed U.S. holiday online sales up 13.7% from Nov 1 to Dec 20 (versus 7.4% last year), but the article estimates the extra holiday revenue adds only about $700 million of operating income, just over 2% of Amazon's $31 billion fourth-quarter guidance midpoint."
+   "title": "AMZN, VZ, T Lead US Companies' Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-vz-t-lead-us-070229700.html",
+   "summary": "Heavy borrowing for its AI and cloud buildout has pushed Amazon's total debt to about $271.9 billion (including about $99 billion of leases), ahead of Verizon ($189 billion) and AT&T ($178.1 billion)."
   },
   {
-   "title": "What Could Amazon's AWS Business Be Worth by 2027?",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-amazon-aws-business-worth-134749399.html",
-   "summary": "AWS revenue grew 39% to $45.98 billion last quarter (a $184 billion annual run rate), and the article puts the average analyst target at $327.20, about 20% above the $273.24 share price."
+   "title": "Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet Ahead Of 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html",
+   "summary": "Amazon replaced Tesla as the largest 'Magnificent Seven' holding in Fundstrat's Granny Shots ETF; the stock ended Tuesday nearly flat and is up nearly 19% this year."
   },
   {
-   "title": "Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns”",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-24",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/shareholder-lawsuit-alleges-jeff-bezos-123708723.html",
-   "summary": "An investor filed a books-and-records demand in Delaware seeking internal documents over Prime cancellation practices; no court has ruled and no claim has been filed yet."
+   "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html",
+   "summary": "TipRanks argues the stock is cheap at about 26 times forward earnings given fast AWS growth, citing a Strong Buy consensus (44 Buys, 1 Hold) and an average target of $327.91."
   }
  ],
  "peers": [
@@ -199,6 +199,34 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (TipRanks): Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast (Dec 28 close $274.04, Dec 24 close $274.21, TipRanks targets, JPMorgan and BofA calls)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html"
+  },
+  {
+   "title": "Yahoo Finance (Insider Monkey): Amazon.com (AMZN): Top Holding Status (Dec 28 close $274.04, market cap $2.96T)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-amzn-top-holding-163533107.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Jim Cramer Predicted an Amazon Breakout (Dec 28 close, Tuesday-morning price)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-predicted-amazon-breakout-111733921.html"
+  },
+  {
+   "title": "Yahoo Finance (Benzinga): Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet (Dec 29 'nearly flat', up ~19% YTD)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html"
+  },
+  {
+   "title": "Yahoo Finance: Amazon Faces Potential $12.6 Billion Blow in California Trial (Dec 30)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-faces-potential-12-6-115014913.html"
+  },
+  {
+   "title": "Yahoo Finance (StockTwits): AMZN, VZ, T Lead US Companies' Debt Ranking (Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-vz-t-lead-us-070229700.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
   {
    "title": "Yahoo Finance (Simply Wall St): What Could Amazon.com (AMZN) Lose If AI Shopping Agents Reshape Its Marketplace? (Dec 28)",
    "url": "https://finance.yahoo.com/technology/ai/articles/could-amazon-com-amzn-lose-231147245.html"

@@ -1,22 +1,22 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
  "exchange": "NasdaqGS",
  "sector": "Consumer Cyclical",
  "industry": "Auto Manufacturers",
  "description": "Tesla designs, builds and sells electric cars and SUVs, and earns extra automotive revenue from regulatory credits, service, insurance, Supercharging, financing and its paid Full Self-Driving (FSD) software. Its second business, Energy Generation and Storage, sells and leases solar systems and batteries such as Powerwall for homes and Megapack for utilities. Investors also value the company on future bets such as robotaxis and the Optimus humanoid robot, which do not yet produce meaningful profit.",
- "asOf": "Written Tue Dec 29, 2026, about 7:45 a.m. ET, before the open. Price is the Mon Dec 28, 2026 close of $385.83 (Trefis on Yahoo Finance, Dec 29); the -1.95% change is from a Motley Fool market recap on Yahoo Finance (Dec 28) and matches the move from the Dec 24 close of $393.52. No TSLA pre-market quote was found; overnight, Nasdaq-100 futures were about +0.06% (Stocktwits on Yahoo Finance, 9:30 p.m. ET Dec 28). Market cap (about $1,524B), trailing P/E (about 424x) and forward P/E (about 180x) are recalculated from the new price using carried-over shares, EPS and the Dec 25 forward P/E, not read directly. The Yahoo Finance quote, history, statistics and analyst pages could not be re-read today (the fetch tool returned stale copies or was blocked), so shares outstanding, beta, 52-week range, EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026) and peer figures are carried over from earlier files.",
- "price": 385.83,
- "change": -1.95,
- "marketCap": 1524.0,
+ "asOf": "Written Wed Dec 30, 2026, before the open. No exact Tue Dec 29 closing price for TSLA could be read today (the Yahoo Finance quote and history pages returned only stale copies). A Stocktwits article on Yahoo Finance (6:26 p.m. PT Dec 29) says Tesla declined 0.4% on Tuesday, so the price of about $384.29 is estimated by applying -0.4% to the Mon Dec 28 close of $385.83; intraday, GuruFocus reported $384.90 (-0.25%) in early trading. No TSLA pre-market quote was found; at 5:46 a.m. ET Dec 30, Nasdaq-100 futures were up about 0.3% (Reuters on Yahoo Finance). Market cap (about $1,518B), trailing P/E (about 422x, on EPS of $0.91) and forward P/E (about 179.7x) are recalculated from the estimated price using carried-over shares, EPS and the Dec 25 forward P/E, not read directly. Shares outstanding, beta, 52-week range, EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026) and peer figures are carried over from earlier files.",
+ "price": 384.29,
+ "change": -0.4,
+ "marketCap": 1517.9,
  "sharesOut": 3.95,
  "beta": 1.71,
  "dividendYield": 0,
  "week52High": 489.09,
  "week52Low": 297.38,
- "pe": 424.0,
- "forwardPe": 180.4,
+ "pe": 422.3,
+ "forwardPe": 179.7,
  "eps": 0.91,
  "financials": {
   "period": "Trailing 12 months to Sep 30, 2026 (Yahoo Finance key statistics, carried over; operating income derived from the 3.03% operating margin, FCF = operating cash flow $18.71B minus capex $15.41B, equity derived from the 18.3% debt-to-equity ratio)",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 385.83
+    "close": 384.29
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 385.83
+    "close": 384.29
    }
   ]
  },
  "news": [
+  {
+   "title": "Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet Ahead Of 2027 — Ron Baron Sees $100K Annual Revenue Per Robotaxi",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html",
+   "summary": "Stocktwits says Tesla fell 0.4% on Dec 29 (down about 15% for the year) and slipped to third among Mag 7 holdings in Tom Lee's GRNY ETF, while Tesla's own compiled analyst consensus is 481,871 Q4 deliveries and its robotaxi fleet reportedly passed 20 million autonomous miles."
+  },
+  {
+   "title": "Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-dips-nhtsa-expands-202906963.html",
+   "summary": "GuruFocus says shares slipped about 0.25% to $384.90 early Tuesday after US safety regulators widened their door-handle investigation to about 3.7 million cars, citing 34 complaints including 29 reports of people trapped inside."
+  },
+  {
+   "title": "'Combined They Would Be a More Powerful Force,' Says ARK's Brett Winton. Tesla Has Sunk 14% This Year. Here's When He Expects Merger Talks to Resume",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/combined-more-powerful-force-says-145225850.html",
+   "summary": "24/7 Wall St. says ARK's Brett Winton expects Tesla-SpaceX merger talks to resume within three to six months, while noting Tesla's Q3 2026 operating income fell 55.8% to $718 million."
+  },
+  {
+   "title": "Tesla faces possible US recall as door probe reaches five models",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-faces-possible-us-recall-132700464.html",
+   "summary": "Proactive reports NHTSA upgraded its door-handle probe to an engineering analysis, a step closer to a recall, now covering the Model S, 3, X, Y and Cybertruck after starting with about 174,000 Model Ys in 2025."
+  },
   {
    "title": "Tesla Stock On Its 47 Delivery-Report Days: $10,000 Became $10,400",
    "source": "Yahoo Finance",
    "date": "2026-12-29",
    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html",
    "summary": "Trefis says Tesla closed at $385.83 on Dec 28 and has moved about 4.9% on a typical delivery-report day versus 1.8% on other days, ahead of the Q4 report in early January."
-  },
-  {
-   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-28-221655067.html",
-   "summary": "A Motley Fool recap says Tesla fell 1.95% as tech stocks sold off after US military action against Cuba and uncertainty over AI chip trade policy; the S&P 500 lost 0.16% and the Nasdaq 0.38%."
-  },
-  {
-   "title": "Rivian and Nio Fall 5% as EV Stocks Retreat Days Before Fourth-Quarter Delivery Reports and Chip Curbs Weigh on Tech",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-nio-fall-5-ev-195740263.html",
-   "summary": "24/7 Wall St. says EV stocks fell broadly before their Q4 delivery reports, with Tesla down about 2% intraday and Visible Alpha consensus at 479,600 Tesla deliveries versus 418,227 a year earlier."
-  },
-  {
-   "title": "Longtime Tesla Bear Whitney Tilson Recommends the Stock After a Cybercab Ride",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/longtime-tesla-bear-whitney-tilson-173942361.html",
-   "summary": "GuruFocus says Tesla needs about 484,000 Q4 deliveries to beat its 2023 record and puts its own fair-value estimate at $365.26, below the share price."
-  },
-  {
-   "title": "Musk's SpaceX-Tesla Megamerger Isn't Dead. It's Just Shelved",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/musk-spacex-tesla-megamerger-isn-113000367.html",
-   "summary": "Forbes says merger talks that would have created a company worth about $3.5 trillion ended with the Dec 7 announcement; Tesla stock rose 37% from Aug 1 to Dec 3 largely on merger hopes and has since fallen 14%, and analysts say a deal could come back if the shares fall further or robotaxi and robot projects make progress."
   }
  ],
  "peers": [
@@ -189,6 +189,34 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Stocktwits): Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet Ahead Of 2027 (Dec 29, 2026; TSLA -0.4% on Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-dips-nhtsa-expands-202906963.html"
+  },
+  {
+   "title": "Yahoo Finance (Proactive): Tesla faces possible US recall as door probe reaches five models (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-faces-possible-us-recall-132700464.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): 'Combined They Would Be a More Powerful Force,' Says ARK's Brett Winton (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/combined-more-powerful-force-says-145225850.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Wall Street Is Divided on Tesla Stock (Dec 28, 2026; rating counts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-divided-tesla-stock-180303736.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29 (index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist; Fed minutes on tap (Dec 30, 2026 pre-market)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+  },
   {
    "title": "Yahoo Finance (Trefis): Tesla Stock On Its 47 Delivery-Report Days (Dec 29, 2026; Dec 28 close $385.83)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html"

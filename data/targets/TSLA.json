@@ -1,12 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "TSLA",
  "name": "Tesla, Inc.",
  "exchange": "NASDAQ",
- "asOf": "Written Tue Dec 29, 2026, about 7:45 a.m. ET, before the open. Price is the Mon Dec 28 close of $385.83 (-1.95%), from Trefis and Motley Fool articles on Yahoo Finance. No TSLA pre-market quote was found; Nasdaq-100 futures were about flat (+0.06%) late Dec 28. The Yahoo Finance analyst pages could not be re-read today (stale copies or blocked), so price targets (low $128.11, average $407.37, high $600) and the Moderate Buy consensus are carried over from earlier files; analyst count, median and rating counts remain unavailable. No new rating or target changes were found for Dec 28-29; a Dec 13 BNP Paribas downgrade, missing from earlier files, was added to the moves list.",
- "price": 385.83,
+ "asOf": "Written Wed Dec 30, 2026, before the open. Price of about $384.29 is an estimate for the Tue Dec 29 close: the Dec 28 close of $385.83 less the 0.4% decline reported by Stocktwits on Yahoo Finance (Dec 29 evening); no exact close or pre-market quote was found. The Yahoo Finance analyst pages could not be re-read today, so price targets (low $128.11, average $407.37, high $600) and the Moderate Buy consensus are carried over from earlier files; count and median remain unavailable. Rating counts (6 Strong Buy, 16 Buy, 22 Hold, 1 Sell) are from a 24/7 Wall St. article on Yahoo Finance (Dec 28); Strong Sell was not stated, so it is null. No new rating or target changes were found for Dec 29-30.",
+ "price": 384.29,
  "sentiment": "Mixed",
- "oneLine": "Tesla fell 1.95% to $385.83 on Dec 28 with other tech and EV stocks, leaving it down about 14% for 2026 ahead of its early-January delivery report; the average analyst target ($407.37) is only about 5.6% higher, targets range from $128 to $600, and the stock trades at about 180 times forward earnings.",
+ "oneLine": "Tesla slipped about 0.4% to roughly $384 on Dec 29 as US regulators widened a door-handle safety probe to 3.7 million cars, leaving it down about 14-15% for 2026 ahead of its early-January delivery report; analysts are split (22 of 45 rate it Hold), the average target ($407.37) is about 6% higher, and the stock trades near 180 times forward earnings.",
  "targets": {
   "low": 128.11,
   "mean": 407.37,
@@ -15,36 +15,36 @@
   "count": null
  },
  "ratings": {
-  "strongBuy": null,
-  "buy": null,
-  "hold": null,
-  "sell": null,
+  "strongBuy": 6,
+  "buy": 16,
+  "hold": 22,
+  "sell": 1,
   "strongSell": null
  },
  "consensus": "Moderate Buy",
  "why": [
-  "Wall Street is still divided on Tesla. Koyfin data cited on Yahoo Finance in late October counted 19 Buy-or-better ratings, 22 Holds and 2 Sells among 43 analysts, and Barchart gives a 'Moderate Buy' consensus. The average 12-month price target last shown on Yahoo Finance is $407.37, about 5.6% above the Dec 28 close of $385.83, with a very wide range from $128.11 to $600. That spread shows how differently analysts value the robotaxi and robot bets. Current rating counts and the median target were not available, so they are left blank.",
-  "The near-term focus is Q4 deliveries, due in early January. Visible Alpha's consensus is about 479,600 vehicles, up from 418,227 a year earlier, and Tesla needs about 484,000 to beat its 2023 annual record. Trefis notes the stock has moved about 4.9% on a typical delivery-report day, so a big reaction is possible either way. On Dec 28 the shares fell 1.95% as tech and EV stocks sold off after a US strike on Cuba and new uncertainty over AI chip exports to China; Rivian and Nio each fell about 5%. Longtime bear Whitney Tilson's switch to bullish after a Cybercab ride did not stop the slide.",
-  "The worries have not gone away. Tesla trades at about 180 times forward earnings and about 424 times trailing earnings (EPS $0.91), so a lot of future robotaxi success is already in the price; GuruFocus puts its fair-value estimate at $365.26, below the share price, and BNP Paribas rates the stock Underperform with a $268 target. Forbes (Dec 28) notes the stock had fallen 14% from early December, when SpaceX merger talks ended, and NHTSA is probing how Tesla certified the Cybercab. With real progress on autonomy but a stretched valuation, the overall picture is mixed."
+  "Wall Street is still divided on Tesla. A 24/7 Wall St. count on Yahoo Finance (Dec 28) shows 6 Strong Buy, 16 Buy, 22 Hold and 1 Sell ratings, so about half of analysts are on the sidelines, and Barchart gives a 'Moderate Buy' consensus. The average 12-month price target last shown on Yahoo Finance is $407.37, about 6% above the estimated Dec 29 price of about $384.29, with a very wide range from $128.11 to $600. That spread shows how differently analysts value the robotaxi and robot bets. The median target and analyst count were not available.",
+  "The near-term focus is Q4 deliveries, due in early January. Visible Alpha's consensus is about 479,600 vehicles and the analyst consensus compiled by Tesla is 481,871, up from 418,227 a year earlier; Tesla needs about 484,000 to beat its 2023 annual record. Trefis notes the stock has moved about 4.9% on a typical delivery-report day, so a big reaction is possible either way. On Dec 29 the shares slipped about 0.4% as the Nasdaq fell 0.61% in a chip-led tech selloff and NHTSA (the US auto safety regulator) moved its door-handle probe a step closer to a possible recall.",
+  "The worries have not gone away. Tesla trades at about 180 times forward earnings and about 422 times trailing earnings (EPS $0.91), so a lot of future robotaxi success is already in the price; GuruFocus puts its fair-value estimate at $365.26, below the share price, and BNP Paribas rates the stock Underperform with a $268 target. Regulators are now examining about 3.7 million Teslas over electronic door handles that may fail if the 12-volt battery loses power, on top of the NHTSA probe into how Tesla certified the Cybercab. Supporters point to robotaxi miles passing 20 million and hopes that SpaceX merger talks resume (ARK's Brett Winton expects that within three to six months). With real progress on autonomy but a stretched valuation, the overall picture is mixed."
  ],
  "bull": {
   "thesis": "Software and energy could turn Tesla from a car maker with thin margins into a higher-margin technology company.",
   "points": [
    "Tesla had about 1.74 million active FSD subscriptions at the end of September, up 67% year over year, and says FSD annual recurring revenue is nearing $1 billion.",
    "Q4 deliveries of about 479,600 expected (Visible Alpha consensus) would be up about 15% from 418,227 a year earlier, and about 484,000 would make 2026 a record year.",
-   "Tesla delivered its first Cybercab to a private buyer on Dec 23 ($29,990 plus $299 a month), and former bear Whitney Tilson called it 'this decade's iPhone' after a ride in Dallas (Dec 27).",
-   "EU member states voted to approve Tesla's supervised driver-assist software in all 27 countries (Commission decision expected in January), and Seaport Global raised its target to $483 (Buy) on Dec 18.",
+   "Tesla delivered its first Cybercab to a private buyer on Dec 23 ($29,990 plus $299 a month), its robotaxi fleet reportedly passed 20 million autonomous miles (up from 6 million a month earlier), and Ron Baron estimates each robotaxi could earn up to $100,000 a year in revenue.",
+   "EU member states voted to approve Tesla's supervised driver-assist software in all 27 countries (Commission decision expected in January), Seaport Global raised its target to $483 (Buy) on Dec 18, and ARK's Brett Winton expects SpaceX merger talks to resume within three to six months.",
    "The balance sheet is strong: about $45.5 billion of cash and short-term investments against about $16.4 billion of debt, or about $29 billion of net cash."
   ]
  },
  "bear": {
   "thesis": "Tesla's price assumes big future profits from unproven businesses while its current car business is shrinking in profitability.",
   "points": [
-   "The stock trades at about 180 times forward earnings and about 424 times trailing earnings (EPS $0.91), and GuruFocus puts its fair value at $365.26, below the $385.83 price.",
-   "Tesla is down about 14% in 2026 (from $449.72 at the end of 2025 to $385.83), and fell 1.95% on Dec 28 as tech and EV stocks sold off.",
+   "The stock trades at about 180 times forward earnings and about 422 times trailing earnings (EPS $0.91), and GuruFocus puts its fair value at $365.26, below the roughly $384 price.",
+   "Tesla is down about 14-15% in 2026 (from $449.72 at the end of 2025 to about $384), and Q3 2026 operating income fell 55.8% year over year to $718 million.",
    "Q3 2026 net income fell to $787 million from $1.37 billion on flat revenue of $28.05 billion, and trailing free cash flow is only about $3.3 billion after roughly $15.4 billion of capex.",
    "BNP Paribas cut Tesla to Underperform with a $268 target (from $420) after SpaceX merger talks ended, saying the valuation is rich and modelling about $29 billion of cash burn through 2028.",
-   "NHTSA is investigating Tesla's self-certification of the Cybercab, and the average analyst target ($407.37) is only about 5.6% above the price."
+   "NHTSA widened its door-handle probe to about 3.7 million vehicles (all five models) and moved it to an engineering analysis, which could lead to a recall; it is also investigating Tesla's self-certification of the Cybercab."
   ]
  },
  "moves": [
@@ -101,10 +101,38 @@
   "Q4 2026 delivery report in early January 2027; consensus is about 479,600 vehicles, and about 484,000 would make 2026 a record year. The stock has moved about 4.9% on a typical delivery-report day.",
   "European Commission decision on Tesla's supervised driver-assist software, with a possible rollout in late January 2027.",
   "Q4 2026 earnings, expected Jan 27, 2027 after the close, including margins, free cash flow and FSD/robotaxi updates.",
-  "The outcome of NHTSA's Cybercab certification probe and the pace of further Cybercab sales to private owners.",
-  "Geopolitics and trade policy: the US strike on Cuba and the new law on AI-chip exports to China hit tech stocks on Dec 28."
+  "The outcome of NHTSA's door-handle probe (3.7 million vehicles, possible recall) and its Cybercab certification probe, plus the pace of further Cybercab sales to private owners.",
+  "Macro and tech-sector mood: the December Fed meeting minutes (due Dec 30), rising Treasury yields and the chip-led selloff that pushed the Nasdaq down 0.61% on Dec 29."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Stocktwits): Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet Ahead Of 2027 (Dec 29, 2026; TSLA -0.4% on Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-dips-nhtsa-expands-202906963.html"
+  },
+  {
+   "title": "Yahoo Finance (Proactive): Tesla faces possible US recall as door probe reaches five models (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-faces-possible-us-recall-132700464.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): 'Combined They Would Be a More Powerful Force,' Says ARK's Brett Winton (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/combined-more-powerful-force-says-145225850.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Wall Street Is Divided on Tesla Stock (Dec 28, 2026; rating counts)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-divided-tesla-stock-180303736.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29 (index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
+  {
+   "title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist; Fed minutes on tap (Dec 30, 2026 pre-market)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+  },
   {
    "title": "Yahoo Finance (Trefis): Tesla Stock On Its 47 Delivery-Report Days (Dec 29, 2026; Dec 28 close $385.83)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-47-delivery-report-115510147.html"

@@ -1,22 +1,22 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Written Tue Dec 29, 2026, about 7:40 a.m. ET, before the open. Price $729.11 (-1.06%) is the Mon Dec 28 close, from the Yahoo Finance quote page, which also showed a pre-market quote of $727.28 (-0.25%) at 7:31 a.m. ET today. Refreshed today from that page: price, change, market cap ($1.864T), trailing P/E (24.88), EPS, beta, dividend yield, 52-week range and the 1-year mean target ($840.88). Carried over from earlier files (not re-confirmed today): forward P/E (~23, 24/7 Wall St. Dec 25), shares outstanding, financials (Q3 2026, latest reported), earlier monthly/yearly closes, the 2021-2024 year-end closes (still unconfirmed, null) and peer figures. The Yahoo history and analysts pages could not be opened today.",
- "price": 729.11,
- "change": -1.06,
- "marketCap": 1864.0,
+ "asOf": "Written Wed Dec 30, 2026, before the open. Price $720.93 (-1.12%) is the Tue Dec 29 close from Zacks Equity Research on Yahoo Finance (Dec 29, 4:45 p.m. ET); a 24/7 Wall St. article on Yahoo gave $722.07 (-0.97%), probably a slightly different snapshot. No pre-market quote for Dec 30 was found, and the Yahoo quote page could not be opened. Market cap ($1.843T) and trailing P/E (24.60) were recomputed from this price using yesterday's Yahoo figures (market cap $1.864T at $729.11, EPS $29.31). Forward P/E 25.07 is from Zacks (Dec 29), which uses a different earnings basis than the ~23 carried earlier. Carried over from earlier files (not re-confirmed today): EPS, beta, dividend yield, 52-week range, the 1-year mean target ($840.88), shares outstanding, financials (Q3 2026, latest reported), earlier monthly/yearly closes, the 2021-2024 year-end closes (still unconfirmed, null) and peer figures.",
+ "price": 720.93,
+ "change": -1.12,
+ "marketCap": 1843.1,
  "sharesOut": 2.48,
  "beta": 1.26,
  "dividendYield": 0.29,
  "week52High": 779.82,
  "week52Low": 520.26,
- "pe": 24.88,
- "forwardPe": 23,
+ "pe": 24.6,
+ "forwardPe": 25.07,
  "eps": 29.31,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 729.11
+    "close": 720.93
    }
   ],
   "yearly": [
@@ -115,45 +115,45 @@
    },
    {
     "y": 2026,
-    "close": 729.11
+    "close": 720.93
    }
   ]
  },
  "news": [
   {
+   "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html",
+   "summary": "Mark Zuckerberg is one of five tech leaders who agreed to testify at a Feb. 9, 2027 House Energy and Commerce hearing on AI rules; Meta's 0.97% dip on Dec 29 was called too small to be a reaction."
+  },
+  {
+   "title": "Meta Platforms (META) Registers a Bigger Fall Than the Market: Important Facts to Note",
+   "source": "Yahoo Finance (Zacks)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html",
+   "summary": "Meta closed at $720.93, down 1.12%, and analysts expect next-quarter EPS of $8.12 (down 8.56% from a year earlier) on revenue of $75.2 billion (up 25.55%); its forward P/E is 25.07 versus an industry average of 20.39."
+  },
+  {
+   "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
+   "source": "Yahoo Finance (GuruFocus)",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
+   "summary": "Meta's 2026 fines, court awards and settlements could total up to $45.8 billion, led by a $25 billion New Mexico privacy penalty it plans to appeal, versus $19.9 billion set aside for legal matters."
+  },
+  {
    "title": "Opinion: A Capex Slowdown “Actually Ironically Benefits the Spenders.” Microsoft and Meta Holders Could Come Out Ahead",
    "source": "Yahoo Finance (TIKR)",
    "date": "2026-12-29",
    "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-slowdown-actually-ironically-073657956.html",
-   "summary": "Meta closed at $729.11 on Dec 28, about 20.5 times estimated 2027 earnings, and analysts expect free cash flow to swing from $43.6 billion in 2025 to about -$49.3 billion in 2027, so any slowdown in AI spending would help Meta most; the author rates it a Hold."
+   "summary": "Meta trades at about 20.5 times estimated 2027 earnings and analysts expect free cash flow to swing from $43.6 billion in 2025 to about -$49.3 billion in 2027, so any slowdown in AI spending would help Meta most; the author rates it a Hold."
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
-   "source": "Yahoo Finance",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html",
-   "summary": "The S&P 500 closed down 0.16% at 7,418.97 and the Nasdaq fell 0.38%; Meta opened lower along with chip stocks in the worst post-Christmas open ever for the Nasdaq-100 ETF (QQQ)."
-  },
-  {
-   "title": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
-   "source": "Yahoo Finance (Investopedia)",
-   "date": "2026-12-28",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html",
-   "summary": "Meta, Alphabet and SpaceX were each down more than 1% in early trading Monday as a US strike on Cuba and new AI-chip export curbs on China weighed on tech."
-  },
-  {
-   "title": "SPCX, GOOGL, AMZN, META, INTC— Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
-   "source": "Yahoo Finance (Stocktwits)",
+   "title": "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat Into a Toll",
+   "source": "Yahoo Finance (TIKR)",
    "date": "2026-12-27",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html",
-   "summary": "META rose 3.4% in the holiday-shortened week of Dec 21-24 even as a Dutch court ordered it to halt smart-glasses sales in the Netherlands, with possible fines of €100,000 a day from Jan 18, 2027; retail sentiment on Stocktwits stayed 'bearish'."
-  },
-  {
-   "title": "Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy?",
-   "source": "Yahoo Finance (The Motley Fool)",
-   "date": "2026-12-26",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html",
-   "summary": "Meta is up 23% in a month to about $737 yet trades at a P/E of 24.7, below its 10-year average of 25.6, and its Muse AI agent reached 5.2 million daily users at the end of November, up from 3.5 million at the start of the month."
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-reportedly-wants-fair-fee-160950910.html",
+   "summary": "Meta is reportedly in talks to connect its Muse AI shopping agent, which averaged 9.2 million daily users so far in December (up from 2.7 million in October), to Amazon's store."
   }
  ],
  "peers": [
@@ -199,6 +199,30 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Zacks): Meta Platforms (META) Registers a Bigger Fall Than the Market (Dec 29 close $720.93, -1.12%; forward P/E 25.07; estimates)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30; META $722.07, -0.97%)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
+  },
+  {
+   "title": "Yahoo Finance (GuruFocus): Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve (Dec 29)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
+  },
+  {
+   "title": "Yahoo Finance (TIKR): Amazon Reportedly Wants a 'Fair Fee' From Meta's and OpenAI's Shopping Agents (Dec 27)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-reportedly-wants-fair-fee-160950910.html"
+  },
+  {
+   "title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29 index moves)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
+  },
+  {
+   "title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"
+  },
   {
    "title": "Yahoo Finance: META quote (Dec 28, 2026 close $729.11, -1.06%; pre-market Dec 29 $727.28; market cap, P/E, EPS, beta, dividend, 52-week range, 1y target)",
    "url": "https://finance.yahoo.com/quote/META?webview=1"

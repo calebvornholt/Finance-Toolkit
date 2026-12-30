@@ -1,12 +1,12 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "ticker": "JPM",
  "name": "JPMorgan Chase & Co.",
  "exchange": "NYSE",
  "sector": "Financial Services",
  "industry": "Banks - Diversified",
  "description": "JPMorgan Chase is the largest US bank. It earns money mainly from net interest income (the gap between what it earns on loans and securities and what it pays on deposits) and from fees for services such as investment banking, trading, card payments and wealth management. It reports three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management.",
- "asOf": "Written Tue Dec 29, 2026, about 7:40 a.m. ET, before the open. Price is the Mon Dec 28 close of $311.42 (-0.03%, down $0.08) from the Yahoo Finance analyst insights page (close at 4:00 p.m. ET Dec 28). No reliable JPM pre-market quote for Dec 29 was found (the Yahoo quote and history pages returned only stale copies or were blocked). Refreshed today: price, change, the Dec 2026 monthly and 2026 yearly entries, analyst average target ($369.96, unchanged) and news (two new Dec 28 items). Recalculated from the new price: market cap (yesterday's $827.2B scaled to the new price), P/E (price / EPS of $23.84) and dividend yield ($6.60 forward dividend / price). Carried over from earlier files (originally Yahoo Finance): shares outstanding, beta, 52-week range, forward P/E (11.85, at the older price), EPS, rating, financials (trailing 12 months to Sep 30, 2026), older price history and peer figures. As a bank, JPMorgan has no gross profit, EBITDA, free cash flow or current assets/liabilities on Yahoo Finance, so those stay null.",
+ "asOf": "Written Wed Dec 30, 2026, before the open. No JPM closing price for Tue Dec 29 or pre-market quote for Dec 30 could be found (the Yahoo Finance quote, history and analyst pages returned only stale copies, and no Dec 29 article gave a JPM price). So price ($311.42), change (-0.03%) and the Dec 2026 monthly and 2026 yearly entries are carried over from yesterday's file: they are the Mon Dec 28 close (4:00 p.m. ET, Yahoo Finance analyst insights page). For context, the S&P 500 fell 0.34% and the Dow 0.05% on Dec 29. Market cap, P/E and dividend yield are unchanged because the price is unchanged. Refreshed today: news (two new Dec 29 items). Carried over from earlier files (originally Yahoo Finance): shares outstanding, beta, 52-week range, forward P/E, EPS, analyst target and rating, financials (trailing 12 months to Sep 30, 2026), older price history and peer figures. As a bank, JPMorgan has no gross profit, EBITDA, free cash flow or current assets/liabilities on Yahoo Finance, so those stay null.",
  "price": 311.42,
  "change": -0.03,
  "marketCap": 827.0,
@@ -121,6 +121,20 @@
  },
  "news": [
   {
+   "title": "Could Credit Card Rate Cap Derail JPMorgan's NII Growth?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-credit-card-rate-cap-103900067.html",
+   "summary": "Zacks says a 10% cap on card rates (versus an industry average of 22.36%) could pressure net interest income at JPMorgan, whose Card Services & Auto revenue rose 14% to $23.8 billion in the first nine months of 2026; it rates JPM #3 (Hold) and notes 2026-27 earnings estimates were cut over the past 30 days."
+  },
+  {
+   "title": "JPMorgan CEO Jamie Dimon sends timely advice to American workers",
+   "source": "Yahoo Finance",
+   "date": "2026-12-29",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-ceo-jamie-dimon-sends-193300116.html",
+   "summary": "TheStreet reports Dimon said AI 'will eliminate jobs' but workers with skills such as critical thinking, emotional intelligence and writing will do fine, and he urged a gradual rollout of AI."
+  },
+  {
    "title": "Jamie Dimon blames 'our own stupid policies' for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019",
    "source": "Yahoo Finance",
    "date": "2026-12-28",
@@ -140,20 +154,6 @@
    "date": "2026-12-25",
    "url": "https://finance.yahoo.com/markets/stocks/articles/jamie-dimon-warns-lot-cards-054524508.html",
    "summary": "TIKR reports Dimon warned a 10% cap on credit card interest rates would lead to many canceled cards and could shrink JPMorgan's card business to about a third of its size; Card Services & Auto brought in $28.2 billion of revenue in 2025, and the stock trades at 2.8 times tangible book value versus a five-year average of 2.4 times."
-  },
-  {
-   "title": "JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html",
-   "summary": "Zacks notes JPM trades at 11.94 times forward earnings versus 11.26 for the industry, with management guiding to about $107 billion of 2027 net interest income (excluding Markets) but higher 2027 expenses of $116-117 billion; Zacks rates it #3 (Hold)."
-  },
-  {
-   "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-23",
-   "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html",
-   "summary": "Zacks reports JPMorgan is preparing to open its Kinexys blockchain deposit network (over $4 trillion processed since launch) to Japanese banks, starting with one lender; its Payments business earned $16 billion of revenue in the first nine months of 2026, up 13%."
   }
  ],
  "peers": [
@@ -189,6 +189,18 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (Zacks): Could Credit Card Rate Cap Derail JPMorgan's NII Growth? (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/could-credit-card-rate-cap-103900067.html"
+  },
+  {
+   "title": "Yahoo Finance (TheStreet): JPMorgan CEO Jamie Dimon sends timely advice to American workers (Dec 29, 2026)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-ceo-jamie-dimon-sends-193300116.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29 (index closes)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
+  },
   {
    "title": "Yahoo Finance: JPM analyst insights (Dec 28, 2026 close $311.42, price targets)",
    "url": "https://finance.yahoo.com/quote/JPM/analyst-insights/"
