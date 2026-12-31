@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "ticker": "NVDA",
  "name": "NVIDIA Corporation",
  "exchange": "NASDAQ",
- "asOf": "Price is the Tue, Dec 29, 2026 close of $140.11 (-1.23% versus the Dec 28 close of $141.85), per Yahoo Finance; yesterday's file wrongly used $139.51 for Dec 28. Nvidia was up about 0.2% pre-market on Dec 30 (Reuters on Yahoo Finance). The target mean ($233.39) is from Yahoo Finance's quote page on Dec 29. The median ($230) and rating counts are carried over from earlier files and not re-confirmed today. One new move was found: Baird's further cut to $154, reported Dec 25. WSJ could not be searched today.",
- "price": 140.11,
+ "asOf": "Price is the Wed, Dec 30, 2026 close of $136.67 (-2.46% versus the Dec 29 close of $140.11), per a Dec 31 StockTwits article on Yahoo Finance and Yahoo Finance's historical prices; AP on Yahoo reported Nvidia 'slid 2.5%'. Yahoo Finance's quote and analyst pages could not be opened today and WSJ pages did not come up in searches, so the Yahoo target mean ($233.39, Dec 29), the LSEG median ($230) and the rating counts are carried over and not re-confirmed. New today: Koyfin figures (average $231.90, range $135-$360, 51 Buy or higher / 12 Hold / 2 Sell among 65 analysts) from the Dec 31 StockTwits article on Yahoo. No new dated rating or target changes were found, so the moves list is unchanged.",
+ "price": 136.67,
  "sentiment": "Mixed",
- "oneLine": "Most analysts still rate Nvidia a Buy, with a Yahoo Finance mean target of $233.39, about 67% above the $140.11 Dec 29 close. But the China chip-export law that takes effect Jan 1, the Megaspeed probes into how Blackwell chips reached China, leadership uncertainty, S&P's credit-rating cut and a long run of target cuts keep the view mixed.",
+ "oneLine": "Most analysts still rate Nvidia a Buy, with a Yahoo Finance mean target of $233.39, about 71% above the $136.67 Dec 30 close. But the China chip-export law that takes effect Jan 1, probes into how its chips reached China, leadership uncertainty, reports of distributor order cancellations and a long run of target cuts keep the view mixed.",
  "targets": {
   "low": null,
   "mean": 233.39,
@@ -23,28 +23,28 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Ratings remain positive. Yahoo Finance's average one-year target was $233.39 on Dec 29, and a Dec 29 24/7 Wall St. article on Yahoo counts 50 analysts at Buy or better. LSEG data cited by Yahoo Finance on Dec 15 showed a median target of $230. All of these are more than 60% above the $140.11 Dec 29 close. The stock trades at about 15 times Yahoo's trailing earnings per share of $9.31 and under 9 times expected earnings, which looks cheap if estimates hold. Demand news is still strong: third-quarter revenue was $115.8 billion, up 103%, Nvidia has guided to about $130 billion this quarter, and SpaceX reportedly plans to buy about $250 billion of its chips in 2027 (Elon Musk said on Dec 29 that SpaceX pays the same price as everyone else).",
-  "Policy and legal risks are weighing on the price. The Export Controls Modernization Act becomes law and takes effect Jan 1; it bars licenses to sell the most powerful AI chips, such as Blackwell, to China and tightens chip-tracking rules, and China has threatened countermeasures. On Dec 29 Wedbush's Dan Ives called the Megaspeed affair a 'black cloud' and said he expects more investigations into how Blackwell chips reached China; Singapore has charged Megaspeed over servers with older H800 chips, and Sen. Cory Booker has asked Nvidia to answer 17 questions by Jan 3. Nvidia fell 1.23% on Dec 29, its third straight loss, as the Nasdaq slid 0.61% and the 10-year Treasury yield rose to about 5.06%. Year-end tax-loss selling may also be adding pressure: the stock is down about 24% in 2026.",
-  "Governance worries remain. Colette Kress is interim CEO while an independent board committee investigates; on Dec 22 S&P cut Nvidia's credit rating to AA- with a negative outlook, and New York's attorney general is probing what the board knew about Jensen Huang's dealings with Megaspeed. About 30 analysts have recently cut targets, including Baird (now $154, Neutral), Evercore ISI, Bank of America, UBS, Citi, Wells Fargo and Oppenheimer. Overall the view is mixed: strong AI demand and bullish ratings versus legal, governance, export-policy and AI-spending uncertainty. Huang's expected CES appearance on Jan 5 is seen by Ives as a test of his leadership."
+  "Ratings remain positive. Yahoo Finance's average one-year target was $233.39 on Dec 29, and Koyfin data cited in a Dec 31 StockTwits article on Yahoo show an average of $231.90, with 51 of 65 analysts at Buy or higher, 12 at Hold and 2 at Sell; LSEG data cited by Yahoo Finance on Dec 15 showed a median of $230. All are about 70% above the $136.67 Dec 30 close. The stock trades at under 15 times Yahoo's trailing earnings per share of $9.31 and, per a Dec 30 Motley Fool article on Yahoo, about 8.5 times analysts' fiscal 2028 EPS estimate of $16.62. Demand news is still strong: third-quarter revenue was $115.8 billion, up 103%; Nvidia guided to about $130 billion this quarter and raised its fiscal 2028 growth outlook to about 75%; its Vera Rubin platform is shipping more than 1,000 racks a month; and SpaceX reportedly plans to buy about $250 billion of its chips in 2027.",
+  "Policy, rates and legal risks are weighing on the price. On Dec 30 Nvidia fell 2.46% to $136.67 (it was down as much as 3.4% in the afternoon, per AP) as the S&P 500 fell 0.84% and the Dow lost 493 points after Federal Reserve meeting minutes raised the chance of several interest-rate hikes in 2027; higher rates make future profits worth less today, which hurts growth stocks most. AP said chipmakers also fell ahead of the Export Controls Modernization Act taking effect Jan 1, which bars licenses to sell Blackwell-class chips to China. A Reuters report, cited on Yahoo, said some distributors are seeing more order cancellations (based on one unnamed executive), and a report said Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal. Wedbush's Dan Ives expects more probes into how Blackwell chips reached China via Megaspeed, and Sen. Cory Booker has asked Nvidia to answer 17 questions by Jan 3. The stock is down about 26% in 2026, so year-end tax-loss selling may also add pressure.",
+  "Governance worries remain. Colette Kress is interim CEO while an independent board committee investigates Jensen Huang's relationships and possible conflicts; the SEC, the Justice and Commerce departments and state authorities are investigating alleged chip diversion to China and disclosure, and Justice has subpoenaed Nvidia while saying it is not a criminal target. On Dec 22 S&P cut Nvidia's credit rating to AA- with a negative outlook. About 30 analysts have recently cut targets, including Baird (now $154, Neutral), Evercore ISI, Bank of America, UBS, Citi, Wells Fargo and Oppenheimer, and Koyfin shows a 167% gap between the lowest ($135) and highest ($360) 2027 targets, a sign of deep disagreement. Overall the view is mixed: strong AI demand and bullish ratings versus legal, governance, export-policy, interest-rate and AI-spending uncertainty. Huang's expected CES appearance on Jan 5 is seen by Ives as a test of his leadership."
  ],
  "bull": {
-  "thesis": "AI demand is still strong and the stock trades at a low multiple of earnings after a roughly 42% fall from its high.",
+  "thesis": "AI demand is still strong and the stock trades at a low multiple of earnings after a roughly 44% fall from its high.",
   "points": [
-   "Trailing-12-month revenue was $361.8 billion, and third-quarter revenue was $115.8 billion, up 103% from a year earlier, with $107.6 billion from data centers.",
-   "A reported $250 billion SpaceX chip order for 2027 (per a New York Times report cited by Yahoo Finance) would be a huge new source of demand, and Huang is reportedly hosting an event for media and analysts at CES on Jan 5 that could give new product news.",
-   "At $140.11 (Dec 29 close) the stock trades at about 15 times Yahoo's trailing EPS of $9.31 and under 9 times expected earnings, after falling about 42% from its 52-week high of $243.37.",
-   "Fourth-quarter guidance of $130 billion already assumes no China data-center sales, so the export bill may hurt less than feared.",
-   "Yahoo Finance's average target of $233.39 (Dec 29) and the LSEG median of $230 both imply more than 60% upside; Tigress Financial still rates it Strong Buy with a $360 target."
+   "Trailing-12-month revenue was $361.8 billion, and third-quarter revenue was $115.8 billion, up 103% from a year earlier, with $107.6 billion from data centers; management raised its fiscal 2028 revenue growth outlook to about 75% from 70%.",
+   "The Vera Rubin platform is shipping more than 1,000 racks a month, and a reported $250 billion SpaceX chip order for 2027 would be a huge new source of demand; Huang is reportedly hosting an event at CES on Jan 5 that could bring product news.",
+   "At $136.67 (Dec 30 close) the stock trades at under 15 times Yahoo's trailing EPS of $9.31 and about 8.5 times the fiscal 2028 EPS estimate of $16.62, after falling about 44% from its 52-week high of $243.37.",
+   "Fourth-quarter guidance of $130 billion already assumes no China data-center sales, so the export law may hurt less than feared; FactSet expects Nvidia and Micron to be the top two contributors to S&P 500 earnings growth in 2027.",
+   "Yahoo Finance's average target of $233.39 (Dec 29), Koyfin's $231.90 and the LSEG median of $230 all imply roughly 70% upside; Tigress Financial still rates it Strong Buy with a $360 target, and Goldman Sachs and Bank of America have recently reiterated Buy."
   ]
  },
  "bear": {
   "thesis": "Governance, legal and export-policy risks, now reflected in a credit-rating cut and new legislation, are pushing analysts to cut estimates and targets.",
   "points": [
    "On Dec 22 S&P cut Nvidia's credit rating to AA- from AA with a negative outlook, citing governance, internal controls, potential export-control violations and ongoing investigations.",
-   "The Export Controls Modernization Act takes effect Jan 1; it blocks Blackwell-class sales to China and tightens chip-tracking and chip-equipment rules. Dan Ives expects more probes into how Blackwell chips reached China via Megaspeed, and Sen. Cory Booker wants answers to 17 questions by Jan 3.",
-   "The delayed 10-Q disclosed a material weakness in internal controls plus SEC and DOJ probes, and a Dec 18 board letter contradicted the chairman's earlier statement about Huang's return.",
-   "About 30 analysts have recently cut targets: Baird downgraded to Neutral and has since cut to $154, Oppenheimer cut to $250 from $315, Bank of America to $180 from $280, UBS to $170 from $220, Evercore ISI to $151 from $184, and Tigress Financial to $360 from $425. Seaport Research sees a possible $100 floor.",
-   "The stock is down about 24% in 2026, fell for a third straight day on Dec 29 to $140.11, and has a beta of 2.32, meaning it has historically moved more than twice as much as the market; year-end tax-loss selling and doubts about AI spending add pressure."
+   "The Export Controls Modernization Act takes effect Jan 1; it blocks Blackwell-class sales to China and tightens chip-tracking rules. Chip stocks fell ahead of it on Dec 30, Dan Ives expects more probes into how Blackwell chips reached China via Megaspeed, and Sen. Cory Booker wants answers to 17 questions by Jan 3.",
+   "A Reuters report cited on Yahoo (Dec 29-30) said some distributors are seeing more customer order cancellations, linked to leadership turmoil, China-diversion scrutiny and tighter financing; rivals such as Broadcom (reportedly financing Oracle's $15.7 billion chip deal) and Google's chips are gaining attention.",
+   "About 30 analysts have recently cut targets: Baird downgraded to Neutral and cut to $154, Oppenheimer to $250 from $315, Bank of America to $180 from $280, UBS to $170 from $220, Citi to $190 from $240, and Evercore ISI to $151 from $184. The lowest 2027 target in Koyfin data is $135, about where the stock trades now.",
+   "The stock is down about 26% in 2026 and fell 2.46% on Dec 30 to $136.67 as Fed minutes pointed to possible 2027 rate hikes; it has a beta of 2.32, meaning it has historically moved more than twice as much as the market."
   ]
  },
  "moves": [
@@ -178,13 +178,37 @@
   }
  ],
  "catalysts": [
-  "The chip export law taking effect Jan 1: how the new rules are applied, and whether China follows through on countermeasures such as rare-earth export limits.",
-  "Nvidia's answers to Sen. Cory Booker's 17 questions on Megaspeed, due Jan 3, and any new probes into how Blackwell chips reached China.",
+  "The chip export law taking effect Fri, Jan 1 (a market holiday): how the new rules are applied, and whether China follows through on countermeasures.",
+  "Nvidia's answers to Sen. Cory Booker's 17 questions on Megaspeed, due Jan 3, and any new steps in the SEC, Justice, Commerce and state probes into chip diversion to China.",
   "Jensen Huang's expected CES appearance and meeting with reporters on Jan 5, which Dan Ives calls a test of his leadership and which could bring product or demand news.",
-  "Leadership and governance: the board committee's investigation (Colette Kress is interim CEO), S&P's negative outlook, and the SEC, DOJ and New York attorney general probes.",
-  "Fourth-quarter fiscal 2027 earnings, estimated by Yahoo Finance for Feb 24, 2027, against the $130 billion revenue guidance, and further analyst target changes."
+  "Interest rates: the Fed minutes raised the chance of several 2027 rate hikes, which would pressure high-growth stocks.",
+  "Fourth-quarter fiscal 2027 earnings, estimated for Feb 24, 2027, against the $130 billion revenue guidance, plus any confirmation of distributor order cancellations and further analyst target changes."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (StockTwits): Nvidia's Business Strength, Trump Support And Mounting Probes — Wall Street's 2027 Price Targets Show A 167% Chasm (Dec 31; Dec 30 close $136.67; Koyfin targets and rating split)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidias-business-strength-trump-support-083115826.html"
+  },
+  {
+   "title": "Yahoo Finance (AP): How major US stock indexes fared Wednesday 12/30/2026 (index closes; Nvidia slid 2.5%)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+  },
+  {
+   "title": "Yahoo Finance: Stock market today, Wednesday Dec 30 (Fed minutes; Nvidia down about 2% late morning; Broadcom, not Nvidia, financing Oracle chip deal)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+  },
+  {
+   "title": "Yahoo Finance (AP): Wall Street's losses mount in final stretch of 2026 as U.S. stocks fall for third straight day (Dec 30 afternoon; Nvidia down 3.4% intraday)",
+   "url": "https://ca.finance.yahoo.com/news/asian-shares-mixed-pullback-major-075507000.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Is Nvidia the Best 'Magnificent Seven' Stock to Buy Heading Into 2027? (Dec 30; fiscal 2028 EPS estimate $16.62)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-best-magnificent-seven-stock-032002350.html"
+  },
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Nvidia Stock Is Still Down 25% in 2026, and Now Its Distributors Are Seeing Cancellations (Dec 30)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-still-down-25-133734587.html"
+  },
   {
    "title": "Yahoo Finance (TheStreet): Nvidia's biggest bull resets his stock price target for 2027 (Baird $154 from $200, Dec 25)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-biggest-bull-resets-stock-181700858.html"

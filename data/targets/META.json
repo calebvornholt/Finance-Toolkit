@@ -1,11 +1,11 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
- "asOf": "Written Wed Dec 30, 2026, before the open. Price: Tue Dec 29 close of $720.93 (-1.12%) from Zacks on Yahoo Finance (24/7 Wall St. on Yahoo gave $722.07, -0.97%); no Dec 30 pre-market quote was found. Refreshed today: price, news, bear points (legal tally), catalysts (Feb 9 congressional hearing). Carried over (not re-confirmed today; Yahoo quote and analysts pages could not be opened): mean target $840.88 (Yahoo quote page, Dec 28-29), rating counts and 63-analyst count (24/7 Wall St. on Yahoo, Dec 22), low $685 and high $1,050 targets and the list of analyst moves. No new META rating or target changes dated Dec 29-30 were found.",
- "price": 720.93,
+ "asOf": "Written Thu Dec 31, 2026, before the open. Price: Wed Dec 30 close of $705.19 (-2.34%) from the Yahoo Finance META quote page (pre-market Dec 31: $699.59, -0.79%, at 7:41 a.m. ET); Yahoo's previous close shows the Dec 29 close was $722.07 (-0.97%), not the $720.93 Zacks figure used yesterday. Refreshed today: price, the Yahoo 1-year mean target ($840.88, re-confirmed on the Yahoo quote page), oneLine, why, bull/bear points and catalysts (Wang comments, headcount cuts, S&P negative outlook, CDS widening). Carried over (not re-confirmed today; the Yahoo analysts page was not opened): rating counts and 63-analyst count (24/7 Wall St. on Yahoo, Dec 22), low $685 and high $1,050 targets and the list of analyst moves. No new META rating or target changes dated Dec 29-30 were found on Yahoo Finance or WSJ.",
+ "price": 705.19,
  "sentiment": "Bullish",
- "oneLine": "Almost all analysts rate Meta a Buy and the average target of $840.88 is about 17% above the Dec 29 close of $720.93, but the stock has fallen two days in a row with other big tech names, and worries about negative free cash flow from AI spending, a legal bill that could reach $45.8 billion and regulatory fights remain.",
+ "oneLine": "Almost all analysts rate Meta a Buy and the average target of $840.88 is about 19% above the Dec 30 close of $705.19, but the stock has now fallen three days in a row (down 2.34% on Dec 30 after hawkish Fed minutes), and worries about negative free cash flow from AI spending, rising credit risk, a legal bill that could reach $45.8 billion and regulatory fights remain.",
  "targets": {
   "low": 685.0,
   "mean": 840.88,
@@ -22,223 +22,83 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analyst support is strong: a Dec 22 Yahoo Finance (24/7 Wall St.) article counted 10 Strong Buy, 45 Buy, 6 Hold and 1 Sell rating, and Yahoo's average 12-month price target of $840.88 (range $685 to $1,050) is about 17% above the Dec 29 close of $720.93. A price target is an analyst's estimate of where the stock could trade in a year.",
-  "Momentum has cooled but is still positive for the month: the stock fell 1.06% on Dec 28 and another 1.12% to $720.93 on Dec 29 (Zacks on Yahoo) as tech sold off, with the Nasdaq down 0.6% on Dec 29 on rising Treasury yields and Alphabet's Gemini hack disclosure. Even so, it is about 14% above the end-of-November close of $633.47 and up about 9% for 2026. To beat its 2013 December gain and post its best December in 13 years it would need to close above roughly $736.41 on Dec 31, about 2% higher. The trailing P/E (price divided by the last 12 months of earnings per share) is about 24.6, below its 10-year average of 25.6 (The Motley Fool, Dec 26); Zacks puts the forward P/E at 25.07 and TIKR at about 20.5 times estimated 2027 earnings. RBC named Meta a 2027 'Best Idea' on Dec 21, and Muse averaged 9.2 million daily users so far in December, up from 2.7 million in October (TIKR, Dec 27).",
-  "The main concern is cash and the cost of AI. Meta spent $34.9 billion on capex (data centers and AI chips) in Q3, more than its $32.8 billion of operating cash, and TIKR (Dec 29) says analysts expect free cash flow to swing from $43.6 billion in 2025 to about -$49.3 billion in 2027 and stay negative (about -$19.8 billion) in 2028; the TIKR author rates the stock a Hold until there is a clearer path back to positive cash flow. On Dec 22 KeyBanc cut its target to $880 from $905 over rising Muse serving costs, and Wells Fargo cut to $900 from $995 on Dec 14. Meta bought back no stock in the first nine months of 2026. Regulators in India, the UK and Brazil are examining whether Meta shut rival AI assistants out of WhatsApp, and a Dutch court ordered Meta to halt smart-glasses sales in the Netherlands (Meta plans to appeal)."
+  "Analyst support is strong: a Dec 22 Yahoo Finance (24/7 Wall St.) article counted 10 Strong Buy, 45 Buy, 6 Hold and 1 Sell rating, and Yahoo's average 12-month price target of $840.88 (range $685 to $1,050) is about 19% above the Dec 30 close of $705.19. A price target is an analyst's estimate of where the stock could trade in a year.",
+  "Momentum has cooled: the stock fell 1.06% on Dec 28, 0.97% on Dec 29 and 2.34% to $705.19 on Dec 30, when Fed minutes pointing to possible rate hikes in 2027 pulled the S&P 500 down 0.84% (Yahoo Finance live blog). Even so, it is about 11% above the end-of-November close of $633.47 and up about 7% for 2026; beating its 2013 December gain would now need a rise of about 4.4% on Dec 31. The trailing P/E (price divided by the last 12 months of earnings per share) is about 24.1, below its 10-year average of 25.6 (The Motley Fool, Dec 26), and TIKR puts it at about 20.5 times estimated 2027 earnings. RBC named Meta a 2027 'Best Idea' on Dec 21, Muse averaged 9.2 million daily users so far in December, and Meta has cut costs hard: headcount is down 15% from a year earlier and it canceled 6,000 open roles on top of 8,000 layoffs (TIKR, Dec 30).",
+  "The main concern is cash and the cost of AI. Meta spent $34.9 billion on capex in Q3, more than its operating cash, and analysts expect free cash flow of about -$49.3 billion in 2027 (TIKR, Dec 29). S&P has had Meta's AA- credit rating on negative outlook since Oct 30 as capex heads above $225 billion in 2027 (24/7 Wall St., Dec 30), and the cost of insuring its debt has widened sharply (Simply Wall St, Dec 29). Analysts expect the operating margin to fall to 33.4% in 2027 from 41.4% in 2025 as depreciation soars. KeyBanc and Wells Fargo cut targets in December, legal costs could reach $45.8 billion, and on Dec 30 AI chief Alexandr Wang had to apologize for leaked comments about AI making entrepreneurs obsolete."
  ],
  "bull": {
   "thesis": "Meta's ad business keeps growing fast and its AI products could add new revenue once spending peaks.",
   "points": [
    "Q3 2026 revenue rose 26% to $64.6 billion, with ad impressions up 10% and the average price per ad up 14%.",
-   "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth.",
-   "JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
-   "Valuation is not stretched: a trailing P/E of about 24.6 at the Dec 29 close, about 20.5 times estimated 2027 earnings (TIKR, Dec 29), versus a 10-year average P/E of 25.6 (The Motley Fool, Dec 26), and the average target of $840.88 implies roughly 17% upside.",
-   "The Muse AI agent is growing fast: it averaged 9.2 million daily users so far in December, up from 2.7 million in October, and Meta is reportedly in talks to link Muse to Amazon's store, with Zuckerberg planning a fee on the transactions it helps complete (TIKR on Yahoo, Dec 27); RBC cites Muse adoption in naming Meta a 2027 Best Idea."
+   "Q4 2026 revenue guidance of $73-76 billion points to continued strong growth, and JPMorgan expects 23% revenue growth in 2027 and sees 2027 as 'peak burn' for big-tech free cash flow.",
+   "Cost discipline: headcount fell 15% from a year earlier to 66,775, and quarterly pay costs (excluding severance) dropped to $14.2 billion in Q3 from $15.9 billion in Q2 (TIKR, Dec 30).",
+   "Valuation is not stretched: a trailing P/E of about 24.1 at the Dec 30 close and about 20.5 times estimated 2027 earnings (TIKR, Dec 29), versus a 10-year average P/E of 25.6, and the average target of $840.88 implies roughly 19% upside.",
+   "The Muse AI agent is growing fast: it averaged 9.2 million daily users so far in December, up from 2.7 million in October, and Meta is reportedly in talks to link Muse to Amazon's store (TIKR, Dec 27); RBC cites Muse adoption in naming Meta a 2027 Best Idea."
   ]
  },
  "bear": {
   "thesis": "Meta's huge AI spending has turned free cash flow negative and could stay a drag through 2027.",
   "points": [
-   "2026 capex guidance is $135-145 billion, nearly double 2025's $72.2 billion.",
-   "Q3 free cash flow was negative $2.12 billion versus positive $10.63 billion a year earlier, analysts expect about -$49.3 billion in 2027 and -$19.8 billion in 2028 (TIKR, Dec 29), and Meta did no buybacks in the first nine months of 2026, versus $26.2 billion a year earlier.",
-   "Total debt including leases rose to $114.84 billion from $51.06 billion a year earlier.",
-   "Legal costs could be far bigger than reserves: GuruFocus (Dec 29) tallies 2026 fines, awards and settlements of up to $45.8 billion, led by a $25 billion New Mexico privacy penalty Meta plans to appeal, versus $19.9 billion set aside; the 52-state attorneys general teen-safety deal alone could cost up to $18.6 billion over 10 years.",
-   "KeyBanc estimates Muse's cost to serve rose about seven-fold and cut its 2028 EPS estimate by 12%, India's competition regulator is reviewing a complaint that Meta blocked rival AI assistants on WhatsApp, and a Dutch court ordered a halt to smart-glasses sales in the Netherlands, with fines of €100,000 a day from Jan 18, 2027 if the issue is not resolved (Gene Munster sees little to no impact)."
+   "Capex is expected to rise from about $135-145 billion in 2026 to over $225 billion in 2027, and Meta has $454.5 billion of non-cancelable commitments; analysts expect depreciation to climb from $18.6 billion in 2025 to $64.1 billion in 2028 and the operating margin to fall to 33.4% in 2027 (TIKR, Dec 30).",
+   "Q3 free cash flow was negative $2.12 billion versus positive $10.63 billion a year earlier, analysts expect about -$49.3 billion in 2027 and -$19.8 billion in 2028 (TIKR, Dec 29), and Meta did no buybacks in the first nine months of 2026.",
+   "Credit risk is rising: total debt including leases rose to $114.84 billion, S&P has its AA- rating on negative outlook, credit default swap spreads have widened sharply, and a Cerebras lawsuit raised a $36 billion question about how AI chips are depreciated (Simply Wall St, Dec 29).",
+   "Legal costs could be far bigger than reserves: GuruFocus (Dec 29) tallies 2026 fines, awards and settlements of up to $45.8 billion, led by a $25 billion New Mexico privacy penalty Meta plans to appeal, versus $19.9 billion set aside.",
+   "Regulatory and leadership risk: KeyBanc estimates Muse's cost to serve rose about seven-fold, regulators in India, the UK and Brazil are reviewing WhatsApp AI access, a Dutch court ordered a halt to smart-glasses sales, and AI chief Alexandr Wang apologized on Dec 30 for leaked comments."
   ]
  },
  "moves": [
-  {
-   "date": "2026-12-22",
-   "firm": "KeyBanc",
-   "action": "Lowered target",
-   "rating": "Overweight",
-   "target": "$880 (from $905)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
-  },
-  {
-   "date": "2026-12-21",
-   "firm": "RBC Capital Markets",
-   "action": "Named a 2027 Best Idea",
-   "rating": null,
-   "target": null,
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
-  },
-  {
-   "date": "2026-12-14",
-   "firm": "Wells Fargo",
-   "action": "Lowered target",
-   "rating": null,
-   "target": "$900 (from $995)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
-  },
-  {
-   "date": "2026-12-11",
-   "firm": "JPMorgan",
-   "action": "Reiterated; named a top 2027 internet pick",
-   "rating": "Overweight",
-   "target": "$775 (unchanged)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
-  },
-  {
-   "date": "2026-12-08",
-   "firm": "Citi",
-   "action": "Named a top pick",
-   "rating": null,
-   "target": "$905",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"
-  },
-  {
-   "date": "2026-12-07",
-   "firm": "Stifel",
-   "action": "Resumed coverage",
-   "rating": "Buy",
-   "target": "$765 (from $780 in May)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
-  },
-  {
-   "date": "2026-12-01",
-   "firm": "Scotiabank",
-   "action": "Upgraded",
-   "rating": null,
-   "target": "$750",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
-  },
-  {
-   "date": "2026-11-24",
-   "firm": "JPMorgan",
-   "action": "Lowered target",
-   "rating": "Overweight",
-   "target": "$775 (from $940)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
-  }
+  {"date": "2026-12-22", "firm": "KeyBanc", "action": "Lowered target", "rating": "Overweight", "target": "$880 (from $905)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"},
+  {"date": "2026-12-21", "firm": "RBC Capital Markets", "action": "Named a 2027 Best Idea", "rating": null, "target": null, "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"},
+  {"date": "2026-12-14", "firm": "Wells Fargo", "action": "Lowered target", "rating": null, "target": "$900 (from $995)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"},
+  {"date": "2026-12-11", "firm": "JPMorgan", "action": "Reiterated; named a top 2027 internet pick", "rating": "Overweight", "target": "$775 (unchanged)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"},
+  {"date": "2026-12-08", "firm": "Citi", "action": "Named a top pick", "rating": null, "target": "$905", "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"},
+  {"date": "2026-12-07", "firm": "Stifel", "action": "Resumed coverage", "rating": "Buy", "target": "$765 (from $780 in May)", "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"},
+  {"date": "2026-12-01", "firm": "Scotiabank", "action": "Upgraded", "rating": null, "target": "$750", "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"},
+  {"date": "2026-11-24", "firm": "JPMorgan", "action": "Lowered target", "rating": "Overweight", "target": "$775 (from $940)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"}
  ],
  "catalysts": [
-  "Year-end trading (Dec 30-31): after falling to $720.93, Meta needs to close above roughly $736.41 on Dec 31 to beat its 2013 December gain (24/7 Wall St., Dec 24); markets are also watching the Fed meeting minutes due Dec 30 and rising Treasury yields.",
-  "Meta's Q4 2026 earnings, expected Jan 27, 2027, including results against the $73-76 billion revenue guidance and the 2027 capex and expense budget, which will show how long free cash flow stays negative.",
-  "Muse AI agent revenue and serving costs, plus Meta's plan to use Muse chats for ad targeting starting no earlier than March 31, 2027.",
+  "The last session of 2026 (Dec 31): Meta was indicated about 0.8% lower pre-market after three straight losses, with interest rates in focus after Fed minutes on Dec 30 pointed to possible hikes in 2027.",
+  "Meta's Q4 2026 earnings, expected Jan 27, 2027, including results against the $73-76 billion revenue guidance and the 2027 capex and expense outlook, which will show how long free cash flow stays negative.",
+  "Any move by S&P on Meta's AA- credit rating (on negative outlook since Oct 30), plus Muse AI agent revenue and serving costs and Meta's plan to use Muse chats for ad targeting starting no earlier than March 31, 2027.",
   "Decisions by India's Competition Commission, the UK regulator and Brazil on rival AI assistants' access to WhatsApp, plus Meta's appeal of the Dutch smart-glasses sales ban (fines of €100,000 a day from Jan 18, 2027 if it does not comply).",
-  "Legal cases, including the appeal of the $25 billion New Mexico privacy penalty and payments under the state attorneys general settlement, plus a Feb 9, 2027 House Energy and Commerce hearing on AI rules where Mark Zuckerberg is due to testify."
+  "Legal cases, including the appeal of the $25 billion New Mexico privacy penalty, plus a Feb 9, 2027 House Energy and Commerce hearing on AI rules where Mark Zuckerberg is due to testify."
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance (Zacks): Meta Platforms (META) Registers a Bigger Fall Than the Market (Dec 29 close $720.93, -1.12%; forward P/E 25.07; estimates)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30; META $722.07, -0.97%)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve (Dec 29)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Amazon Reportedly Wants a 'Fair Fee' From Meta's and OpenAI's Shopping Agents (Dec 27)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-reportedly-wants-fair-fee-160950910.html"
-  },
-  {
-   "title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29 index moves)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"
-  },
-  {
-   "title": "Yahoo Finance: META quote (Dec 28, 2026 close $729.11, -1.06%; pre-market Dec 29; 1y target $840.88)",
-   "url": "https://finance.yahoo.com/quote/META?webview=1"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Opinion: A Capex Slowdown 'Actually Ironically Benefits the Spenders' (Dec 29)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-slowdown-actually-ironically-073657956.html"
-  },
-  {
-   "title": "Yahoo Finance live: Stock market today, Dec 28: Dow, S&P 500, Nasdaq slip on chip curbs and US attack on Cuba",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-  },
-  {
-   "title": "Yahoo Finance (Investopedia): Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba (Dec 28)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Anthropic Is Now Worth More Than Meta With 15% of Its Revenue (Dec 25; Dec 24 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): SPCX, GOOGL, AMZN, META, INTC: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week (Dec 27)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html"
-  },
-  {
-   "title": "Yahoo Finance (The Motley Fool): Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy? (Dec 26)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): AI jitters, Trump escalates China chip curbs - What's moving markets (Dec 28)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-jitters-trump-escalates-china-092245399.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter (Dec 24 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell (Dec 22 rating counts)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-18-month-55-buy-124602731.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): Meta Ordered To Halt Smart Glasses Sales In Netherlands (Dec 24)",
-   "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html"
-  },
-  {
-   "title": "Yahoo Finance (Insider Monkey): Investor Sentiment Lifted Meta Platforms (META) Shares (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html"
-  },
-  {
-   "title": "Yahoo Finance: Meta Is Near Its High. KeyBanc Sees Another 20% (Dec 23)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Meta Faces a Competition Review Over WhatsApp AI Access (Dec 23)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html"
-  },
-  {
-   "title": "Yahoo Finance (The Motley Fool): Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet (Dec 22)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"
-  },
-  {
-   "title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, 1y target low/mean/high)",
-   "url": "https://finance.yahoo.com/quote/meta"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"
-  },
-  {
-   "title": "Yahoo Finance: META analyst insights",
-   "url": "https://nz.finance.yahoo.com/quote/META/analyst-insights/"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"
-  },
-  {
-   "title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"
-  },
-  {
-   "title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark “Peak Burn”",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"
-  },
-  {
-   "title": "Yahoo Finance: Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"
-  }
+  {"title": "Yahoo Finance: META quote (Dec 30, 2026 close $705.19, -2.34%; previous close $722.07; Dec 31 pre-market $699.59; 1y target $840.88)", "url": "https://finance.yahoo.com/quote/METa"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 30: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+  {"title": "Yahoo Finance: Alexandr Wang apologizes for 'dumb and wrong' comments (Dec 30)", "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html"},
+  {"title": "Yahoo Finance (TIKR): Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs (Dec 30)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-canceled-6-000-open-152154589.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta's S&P Warning vs. Oracle's Downgrade Risk (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-p-warning-vs-oracle-133422605.html"},
+  {"title": "Yahoo Finance (Simply Wall St): Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk (Dec 29)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html"},
+  {"title": "Yahoo Finance (Zacks): Meta Platforms (META) Registers a Bigger Fall Than the Market (Dec 29)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-registers-bigger-214504524.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30; META $722.07, -0.97%)", "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"},
+  {"title": "Yahoo Finance (GuruFocus): Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve (Dec 29)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html"},
+  {"title": "Yahoo Finance (TIKR): Amazon Reportedly Wants a 'Fair Fee' From Meta's and OpenAI's Shopping Agents (Dec 27)", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-reportedly-wants-fair-fee-160950910.html"},
+  {"title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29 index moves)", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"},
+  {"title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)", "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"},
+  {"title": "Yahoo Finance: META quote (Dec 28, 2026 close $729.11, -1.06%)", "url": "https://finance.yahoo.com/quote/META?webview=1"},
+  {"title": "Yahoo Finance (TIKR): Opinion: A Capex Slowdown 'Actually Ironically Benefits the Spenders' (Dec 29)", "url": "https://finance.yahoo.com/markets/stocks/articles/opinion-capex-slowdown-actually-ironically-073657956.html"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 28: Dow, S&P 500, Nasdaq slip on chip curbs and US attack on Cuba", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"},
+  {"title": "Yahoo Finance (Investopedia): Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Anthropic Is Now Worth More Than Meta With 15% of Its Revenue (Dec 25; Dec 24 close)", "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-now-worth-more-meta-140347178.html"},
+  {"title": "Yahoo Finance (Stocktwits): SPCX, GOOGL, AMZN, META, INTC: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week (Dec 27)", "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Meta Platforms Is Up by 23% in 1 Month. Is It Still a Buy? (Dec 26)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-23-1-month-151401428.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta Stock Is Having Its Best December Since 2013 (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-having-best-december-130320169.html"},
+  {"title": "Yahoo Finance (Investing.com): AI jitters, Trump escalates China chip curbs - What's moving markets (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/ai-jitters-trump-escalates-china-092245399.html"},
+  {"title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter (Dec 24 close)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta Is Up 18% in a Month and Has 55 Buy Ratings With Just One Sell (Dec 22 rating counts)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-18-month-55-buy-124602731.html"},
+  {"title": "Yahoo Finance (Stocktwits): Meta Ordered To Halt Smart Glasses Sales In Netherlands (Dec 24)", "url": "https://finance.yahoo.com/technology/articles/meta-ordered-halt-smart-glasses-132756242.html"},
+  {"title": "Yahoo Finance (Insider Monkey): Investor Sentiment Lifted Meta Platforms (META) Shares (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/investor-sentiment-lifted-meta-platforms-162905888.html"},
+  {"title": "Yahoo Finance: Meta Is Near Its High. KeyBanc Sees Another 20% (Dec 23)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-near-high-keybanc-sees-140720639.html"},
+  {"title": "Yahoo Finance (GuruFocus): Meta Faces a Competition Review Over WhatsApp AI Access (Dec 23)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Meta Stock Has Jumped 11% in 7 Trading Days as Regulators Target Its Big AI Bet (Dec 22)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-stock-jumped-11-7-151633387.html"},
+  {"title": "Yahoo Finance: META quote (Dec 21, 2026 close, pre-market Dec 22, 1y target low/mean/high)", "url": "https://finance.yahoo.com/quote/meta"},
+  {"title": "Yahoo Finance (GuruFocus): RBC Names Meta a 2027 Best Idea as Meta Stock Rises 3%", "url": "https://finance.yahoo.com/markets/stocks/articles/rbc-names-meta-2027-best-192626312.html"},
+  {"title": "Yahoo Finance: META analyst insights", "url": "https://nz.finance.yahoo.com/quote/META/analyst-insights/"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta Has Shed 4% Year-to-Date: Multiple Analysts Predict 50% Gains Within 12 Months", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-shed-4-date-multiple-174544300.html"},
+  {"title": "Yahoo Finance (PR Newswire): Meta Reports Third Quarter 2026 Results", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-reports-third-quarter-2026-200100698.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Meta Stock Rose 10% in a Week the Market Fell. Time to Take Profits?", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-rose-10-week-133333858.html"},
+  {"title": "Yahoo Finance: Meta Soars 5% on JPMorgan's Top 2027 Pick: Analyst Expects 2027 to Mark \u201cPeak Burn\u201d", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-soars-5-jpmorgan-top-194624497.html"},
+  {"title": "Yahoo Finance: Could Meta Actually Climb 16%? Or Is Stifel Totally Wrong?", "url": "https://finance.yahoo.com/markets/stocks/articles/could-meta-actually-climb-16-155146825.html"}
  ]
 }

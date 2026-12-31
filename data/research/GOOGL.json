@@ -1,22 +1,22 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Alphabet is Google's parent company. Most of its money comes from Google Services, mainly ads shown in Search, YouTube and partner sites, plus subscriptions and devices; Google Cloud rents computing power, data tools and AI models to businesses; and 'Other Bets' holds early-stage projects such as Waymo self-driving cars.",
- "asOf": "Written Wed Dec 30, 2026, before the open. The latest session was Tue Dec 29 (S&P 500 -0.34% to 7,393.40, Nasdaq -0.61% to 24,936.33). GOOGL's exact Dec 29 close could not be read: the Yahoo quote and history pages only showed old cached snapshots and the Zacks recap page was rate-limited. Yahoo-syndicated Kiplinger and Investing.com reports say Alphabet fell 1.6% on Dec 29. The price $285.50 is therefore an ESTIMATE, worked out from GuruFocus's $287.73 (-0.84%) quote at 10:27 a.m. ET (implying a Dec 28 close of about $290.17) less 1.6%; treat it as accurate to within roughly 20 cents. Reuters (Dec 30, 5:46 a.m. ET) said Alphabet was down about 0.5% pre-market, with no price given. Market cap ($3.51T) and trailing P/E (14.91) were recomputed from this price using yesterday's Yahoo figures (market cap $3.601T at $292.91, EPS $19.15). Carried over from earlier files, not re-confirmed: EPS, forward P/E, beta, dividend yield, shares outstanding, 52-week range, the Yahoo mean target ($391.76; Barchart cited about $394 on Dec 29), financials, earlier monthly/yearly history and peer figures.",
- "price": 285.5,
- "change": -1.6,
- "marketCap": 3509.9,
+ "asOf": "Written Thu Dec 31, 2026, before the open. Price $282.05 (-3.50, -1.23%) is the Wed Dec 30 close (4:00 p.m. ET) from the Yahoo Finance GOOGL quote page, which also showed a pre-market quote of $279.27 (-0.99%) at 7:39 a.m. ET on Dec 31. Yahoo's previous close of $285.55 confirms yesterday's estimated Dec 29 close of $285.50 was about 5 cents low. Read from the Yahoo quote page today: market cap ($3.468T, intraday), trailing P/E (14.73), EPS ($19.15), 1-year mean target ($393.44), 52-week range ($259.00-$408.61), beta (1.20) and dividend yield (0.31%). Forward P/E (18.88) was recomputed from this price using the forward-earnings basis of yesterday's figure (19.11 at $285.50); Zacks on Yahoo gives 14.29 for GOOG on a different earnings basis. The Dec 30 market backdrop: S&P 500 -0.84% to 7,331.44 and Dow -0.98% after hawkish Fed minutes (Yahoo Finance live blog). Carried over from earlier files, not re-confirmed today: shares outstanding, financials, earlier monthly/yearly history and peer figures (except META's market cap and P/E, refreshed from Yahoo today).",
+ "price": 282.05,
+ "change": -1.23,
+ "marketCap": 3468.0,
  "sharesOut": 12.23,
  "beta": 1.2,
- "dividendYield": 0.33,
+ "dividendYield": 0.31,
  "week52High": 408.61,
  "week52Low": 259.0,
- "pe": 14.91,
- "forwardPe": 19.11,
+ "pe": 14.73,
+ "forwardPe": 18.88,
  "eps": 19.15,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; cash is cash plus marketable securities at Sep 30, 2026 (TIKR on Yahoo Finance); debt as of Jun 30, 2026",
@@ -34,92 +34,49 @@
   "currentLiabilities": null
  },
  "analyst": {
-  "targetMean": 391.76,
+  "targetMean": 393.44,
   "rating": "Strong Buy"
  },
  "history": {
   "monthly": [
-   {
-    "m": "2025-12",
-    "close": 313.0
-   },
-   {
-    "m": "2026-01",
-    "close": 338.0
-   },
-   {
-    "m": "2026-02",
-    "close": 311.76
-   },
-   {
-    "m": "2026-03",
-    "close": 287.56
-   },
-   {
-    "m": "2026-04",
-    "close": 384.8
-   },
-   {
-    "m": "2026-05",
-    "close": 380.34
-   },
-   {
-    "m": "2026-06",
-    "close": 357.37
-   },
-   {
-    "m": "2026-07",
-    "close": 356.13
-   },
-   {
-    "m": "2026-08",
-    "close": 339.35
-   },
-   {
-    "m": "2026-09",
-    "close": 344.08
-   },
-   {
-    "m": "2026-10",
-    "close": 279.84
-   },
-   {
-    "m": "2026-11",
-    "close": 295.16
-   },
-   {
-    "m": "2026-12",
-    "close": 285.5
-   }
+   {"m": "2025-12", "close": 313.0},
+   {"m": "2026-01", "close": 338.0},
+   {"m": "2026-02", "close": 311.76},
+   {"m": "2026-03", "close": 287.56},
+   {"m": "2026-04", "close": 384.8},
+   {"m": "2026-05", "close": 380.34},
+   {"m": "2026-06", "close": 357.37},
+   {"m": "2026-07", "close": 356.13},
+   {"m": "2026-08", "close": 339.35},
+   {"m": "2026-09", "close": 344.08},
+   {"m": "2026-10", "close": 279.84},
+   {"m": "2026-11", "close": 295.16},
+   {"m": "2026-12", "close": 282.05}
   ],
   "yearly": [
-   {
-    "y": 2021,
-    "close": null
-   },
-   {
-    "y": 2022,
-    "close": null
-   },
-   {
-    "y": 2023,
-    "close": null
-   },
-   {
-    "y": 2024,
-    "close": null
-   },
-   {
-    "y": 2025,
-    "close": 313.0
-   },
-   {
-    "y": 2026,
-    "close": 285.5
-   }
+   {"y": 2021, "close": null},
+   {"y": 2022, "close": null},
+   {"y": 2023, "close": null},
+   {"y": 2024, "close": null},
+   {"y": 2025, "close": 313.0},
+   {"y": 2026, "close": 282.05}
   ]
  },
  "news": [
+  {
+   "title": "Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know",
+   "source": "Yahoo Finance (Zacks)",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214503912.html",
+   "summary": "Alphabet's Class C shares fell 1.19% to $278.39 on Dec 30, a bigger drop than the market, and Zacks expects 2026 EPS of $19.72 on revenue of $434.43 billion, with a forward P/E of 14.29 and a #3 (Hold) rank."
+  },
+  {
+   "title": "Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027.",
+   "source": "Yahoo Finance (Barchart)",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-multiple-growth-catalysts-113007736.html",
+   "summary": "Barchart points to 103% Google Cloud growth and a $561 billion cloud backlog against slowing Search growth (12% in Q3), and says the 'Strong Buy' consensus and $393.96 average target imply about 36% upside."
+  },
   {
    "title": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
    "source": "Yahoo Finance (24/7 Wall St.)",
@@ -128,216 +85,68 @@
    "summary": "Rep. Frank Pallone named Alphabet CEO Sundar Pichai among five tech leaders who agreed to testify at a Feb. 9, 2027 House Energy and Commerce hearing on setting 'rules of the road' for AI."
   },
   {
-   "title": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-   "source": "Yahoo Finance (Reuters)",
+   "title": "Will Alphabet Reach a $5 Trillion Valuation in 2027?",
+   "source": "Yahoo Finance (The Motley Fool)",
    "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
-   "summary": "Alphabet shares were down about 0.5% in pre-market trading Wednesday after two straight sessions of tech losses, while Nasdaq 100 futures were up 0.3% ahead of the Fed meeting minutes."
-  },
-  {
-   "title": "GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models",
-   "source": "Yahoo Finance (Barchart)",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html",
-   "summary": "A hacker used an employee credential over Christmas to steal code from the 'Gemini 4 Hydrogen' and 'Gemini 4 Carbon' models; it is unknown whether model weights were taken, and Barchart notes the stock is nearly 30% below its 2026 high with a mean analyst target of about $394."
+   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-reach-5-trillion-valuation-065002066.html",
+   "summary": "A $5 trillion value would need a share price of about $406, which The Motley Fool says would require a higher valuation multiple because 2027 EPS is expected to fall to about $15.47 once one-off investment gains drop out."
   },
   {
    "title": "Google Says Attacker Copied Code From Two Gemini 4 Models",
    "source": "Yahoo Finance (GuruFocus)",
    "date": "2026-12-29",
    "url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html",
-   "summary": "Alphabet's securities filing says an attacker reached a cloud testing environment on Dec 24-25, found no sign that customer, user or training data was accessed or that models were altered, and did not estimate the cost; shares were down 0.84% at $287.73 mid-morning."
-  },
-  {
-   "title": "Stocks Drop as Treasury Yields Rise: Stock Market Today",
-   "source": "Yahoo Finance (Kiplinger)",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html",
-   "summary": "Alphabet slumped 1.6% on Dec 29 after disclosing the Gemini code theft, as the S&P 500 fell about 0.3% and the Nasdaq 0.6% on rising Treasury yields."
+   "summary": "Alphabet's securities filing says an attacker reached a cloud testing environment on Dec 24-25, found no sign that customer, user or training data was accessed or that models were altered, and did not estimate the cost."
   }
  ],
  "peers": [
-  {
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "marketCap": 1680,
-   "pe": 22.49,
-   "evEbitda": 16.61,
-   "ps": 7.0,
-   "grossMargin": 81.0,
-   "netMargin": 31.1
-  },
-  {
-   "ticker": "MSFT",
-   "name": "Microsoft",
-   "marketCap": 3720,
-   "pe": 27.74,
-   "evEbitda": 17.72,
-   "ps": 11.18,
-   "grossMargin": 67.9,
-   "netMargin": 40.31
-  },
-  {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "marketCap": 2810,
-   "pe": 20.97,
-   "evEbitda": 11.7,
-   "ps": 3.54,
-   "grossMargin": null,
-   "netMargin": null
-  },
-  {
-   "ticker": "PINS",
-   "name": "Pinterest",
-   "marketCap": 10.45,
-   "pe": 54.26,
-   "evEbitda": 32.46,
-   "ps": 2.6,
-   "grossMargin": 79.4,
-   "netMargin": 5.46
-  }
+  {"ticker": "META", "name": "Meta Platforms", "marketCap": 1803.0, "pe": 24.06, "evEbitda": 16.61, "ps": 7.0, "grossMargin": 81.0, "netMargin": 31.1},
+  {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3720, "pe": 27.74, "evEbitda": 17.72, "ps": 11.18, "grossMargin": 67.9, "netMargin": 40.31},
+  {"ticker": "AMZN", "name": "Amazon", "marketCap": 2810, "pe": 20.97, "evEbitda": 11.7, "ps": 3.54, "grossMargin": null, "netMargin": null},
+  {"ticker": "PINS", "name": "Pinterest", "marketCap": 10.45, "pe": 54.26, "evEbitda": 32.46, "ps": 2.6, "grossMargin": 79.4, "netMargin": 5.46}
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance (GuruFocus): Google Says Attacker Copied Code From Two Gemini 4 Models (Dec 29; GOOGL $287.73, -0.84%, at 10:27 a.m. ET)",
-   "url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models (Dec 29; mean target about $394)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html"
-  },
-  {
-   "title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29; Alphabet -1.6%)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): U.S. stock futures muted after Wall St ends lower; Fed mins awaited (Dec 29; GOOGL -1.6%)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"
-  },
-  {
-   "title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist; Fed minutes on tap (Dec 30; Alphabet -0.5% pre-market)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL quote (Dec 24, 2026 close snapshot: price, market cap, P/E, 52-week range, 1y target $391.76)",
-   "url": "https://finance.yahoo.com/quote/GOOGL/?p=GOOGL"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): 3 long-term tech stocks to buy and hold through AI uncertainty (Dec 29)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Alphabet Stock Has Plenty of Wall Street Support. But There's a Catch. (Dec 28)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html"
-  },
-  {
-   "title": "Yahoo Finance live: Stock market today, Dec 28: Dow, S&P 500, Nasdaq slip on chip curbs and US attack on Cuba",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
-  },
-  {
-   "title": "Yahoo Finance (Benzinga): Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks (Dec 28 index closes)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-slip-025935233.html"
-  },
-  {
-   "title": "Yahoo Finance (The Motley Fool): Alphabet Is Down 10% in 2026. Is It a Buy for 2027? (Dec 28)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-down-10-2026-buy-103502908.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Alphabet Burned $9.1 Billion in Q3. February's Report Has to Show What the 2027 Bill Buys (Dec 27)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-burned-9-1-billion-145009229.html"
-  },
-  {
-   "title": "Yahoo Finance (Zacks): Alphabet (GOOGL) Outpaces Stock Market Gains (Dec 24 close $292.91, +1.21%)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html"
-  },
-  {
-   "title": "Yahoo Finance (The Motley Fool): Alphabet Stock Is Headed for a Losing Year (Dec 28; about $293, down about 6% YTD)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): Alphabet Could End 2026 in Red (Dec 26; mean target $393.40)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-could-end-2026-red-163003457.html"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street (Dec 27)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): SPCX, GOOGL, AMZN, META, INTC: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week (Dec 27)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html"
-  },
-  {
-   "title": "Yahoo Finance (Investing.com): AI jitters, Trump escalates China chip curbs - What's moving markets (Dec 28)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/ai-jitters-trump-escalates-china-092245399.html"
-  },
-  {
-   "title": "Yahoo Finance (Barchart): Google Stock Always Bounced Back After a Red Year. Can It in 2027? (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI (Dec 24)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off (Dec 24)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 (Dec 22 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL historical prices (month-end closes; Dec 16, 2026 intraday low $259.00)",
-   "url": "https://finance.yahoo.com/quote/GOOGL/history/"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL key statistics (Dec 16, 2026 close)",
-   "url": "https://sg.finance.yahoo.com/quote/GOOGL/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL quote (Dec 14, 2026 snapshot: beta, EPS, 52-week range)",
-   "url": "https://ca.finance.yahoo.com/quote/GOOGL/?.tsrc=fin-srch"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL quote and profile (dividend, sector, description)",
-   "url": "https://finance.yahoo.com/quote/GOOGL/"
-  },
-  {
-   "title": "Yahoo Finance: GOOG key statistics (cash, debt, implied shares; quarter to Jun 30, 2026)",
-   "url": "https://finance.yahoo.com/quote/GOOG/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Alphabet income statement (TTM through Q3 2026)",
-   "url": "https://finance.yahoo.com/quote/GOOG/financials?p=GOOG&nn=1"
-  },
-  {
-   "title": "Yahoo Finance: GOOGL cash flow",
-   "url": "https://finance.yahoo.com/quote/GOOGL/cash-flow/"
-  },
-  {
-   "title": "Yahoo Finance (Verdict): Google owner Alphabet reports 25% revenue growth in Q3 2026",
-   "url": "https://finance.yahoo.com/news/google-owner-alphabet-reports-25-222600571.html"
-  },
-  {
-   "title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)",
-   "url": "https://uk.finance.yahoo.com/quote/MSFT/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Amazon (AMZN) key statistics (undated snapshot)",
-   "url": "https://au.finance.yahoo.com/quote/AMZN/key-statistics/"
-  },
-  {
-   "title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)",
-   "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"
-  }
+  {"title": "Yahoo Finance: GOOGL quote (Dec 30, 2026 close $282.05, -1.23%; Dec 31 pre-market $279.27; market cap, P/E, EPS, beta, dividend, 52-week range, 1y target $393.44)", "url": "https://finance.yahoo.com/quote/googl"},
+  {"title": "Yahoo Finance: META quote (Dec 30, 2026 close $705.19; market cap $1.803T, P/E 24.06)", "url": "https://finance.yahoo.com/quote/METa"},
+  {"title": "Yahoo Finance (Zacks): Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214503912.html"},
+  {"title": "Yahoo Finance (Barchart): Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027. (Dec 30; mean target $393.96)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-multiple-growth-catalysts-113007736.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Will Alphabet Reach a $5 Trillion Valuation in 2027? (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-reach-5-trillion-valuation-065002066.html"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 30: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+  {"title": "Yahoo Finance (Zacks): Stock Market News for Dec 30, 2026 (Alphabet the Dow's biggest loser on Dec 29, -1.6%)", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html"},
+  {"title": "Yahoo Finance (GuruFocus): Google Says Attacker Copied Code From Two Gemini 4 Models (Dec 29)", "url": "https://finance.yahoo.com/technology/articles/google-says-attacker-copied-code-203230802.html"},
+  {"title": "Yahoo Finance (Barchart): GOOGL Stock Alert: What to Know After a Hacker Stole Code from Gemini AI Models (Dec 29)", "url": "https://finance.yahoo.com/technology/ai/articles/googl-stock-alert-know-hacker-204349944.html"},
+  {"title": "Yahoo Finance (Kiplinger): Stocks Drop as Treasury Yields Rise: Stock Market Today (Dec 29; Alphabet -1.6%)", "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-treasury-yields-rise-211026144.html"},
+  {"title": "Yahoo Finance (Investing.com): U.S. stock futures muted after Wall St ends lower; Fed mins awaited (Dec 29; GOOGL -1.6%)", "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html"},
+  {"title": "Yahoo Finance (Reuters): Wall St futures subdued as AI jitters persist; Fed minutes on tap (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"},
+  {"title": "Yahoo Finance (Stocktwits): S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini (Dec 29 index closes)", "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together (Dec 30)", "url": "https://finance.yahoo.com/technology/ai/articles/musk-altman-zuckerberg-pichai-amodei-121310835.html"},
+  {"title": "Yahoo Finance: GOOGL quote (Dec 24, 2026 close snapshot)", "url": "https://finance.yahoo.com/quote/GOOGL/?p=GOOGL"},
+  {"title": "Yahoo Finance (Investing.com): 3 long-term tech stocks to buy and hold through AI uncertainty (Dec 29)", "url": "https://finance.yahoo.com/markets/stocks/articles/3-long-term-tech-stocks-120319385.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Alphabet Stock Has Plenty of Wall Street Support. But There's a Catch. (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-plenty-wall-street-173344359.html"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 28: Dow, S&P 500, Nasdaq slip on chip curbs and US attack on Cuba", "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"},
+  {"title": "Yahoo Finance (Benzinga): Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks (Dec 28 index closes)", "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-futures-slip-025935233.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Alphabet Is Down 10% in 2026. Is It a Buy for 2027? (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-down-10-2026-buy-103502908.html"},
+  {"title": "Yahoo Finance (TIKR): Alphabet Burned $9.1 Billion in Q3. February's Report Has to Show What the 2027 Bill Buys (Dec 27)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-burned-9-1-billion-145009229.html"},
+  {"title": "Yahoo Finance (Zacks): Alphabet (GOOGL) Outpaces Stock Market Gains (Dec 24 close $292.91, +1.21%)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-googl-outpaces-stock-market-214505983.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Alphabet Stock Is Headed for a Losing Year (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-headed-losing-history-072901957.html"},
+  {"title": "Yahoo Finance (Barchart): Alphabet Could End 2026 in Red (Dec 26; mean target $393.40)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-could-end-2026-red-163003457.html"},
+  {"title": "Yahoo Finance (Investing.com): Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street (Dec 27)", "url": "https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html"},
+  {"title": "Yahoo Finance (Stocktwits): SPCX, GOOGL, AMZN, META, INTC: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week (Dec 27)", "url": "https://finance.yahoo.com/markets/stocks/articles/spcx-googl-amzn-meta-intc-021345081.html"},
+  {"title": "Yahoo Finance (Investing.com): AI jitters, Trump escalates China chip curbs - What's moving markets (Dec 28)", "url": "https://finance.yahoo.com/markets/stocks/articles/ai-jitters-trump-escalates-china-092245399.html"},
+  {"title": "Yahoo Finance (Barchart): Google Stock Always Bounced Back After a Red Year. Can It in 2027? (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/google-stock-always-bounced-back-034503624.html"},
+  {"title": "Yahoo Finance (TIKR): Alphabet and Meta Reportedly Suspended Buybacks Last Quarter to Pour Cash Into AI (Dec 24)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-meta-reportedly-suspended-buybacks-002340780.html"},
+  {"title": "Yahoo Finance (GuruFocus): Alphabet Stock: Dan Ives Sees $400 Ahead as Google's AI Chip Business Takes Off (Dec 24)", "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-stock-dan-ives-sees-173821249.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Microsoft and Alphabet Have 6 Trading Days to Avoid Their First Losing Year Since 2022 (Dec 22 close)", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-alphabet-6-trading-days-150813423.html"},
+  {"title": "Yahoo Finance: GOOGL historical prices (month-end closes; Dec 16, 2026 intraday low $259.00)", "url": "https://finance.yahoo.com/quote/GOOGL/history/"},
+  {"title": "Yahoo Finance: GOOGL key statistics (Dec 16, 2026 close)", "url": "https://sg.finance.yahoo.com/quote/GOOGL/key-statistics/"},
+  {"title": "Yahoo Finance: GOOGL quote (Dec 14, 2026 snapshot: beta, EPS, 52-week range)", "url": "https://ca.finance.yahoo.com/quote/GOOGL/?.tsrc=fin-srch"},
+  {"title": "Yahoo Finance: GOOGL quote and profile (dividend, sector, description)", "url": "https://finance.yahoo.com/quote/GOOGL/"},
+  {"title": "Yahoo Finance: GOOG key statistics (cash, debt, implied shares; quarter to Jun 30, 2026)", "url": "https://finance.yahoo.com/quote/GOOG/key-statistics/"},
+  {"title": "Yahoo Finance: Alphabet income statement (TTM through Q3 2026)", "url": "https://finance.yahoo.com/quote/GOOG/financials?p=GOOG&nn=1"},
+  {"title": "Yahoo Finance: GOOGL cash flow", "url": "https://finance.yahoo.com/quote/GOOGL/cash-flow/"},
+  {"title": "Yahoo Finance (Verdict): Google owner Alphabet reports 25% revenue growth in Q3 2026", "url": "https://finance.yahoo.com/news/google-owner-alphabet-reports-25-222600571.html"},
+  {"title": "Yahoo Finance: Microsoft (MSFT) key statistics (Oct 22, 2026 snapshot)", "url": "https://uk.finance.yahoo.com/quote/MSFT/key-statistics/"},
+  {"title": "Yahoo Finance: Amazon (AMZN) key statistics (undated snapshot)", "url": "https://au.finance.yahoo.com/quote/AMZN/key-statistics/"},
+  {"title": "Yahoo Finance: Pinterest (PINS) key statistics (Oct 19, 2026 snapshot)", "url": "https://finance.yahoo.com/quote/PINS/key-statistics/"}
  ]
 }

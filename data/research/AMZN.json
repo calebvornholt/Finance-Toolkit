@@ -1,15 +1,15 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Consumer Cyclical",
  "industry": "Internet Retail",
  "description": "Amazon runs the largest U.S. online store, earning money from its own product sales, fees from third-party sellers, advertising and subscriptions such as Prime. Its Amazon Web Services (AWS) unit rents out computing, storage, database and AI services to businesses, and although it is under a quarter of sales it produces most of the company's operating profit. The company reports three segments: North America, International and AWS.",
- "asOf": "Price is the close of Mon, Dec 28, 2026: $274.04, per two Dec 29 articles on Yahoo Finance (TipRanks and Insider Monkey); the -0.06% change is versus the Dec 24 close of $274.21 (TipRanks on Yahoo). The exact Tue, Dec 29 close could NOT be confirmed: a Dec 29 evening article on Yahoo says Amazon 'ended Tuesday nearly flat', and a 24/7 Wall St. article says it traded at $272.74 (-0.48%) on Tuesday morning. No Dec 30 pre-market price was found; Yahoo Finance quote pages were blocked or showed old cached data, and WSJ could not be searched today. Market cap ($2.96 trillion at the Dec 28 close) is from the Insider Monkey article on Yahoo. P/E and forward P/E are recalculated at $274.04 from earlier EPS figures. Carried over and not re-confirmed today: shares, EPS, beta, 52-week range ($196.00-$287.20), all financial figures, analyst target mean and rating counts (last seen Dec 24), peers and monthly closes before December.",
- "price": 274.04,
- "change": -0.06,
- "marketCap": 2960.0,
+ "asOf": "Price is the close of Tue, Dec 29, 2026: $273.99, per a Dec 30 24/7 Wall St. article on Yahoo Finance; the -0.02% change is versus the Dec 28 close of $274.04 (Yahoo Finance articles, Dec 29). The Wed, Dec 30 close could NOT be confirmed from Yahoo Finance or WSJ: a Yahoo Finance (Benzinga) page captured at about 2:26 PM ET on Dec 30 showed Amazon down about 1.1% intraday, but no closing price was found. Yahoo Finance's quote page could not be opened today and WSJ pages did not come up in searches. Market cap scales the $2.96 trillion Dec 28 figure (Insider Monkey on Yahoo) to $273.99; P/E and forward P/E are recalculated at $273.99 from earlier EPS figures. Re-confirmed today from the Dec 30 Yahoo article: the 52-week range ($196.00-$287.20), the $327.20 target mean and the 14 Strong Buy / 45 Buy / 3 Hold rating counts. Carried over and not re-confirmed today: shares, EPS, beta, all financial figures, peers and monthly closes before December.",
+ "price": 273.99,
+ "change": -0.02,
+ "marketCap": 2959.5,
  "sharesOut": 10.81,
  "beta": 1.5,
  "dividendYield": 0,
@@ -89,7 +89,7 @@
    },
    {
     "m": "2026-12",
-    "close": 274.04
+    "close": 273.99
    }
   ],
   "yearly": [
@@ -115,11 +115,32 @@
    },
    {
     "y": 2026,
-    "close": 274.04
+    "close": 273.99
    }
   ]
  },
  "news": [
+  {
+   "title": "Prediction: Amazon Will Be a $4 Trillion Company in 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-amazon-4-trillion-company-114002564.html",
+   "summary": "A Motley Fool writer argues AWS growth of 40%+ could carry Amazon from nearly $3 trillion to $4 trillion (about $370 a share, roughly 33% upside), or about 34.6 times analysts' 2027 EPS estimate of $10.70."
+  },
+  {
+   "title": "Wall Street Sees 40% Upside in Amazon. Here's Why.",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-40-upside-173311513.html",
+   "summary": "24/7 Wall St. notes Amazon closed Dec 29 at $273.99 with a consensus target of $327.20 (14 Strong Buy, 45 Buy, 3 Hold), but flags roughly $220 billion of 2026 capital spending and a free-cash-flow yield of just 0.26%."
+  },
+  {
+   "title": "Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street",
+   "source": "Yahoo Finance",
+   "date": "2026-12-30",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-4-other-tech-giants-182319512.html",
+   "summary": "Amazon and four other tech giants could spend a combined $1.2 trillion in 2027 (Visible Alpha via the FT), and Polymarket traders give a 53% chance that Amazon guides 2027 capital spending above $305 billion."
+  },
   {
    "title": "Amazon Faces Potential $12.6 Billion Blow in California Trial",
    "source": "Yahoo Finance",
@@ -128,32 +149,11 @@
    "summary": "California alleges Amazon pressured suppliers to raise prices at rival retailers such as Walmart and Target, and is seeking triple damages that could reach $12.6 billion."
   },
   {
-   "title": "Jim Cramer Predicted an Amazon Breakout and Shares Gained Nearly 6% in Less Than 2 Weeks",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-predicted-amazon-breakout-111733921.html",
-   "summary": "Amazon closed Dec 28 at $274.04, up 5.63% from $259.43 on Dec 17 after Cramer called it 'due for a breakout'; AWS growth supports the case, while negative free cash flow from heavy capital spending is the main risk."
-  },
-  {
-   "title": "AMZN, VZ, T Lead US Companies' Debt Ranking — AI Spending Pushes Amazon Past Telecom Giants",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amzn-vz-t-lead-us-070229700.html",
-   "summary": "Heavy borrowing for its AI and cloud buildout has pushed Amazon's total debt to about $271.9 billion (including about $99 billion of leases), ahead of Verizon ($189 billion) and AT&T ($178.1 billion)."
-  },
-  {
    "title": "Amazon Ousts Tesla As Tom Lee's Top Mag 7 Bet Ahead Of 2027",
    "source": "Yahoo Finance",
    "date": "2026-12-29",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-ousts-tesla-tom-lee-022627614.html",
    "summary": "Amazon replaced Tesla as the largest 'Magnificent Seven' holding in Fundstrat's Granny Shots ETF; the stock ended Tuesday nearly flat and is up nearly 19% this year."
-  },
-  {
-   "title": "Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html",
-   "summary": "TipRanks argues the stock is cheap at about 26 times forward earnings given fast AWS growth, citing a Strong Buy consensus (44 Buys, 1 Hold) and an average target of $327.91."
   }
  ],
  "peers": [
@@ -199,6 +199,18 @@
   }
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance (24/7 Wall St.): Wall Street Sees 40% Upside in Amazon. Here's Why. (Dec 30; Dec 29 close $273.99; consensus $327.20 and 14/45/3/0 rating counts; 52-week range)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-40-upside-173311513.html"
+  },
+  {
+   "title": "Yahoo Finance (Motley Fool): Prediction: Amazon Will Be a $4 Trillion Company in 2027 (Dec 31; $10.70 2027 EPS estimate)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/prediction-amazon-4-trillion-company-114002564.html"
+  },
+  {
+   "title": "Yahoo Finance (Benzinga): Amazon and 4 Other Tech Giants Could Outspend the Rest of the S&P 500 and Still Disappoint Wall Street (Dec 30; AMZN about -1.1% intraday)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-4-other-tech-giants-182319512.html"
+  },
   {
    "title": "Yahoo Finance (TipRanks): Amazon Stock (AMZN) Looks Cheap for a Cloud Business Growing This Fast (Dec 28 close $274.04, Dec 24 close $274.21, TipRanks targets, JPMorgan and BofA calls)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stock-amzn-looks-cheap-205300172.html"

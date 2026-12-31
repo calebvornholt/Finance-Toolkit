@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NASDAQ",
- "asOf": "Dec 28, 2026 close ($343.76, -0.55%), per Dec 29 articles on Yahoo Finance (24/7 Wall St. and a technical-outlook piece), correcting yesterday's $344.06. Written before the open Dec 30; the Dec 29 close could not be confirmed. Yahoo's analyst page could not be re-read, so the target range (low $250, mean $350.33, high $425) and the 44-analyst rating split are carried over. No new analyst rating or target changes were found for Dec 29.",
- "price": 343.76,
+ "asOf": "Dec 30, 2026 close ($339.98, -1.00%), from the Yahoo Finance AAPL quote page (Dec 29 close $343.40). Written before the open Thu, Dec 31. The quote page re-confirmed the $350.33 mean target; Yahoo's analyst page could not be read today, so the low ($250), high ($425), analyst count and 44-analyst rating split are carried over from yesterday's file. No new analyst rating or target changes were found for Dec 29-30 on Yahoo Finance; WSJ could not be searched.",
+ "price": 339.98,
  "sentiment": "Mixed",
- "oneLine": "Most analysts rate Apple a Buy and it is up about 27% in 2026, the best of the big tech names, but at $343.76 it sits only about 2% below the $350.33 average target and trades near 38 times earnings, so valuation and memory-chip costs are the main debates for 2027.",
+ "oneLine": "Most analysts rate Apple a Buy and it is up about 25% in 2026, the best of the big tech names, but at $339.98 it sits only about 3% below the $350.33 average target and near 38 times earnings, and a reported 30% jump in what it pays Samsung for memory sharpens the margin debate for 2027.",
  "targets": {
   "low": 250,
   "mean": 350.33,
@@ -23,28 +23,28 @@
  },
  "consensus": "Buy",
  "why": [
-  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 27% in 2026, the best of the 'Magnificent Seven' big tech stocks. Citi raised its target to $400 on Dec 14, Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, and on Dec 28 Stocktwits reported that Monness Crespi Hardt's Brian White rates Apple Buy with a $360 target, betting on big Siri AI upgrades in 2027.",
-  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 2% above the $344.06 close. Targets run from $250 to $425, which shows real disagreement. Recent commentary on Yahoo Finance keeps flagging valuation: a Motley Fool writer named Apple the one Magnificent Seven stock to avoid, Rockland Trust's Douglas Butler is underweight (holds less than its index weight), and Mizuho's Jordan Klein expects Amazon and Meta to beat Apple in the first half of 2027.",
-  "Apple fell about 0.55% on Monday, Dec 28, to $343.76 as chip stocks led the market lower, and the Nasdaq slid another 0.6% on Tuesday, Dec 29, as Micron led a tech sell-off. The big Apple story on Dec 29 was memory chips: the Pentagon removed China's largest memory maker, CXMT, from its military blacklist. Benzinga and TIKR say this could give Apple more bargaining power over its memory suppliers at a time when rising memory prices are squeezing its margins, but 24/7 Wall St. notes export rules, White House opposition, lawmakers' security concerns and CXMT's limited capacity mean Apple's supply is not changing yet. A Dec 29 technical analysis calls the chart neutral, with $348 as the level to beat and $336-$338 as support; the stock is about 5% below its 52-week high of $360.83 ahead of the late-January earnings report."
+  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 25% in 2026 (from $271.86 to $339.98), the best of the 'Magnificent Seven' big tech stocks. Citi raised its target to $400 on Dec 14, Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, and Monness Crespi Hardt rates it Buy with a $360 target, betting on big Siri AI upgrades in 2027. Apple also returned $102.1 billion to shareholders in fiscal 2026 out of $136.1 billion of free cash flow (Motley Fool, Dec 30).",
+  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 3% above the $339.98 close. Targets run from $250 to $425, which shows real disagreement. Valuation is the recurring worry: at about 38 times earnings, a Dec 30 Motley Fool piece argues buybacks now shrink the share count much less than they used to, so future gains must come from profit growth, and earlier commentary named Apple the Magnificent Seven stock to avoid.",
+  "Apple fell 1.00% on Wednesday, Dec 30, to $339.98, after a small dip on Dec 29, as the S&P 500 dropped 0.84% for a third straight loss when Fed minutes pointed to several rate hikes in 2027. The Apple-specific news was memory costs: Investing.com and GuruFocus, citing Korea's Seoul Economic Daily and research firm Sigmaintell, report that Apple agreed to pay Samsung about 30% more for mobile DRAM (neither company has confirmed it), with SK Hynix seeking similar terms and some phone memory prices forecast to rise another 13%-21% in Q1 2027. Yahoo's live blog notes Apple's inventory more than doubled in six months to $14.5 billion and that it raised newest iPhone Pro prices by $100. The stock is now about 6% below its 52-week high and near the $336-$338 support zone flagged in a Dec 29 technical analysis, ahead of the late-January earnings report."
  ],
  "bull": {
   "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
   "points": [
    "Fiscal Q4 (September quarter) revenue rose 11.7% to $114.48 billion and EPS of $2.10 beat the $1.98 estimate.",
-   "Services, Apple's high-margin business, hit a record $31.57 billion in the quarter with about a 76% gross margin.",
+   "Services, Apple's high-margin business, hit a record $31.57 billion in the quarter with about a 76% gross margin, and $123.3 billion for fiscal 2026 (up 13%).",
    "Citi forecasts iPhone shipments rising from about 242 million in 2026 to 257 million in 2027 and 276 million in 2028 and raised its target to $400; Monness Crespi Hardt (Buy, $360) expects major Siri AI improvements in 2027 across more than 2.5 billion active Apple devices.",
-   "Bloomberg (via a Dec 18 Stocktwits article on Yahoo Finance) says 2027 could be Apple's busiest launch year, with new iPhones, Macs, iPads, an iPhone Duo 2 and possibly smart glasses unveiled at WWDC in June 2027.",
-   "Apple produced about $136 billion of free cash flow (cash from operations minus capital spending) in fiscal 2026 while spending only about $9 billion on capital projects, and the Pentagon's Dec 29 removal of CXMT from its blacklist could give Apple a cheaper memory option and more pricing leverage over suppliers (TIKR, Benzinga)."
+   "Bloomberg (via a Dec 18 Stocktwits article on Yahoo Finance) says 2027 could be Apple's busiest launch year, with new iPhones, Macs, iPads, an iPhone Duo 2 and possibly smart glasses.",
+   "Apple produced about $136 billion of free cash flow (cash from operations minus capital spending) in fiscal 2026 on only about $9 billion of capital spending, returned $102.1 billion to shareholders, and has stocked up $14.5 billion of inventory and accepted higher prices to lock in scarce memory supply."
   ]
  },
  "bear": {
   "thesis": "Apple's high valuation leaves little room for error while memory costs squeeze margins and AI features lag rivals.",
   "points": [
-   "The stock trades at about 36-38 times trailing earnings (price divided by the past year's earnings per share), versus about 23 for Microsoft, and a Dec 28 Motley Fool article named it the Magnificent Seven stock to avoid on valuation.",
-   "Analysts expect only about 10% revenue growth in fiscal 2027 and 8% in fiscal 2028, per the Dec 28 Motley Fool piece, modest for a stock at that multiple.",
+   "The stock trades at about 38 times trailing earnings (price divided by the past year's earnings per share), versus about 24 for Microsoft, and a Dec 30 Motley Fool piece says buybacks cut the share count only 2% in fiscal 2026 versus 5% in fiscal 2016 on about a third of the spending.",
+   "Apple reportedly agreed to pay Samsung about 30% more for mobile DRAM, with SK Hynix seeking similar terms and some phone memory prices forecast to rise 13%-21% more in Q1 2027 (Investing.com and GuruFocus, Dec 30).",
    "Apple guided December-quarter gross margin to 45%-46%, below the prior quarter's 47.9%, because of rising memory prices.",
-   "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch.",
-   "US-China chip tension is a supply risk: lawmakers warn export curbs could provoke a Chinese move against Taiwan, where Apple's chips are made, and buying CXMT memory would still face export rules and political opposition (24/7 Wall St., Dec 29); MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit."
+   "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch, and the average target is only about 3% above the price.",
+   "US-China chip tension is a supply risk: lawmakers warn export curbs could provoke a Chinese move against Taiwan, where Apple's chips are made, and buying CXMT memory would still face export rules and political opposition; MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit."
   ]
  },
  "moves": [
@@ -83,115 +83,32 @@
  ],
  "catalysts": [
   "Fiscal Q1 2027 (December-quarter) earnings, expected around Jan 28, 2027 (not yet confirmed by Apple)",
-  "Whether the December-quarter gross margin lands within the 45%-46% guidance as memory costs rise",
+  "Whether the December-quarter gross margin lands within the 45%-46% guidance, and what Apple says about the reported 30% Samsung memory price increase for 2027",
   "Early-2027 product launches and progress on Siri and AI features",
-  "Any change to Google's search payments to Apple",
-  "US-China chip-export tensions, any effect on Taiwanese chip supply, and whether Apple actually starts buying memory from China's CXMT after its removal from the Pentagon blacklist"
+  "Fed rate path after December minutes pointed to several 2027 hikes, which can weigh on richly valued stocks",
+  "US-China chip-export tensions, any effect on Taiwanese chip supply, and whether Apple starts buying memory from China's CXMT"
  ],
  "sources": [
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List (Dec 28 close)",
-   "url": "https://finance.yahoo.com/technology/articles/apple-wants-cxmt-chips-pentagon-171344786.html"
-  },
-  {
-   "title": "Yahoo Finance: Apple near-term technical outlook: neutral momentum at a key decision point (Dec 28 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dropping-cxmt-blacklist-makes-easier-125051232.html"
-  },
-  {
-   "title": "Yahoo Finance (Benzinga): Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — AAPL In Focus",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-034723195.html"
-  },
-  {
-   "title": "Yahoo Finance (Investopedia): S&P 500 Today: What Investors Need to Know Before the Stock Market Opens (Dec 29)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-142857506.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-29-234008795.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026 (Dec 28 close)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-track-top-gainer-231606532.html"
-  },
-  {
-   "title": "Yahoo Finance (Simply Wall St): Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan",
-   "url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html"
-  },
-  {
-   "title": "Yahoo Finance (TipRanks): Apple Stock (AAPL): A Premium Business Worth a Premium Price",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-led-magnificent-seven-2026-150344313.html"
-  },
-  {
-   "title": "Yahoo Finance: Markets News, Dec. 28, 2026: Major Indexes Fall After U.S. Launches Strikes Against Cuba",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 24 close and earlier)",
-   "url": "https://finance.yahoo.com/quote/AAPL/history/"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): Apple Beats Nvidia In AI's Biggest Year — Dan Niles Says AI Stocks Could Hit A 'Rough' Patch In Q1 2027",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-beats-nvidia-ai-biggest-081142439.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"
-  },
-  {
-   "title": "Yahoo Finance (TIKR): Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-27-5-2026-january-165108973.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
-   "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) quote and technical analysis (Dec 24 close)",
-   "url": "https://finance.yahoo.com/quote/AAPL/technical-analysis"
-  },
-  {
-   "title": "Yahoo Finance: Apple (AAPL) analyst price targets (Dec 24 close)",
-   "url": "https://finance.yahoo.com/quote/AAPL/analysts"
-  },
-  {
-   "title": "Yahoo Finance (TipRanks): Apple Stock Forecast: Top Analyst Calls AAPL the 'Toll Collector on the AI Highway'",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html"
-  },
-  {
-   "title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Stock Is Up 5 Months Straight. Time to Take Profits?",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-5-months-straight-174228878.html"
-  },
-  {
-   "title": "Yahoo Finance (Trefis): Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/why-apple-stock-beat-nvidia-131046919.html"
-  },
-  {
-   "title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 18: Apple Rises on Micron Memory Chip Supply Agreement",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-18-221510460.html"
-  },
-  {
-   "title": "Yahoo Finance: Apple stock could be in serious trouble in 2027 as these risks loom",
-   "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"
-  },
-  {
-   "title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"
-  },
-  {
-   "title": "Yahoo Finance (24/7 Wall St.): Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html"
-  }
+  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close)", "url": "https://finance.yahoo.com/quote/aapl"},
+  {"title": "Yahoo Finance (GuruFocus): Report: Apple Accepts Stunning 30% Samsung Memory Price Hike", "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html"},
+  {"title": "Yahoo Finance (Investing.com): Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report", "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"},
+  {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes (Dec 30)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
+  {"title": "Yahoo Finance (Motley Fool): Apple Handed Shareholders $102.1 Billion in Fiscal 2026", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-handed-shareholders-102-1-143502315.html"},
+  {"title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-223528878.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List", "url": "https://finance.yahoo.com/technology/articles/apple-wants-cxmt-chips-pentagon-171344786.html"},
+  {"title": "Yahoo Finance: Apple near-term technical outlook: neutral momentum at a key decision point", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-term-technical-outlook-130150263.html"},
+  {"title": "Yahoo Finance (TIKR): Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory", "url": "https://finance.yahoo.com/markets/stocks/articles/dropping-cxmt-blacklist-makes-easier-125051232.html"},
+  {"title": "Yahoo Finance (Stocktwits): AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026", "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-track-top-gainer-231606532.html"},
+  {"title": "Yahoo Finance (Simply Wall St): Apple (AAPL) In Focus After Lawmakers Warn China Chip Curbs Could Threaten Taiwan", "url": "https://finance.yahoo.com/technology/articles/apple-aapl-focus-lawmakers-warn-231204121.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-led-magnificent-seven-2026-150344313.html"},
+  {"title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)", "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"},
+  {"title": "Yahoo Finance (TIKR): Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-27-5-2026-january-165108973.html"},
+  {"title": "Yahoo Finance (Stocktwits): Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027", "url": "https://finance.yahoo.com/technology/articles/apple-emerged-unexpected-big-tech-083613324.html"},
+  {"title": "Yahoo Finance: Apple (AAPL) analyst price targets (earlier snapshot; not re-read)", "url": "https://finance.yahoo.com/quote/AAPL/analysts"},
+  {"title": "Yahoo Finance (Stocktwits): AAPL Stock Heads For 4th Year Of Gains", "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-heads-4th-gains-052247422.html"},
+  {"title": "Yahoo Finance (GuruFocus): Citi Raises Apple Price Target to $400 on iPhone Outlook", "url": "https://finance.yahoo.com/markets/stocks/articles/citi-raises-apple-price-target-155113408.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): Apple Has 6 Sell Ratings, More Than Any Other Big Tech Stock on Our List", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-6-sell-ratings-more-124738489.html"},
+  {"title": "Yahoo Finance: Apple stock could be in serious trouble in 2027 as these risks loom", "url": "https://finance.yahoo.com/markets/article/apple-stock-could-be-in-serious-trouble-in-2027-as-these-risks-loom-115726156.html"},
+  {"title": "Yahoo Finance (Stocktwits): Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 (MSFT price for P/E comparison)", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html"}
  ]
 }
