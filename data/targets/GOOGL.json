@@ -1,11 +1,11 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "GOOGL",
  "name": "Alphabet Inc. (Class A)",
- "asOf": "Written Thu Dec 31, 2026, before the open. Price $282.05 (-1.23%) is the Wed Dec 30 close from the Yahoo Finance GOOGL quote page (pre-market Dec 31: $279.27, -0.99%, at 7:39 a.m. ET); Yahoo's previous close of $285.55 confirms the Dec 29 close. Refreshed today: price, Yahoo 1-year mean target ($393.44, Yahoo quote page; Barchart on Yahoo cited $393.96 and a 'Strong Buy' consensus on Dec 30), oneLine, why, bull/bear points and catalysts. Carried over, not re-confirmed today: rating counts (11 Strong Buy, 43 Buy, 7 Hold, 0 Sell; 24/7 Wall St., Dec 28), low ($300) and high ($500) targets and the list of analyst moves. No broker rating or target changes dated Dec 29-30 were found on Yahoo Finance or WSJ (a Rosenblatt target cut was reported by other outlets but could not be confirmed on the allowed sources, so it is not listed).",
- "price": 282.05,
+ "asOf": "Written Fri Jan 1, 2027. US markets are closed today for New Year's Day, so this covers the last session of 2026. Price $281.25 (-0.28%) is the Thu Dec 31, 2026 close for the Class A shares (GOOGL) from the Yahoo Finance GOOGL quote page (previous close $282.05). Re-confirmed today on the Yahoo quote page: the 1-year mean target ($393.44, unchanged) and the estimated Q4 earnings date (Feb 3, 2027). Refreshed today: price, oneLine, the price-dependent parts of why and bull/bear, and catalysts. Carried over from the previous file, not re-confirmed today (the Yahoo analysis page could not be opened): rating counts (11 Strong Buy, 43 Buy, 7 Hold, 0 Sell; 24/7 Wall St., Dec 28), low ($300) and high ($500) targets and the list of analyst moves. No new broker rating or target changes dated Dec 31 were found on Yahoo Finance or WSJ.",
+ "price": 281.25,
  "sentiment": "Mixed",
- "oneLine": "Analysts remain overwhelmingly positive (no Sell ratings, and Yahoo's average target of $393.44 is about 39% above the Dec 30 close of $282.05), but the stock has fallen two straight days, about 2.8% in total, since Alphabet disclosed that a hacker copied code from two Gemini 4 AI models, and worries about AI spending, negative free cash flow and slowing Search growth leave 2026 on track to be a losing year.",
+ "oneLine": "Analysts remain overwhelmingly positive (no Sell ratings, and Yahoo's average target of $393.44 is about 40% above the Dec 31 close of $281.25), but the stock fell in each of the last three sessions of 2026 after Alphabet disclosed that a hacker copied code from two Gemini 4 AI models, and worries about AI spending, negative free cash flow and slowing Search growth made 2026 a losing year for the shares.",
  "targets": {
   "low": 300.0,
   "mean": 393.44,
@@ -22,17 +22,17 @@
  },
  "consensus": "Strong Buy",
  "why": [
-  "Analysts are clearly on the bullish side: a Dec 28 24/7 Wall St. article on Yahoo Finance counted 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells, and Yahoo Finance's average 12-month price target is $393.44 (Barchart cited $393.96 and a 'Strong Buy' consensus on Dec 30), roughly 39% above the Dec 30 close of $282.05. A price target is simply an analyst's estimate of where the stock could trade in a year. No analyst rating or target change in response to the Gemini breach was found on Yahoo Finance or WSJ.",
+  "Analysts are clearly on the bullish side: a Dec 28 24/7 Wall St. article on Yahoo Finance counted 11 Strong Buy, 43 Buy and 7 Hold ratings with no Sells, and Yahoo Finance's average 12-month price target is $393.44 (Barchart cited $393.96 and a 'Strong Buy' consensus on Dec 30), roughly 40% above the Dec 31 close of $281.25. A price target is simply an analyst's estimate of where the stock could trade in a year. No analyst rating or target change in response to the Gemini breach was found on Yahoo Finance or WSJ.",
   "Valuation is the other bullish argument. At about 14.7 times trailing earnings (P/E, price divided by the last 12 months of profit), Alphabet is far cheaper than Microsoft or Meta (about 24-28 times), and Zacks puts the forward P/E of the Class C shares at 14.29, below its industry average of 14.48. Google Cloud revenue more than doubled to $30.7 billion in Q3 and has a $561 billion backlog of signed contracts, more than 55% of which management expects to turn into revenue within 24 months (Barchart, Dec 30). History is also encouraging: every losing year for a Magnificent Seven stock since 2013 was followed by a gain (The Motley Fool, Dec 28).",
-  "The worries have grown. On Dec 29 Alphabet disclosed that an attacker used an employee-credential weakness to reach a cloud testing environment on Dec 24-25 and copied code from two Gemini 4 models; Google says it found no sign that customer, user or training data was taken, but gave no cost estimate. The stock fell about 1.6% that day and another 1.23% on Dec 30, when hawkish Fed minutes (pointing to possible rate hikes in 2027) pulled the S&P 500 down 0.84%. On top of that, Q3 Search revenue growth slowed to 12% from 17% in Q2 and missed estimates, Q3 capex of $51.4 billion pushed quarterly free cash flow to about negative $9.1 billion, buybacks are paused, and 2027 EPS is expected to fall to about $15.47. The stock is about 31% below its 52-week high of $408.61 and about 10% below its 2025 year-end close of $313, which keeps the view mixed rather than clearly bullish."
+  "The worries have grown. On Dec 29 Alphabet disclosed that an attacker used an employee-credential weakness to reach a cloud testing environment on Dec 24-25 and copied code from two Gemini 4 models; Google says it found no sign that customer, user or training data was taken, but gave no cost estimate. The stock fell about 1.6% that day, another 1.23% on Dec 30, when hawkish Fed minutes (pointing to possible rate hikes in 2027) pulled the S&P 500 down 0.84%, and 0.28% to $281.25 on Dec 31, when the S&P 500 fell 0.87%. On top of that, Q3 Search revenue growth slowed to 12% from 17% in Q2 and missed estimates, Q3 capex of $51.4 billion pushed quarterly free cash flow to about negative $9.1 billion, buybacks are paused, and 2027 EPS is expected to fall to about $15.47. The stock ended 2026 about 31% below its 52-week high of $408.61 and about 10% below its 2025 year-end close (24/7 Wall St. put the year-to-date loss at 9.64% through Dec 30), which keeps the view mixed rather than clearly bullish."
  ],
  "bull": {
   "thesis": "Alphabet's AI investments are already paying off in Google Cloud and could re-accelerate earnings once spending peaks.",
   "points": [
    "Q3 2026 revenue rose 25% to $127.6 billion, and Google Cloud revenue jumped 103% to $30.7 billion with a $561 billion backlog; Cloud now makes up about a quarter of total revenue (The Motley Fool, Dec 30).",
    "JPMorgan named Alphabet a top 2027 internet pick and forecasts 31% revenue growth in 2027 (analysts overall project about 28%); Truist estimates outside sales of Google's TPU AI chips could reach about $120-130 billion in 2027.",
-   "Valuation looks modest: about 14.7 times trailing earnings at the Dec 30 close and a Zacks forward P/E of 14.29 for GOOG, versus about 24-28 times for Meta and Microsoft.",
-   "The Yahoo average analyst target of $393.44 sits about 39% above the Dec 30 close of $282.05, with no Sell ratings (11 Strong Buy, 43 Buy, 7 Hold as of Dec 28); Yorkville's Dan Ives has a $400 target and Citizens a Street-high $515.",
+   "Valuation looks modest: about 14.7 times trailing earnings at the Dec 31 close and a Zacks forward P/E of 14.29 for GOOG, versus about 24-28 times for Meta and Microsoft.",
+   "The Yahoo average analyst target of $393.44 sits about 40% above the Dec 31 close of $281.25, with no Sell ratings (11 Strong Buy, 43 Buy, 7 Hold as of Dec 28); Yorkville's Dan Ives has a $400 target and Citizens a Street-high $515.",
    "History is on the bulls' side: from 2013 to 2025 each of the Magnificent Seven's 15 losing years was followed by a gain, with a median rebound of 58% (The Motley Fool, Dec 28)."
   ]
  },
@@ -43,7 +43,7 @@
    "Q3 Search revenue of about $63.3-63.4 billion grew 12%, down from 17% in Q2, and missed estimates; Piper Sandler expects Search to grow only about 1% in 2027.",
    "Earnings are expected to fall: the 2027 EPS consensus is about $15.47 versus about $19.72 for 2026, and The Motley Fool (Dec 30) says reaching a $5 trillion value (about $406 a share) would need a higher multiple than Alphabet has recently had.",
    "Alphabet raised $28.7 billion of debt and sold $12.4 billion of new stock in Q3 while pausing buybacks, and its five-year credit default swap spread (the cost of insuring its debt) rose to about 95 basis points.",
-   "Security, policy and rate risk: a hacker copied code from two Gemini 4 models over Christmas (disclosed Dec 29), the stock has fallen two days in a row since, Fed minutes released Dec 30 pointed to possible rate hikes in 2027, and Pichai is due to testify on AI rules before a House committee on Feb 9, 2027."
+   "Security, policy and rate risk: a hacker copied code from two Gemini 4 models over Christmas (disclosed Dec 29), the stock fell in each of the three sessions that followed, Fed minutes released Dec 30 pointed to possible rate hikes in 2027, and Pichai is due to testify on AI rules before a House committee on Feb 9, 2027."
   ]
  },
  "moves": [
@@ -57,14 +57,19 @@
   {"date": "2026-11-02", "firm": "Wells Fargo", "action": "Lowered target", "rating": "Overweight", "target": "$365 (from $371)", "url": "https://finance.yahoo.com/quote/GOOGL/analyst-insights/"}
  ],
  "catalysts": [
-  "The last session of 2026 (Dec 31): the stock was indicated about 1% lower pre-market and is on track for its first losing year since 2022; investors are watching for more details on the Gemini 4 code theft (how much was taken, whether model weights were exposed, any cost).",
-  "Alphabet's Q4 2026 earnings report, expected Feb 3, 2027 (per Yahoo Finance), especially the 2027 capex budget and whether free cash flow turns positive.",
+  "The first trading session of 2027 (Mon Jan 4, after the New Year's Day holiday): whether the late-December selling tied to the Gemini 4 code theft continues, and any further details on what was taken, including whether model weights were exposed; the FBI is investigating (GuruFocus on Yahoo Finance, Dec 30).",
+  "Alphabet's Q4 2026 earnings report, estimated for Feb 3, 2027 (Yahoo Finance quote page), especially the 2027 capex budget and whether free cash flow turns positive.",
   "Search revenue growth versus estimates after Q3's slowdown to 12%, given worries that AI assistants are pulling ad budgets away from traditional search.",
   "Google Cloud growth and its $561 billion backlog turning into revenue, plus outside sales of Google's TPU chips; and interest rates, after Fed minutes on Dec 30 pointed to possible hikes in 2027.",
   "Feb 9, 2027 House Energy and Commerce hearing on AI rules, where Sundar Pichai is due to testify alongside the heads of Meta, OpenAI, Anthropic and SpaceX."
  ],
  "sources": [
-  {"title": "Yahoo Finance: GOOGL quote (Dec 30, 2026 close $282.05, -1.23%; Dec 31 pre-market $279.27; 1y target $393.44)", "url": "https://finance.yahoo.com/quote/googl"},
+  {"title": "Yahoo Finance: GOOGL quote (Dec 31, 2026 close $281.25, -0.28%; 1y target $393.44; earnings date Feb 3, 2027)", "url": "https://finance.yahoo.com/quote/Googl"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 31 (markets closed Jan 1 for New Year's Day)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble (index closes)", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): 28 Funds Dumped Alphabet While 14 Piled Into Meta (Dec 31; Alphabet -9.64% year to date)", "url": "https://finance.yahoo.com/markets/stocks/articles/28-funds-dumped-alphabet-while-134544542.html"},
+  {"title": "Yahoo Finance (GuruFocus): Alphabet Stock Slips as FBI Probes Theft of Gemini 4 Code (Dec 30)", "url": "https://sg.finance.yahoo.com/news/alphabet-stock-slips-fbi-probes-114534201.html"},
+  {"title": "Yahoo Finance: GOOGL quote (Dec 30, 2026 close $282.05, -1.23%)", "url": "https://finance.yahoo.com/quote/googl"},
   {"title": "Yahoo Finance (Barchart): Alphabet Stock Has Multiple Growth Catalysts. Analysts See Upside in 2027. (Dec 30; mean target $393.96, Strong Buy)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-multiple-growth-catalysts-113007736.html"},
   {"title": "Yahoo Finance (Zacks): Alphabet Inc. (GOOG) Dips More Than Broader Market: What You Should Know (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-inc-goog-dips-more-214503912.html"},
   {"title": "Yahoo Finance (The Motley Fool): Will Alphabet Reach a $5 Trillion Valuation in 2027? (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/alphabet-reach-5-trillion-valuation-065002066.html"},

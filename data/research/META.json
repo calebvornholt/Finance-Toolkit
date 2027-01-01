@@ -1,22 +1,22 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "META",
  "name": "Meta Platforms, Inc.",
  "exchange": "Nasdaq (NasdaqGS)",
  "sector": "Communication Services",
  "industry": "Internet Content & Information",
  "description": "Meta owns Facebook, Instagram, Messenger, WhatsApp and Threads, used by about 3.64 billion people a day. Almost all of its revenue comes from selling ads shown in these apps; it also builds AI products such as Meta AI and the Muse agent, and loses billions a year on Reality Labs hardware like VR headsets and smart glasses.",
- "asOf": "Written Thu Dec 31, 2026, before the open. Price $705.19 (-16.88, -2.34%) is the Wed Dec 30 close (4:00 p.m. ET) from the Yahoo Finance META quote page, which also showed a pre-market quote of $699.59 (-0.79%) at 7:41 a.m. ET on Dec 31. Yahoo's previous close is $722.07, so the Dec 29 close was $722.07 (-0.97%), not the $720.93 Zacks figure used in yesterday's file. Read from the Yahoo quote page today: market cap ($1.803T, intraday), trailing P/E (24.06), EPS ($29.31), 1-year mean target ($840.88), 52-week range ($520.26-$779.82), beta (1.26) and dividend yield (0.30%). Forward P/E (24.52) was recomputed from this price using the Zacks forward-earnings basis of yesterday's figure (25.07 at $720.93). Carried over from earlier files (not re-confirmed today): shares outstanding, financials (Q3 2026, latest reported), earlier monthly/yearly closes, the 2021-2024 year-end closes (still unconfirmed, null) and peer figures (except Alphabet's market cap and P/E, refreshed from Yahoo today).",
- "price": 705.19,
- "change": -2.34,
- "marketCap": 1803.0,
+ "asOf": "Written Fri Jan 1, 2027. US stock and bond markets are closed today for New Year's Day (Yahoo Finance live blog), so this file covers the last session of 2026. Price $703.13 (-2.06, -0.29%) is the Thu Dec 31, 2026 close (4:00 p.m. ET) from the Yahoo Finance META quote page (after hours: $701.78); Yahoo's previous close of $705.19 matches yesterday's file. It is both the December month-end and the 2026 year-end close. Re-confirmed on the Yahoo quote page today: EPS ($29.31), 52-week range ($520.26-$779.82), beta (1.26), dividend yield (0.30%), 1-year mean target ($840.88) and next earnings date (Jan 27, 2027, estimated); Yahoo showed a trailing P/E of 23.99 and market cap of $1.797T. Recomputed: market cap ($1,743.8B = price x 2.48B shares carried over; Yahoo's $1.797T implies a higher share count), P/E (23.99 = price / EPS) and forward P/E (24.45, scaled from yesterday's 24.52 on the same Zacks forward-earnings basis). The Dec 31 backdrop: S&P 500 -0.87%, Nasdaq -0.96%, Dow -0.88% (The Motley Fool on Yahoo). Carried over from the previous file, not re-confirmed today: shares outstanding, financials (Q3 2026, latest reported), earlier monthly/yearly closes, the 2021-2024 year-end closes (still unconfirmed, null), analyst rating and peer figures (except Alphabet's market cap and P/E, refreshed from Yahoo's Dec 31 quote).",
+ "price": 703.13,
+ "change": -0.29,
+ "marketCap": 1743.8,
  "sharesOut": 2.48,
  "beta": 1.26,
  "dividendYield": 0.3,
  "week52High": 779.82,
  "week52Low": 520.26,
- "pe": 24.06,
- "forwardPe": 24.52,
+ "pe": 23.99,
+ "forwardPe": 24.45,
  "eps": 29.31,
  "financials": {
   "period": "Trailing 12 months through Sep 30, 2026; revenuePrior is fiscal 2025; balance-sheet items as of Sep 30, 2026 (debt includes leases)",
@@ -51,7 +51,7 @@
    {"m": "2026-09", "close": 725.18},
    {"m": "2026-10", "close": 614.99},
    {"m": "2026-11", "close": 633.47},
-   {"m": "2026-12", "close": 705.19}
+   {"m": "2026-12", "close": 703.13}
   ],
   "yearly": [
    {"y": 2021, "close": null},
@@ -59,55 +59,62 @@
    {"y": 2023, "close": null},
    {"y": 2024, "close": null},
    {"y": 2025, "close": 660.09},
-   {"y": 2026, "close": 705.19}
+   {"y": 2026, "close": 703.13}
   ]
  },
  "news": [
+  {
+   "title": "Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As AI Darlings Stumble",
+   "source": "Yahoo Finance (Deadline)",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/media-advertising/articles/media-stocks-winners-losers-2026-223451494.html",
+   "summary": "Deadline's year-end review says Meta rose 7% in 2026 after launching its Muse personal assistant, which it calls Meta's most successful AI product so far, while investors rotated out of AI-linked tech in the second half."
+  },
+  {
+   "title": "Beyond AI Capex: RGA Points to Meta Platforms' (META) Muse as Application Value Emerges",
+   "source": "Yahoo Finance (Insider Monkey)",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-ai-capex-rga-points-150038444.html",
+   "summary": "RGA Investment Advisors' Q3 2026 letter highlights Muse as a possible consumer AI breakthrough and expects hyperscalers like Meta to move from heavy spending toward free cash flow; META rose 19.73% over the past month to the Dec 30 close."
+  },
+  {
+   "title": "28 Funds Dumped Alphabet While 14 Piled Into Meta\u2014Quit Buying the Loser's Dip",
+   "source": "Yahoo Finance (24/7 Wall St.)",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/28-funds-dumped-alphabet-while-134544542.html",
+   "summary": "24/7 Wall St. prefers Meta to Alphabet for 2027, noting Coatue raised its Meta stake by about 79% and Lone Pine opened a $908.4 million position, with Meta up 7.18% year to date despite Q3 EPS of $3.83 missing the $5.70 estimate because of a $9.89 billion settlement charge."
+  },
+  {
+   "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html",
+   "summary": "Yahoo Finance's Brian Sozzi notes that Meta was up about 8% for 2026 but still trailed Amazon, the best performer among the big AI spenders."
+  },
   {
    "title": "Alexandr Wang apologizes for 'dumb and wrong' comments. For Meta investors, his AI results speak louder.",
    "source": "Yahoo Finance",
    "date": "2026-12-30",
    "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html",
    "summary": "Meta's AI chief Alexandr Wang apologized on X after leaked audio reported by The New York Times had him predicting AI could make entrepreneurs obsolete, while Yahoo Finance's Brian Sozzi argued investors care more about his AI results."
-  },
-  {
-   "title": "Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That's Great News for Meta's Margins",
-   "source": "Yahoo Finance (TIKR)",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-canceled-6-000-open-152154589.html",
-   "summary": "Meta's headcount fell 15% from a year earlier to 66,775 and quarterly pay costs dropped to $14.2 billion, but analysts still expect its operating margin to slip to 33.4% in 2027 from 41.4% in 2025 as depreciation on AI hardware soars."
-  },
-  {
-   "title": "Meta's S&P Warning vs. Oracle's Downgrade Risk: Which AI Spender Hits the Credit Wall First?",
-   "source": "Yahoo Finance (24/7 Wall St.)",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-p-warning-vs-oracle-133422605.html",
-   "summary": "S&P has had Meta's AA- credit rating on negative outlook since Oct 30 because capex is set to rise from about $140 billion in 2026 to over $225 billion in 2027, though even a one-notch cut would leave it well within investment grade."
-  },
-  {
-   "title": "Meta Platforms (META) Has A $36 Billion AI Chip Accounting Risk",
-   "source": "Yahoo Finance (Simply Wall St)",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/technology/ai/articles/meta-platforms-meta-36-billion-140610745.html",
-   "summary": "The cost of insuring Meta's debt (credit default swaps) has widened sharply, and a Cerebras lawsuit raised a $36 billion question about how long AI chips should be depreciated."
-  },
-  {
-   "title": "Meta Stock Faces a $45.8 Billion Legal Tally, 2.3 Times Its Reserve",
-   "source": "Yahoo Finance (GuruFocus)",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/meta-stock-faces-45-8-200616056.html",
-   "summary": "Meta's 2026 fines, court awards and settlements could total up to $45.8 billion, led by a $25 billion New Mexico privacy penalty it plans to appeal, versus $19.9 billion set aside for legal matters."
   }
  ],
  "peers": [
-  {"ticker": "GOOGL", "name": "Alphabet", "marketCap": 3468.0, "pe": 14.73, "evEbitda": 10.04, "ps": 6.96, "grossMargin": 60.9, "netMargin": 49.9},
+  {"ticker": "GOOGL", "name": "Alphabet", "marketCap": 3458.0, "pe": 14.69, "evEbitda": 10.04, "ps": 6.96, "grossMargin": 60.9, "netMargin": 49.9},
   {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3720, "pe": 27.74, "evEbitda": 17.72, "ps": 11.18, "grossMargin": 67.9, "netMargin": 40.31},
   {"ticker": "AMZN", "name": "Amazon", "marketCap": 2810, "pe": 20.97, "evEbitda": 11.7, "ps": 3.54, "grossMargin": null, "netMargin": null},
   {"ticker": "PINS", "name": "Pinterest", "marketCap": 10.45, "pe": 54.26, "evEbitda": 32.46, "ps": 2.6, "grossMargin": 79.4, "netMargin": 5.46}
  ],
  "sources": [
-  {"title": "Yahoo Finance: META quote (Dec 30, 2026 close $705.19, -2.34%; previous close $722.07; Dec 31 pre-market $699.59; market cap, P/E, EPS, beta, dividend, 52-week range, 1y target $840.88)", "url": "https://finance.yahoo.com/quote/METa"},
-  {"title": "Yahoo Finance: GOOGL quote (Dec 30, 2026 close $282.05; market cap $3.468T, P/E 14.73)", "url": "https://finance.yahoo.com/quote/googl"},
+  {"title": "Yahoo Finance: META quote (Dec 31, 2026 close $703.13, -0.29%; previous close $705.19; market cap $1.797T, P/E 23.99, EPS $29.31, beta, dividend, 52-week range, 1y target $840.88, earnings date Jan 27, 2027)", "url": "https://www.finance.yahoo.com/quote/META/"},
+  {"title": "Yahoo Finance: GOOGL quote (Dec 31, 2026 close $281.25; market cap $3.458T, P/E 14.69)", "url": "https://finance.yahoo.com/quote/Googl"},
+  {"title": "Yahoo Finance live: Stock market today, Dec 31: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (markets closed Jan 1 for New Year's Day)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"},
+  {"title": "Yahoo Finance (The Motley Fool): Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-31-214941736.html"},
+  {"title": "Yahoo Finance (Deadline): Media Stocks Winners & Losers In 2026 (Dec 31; Meta +7% in 2026)", "url": "https://finance.yahoo.com/media-advertising/articles/media-stocks-winners-losers-2026-223451494.html"},
+  {"title": "Yahoo Finance (Insider Monkey): Beyond AI Capex: RGA Points to Meta Platforms' (META) Muse as Application Value Emerges (Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/articles/beyond-ai-capex-rga-points-150038444.html"},
+  {"title": "Yahoo Finance (24/7 Wall St.): 28 Funds Dumped Alphabet While 14 Piled Into Meta (Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/articles/28-funds-dumped-alphabet-while-134544542.html"},
+  {"title": "Yahoo Finance: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback (Dec 31)", "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"},
+  {"title": "Yahoo Finance: META quote (Dec 30, 2026 close $705.19, -2.34%)", "url": "https://finance.yahoo.com/quote/METa"},
   {"title": "Yahoo Finance: Alexandr Wang apologizes for 'dumb and wrong' comments (Dec 30)", "url": "https://finance.yahoo.com/technology/article/alexandr-wang-apologizes-for-dumb-and-wrong-comments-for-meta-investors-his-ai-results-speak-louder-152118997.html"},
   {"title": "Yahoo Finance (TIKR): Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs (Dec 30)", "url": "https://finance.yahoo.com/technology/ai/articles/meta-canceled-6-000-open-152154589.html"},
   {"title": "Yahoo Finance (24/7 Wall St.): Meta's S&P Warning vs. Oracle's Downgrade Risk (Dec 30)", "url": "https://finance.yahoo.com/markets/stocks/articles/meta-p-warning-vs-oracle-133422605.html"},

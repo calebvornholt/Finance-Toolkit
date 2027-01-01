@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NASDAQ",
- "asOf": "Dec 30, 2026 close ($462.17, +0.07%), from the Yahoo Finance (New Zealand edition) MSFT quote page and a Dec 30 Stocktwits article on Yahoo Finance; written before the open Thu, Dec 31. Yahoo's analyst page could not be read today (fetch limit), so the targets and 58-analyst rating split are carried over from yesterday's file; a Dec 29 24/7 Wall St. article on Yahoo Finance cites the same $635.32 average and 14/41/3/0 split. New today: Yorkville Ives' Outperform rating and $615 target, cited in a Dec 30 Stocktwits article (set last month; the date shown is the article date), and Zacks' rank of #2 (Buy), up from #3 (Hold) in a Dec 28 Zacks article. WSJ could not be searched.",
- "price": 462.17,
+ "asOf": "US markets were closed Fri, Jan 1, 2027 for New Year's Day; this uses the Thu, Dec 31, 2026 close of $457.11 (-1.09% from $462.17), re-confirmed today from a Dec 31 Zacks article on Yahoo Finance. Yahoo's MSFT quote and analyst pages could not be read today (only old cached copies or blocked), so the targets ($440 low, $635.32 mean, $870 high, 58 analysts), the 14/41/3/0 rating split and the analyst moves are carried over from the Dec 31 file. A Dec 31 GuruFocus article on Yahoo Finance cites a $637.62 average target and a Strong Buy consensus; it is mentioned in the text but not used in the targets because Yahoo's own analyst page could not be checked. Zacks re-confirmed its #2 (Buy) rank on Dec 31. Catalysts updated to look ahead from Jan 1, 2027. WSJ could not be searched.",
+ "price": 457.11,
  "sentiment": "Bullish",
- "oneLine": "Analysts stay strongly positive: none of the 58 covering Microsoft rate it Sell, the average target of about $635 is roughly 37% above the $462.17 close, and Dan Ives called it 'probably the most underestimated' large cap on Dec 30, but the stock is down about 4% for 2026 as investors weigh heavy AI spending and slipping cloud margins.",
+ "oneLine": "Analysts stay strongly positive: none of the 58 covering Microsoft rate it Sell, the average target of about $635 is roughly 39% above the $457.11 Dec 31 close, and Dan Ives called it 'probably the most underestimated' large cap, but the stock fell about 5% in 2026 as investors weighed heavy AI spending and slipping cloud margins.",
  "targets": {
   "low": 440,
   "mean": 635.32,
@@ -23,9 +23,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells. The average 12-month price target, about $635, is roughly 37% above the $462.17 Dec 30 close, and even the lowest target ($440) is only about 5% below it. Wells Fargo (Buy, $750), Bernstein ($722) and Goldman Sachs ($700) sit at the top; Morgan Stanley named it its top large-cap software pick for 2027 ($650), and on Dec 30 Yorkville Ives' Dan Ives (Outperform, $615) said it could be a $600-$700 stock because most Azure customers have not yet built out AI. Zacks now rates it #2 (Buy), up from #3 (Hold) two days earlier.",
+  "Analysts are overwhelmingly positive: 58 cover the stock, with 14 Strong Buy, 41 Buy and 3 Hold ratings and no Sells. The average 12-month price target, about $635, is roughly 39% above the $457.11 Dec 31 close, and even the lowest target ($440) is only about 4% below it; a Dec 31 GuruFocus article on Yahoo Finance puts the average at $637.62. Wells Fargo (Buy, $750), Bernstein ($722) and Goldman Sachs ($700) sit at the top; Morgan Stanley named it its top large-cap software pick for 2027 ($650), and on Dec 30 Yorkville Ives' Dan Ives (Outperform, $615) said it could be a $600-$700 stock because most Azure customers have not yet built out AI. Zacks rates it #2 (Buy), up from #3 (Hold) in late December, and kept that rank on Dec 31.",
   "The worry is cost and timing, not demand. Revenue grew 19%, Azure 48% and the backlog of signed contracts 73% to $677 billion, yet capital spending (capex, money spent on data centers and equipment) is expected to top $50 billion this quarter, Microsoft Cloud gross margin slipped to 66% from 68% with guidance near 65%, and commercial bookings fell 12% (Zacks, Dec 30). A Dec 29 TIKR piece says Google Cloud ($30.7 billion a quarter) could overtake Azure ($33.2 billion) as soon as next quarter, and TheStreet questions whether companies will keep paying $360 a year per worker for Copilot.",
-  "The stock was nearly flat around year-end, edging up 0.07% to $462.17 on Dec 30 even as the S&P 500 fell 0.84% on Fed minutes pointing to several 2027 rate hikes, and an early pre-market quote on Dec 31 showed it slightly lower. It is down about 4% for 2026 while the S&P 500 is up about 10% (Motley Fool, Dec 30), about 17% below its 52-week high of $559.15, and trades near 24 times trailing earnings, the low end of its recent history, which is why several writers see 2027 as a possible catch-up year. A Dec 27 federal memo starting a 45-day review of offshoring tied to government contracts remains an open risk."
+  "The stock edged up 0.07% to $462.17 on Dec 30, then fell 1.09% to $457.11 on Thursday, Dec 31, the last trading day of 2026, as the S&P 500 dropped 0.9%. Microsoft finished 2026 down about 5% (from $483.62) while the S&P 500 rose 6.1% (AP, via Yahoo Finance). It is about 18% below its 52-week high of $559.15 and trades near 24 times trailing earnings, the low end of its recent history, which is why several writers see 2027 as a possible catch-up year. A Dec 27 federal memo starting a 45-day review of offshoring tied to government contracts remains an open risk."
  ],
  "bull": {
   "thesis": "Booming Azure cloud and AI demand, backed by a huge contracted backlog, should drive strong earnings growth.",
@@ -44,7 +44,7 @@
    "Capex is expected to top $50 billion in the December quarter, up from $45.2 billion; Microsoft Cloud gross margin fell to 66% from 68% with guidance near 65%, and commercial bookings fell 12% (Zacks, Dec 30).",
    "Google Cloud grew 103% to $30.7 billion last quarter versus Azure's roughly $33.2 billion, and TIKR says it could overtake Azure next quarter.",
    "Copilot costs $30 per user per month, but surveys cited by TheStreet show only about 6% of Americans use AI at work daily, raising questions about how many paid seats companies will keep.",
-   "The shares are about 17% below their 52-week high of $559.15; Benzinga's bear case values the stock at $400-$480 in 2028, and a Dec 27 federal memo starting a 45-day review of offshoring tied to federal contracts could affect government work."
+   "The shares are about 18% below their 52-week high of $559.15; Benzinga's bear case values the stock at $400-$480 in 2028, and a Dec 27 federal memo starting a 45-day review of offshoring tied to federal contracts could affect government work."
   ]
  },
  "moves": [
@@ -114,14 +114,17 @@
   }
  ],
  "catalysts": [
-  "Fiscal Q2 2027 (December-quarter) earnings, expected Jan 27, 2027, with EPS expected around $4.86 versus $4.14 a year earlier",
+  "Fiscal Q2 2027 (December-quarter) earnings, expected Jan 27, 2027 (Yahoo estimate), with analysts looking for EPS of about $4.86 (up 17.39%) on about $96.61 billion of revenue (Zacks, Dec 31)",
   "Whether Azure growth meets the 49%-50% constant-currency guidance, and whether Google Cloud passes Azure in quarterly revenue",
   "Size of capital spending plans and their effect on free cash flow and the roughly 65% cloud gross margin",
   "Microsoft 365 Copilot paid-seat growth",
-  "Results of the 45-day federal offshoring review, the Fed's 2027 rate path after hawkish December minutes, and news on AI partners such as OpenAI"
+  "Results of the 45-day federal offshoring review (begun Dec 27), the Fed's first 2027 rate decision after hawkish December minutes, and news on AI partners such as OpenAI"
  ],
  "sources": [
-  {"title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 30 close)", "url": "https://nz.finance.yahoo.com/quote/msft"},
+  {"title": "Yahoo Finance (Zacks): Microsoft (MSFT) Declines More Than Market: Some Information for Investors (Dec 31 close $457.11)", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss"},
+  {"title": "Yahoo Finance (GuruFocus): Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-microsoft-stock-153336225.html"},
+  {"title": "Yahoo Finance (AP): How major US stock indexes fared Thursday 12/31/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+  {"title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 30 close; not re-read today)", "url": "https://nz.finance.yahoo.com/quote/msft"},
   {"title": "Yahoo Finance (Stocktwits): Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html"},
   {"title": "Yahoo Finance (Zacks): Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?", "url": "https://finance.yahoo.com/markets/stocks/articles/azure-lift-microsoft-stock-cloud-131100328.html"},
   {"title": "Yahoo Finance (Motley Fool): Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-lagged-2026-2027-232002664.html"},

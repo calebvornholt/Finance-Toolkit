@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NASDAQ",
- "asOf": "Dec 30, 2026 close ($339.98, -1.00%), from the Yahoo Finance AAPL quote page (Dec 29 close $343.40). Written before the open Thu, Dec 31. The quote page re-confirmed the $350.33 mean target; Yahoo's analyst page could not be read today, so the low ($250), high ($425), analyst count and 44-analyst rating split are carried over from yesterday's file. No new analyst rating or target changes were found for Dec 29-30 on Yahoo Finance; WSJ could not be searched.",
- "price": 339.98,
+ "asOf": "US markets were closed Fri, Jan 1, 2027 for New Year's Day; this uses the Thu, Dec 31, 2026 close of $337.33 (-0.78% from $339.98), re-confirmed today from the Yahoo Finance AAPL historical-prices page. Yahoo's AAPL quote and analyst pages could not be read today (only old cached copies or blocked), so the targets ($250 low, $350.33 mean, $425 high, 44 analysts), the rating split, consensus and the analyst moves are all carried over from the Dec 31 file; no newer rating or target changes were found on Yahoo Finance for Dec 31. Catalysts updated to look ahead from Jan 1, 2027. WSJ could not be searched.",
+ "price": 337.33,
  "sentiment": "Mixed",
- "oneLine": "Most analysts rate Apple a Buy and it is up about 25% in 2026, the best of the big tech names, but at $339.98 it sits only about 3% below the $350.33 average target and near 38 times earnings, and a reported 30% jump in what it pays Samsung for memory sharpens the margin debate for 2027.",
+ "oneLine": "Most analysts rate Apple a Buy and it rose about 24% in 2026, the best of the big tech names, but at $337.33 it sits only about 4% below the $350.33 average target and near 38 times earnings, and a reported 30% jump in what it pays Samsung for memory, plus a record $14.5 billion of inventory, sharpens the margin debate for 2027.",
  "targets": {
   "low": 250,
   "mean": 350.33,
@@ -23,9 +23,9 @@
  },
  "consensus": "Buy",
  "why": [
-  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock is up about 25% in 2026 (from $271.86 to $339.98), the best of the 'Magnificent Seven' big tech stocks. Citi raised its target to $400 on Dec 14, Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, and Monness Crespi Hardt rates it Buy with a $360 target, betting on big Siri AI upgrades in 2027. Apple also returned $102.1 billion to shareholders in fiscal 2026 out of $136.1 billion of free cash flow (Motley Fool, Dec 30).",
-  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 3% above the $339.98 close. Targets run from $250 to $425, which shows real disagreement. Valuation is the recurring worry: at about 38 times earnings, a Dec 30 Motley Fool piece argues buybacks now shrink the share count much less than they used to, so future gains must come from profit growth, and earlier commentary named Apple the Magnificent Seven stock to avoid.",
-  "Apple fell 1.00% on Wednesday, Dec 30, to $339.98, after a small dip on Dec 29, as the S&P 500 dropped 0.84% for a third straight loss when Fed minutes pointed to several rate hikes in 2027. The Apple-specific news was memory costs: Investing.com and GuruFocus, citing Korea's Seoul Economic Daily and research firm Sigmaintell, report that Apple agreed to pay Samsung about 30% more for mobile DRAM (neither company has confirmed it), with SK Hynix seeking similar terms and some phone memory prices forecast to rise another 13%-21% in Q1 2027. Yahoo's live blog notes Apple's inventory more than doubled in six months to $14.5 billion and that it raised newest iPhone Pro prices by $100. The stock is now about 6% below its 52-week high and near the $336-$338 support zone flagged in a Dec 29 technical analysis, ahead of the late-January earnings report."
+  "On the positive side, 26 of the 44 analysts covering Apple rate it Buy or Strong Buy, and the stock rose about 24% in 2026 (from $271.86 to $337.33), the best of the 'Magnificent Seven' big tech stocks. Citi raised its target to $400 on Dec 14, Yorkville Ives repeated its Outperform rating and $400 target on Dec 23, and Monness Crespi Hardt rates it Buy with a $360 target, betting on big Siri AI upgrades in 2027. Apple also returned $102.1 billion to shareholders in fiscal 2026 out of $136.1 billion of free cash flow (Motley Fool, Dec 30).",
+  "On the negative side, Apple has 6 Sell ratings, more than other big tech names, and the average 12-month target of $350.33 is only about 4% above the $337.33 Dec 31 close. Targets run from $250 to $425, which shows real disagreement. Valuation is the recurring worry: at about 38 times earnings, a Dec 30 Motley Fool piece argues buybacks now shrink the share count much less than they used to, so future gains must come from profit growth, and earlier commentary named Apple the Magnificent Seven stock to avoid.",
+  "Apple ended the year on a losing streak: it fell 1.00% on Dec 30 to $339.98 and another 0.78% on Thursday, Dec 31, to $337.33, as the S&P 500 dropped 0.9% on the last trading day of 2026 and finished the year up 6.1% (AP, via Yahoo Finance); Fed minutes on Dec 30 had pointed to several rate hikes in 2027. The Apple-specific news was memory costs: Investing.com and GuruFocus, citing Korea's Seoul Economic Daily and research firm Sigmaintell, report that Apple agreed to pay Samsung about 30% more for mobile DRAM (neither company has confirmed it), with SK Hynix seeking similar terms and some phone memory prices forecast to rise another 13%-21% in Q1 2027. Yahoo's live blog notes Apple's inventory more than doubled in six months to $14.5 billion and that it raised newest iPhone Pro prices by $100. The stock is now about 7% below its 52-week high and closed inside the $336-$338 support zone flagged in a Dec 29 technical analysis, ahead of the late-January earnings report. Dec 31 articles from TIKR and Simply Wall St on Yahoo Finance focus on the record $14.5 billion of inventory (about 2.5 times a year earlier) and what it means for margins and 2027 memory orders."
  ],
  "bull": {
   "thesis": "Apple's iPhone strength, record services business and huge cash generation can justify a premium price.",
@@ -43,7 +43,7 @@
    "The stock trades at about 38 times trailing earnings (price divided by the past year's earnings per share), versus about 24 for Microsoft, and a Dec 30 Motley Fool piece says buybacks cut the share count only 2% in fiscal 2026 versus 5% in fiscal 2016 on about a third of the spending.",
    "Apple reportedly agreed to pay Samsung about 30% more for mobile DRAM, with SK Hynix seeking similar terms and some phone memory prices forecast to rise 13%-21% more in Q1 2027 (Investing.com and GuruFocus, Dec 30).",
    "Apple guided December-quarter gross margin to 45%-46%, below the prior quarter's 47.9%, because of rising memory prices.",
-   "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch, and the average target is only about 3% above the price.",
+   "Analysts cut fiscal 2027 EPS estimates 23 times and raised them only 8 times over a recent 30-day stretch, and the average target is only about 4% above the price.",
    "US-China chip tension is a supply risk: lawmakers warn export curbs could provoke a Chinese move against Taiwan, where Apple's chips are made, and buying CXMT memory would still face export rules and political opposition; MoffettNathanson warns Google search payments could be up to a quarter of Apple's operating profit."
   ]
  },
@@ -82,14 +82,19 @@
   }
  ],
  "catalysts": [
-  "Fiscal Q1 2027 (December-quarter) earnings, expected around Jan 28, 2027 (not yet confirmed by Apple)",
+  "Fiscal Q1 2027 (December-quarter) earnings in late January 2027, expected around Jan 28 (date not yet confirmed by Apple)",
   "Whether the December-quarter gross margin lands within the 45%-46% guidance, and what Apple says about the reported 30% Samsung memory price increase for 2027",
-  "Early-2027 product launches and progress on Siri and AI features",
-  "Fed rate path after December minutes pointed to several 2027 hikes, which can weigh on richly valued stocks",
+  "Early-2027 product launches and whether Apple ships working AI features, such as a more capable Siri, in 2027",
+  "The Fed's first 2027 rate decision and whether it follows December minutes that pointed to several 2027 hikes, which can weigh on richly valued stocks",
   "US-China chip-export tensions, any effect on Taiwanese chip supply, and whether Apple starts buying memory from China's CXMT"
  ],
  "sources": [
-  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close)", "url": "https://finance.yahoo.com/quote/aapl"},
+  {"title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 31, 2026 close)", "url": "https://finance.yahoo.com/quote/AAPL/history/"},
+  {"title": "Yahoo Finance (AP): How major US stock indexes fared Thursday 12/31/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+  {"title": "Yahoo Finance (Simply Wall St): Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html"},
+  {"title": "Yahoo Finance (TIKR): Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead", "url": "https://finance.yahoo.com/markets/stocks/articles/warning-micron-apple-inventory-just-120652738.html"},
+  {"title": "Yahoo Finance: What Apple needs to do — and not just say — about AI in 2027", "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html"},
+  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close; not re-read today)", "url": "https://finance.yahoo.com/quote/aapl"},
   {"title": "Yahoo Finance (GuruFocus): Report: Apple Accepts Stunning 30% Samsung Memory Price Hike", "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html"},
   {"title": "Yahoo Finance (Investing.com): Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report", "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"},
   {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes (Dec 30)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},

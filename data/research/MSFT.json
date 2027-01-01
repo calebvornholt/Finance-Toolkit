@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "MSFT",
  "name": "Microsoft Corporation",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Software - Infrastructure",
  "description": "Microsoft sells software and cloud services to businesses and consumers. Most of its money comes from the Azure cloud platform and server software, Microsoft 365 office subscriptions (now with the Copilot AI assistant), LinkedIn and Dynamics business apps, with smaller contributions from Windows licensing, Xbox gaming, Surface devices and Bing search ads.",
- "asOf": "Dec 30, 2026 close ($462.17, +0.07%), from the Yahoo Finance (New Zealand edition) MSFT quote page (at close Dec 30, 4:00 p.m. ET; previous close, i.e. the Dec 29 close, $461.84) and confirmed by a Dec 30 Stocktwits article on Yahoo Finance. Written before the open on Thu, Dec 31; Yahoo showed an early pre-market price of $459.95 (-0.48%), not used. Market cap ($3,434 billion) and P/E (24.12) are calculated from $462.17 using Yahoo's shares outstanding and trailing EPS. The 52-week range was re-confirmed on the quote page. EPS, beta, dividend yield, mean target, forward P/E, shares, FY2026 financials, rating split, earlier history and peers are carried over from yesterday's file (Yahoo's main US quote, analyst and history pages only returned stale cached copies or were blocked), except Apple's market cap and P/E, recalculated from its $339.98 Dec 30 close (Apple's price-to-sales is carried over). WSJ could not be searched.",
- "price": 462.17,
- "change": 0.07,
- "marketCap": 3434,
+ "asOf": "US markets were closed Fri, Jan 1, 2027 for New Year's Day, so this covers the most recent session: the Thu, Dec 31, 2026 close of $457.11 (-1.09% from the Dec 30 close of $462.17), re-confirmed today from a Dec 31 Zacks article on Yahoo Finance (the page's live ticker bar showed -1.23%, not used). Yahoo's MSFT quote, history and analyst pages could not be read today (only old cached copies or blocked). Market cap ($3,396 billion) and P/E (23.86) are recalculated from $457.11 using the carried-over shares outstanding (7.43 billion) and trailing EPS ($19.16). Beta, dividend yield, forward P/E, the 52-week range, the $635.32 mean target and rating split, FY2026 financials, earlier history and most peer figures are carried over from the Dec 31 file (a Dec 31 GuruFocus article on Yahoo cites a $637.62 average target, not adopted because Yahoo's own analyst page could not be checked). Apple's peer market cap and P/E are recalculated from its $337.33 Dec 31 close (Yahoo history page); Apple's price-to-sales is carried over. Monthly and yearly 2026 entries now use the Dec 31 close. News refreshed from Yahoo Finance; WSJ could not be searched.",
+ "price": 457.11,
+ "change": -1.09,
+ "marketCap": 3396,
  "sharesOut": 7.43,
  "beta": 1.06,
  "dividendYield": 0.84,
  "week52High": 559.15,
  "week52Low": 349.2,
- "pe": 24.12,
+ "pe": 23.86,
  "forwardPe": 23.11,
  "eps": 19.16,
  "financials": {
@@ -51,7 +51,7 @@
    {"m": "2026-09", "close": 512.9},
    {"m": "2026-10", "close": 521.91},
    {"m": "2026-11", "close": 487.2},
-   {"m": "2026-12", "close": 462.17}
+   {"m": "2026-12", "close": 457.11}
   ],
   "yearly": [
    {"y": 2021, "close": null},
@@ -59,54 +59,60 @@
    {"y": 2023, "close": null},
    {"y": 2024, "close": null},
    {"y": 2025, "close": 483.62},
-   {"y": 2026, "close": 462.17}
+   {"y": 2026, "close": 457.11}
   ]
  },
  "news": [
   {
-   "title": "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It 'Probably The Most Underestimated' Large Cap",
+   "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
    "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html",
-   "summary": "Stocktwits says Microsoft closed at $462.17 (+0.07%) on Wednesday, down about 4% for 2026, and Yorkville Ives' Dan Ives, who rates it Outperform with a $615 target, says it could be a $600-$700 stock because most Azure customers have not yet built out AI."
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
+   "summary": "Zacks says Microsoft ended Dec 31 at $457.11 (-1.09%), keeps its #2 (Buy) rank, and notes analysts expect December-quarter EPS of $4.86 (up 17.39%) on $96.61 billion of revenue."
+  },
+  {
+   "title": "Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-microsoft-stock-153336225.html",
+   "summary": "GuruFocus says Dan Ives sees a $600-$700 stock because fewer than 10% of Azure customers have finished their AI buildouts, and that Copilot reportedly passed 80 million weekly commercial users."
+  },
+  {
+   "title": "Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-undervalued-ai-spending-150944278.html",
+   "summary": "Simply Wall St weighs heavy AI infrastructure spending against about $97.3 billion of trailing free cash flow, with its bull case calling the stock 27% undervalued and its bear case 5% overvalued."
+  },
+  {
+   "title": "Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-alphabet-microsoft-best-pick-124501520.html",
+   "summary": "The Motley Fool notes Microsoft is spending about $170 billion to grow Azure and has about $677 billion of contracted future revenue, but ranks it last of the three on cloud growth and valuation."
   },
   {
    "title": "Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?",
    "source": "Yahoo Finance",
    "date": "2026-12-30",
    "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-lagged-2026-2027-232002664.html",
-   "summary": "The Motley Fool notes Microsoft is down about 4% this year while the S&P 500 is up about 10%, even though revenue grew 19% to $92.3 billion last quarter and analysts expect 19% and 21% growth in fiscal 2027 and 2028."
-  },
-  {
-   "title": "Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/azure-lift-microsoft-stock-cloud-131100328.html",
-   "summary": "Zacks, now rating the stock #2 (Buy), says Azure growth is guided to 49%-50% and the backlog is $677 billion, but capex above $50 billion, a cloud gross margin slipping toward 65% and a 12% drop in commercial bookings raise questions."
-  },
-  {
-   "title": "What Is Microsoft (MSFT) Signaling With Mustafa Suleyman's 15 AI Predictions?",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-signaling-mustafa-suleyman-010955633.html",
-   "summary": "Simply Wall St looks at Microsoft AI chief Mustafa Suleyman's 15 predictions for 2027, including AI automating much office work and a higher risk of AI-driven cyberattacks, and what they could mean for Azure and Copilot."
-  },
-  {
-   "title": "Microsoft Stock Is Approaching a Potential Turning Point. Here's What Comes Next.",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-approaching-potential-turning-170312732.html",
-   "summary": "24/7 Wall St. says analysts' average target of $635.32 implies about 37% upside and fiscal 2028 EPS estimates have risen, but reaching $650 in 2027 would require about 32 times fiscal 2027 earnings."
+   "summary": "The Motley Fool notes Microsoft lagged the market in 2026 even though revenue grew 19% to $92.3 billion last quarter and analysts expect 19% and 21% growth in fiscal 2027 and 2028."
   }
  ],
  "peers": [
-  {"ticker": "AAPL", "name": "Apple", "marketCap": 4940, "pe": 37.86, "evEbitda": null, "ps": 10.38, "grossMargin": 48.79, "netMargin": 27.6},
+  {"ticker": "AAPL", "name": "Apple", "marketCap": 4901, "pe": 37.56, "evEbitda": null, "ps": 10.38, "grossMargin": 48.79, "netMargin": 27.6},
   {"ticker": "GOOGL", "name": "Alphabet", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 60.9, "netMargin": 54.77},
   {"ticker": "AMZN", "name": "Amazon", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 51.37, "netMargin": 16.9},
   {"ticker": "META", "name": "Meta Platforms", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 81.03, "netMargin": 31.15}
  ],
  "sources": [
-  {"title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 30 close)", "url": "https://nz.finance.yahoo.com/quote/msft"},
+  {"title": "Yahoo Finance (Zacks): Microsoft (MSFT) Declines More Than Market: Some Information for Investors (Dec 31 close $457.11)", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss"},
+  {"title": "Yahoo Finance (GuruFocus): Dan Ives Sees Microsoft Stock Reaching $700 as AI Demand Grows", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-microsoft-stock-153336225.html"},
+  {"title": "Yahoo Finance (Simply Wall St): Is Microsoft (MSFT) Undervalued As AI Spending Clouds Cash Flow?", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-undervalued-ai-spending-150944278.html"},
+  {"title": "Yahoo Finance (Motley Fool): Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?", "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-alphabet-microsoft-best-pick-124501520.html"},
+  {"title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 31 close, for peer figures)", "url": "https://finance.yahoo.com/quote/AAPL/history/"},
+  {"title": "Yahoo Finance (AP): How major US stock indexes fared Thursday 12/31/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+  {"title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 30 close; not re-read today)", "url": "https://nz.finance.yahoo.com/quote/msft"},
   {"title": "Yahoo Finance (Stocktwits): Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 (Dec 30 close $462.17)", "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-says-msft-could-040937880.html"},
   {"title": "Yahoo Finance (Motley Fool): Microsoft Stock Lagged in 2026. Is 2027 the Year It Catches Up?", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stock-lagged-2026-2027-232002664.html"},
   {"title": "Yahoo Finance (Zacks): Can Azure Lift Microsoft Stock as Cloud Growth Faces Scrutiny?", "url": "https://finance.yahoo.com/markets/stocks/articles/azure-lift-microsoft-stock-cloud-131100328.html"},
@@ -115,8 +121,7 @@
   {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes (Dec 30)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
   {"title": "Yahoo Finance (Motley Fool): Stock Market Today, Dec. 30: Markets Slide, but Cybersecurity Stocks Gain", "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-30-223528878.html"},
   {"title": "Yahoo Finance (TIKR): Google Cloud Is Set to Overtake Azure Next Quarter. Microsoft Holders Should Worry", "url": "https://finance.yahoo.com/technology/articles/google-cloud-set-overtake-azure-135042513.html"},
-  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close, for peer figures)", "url": "https://finance.yahoo.com/quote/aapl"},
-  {"title": "Yahoo Finance (24/7 Wall St.): Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"},
+    {"title": "Yahoo Finance (24/7 Wall St.): Microsoft Fell By 10% In 3 Months: Wells Fargo Expects 60% Growth From Here", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-fell-10-3-months-121537282.html"},
   {"title": "Yahoo Finance (Barchart): Why Microsoft Stock Could Be the Top Dow Name to Bet on for a Bounce in 2027", "url": "https://finance.yahoo.com/markets/stocks/articles/why-microsoft-stock-could-top-165004382.html"},
   {"title": "Yahoo Finance (Zacks): Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?", "url": "https://finance.yahoo.com/markets/stocks/articles/dividends-buybacks-keep-microsoft-stock-135200129.html"},
   {"title": "Yahoo Finance (Simply Wall St): What Could Trump's Offshoring Memo Mean For Microsoft (MSFT) Stock?", "url": "https://finance.yahoo.com/markets/stocks/articles/could-trump-offshoring-memo-mean-001736951.html"},

@@ -1,12 +1,12 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "AMZN",
  "name": "Amazon.com, Inc.",
  "exchange": "NASDAQ",
- "asOf": "Price is the Tue, Dec 29, 2026 close of $273.99 (-0.02% versus the Dec 28 close of $274.04), per a Dec 30 24/7 Wall St. article on Yahoo Finance. The Dec 30 close could not be confirmed from Yahoo Finance or WSJ (a Yahoo page showed Amazon down about 1.1% intraday on Dec 30). The target mean ($327.20) and rating counts (14 Strong Buy, 45 Buy, 3 Hold, 0 Sell) were re-confirmed in that Dec 30 article; the low ($230) and high ($405) targets are carried over from Dec 24 and not re-confirmed. TipRanks' figures (average $327.91, range $250-$390, 44 Buys and 1 Hold) are carried over from a Dec 29 article on Yahoo Finance. No new dated rating or target changes were found, so the moves list is unchanged. WSJ pages did not come up in searches.",
- "price": 273.99,
+ "asOf": "US markets were closed Fri, Jan 1, 2027 for New Year's Day; the price is the Thu, Dec 31, 2026 close of $270.02 (-0.67% versus the Dec 30 close of $271.84), re-confirmed today on Yahoo Finance's AMZN quote page, which also re-confirmed the $327.20 average one-year target and the Feb 4, 2027 estimated earnings date. Yahoo Finance's analysis page returned only an outdated copy today and no WSJ pages came up, so the rating counts (14 Strong Buy, 45 Buy, 3 Hold, 0 Sell, from a Dec 30 article on Yahoo), the low ($230) and high ($405) targets (Dec 24) and TipRanks' figures (Dec 29) are carried over and not re-confirmed. No new dated rating or target changes were found, so the moves list is unchanged.",
+ "price": 270.02,
  "sentiment": "Bullish",
- "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, with an average target of $327.20, about 19% above the $273.99 Dec 29 close. The risks are heavy AI spending, which has pushed free cash flow negative and debt to about $272 billion, profits that partly come from Anthropic paper gains, and legal risks such as California's $12.6 billion pricing case.",
+ "oneLine": "Nearly all analysts rate Amazon a Buy on fast AWS cloud growth, with an average target of $327.20, about 21% above the $270.02 Dec 31 close. The risks are heavy AI spending, which has pushed free cash flow negative and debt to about $272 billion, profits that partly come from Anthropic paper gains, and legal risks such as California's $12.6 billion pricing case.",
  "targets": {
   "low": 230.0,
   "mean": 327.2,
@@ -23,7 +23,7 @@
  },
  "consensus": "Buy",
  "why": [
-  "Analyst support is close to unanimous. A Dec 30 article on Yahoo Finance shows 14 Strong Buy, 45 Buy and 3 Hold ratings and no Sells, with an average one-year target of $327.20; TipRanks, in a Dec 29 article on Yahoo, shows 44 Buys and 1 Hold over three months and an average target of $327.91 (range $250-$390). That is about 19% above the $273.99 Dec 29 close. JPMorgan reiterated Buy with a $365 target on Dec 11 and Bank of America reiterated Buy at $317 on Dec 21. Amazon is up nearly 19% in 2026; it was nearly flat on Dec 29 and was down about 1.1% during Dec 30 as the market fell for a third day after Fed minutes pointed to possible 2027 rate hikes. A Dec 31 Motley Fool article on Yahoo predicts Amazon can reach a $4 trillion value in 2027 (about $370 a share) on AWS growth. Fundstrat's Tom Lee made it the largest 'Magnificent Seven' holding in his Granny Shots ETF, and Mastercard reported U.S. online holiday sales up 13.7% from Nov 1 to Dec 20.",
+  "Analyst support is close to unanimous. A Dec 30 article on Yahoo Finance shows 14 Strong Buy, 45 Buy and 3 Hold ratings and no Sells, with an average one-year target of $327.20; TipRanks, in a Dec 29 article on Yahoo, shows 44 Buys and 1 Hold over three months and an average target of $327.91 (range $250-$390). That is about 21% above the $270.02 Dec 31 close. JPMorgan reiterated Buy with a $365 target on Dec 11 and Bank of America reiterated Buy at $317 on Dec 21. Amazon ended 2026 at $270.02, about 17% above its 2025 year-end close of $230.82, after slipping to $271.84 on Dec 30 and falling 0.67% on Dec 31 as the market fell after Fed minutes pointed to possible 2027 rate hikes; Yahoo Finance noted on Dec 31 that it beat Microsoft, Alphabet, Meta and Oracle in 2026. A Dec 31 Motley Fool article on Yahoo predicts Amazon can reach a $4 trillion value in 2027 (about $370 a share) on AWS growth. Fundstrat's Tom Lee made it the largest 'Magnificent Seven' holding in his Granny Shots ETF, and Mastercard reported U.S. online holiday sales up 13.7% from Nov 1 to Dec 20.",
   "The main reason is AWS, Amazon's cloud business. AWS revenue grew about 39% in the third quarter to $46.0 billion, its fastest pace in nearly five years, and management has said it expects growth above 40% in 2027 and 2028. In December, TD Cowen and Wells Fargo both raised targets to $360 and Stifel started coverage at Buy calling Amazon a top pick. On Dec 21 the stock rose 1.98% after Amazon signed a 20-year deal for 1,872 megawatts of nuclear power from Vistra, which helps secure the electricity its AI data centers need, and it added another 1.19% on Dec 22.",
   "The main concern is cash. Amazon spent about $215 billion on capital expenditures (data centers, chips and other long-term assets) over the 12 months to Sep 30, more than the $168 billion of cash its operations produced, so free cash flow was negative; 24/7 Wall St. puts 2026 capex at roughly $220 billion and the free-cash-flow yield at just 0.26%. Spending may rise further: Polymarket traders give a 53% chance that Amazon guides 2027 capex above $305 billion, and Amazon and four other tech giants could spend a combined $1.2 trillion in 2027. To pay for this it has borrowed heavily: a Dec 29 article on Yahoo Finance puts its total debt at about $271.9 billion, including about $99 billion of leases. Part of recent profit also comes from paper gains on its Anthropic stake, which can reverse; analysts' 2027 EPS estimate of $10.70 is below trailing EPS of $12.37. Legal risks are growing: California is seeking up to $12.6 billion in a trial over claims Amazon pushed suppliers to raise prices at rival stores. Overall the view is still bullish, with spending discipline as the key question."
  ],
@@ -33,7 +33,7 @@
    "AWS revenue grew 39.3% to $46.0 billion in the third quarter, and AWS produced about 63% of Amazon's operating income while making up under a quarter of sales.",
    "UBS cited a $578 billion AWS backlog (signed contracts not yet billed) and management's outlook for AWS growth above 40% in 2027 and 2028.",
    "North America operating income rose to $8.7 billion from $4.8 billion, helped by advertising, which Wells Fargo expects to keep supporting retail margins.",
-   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $273.99 the stock trades at about 22 times trailing earnings; a Motley Fool writer argues a $4 trillion value (about $370 a share, 34.6 times the $10.70 2027 EPS estimate) is reachable in 2027, below Amazon's three-year average P/E of 36.4.",
+   "Trailing net income was $134.8 billion on $797.5 billion of revenue, and at $270.02 the stock trades at about 22 times trailing earnings; a Motley Fool writer argues a $4 trillion value (about $370 a share, 34.6 times the $10.70 2027 EPS estimate) is reachable in 2027, below Amazon's three-year average P/E of 36.4.",
    "December targets: Wells Fargo raised to $360 from $326, TD Cowen to $360 from $340, JPMorgan reiterated Buy at $365, Rosenblatt reiterated $360 and Bank of America reiterated Buy at $317.",
    "Power supply: a 20-year, 1,872 MW nuclear deal with Vistra (announced Dec 21) helps lock in the electricity AWS needs to grow AI capacity.",
    "Holiday shopping was strong: Mastercard said U.S. holiday retail sales rose 5.7% and online sales 13.7% (Nov 1-Dec 20), the fastest growth since 2022, and Amazon guided to fourth-quarter sales growth of 12% to 16%."
@@ -150,13 +150,25 @@
   }
  ],
  "catalysts": [
-  "Fourth-quarter 2026 earnings, estimated for Feb 4, 2027 by Yahoo Finance, including holiday-season retail results and AWS growth; Amazon guided to $28.5 billion to $33.5 billion of operating income for the quarter.",
+  "Fourth-quarter 2026 earnings, estimated for Feb 4, 2027 by Yahoo Finance (re-confirmed Jan 1), including holiday-season retail results and AWS growth; Amazon guided to $28.5 billion to $33.5 billion of operating income for the quarter.",
   "The California pricing trial, in which the state seeks up to $12.6 billion in damages over claims Amazon pushed suppliers to raise prices at rival retailers.",
   "Amazon's 2027 capital spending guidance (Polymarket traders see a 53% chance it tops $305 billion) and whether free cash flow turns positive.",
   "Any deal (or breakdown) in Amazon's reported talks with Meta and OpenAI on letting their AI shopping agents use Amazon's store, and what it means for ad revenue.",
   "Anthropic's share price: up to 303 million more Anthropic shares become eligible for sale on Jan 5, and the stake's value moves Amazon's reported profit."
  ],
  "sources": [
+  {
+   "title": "Yahoo Finance: AMZN quote (Dec 31 close $270.02, -0.67%; previous close $271.84; EPS $12.37, P/E 21.83, beta 1.46, 52-week range, 1y target $327.20, earnings date est. Feb 4, 2027)",
+   "url": "https://finance.yahoo.com/quote/amzn"
+  },
+  {
+   "title": "Yahoo Finance (video): Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027 (Dec 31)",
+   "url": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html"
+  },
+  {
+   "title": "Yahoo Finance: Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback (Dec 31; up about 19% in 2026, AWS backlog, Trainium 4)",
+   "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
+  },
   {
    "title": "Yahoo Finance (24/7 Wall St.): Wall Street Sees 40% Upside in Amazon. Here's Why. (Dec 30; Dec 29 close $273.99; consensus $327.20 and 14/45/3/0 rating counts; 52-week range)",
    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-40-upside-173311513.html"

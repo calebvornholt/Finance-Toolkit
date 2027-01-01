@@ -1,21 +1,21 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "ticker": "AAPL",
  "name": "Apple Inc.",
  "exchange": "NasdaqGS",
  "sector": "Technology",
  "industry": "Consumer Electronics",
  "description": "Apple designs and sells the iPhone, Mac computers, iPads and wearables such as Apple Watch and AirPods. The iPhone is the biggest money-maker, while a fast-growing services business (App Store fees, AppleCare, iCloud, Apple Pay, advertising and subscriptions like Apple Music and Apple TV) earns much higher profit margins than hardware.",
- "asOf": "Dec 30, 2026 close ($339.98, -1.00%), from the Yahoo Finance AAPL quote page (at close Dec 30, 4:00 p.m. ET; previous close, i.e. the Dec 29 close, $343.40). Written before the open on Thu, Dec 31; Yahoo showed an early pre-market price of $338.99 (-0.29%), not used. Market cap ($4,940 billion) and P/E (37.86) are calculated from $339.98 using Yahoo's shares outstanding (14.53 billion) and trailing EPS ($8.98), both re-confirmed on the quote page along with the 52-week range and the $350.33 mean target. Beta, dividend yield, the rating split, financials, earlier history and peers are carried over from yesterday's file (Yahoo's analyst and news pages could not be read today), except Microsoft's market cap and P/E, recalculated from its $462.17 Dec 30 close. WSJ could not be searched.",
- "price": 339.98,
- "change": -1.0,
- "marketCap": 4940,
+ "asOf": "US markets were closed Fri, Jan 1, 2027 for New Year's Day, so this covers the most recent session: the Thu, Dec 31, 2026 close of $337.33 (-0.78% from the Dec 30 close of $339.98), re-confirmed today from the Yahoo Finance AAPL historical-prices page (Dec 31 open $339.94, high $340.22, low $335.10). The Yahoo AAPL and MSFT quote pages and Yahoo's analyst page could not be read today (only old cached copies or blocked), so shares outstanding (14.53 billion), trailing EPS ($8.98), beta, dividend yield, the 52-week range, the $350.33 mean target and rating split, financials, earlier history and most peer figures are carried over from the Dec 31 file. Market cap ($4,901 billion) and P/E (37.56) are recalculated from $337.33 with those carried-over share and EPS figures. Microsoft's peer market cap and P/E are recalculated from its $457.11 Dec 31 close (Zacks on Yahoo Finance). Monthly and yearly 2026 entries now use the Dec 31 close. News refreshed from Yahoo Finance; WSJ could not be searched.",
+ "price": 337.33,
+ "change": -0.78,
+ "marketCap": 4901,
  "sharesOut": 14.53,
  "beta": 1.07,
  "dividendYield": 0.32,
  "week52High": 360.83,
  "week52Low": 243.42,
- "pe": 37.86,
+ "pe": 37.56,
  "forwardPe": null,
  "eps": 8.98,
  "financials": {
@@ -51,7 +51,7 @@
    {"m": "2026-09", "close": 333.02},
    {"m": "2026-10", "close": 344.63},
    {"m": "2026-11", "close": 354.0},
-   {"m": "2026-12", "close": 339.98}
+   {"m": "2026-12", "close": 337.33}
   ],
   "yearly": [
    {"y": 2021, "close": null},
@@ -59,54 +59,61 @@
    {"y": 2023, "close": null},
    {"y": 2024, "close": null},
    {"y": 2025, "close": 271.86},
-   {"y": 2026, "close": 339.98}
+   {"y": 2026, "close": 337.33}
   ]
  },
  "news": [
+  {
+   "title": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html",
+   "summary": "Simply Wall St says Apple is reportedly paying about 30% more for memory and holds a record $14.5 billion of inventory, centered on Micron and Samsung memory, and asks whether that could squeeze gross margins (profit left after the cost of making products)."
+  },
+  {
+   "title": "Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/warning-micron-apple-inventory-just-120652738.html",
+   "summary": "TIKR notes Apple ended fiscal 2026 with $14.5 billion of inventory, about 2.5 times the $5.7 billion a year earlier, and argues that if it stockpiled memory it may order less in 2027."
+  },
+  {
+   "title": "Apple Near Its High: Too Late To Buy?",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-high-too-buy-163004120.html",
+   "summary": "Trefis says Apple, about 5% below its late-November high, is probably not too late to buy for the business, but warns a large drop could take years to recover from for investors who need the money soon."
+  },
+  {
+   "title": "What Apple needs to do — and not just say — about AI in 2027",
+   "source": "Yahoo Finance",
+   "date": "2026-12-31",
+   "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html",
+   "summary": "Yahoo Finance's Rani Molla argues Apple must ship working AI products in 2027, such as a Siri that reliably handles personal tasks, across its roughly 2.5 billion active devices."
+  },
   {
    "title": "Report: Apple Accepts Stunning 30% Samsung Memory Price Hike",
    "source": "Yahoo Finance",
    "date": "2026-12-30",
    "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html",
    "summary": "GuruFocus, citing a Seoul Economic Daily report based on Sigmaintell research, says Apple will likely pay about 30% more for Samsung's mobile DRAM and that the cost pressure may last into 2027."
-  },
-  {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html",
-   "summary": "Yahoo's live blog notes the unconfirmed Samsung memory report, that Apple's inventory more than doubled in six months to $14.5 billion, and that Apple raised its newest iPhone Pro prices by $100, as the S&P 500 fell 0.84% on hawkish Fed minutes."
-  },
-  {
-   "title": "Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html",
-   "summary": "Investing.com says memory makers are shifting capacity to AI server chips, so Apple accepted Samsung's roughly 30% increase, SK Hynix is seeking similar terms, and some phone memory prices are forecast to rise another 13%-21% in Q1 2027."
-  },
-  {
-   "title": "Apple Handed Shareholders $102.1 Billion in Fiscal 2026",
-   "source": "Yahoo Finance",
-   "date": "2026-12-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/apple-handed-shareholders-102-1-143502315.html",
-   "summary": "The Motley Fool says Apple returned $102.1 billion ($86.4 billion of buybacks and $15.7 billion of dividends) from $136.1 billion of free cash flow, but at about 38 times earnings, buybacks now shrink the share count much less than they used to."
-  },
-  {
-   "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-   "source": "Yahoo Finance",
-   "date": "2026-12-29",
-   "url": "https://finance.yahoo.com/technology/articles/apple-wants-cxmt-chips-pentagon-171344786.html",
-   "summary": "24/7 Wall St. says CXMT's removal from the Pentagon blacklist does not yet change Apple's memory supply, because export rules, White House opposition and CXMT's limited capacity still stand in the way."
   }
  ],
  "peers": [
-  {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3434, "pe": 24.12, "evEbitda": null, "ps": null, "grossMargin": 67.66, "netMargin": 41.17},
+  {"ticker": "MSFT", "name": "Microsoft", "marketCap": 3396, "pe": 23.86, "evEbitda": null, "ps": null, "grossMargin": 67.66, "netMargin": 41.17},
   {"ticker": "GOOGL", "name": "Alphabet", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 60.9, "netMargin": 54.77},
   {"ticker": "AMZN", "name": "Amazon", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 51.37, "netMargin": 16.9},
   {"ticker": "META", "name": "Meta Platforms", "marketCap": null, "pe": null, "evEbitda": null, "ps": null, "grossMargin": 81.03, "netMargin": 31.15}
  ],
  "sources": [
-  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close)", "url": "https://finance.yahoo.com/quote/aapl"},
+  {"title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 31, 2026 close)", "url": "https://finance.yahoo.com/quote/AAPL/history/"},
+  {"title": "Yahoo Finance (Zacks): Microsoft (MSFT) Declines More Than Market: Some Information for Investors (MSFT Dec 31 close)", "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss"},
+  {"title": "Yahoo Finance (Simply Wall St): Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html"},
+  {"title": "Yahoo Finance (Trefis): Apple Near Its High: Too Late To Buy?", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-near-high-too-buy-163004120.html"},
+  {"title": "Yahoo Finance: What Apple needs to do — and not just say — about AI in 2027", "url": "https://finance.yahoo.com/technology/article/what-apple-needs-to-do--and-not-just-say--about-ai-in-2027-140000496.html"},
+  {"title": "Yahoo Finance (TIKR): Warning for Micron: Apple’s Inventory Just Hit a Record $14.5 Billion. Memory Buyers May Have Bought Ahead", "url": "https://finance.yahoo.com/markets/stocks/articles/warning-micron-apple-inventory-just-120652738.html"},
+  {"title": "Yahoo Finance (AP): How major US stock indexes fared Thursday 12/31/2026", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"},
+  {"title": "Yahoo Finance: Apple (AAPL) quote (Dec 30 close; not re-read today)", "url": "https://finance.yahoo.com/quote/aapl"},
   {"title": "Yahoo Finance (GuruFocus): Report: Apple Accepts Stunning 30% Samsung Memory Price Hike", "url": "https://finance.yahoo.com/markets/stocks/articles/report-apple-accepts-stunning-30-231131001.html"},
   {"title": "Yahoo Finance: Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes (Dec 30)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"},
   {"title": "Yahoo Finance (Investing.com): Apple to pay Samsung about 30% more for mobile DRAM as supply tightens - report", "url": "https://finance.yahoo.com/technology/articles/apple-pay-samsung-30-more-092432762.html"},
@@ -125,8 +132,7 @@
   {"title": "Yahoo Finance (TipRanks): Apple Stock (AAPL): A Premium Business Worth a Premium Price", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-aapl-premium-business-204900254.html"},
   {"title": "Yahoo Finance (24/7 Wall St.): Apple Led the Magnificent Seven in 2026, but It Has 6 Sell Ratings Heading Into 2027", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-led-magnificent-seven-2026-150344313.html"},
   {"title": "Yahoo Finance: Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day", "url": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html"},
-  {"title": "Yahoo Finance: Apple (AAPL) historical prices (Dec 24 close and earlier; not re-read)", "url": "https://finance.yahoo.com/quote/AAPL/history/"},
-  {"title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)", "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"},
+    {"title": "Yahoo Finance (Motley Fool): 3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)", "url": "https://finance.yahoo.com/markets/stocks/articles/3-magnificent-seven-stocks-buy-112002572.html"},
   {"title": "Yahoo Finance (TIKR): Apple Is Up 27.5% in 2026. Its January Report Must Show the Memory Squeeze Is Peaking", "url": "https://finance.yahoo.com/markets/stocks/articles/apple-27-5-2026-january-165108973.html"},
   {"title": "Yahoo Finance: Apple (AAPL) analyst price targets (earlier snapshot; not re-read)", "url": "https://finance.yahoo.com/quote/AAPL/analysts"},
   {"title": "Yahoo Finance: Microsoft (MSFT) quote (Dec 30 close)", "url": "https://nz.finance.yahoo.com/quote/msft"},
