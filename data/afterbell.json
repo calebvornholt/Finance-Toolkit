@@ -1,67 +1,231 @@
 {
- "date": "2026-12-31",
- "asOf": "Thu, Dec 31, 2026 · market close (last trading day of 2026). Index closes, Russell 2000, VIX and 10-year yield are from Yahoo Finance's closing ticker (about 4:20 p.m. ET); bitcoin trades around the clock, so its figure is a snapshot. Brent is the AP's year-end figure; WTI's settlement could not be confirmed. Sector figures are the day's moves in the SPDR sector ETFs reported by Unusual Whales (only six were available). Watchlist moves are from the Motley Fool's post-close ticker (4:29 p.m. ET); closing share prices could not be confirmed, so they are left blank.",
- "headline": "Stocks closed out 2026 with a fourth straight loss, the S&P 500 down 0.90% to 7,265.61, as oil jumped about 6% on reports of possible US strikes on Iran and Treasury yields rose, leaving the index up about 6.1% for the year, its weakest annual gain since 2022.",
+ "date": "2027-01-01",
+ "asOf": "Fri, Jan 1, 2027 · US markets closed for New Year's Day. This recap covers the most recent session, Thu, Dec 31, 2026 (market close, last trading day of 2026). Index closes, Russell 2000, VIX and 10-year yield are from Yahoo Finance's closing ticker (about 4:20 p.m. ET); bitcoin trades around the clock, so its figure is a Dec 31 snapshot. Brent is the AP's year-end figure; WTI's settlement could not be confirmed. Sector figures are the day's moves in the SPDR sector ETFs reported by Unusual Whales (only six were available). Watchlist moves are from post-close tickers (Motley Fool, Portfolio Terminal); closing share prices could not be confirmed, so they are left blank.",
+ "headline": "Markets are closed for New Year's Day. In the last session of 2026 (Dec 31), stocks fell for a fourth straight day, the S&P 500 down 0.90% to 7,265.61, as oil jumped about 6% on reports of possible US strikes on Iran and Treasury yields rose, leaving the index up about 6.1% for the year, its weakest annual gain since 2022.",
  "summary": [
   "US stocks fell on the last trading day of 2026, a fourth straight decline that ended any hope of a year-end 'Santa Claus rally' (the tendency for stocks to rise in the final days of December). The S&P 500 lost 0.90% to 7,265.61, the Nasdaq Composite fell 0.96% to 24,493.17, the Dow Jones Industrial Average dropped 441.73 points, or 0.88%, to 49,520.78, and the small-company Russell 2000 slid 0.90% to 2,621.44. Losses were broad: the AP reported that about 95% of S&P 500 stocks fell, and the S&P 500 was down as much as 1.2% in the afternoon before trimming the drop. For the full year, the S&P 500 gained about 6.1%, the Nasdaq 5.3% and the Dow 3%, per Yahoo Finance and the AP, the weakest annual showing for the major indexes since 2022.",
   "Higher oil prices and rising interest rates did the damage. Oil jumped about 6% after a report that Trump administration officials discussed military options against Iran over attacks on ships in the Strait of Hormuz; the AP said Brent crude, the international benchmark, rose 6.9% to $90.17 a barrel, up from about $60 a year ago. The 10-year Treasury yield climbed to about 5.20% from 5.06% (the bond market closed early, at 2 p.m. ET), and the 2-year yield rose to 4.99% from 4.83%, per the AP. Rising yields reflect Wednesday's Fed minutes, which showed officials expect further rate hikes in 2027; higher yields make future company profits worth less today and raise borrowing costs. Copper jumped about 10% after President Trump announced a 15% tariff (an import tax) on refined copper starting Jan. 1, and gold rose 1.49% to $3,586.20, while bitcoin edged up to about $49,370.",
   "Industrials and technology led the decline: the industrials sector ETF fell about 1.5% and tech about 1.4%, while energy was the only sector to finish slightly higher, per Unusual Whales. Chipmakers and AI-linked stocks slid ahead of a new US law limiting China's access to advanced chips that takes effect Friday; the AP cited Micron down 2.8% and AMD down 2.2%. Fuel-sensitive travel stocks were hit hardest by the oil spike, with JetBlue down about 13% and Frontier about 10%, along with drops in United and Carnival. Copper miners were the big winners, led by Freeport-McMoRan, which rose about 12.5%. Anthropic shares fell about 5.7%; StockTitan noted that up to 303 million shares become eligible for sale starting Jan. 5 (a 'lockup expiration', when early holders are first allowed to sell)."
  ],
  "closes": [
-  {"name": "S&P 500", "value": "7,265.61", "change": "-0.90%"},
-  {"name": "Nasdaq Composite", "value": "24,493.17", "change": "-0.96%"},
-  {"name": "Dow Jones", "value": "49,520.78", "change": "-0.88%"},
-  {"name": "Russell 2000", "value": "2,621.44", "change": "-0.90%"},
-  {"name": "VIX", "value": "17.65", "change": "+4.93%"},
-  {"name": "10-year Treasury yield", "value": "5.20%", "change": "+14 bp"},
-  {"name": "Oil (Brent)", "value": "$90.17", "change": "+6.9%"},
-  {"name": "Gold", "value": "$3,586.20", "change": "+1.49%"},
-  {"name": "Bitcoin", "value": "$49,373", "change": "+1.14%"}
+  {
+   "name": "S&P 500",
+   "value": "7,265.61",
+   "change": "-0.90%"
+  },
+  {
+   "name": "Nasdaq Composite",
+   "value": "24,493.17",
+   "change": "-0.96%"
+  },
+  {
+   "name": "Dow Jones",
+   "value": "49,520.78",
+   "change": "-0.88%"
+  },
+  {
+   "name": "Russell 2000",
+   "value": "2,621.44",
+   "change": "-0.90%"
+  },
+  {
+   "name": "VIX",
+   "value": "17.65",
+   "change": "+4.93%"
+  },
+  {
+   "name": "10-year Treasury yield",
+   "value": "5.20%",
+   "change": "+14 bp"
+  },
+  {
+   "name": "Oil (Brent)",
+   "value": "$90.17",
+   "change": "+6.9%"
+  },
+  {
+   "name": "Gold",
+   "value": "$3,586.20",
+   "change": "+1.49%"
+  },
+  {
+   "name": "Bitcoin",
+   "value": "$49,373",
+   "change": "+1.14%"
+  }
  ],
  "sectors": [
-  {"name": "Energy", "change": 0.1},
-  {"name": "Consumer Staples", "change": -0.2},
-  {"name": "Financials", "change": -1.0},
-  {"name": "Real Estate", "change": -1.3},
-  {"name": "Technology", "change": -1.4},
-  {"name": "Industrials", "change": -1.5}
+  {
+   "name": "Energy",
+   "change": 0.1
+  },
+  {
+   "name": "Consumer Staples",
+   "change": -0.2
+  },
+  {
+   "name": "Financials",
+   "change": -1.0
+  },
+  {
+   "name": "Real Estate",
+   "change": -1.3
+  },
+  {
+   "name": "Technology",
+   "change": -1.4
+  },
+  {
+   "name": "Industrials",
+   "change": -1.5
+  }
  ],
  "movers": [
-  {"ticker": "FCX", "change": "+12.5%", "why": "Freeport-McMoRan, the largest US-listed copper miner, surged as copper jumped about 10% on a new 15% tariff on refined copper imports."},
-  {"ticker": "SCCO", "change": "+4.5%", "why": "Southern Copper rose with copper prices after the tariff announcement."},
-  {"ticker": "TECK", "change": "+4.3%", "why": "Teck Resources gained with other copper and metals miners."},
-  {"ticker": "BG", "change": "+3.7%", "why": "Bunge, the agricultural commodities trader, was among the S&P 500's top gainers."},
-  {"ticker": "JBLU", "change": "-13.1%", "why": "JetBlue tumbled as the jump in oil raised the outlook for jet fuel costs."},
-  {"ticker": "ULCC", "change": "-10.3%", "why": "Frontier Group, a budget airline, fell sharply on higher fuel costs."},
-  {"ticker": "FTAI", "change": "-6.2%", "why": "FTAI Aviation was among the biggest decliners as travel-related stocks sold off."},
-  {"ticker": "ANT", "change": "-5.7%", "why": "Anthropic fell; no specific cause was reported, though up to 303 million shares become eligible for sale from Jan. 5."},
-  {"ticker": "CRWV", "change": "-4.2%", "why": "CoreWeave slid with AI-linked stocks ahead of the new chip-restriction law."},
-  {"ticker": "UAL", "change": "-4.2%", "why": "United Airlines fell with other carriers on the oil spike."}
+  {
+   "ticker": "FCX",
+   "change": "+12.5%",
+   "why": "Freeport-McMoRan, the largest US-listed copper miner, surged as copper jumped about 10% on a new 15% tariff on refined copper imports."
+  },
+  {
+   "ticker": "SCCO",
+   "change": "+4.5%",
+   "why": "Southern Copper rose with copper prices after the tariff announcement."
+  },
+  {
+   "ticker": "TECK",
+   "change": "+4.3%",
+   "why": "Teck Resources gained with other copper and metals miners."
+  },
+  {
+   "ticker": "BG",
+   "change": "+3.7%",
+   "why": "Bunge, the agricultural commodities trader, was among the S&P 500's top gainers."
+  },
+  {
+   "ticker": "JBLU",
+   "change": "-13.1%",
+   "why": "JetBlue tumbled as the jump in oil raised the outlook for jet fuel costs."
+  },
+  {
+   "ticker": "ULCC",
+   "change": "-10.3%",
+   "why": "Frontier Group, a budget airline, fell sharply on higher fuel costs."
+  },
+  {
+   "ticker": "FTAI",
+   "change": "-6.2%",
+   "why": "FTAI Aviation was among the biggest decliners as travel-related stocks sold off."
+  },
+  {
+   "ticker": "ANT",
+   "change": "-5.7%",
+   "why": "Anthropic fell; no specific cause was reported, though up to 303 million shares become eligible for sale from Jan. 5."
+  },
+  {
+   "ticker": "CRWV",
+   "change": "-4.2%",
+   "why": "CoreWeave slid with AI-linked stocks ahead of the new chip-restriction law."
+  },
+  {
+   "ticker": "UAL",
+   "change": "-4.2%",
+   "why": "United Airlines fell with other carriers on the oil spike."
+  }
  ],
  "afterHours": [],
  "watchlist": [
-  {"ticker": "AAPL", "name": "Apple", "close": null, "change": "-0.8%", "news": "Apple fell with the broad tech sell-off; there was no notable company-specific news. The AP reported a 1% drop late in the session."},
-  {"ticker": "MSFT", "name": "Microsoft", "close": null, "change": "-1.1%", "news": "Microsoft was among the big-tech decliners as rising Treasury yields weighed on growth stocks; no notable company-specific news. The AP reported a 1.5% drop late in the session."},
-  {"ticker": "NVDA", "name": "Nvidia", "close": null, "change": "-1.3%", "news": "Nvidia fell as chipmakers slid ahead of Friday's start of a US law restricting China's access to advanced chips. The AP said the stock is about 28% below its October high after a scandal involving CEO Jensen Huang, and Yahoo Finance noted it ended 2026 as only the fourth most valuable US company."},
-  {"ticker": "AMZN", "name": "Amazon", "close": null, "change": "-0.7%", "news": "Amazon slipped with the broader market; no notable company-specific news was found."},
-  {"ticker": "GOOGL", "name": "Alphabet", "close": null, "change": "-0.3%", "news": "Alphabet (class C shares, GOOG, shown) dipped modestly, holding up better than most tech stocks; no new company news beyond this week's disclosure that hackers stole code from its AI models."},
-  {"ticker": "META", "name": "Meta Platforms", "close": null, "change": "-0.3%", "news": "Meta edged lower with tech; no notable company-specific news. The AP reported a 1.2% drop late in the session."},
-  {"ticker": "TSLA", "name": "Tesla", "close": null, "change": "+0.6%", "news": "Tesla was one of the few megacaps to rise on the day, but Yahoo Finance said the stock finished 2026 down more than 13%; no notable company-specific news."},
-  {"ticker": "JPM", "name": "JPMorgan Chase", "close": null, "change": null, "news": "The day's move could not be confirmed and no notable company-specific news was found; the financials sector ETF fell about 1.0%."}
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "close": null,
+   "change": "-0.8%",
+   "news": "Apple fell with the broad tech sell-off; there was no notable company-specific news. The AP reported a 1% drop late in the session."
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "close": null,
+   "change": "-1.1%",
+   "news": "Microsoft was among the big-tech decliners as rising Treasury yields weighed on growth stocks; no notable company-specific news. The AP reported a 1.5% drop late in the session."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "close": null,
+   "change": "-1.3%",
+   "news": "Nvidia fell as chipmakers slid ahead of Friday's start of a US law restricting China's access to advanced chips. The AP said the stock is about 28% below its October high after a scandal involving CEO Jensen Huang, and Yahoo Finance noted it ended 2026 as only the fourth most valuable US company."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "close": null,
+   "change": "-0.7%",
+   "news": "Amazon slipped with the broader market; no notable company-specific news was found."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "close": null,
+   "change": "-0.3%",
+   "news": "Alphabet (class C shares, GOOG, shown) dipped modestly, holding up better than most tech stocks; no new company news beyond this week's disclosure that hackers stole code from its AI models."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "close": null,
+   "change": "-0.3%",
+   "news": "Meta edged lower with tech; no notable company-specific news. The AP reported a 1.2% drop late in the session."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "close": null,
+   "change": "+0.6%",
+   "news": "Tesla was one of the few megacaps to rise on the day, but Yahoo Finance said the stock finished 2026 down more than 13%; no notable company-specific news."
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan Chase",
+   "close": null,
+   "change": null,
+   "news": "The day's move could not be confirmed and no notable company-specific news was found; the financials sector ETF fell about 1.0%."
+  }
  ],
  "tomorrow": [
-  "US stock and bond markets are closed Friday, Jan 1, 2027, for New Year's Day; the next trading session is Monday, Jan 4.",
+  "US stock and bond markets are closed today, Friday, Jan 1, 2027, for New Year's Day; the next trading session is Monday, Jan 4.",
   "Two policy changes take effect Jan 1: a 15% US tariff on refined copper imports and a new law further limiting China's access to advanced chips and chipmaking equipment. Watch copper miners and chip stocks on Monday.",
   "Oil and the Middle East: any US military action against Iran or further attacks on shipping in the Strait of Hormuz could move oil, airline and energy stocks.",
   "Tuesday, Jan 5: the ISM manufacturing index for December (a survey of factory activity; above 50 means expansion) and November JOLTS job openings. Anthropic shares also become eligible for sale by early holders starting that day.",
   "Friday, Jan 8: the December jobs report, a key input for whether the Fed raises rates again at its January meeting."
  ],
  "sources": [
-  {"title": "Yahoo Finance: Stock market today — Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"},
-  {"title": "AP via WPTF: THE CLOSING BELL — Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026", "url": "https://www.947qdr.com/2026/12/31/20344/"},
-  {"title": "Motley Fool: Stock Market Today, Dec. 31 — Dow, S&P 500, and Nasdaq tumble as oil surges and copper tariffs shake Wall Street", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"},
-  {"title": "Unusual Whales: SPY falls 0.8% on the last day of 2026 as oil jumps on Iran strike risk", "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"},
-  {"title": "StockTitan: Stock Market Today Live, December 31, 2026", "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"},
-  {"title": "Thrive in Markets: Economic calendar, week of Jan 4, 2027", "url": "https://thriveinmarkets.com/calendar/2027-01-04/"}
+  {
+   "title": "Yahoo Finance: Stock market today — Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+  },
+  {
+   "title": "AP via WPTF: THE CLOSING BELL — Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+   "url": "https://www.947qdr.com/2026/12/31/20344/"
+  },
+  {
+   "title": "Motley Fool: Stock Market Today, Dec. 31 — Dow, S&P 500, and Nasdaq tumble as oil surges and copper tariffs shake Wall Street",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+  },
+  {
+   "title": "Unusual Whales: SPY falls 0.8% on the last day of 2026 as oil jumps on Iran strike risk",
+   "url": "https://unusualwhales.com/news/stock-market-close-final-day-of-2026-oil-iran-copper-2026-12-31"
+  },
+  {
+   "title": "StockTitan: Stock Market Today Live, December 31, 2026",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "title": "Thrive in Markets: Economic calendar, week of Jan 4, 2027",
+   "url": "https://thriveinmarkets.com/calendar/2027-01-04/"
+  },
+  {
+   "title": "Portfolio Terminal: December 31, 2026 Stock Market Close",
+   "url": "https://portfolio-terminal.com/markets/stock-market-close/december-31-2026"
+  }
  ]
 }
